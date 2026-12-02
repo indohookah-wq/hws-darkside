@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hws-darkside.com/sitemap.xml
