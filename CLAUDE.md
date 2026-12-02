@@ -49,7 +49,8 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 - Every Tuesday there is a bachata party at the Seminyak lounge (entry price and line-up: not known, do not state).
 - Seminyak has a kitchen with Indian dishes (Indian kitchen from 5 December 2026); do not name dishes unless they are on the site.
 - Live Google rating is on the site (use the tokens, never type the numbers).
-- Kuta: free parking, a PS5 for guests, a short walk from Kuta Beach. Seminyak: a big hall for groups, guests can put on their own music.
+- Kuta: free parking, a PS5 for guests, a short walk from Kuta Beach. Seminyak: a big hall, guests can put on their own music.
+- Big groups are welcome at both lounges: the team moves sofas and tables so the whole group sits together.
 - Every sixth hookah is free for regulars (stamp card).
 
 ## Publishing an article
