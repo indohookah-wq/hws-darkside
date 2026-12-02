@@ -1,0 +1,753 @@
+{
+ "slug": "kuta-night",
+ "date": "2026-10-17",
+ "updated": "2026-12-02",
+ "venue": "kuta",
+ "image": "j-night",
+ "card": "j-night-card",
+ "minutes": 4,
+ "i18n": {
+  "en": {
+   "title": "Kuta at night: from sunset to 3 a.m.",
+   "description": "A simple evening plan for Kuta: the beach at golden hour, dinner, a slow bowl and, if you want, the clubs.",
+   "lead": "Kuta is the part of Bali that never really goes to sleep. Here is one easy way to spend the night there without a single long drive.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Sunset",
+       "≈ 18:00 – 18:30"
+      ],
+      [
+       "Walk to the beach",
+       "Jl. Pantai Kuta"
+      ],
+      [
+       "Getting around",
+       "Grab, Gojek, on foot"
+      ],
+      [
+       "We close",
+       "03:00"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "17:30 · Golden hour on Kuta Beach"
+    ],
+    [
+     "p",
+     "Kuta faces west, so the sun goes down straight into the ocean. Take off your shoes, find a spot on the sand and watch the surfers catch the last sets. On Bali the sun sets around six all year, so there is no need to rush."
+    ],
+    [
+     "h",
+     "19:00 · Dinner"
+    ],
+    [
+     "p",
+     "Walk along Jl. Pantai Kuta for anything from a mall food court to a local warung. Try nasi campur, sate lilit or a fresh coconut. Prices in a warung are a fraction of those in a tourist restaurant."
+    ],
+    [
+     "h",
+     "21:00 · A slow bowl"
+    ],
+    [
+     "p",
+     "This is where we come in. Bean bags on the terrace, low tables inside, a Darkside bowl packed to your strength. Cocktails go well with it: ask about the <b>3+1 cocktail set</b>, buy three and the fourth is free."
+    ],
+    [
+     "img",
+     "j-cocktails",
+     "Tropical Cocktail Collective: buy three, get the fourth free.",
+     "poster"
+    ],
+    [
+     "h",
+     "00:00 · Louder, or stay put"
+    ],
+    [
+     "p",
+     "If you want to dance, the clubs on Jl. Legian are a short ride away. If not, stay: we are open until three, the playlist gets better after midnight and the sofas do not get any less comfortable."
+    ],
+    [
+     "h",
+     "For couples"
+    ],
+    [
+     "p",
+     "Swap the clubs for a late walk on the beach and ask us for a corner sofa. One bowl, two hoses, nobody in a hurry."
+    ],
+    [
+     "img",
+     "j-door",
+     "The lit door on Jl. Pantai Kuta. Open daily until 03:00.",
+     "wide"
+    ],
+    [
+     "tip",
+     "Traffic on Jl. Pantai Kuta is slow after sunset. If you are coming from Seminyak or Canggu, leave a little earlier or take a bike taxi on Gojek or Grab."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Is Kuta worth visiting at night?",
+       "Yes, if you like beaches, street food and late venues close together. Everything on this route is a few minutes apart."
+      ],
+      [
+       "What is open late in Kuta?",
+       "Bars and clubs on Jl. Legian, plus lounges like ours until 03:00."
+      ],
+      [
+       "Is it safe to walk at night?",
+       "The main streets are busy and lit. Keep your phone and bag close, as you would in any nightlife area."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Make us your 21:00 stop",
+     "Send the time on WhatsApp and we will keep a table for you."
+    ]
+   ]
+  },
+  "id": {
+   "title": "Kuta di malam hari: dari sunset sampai jam 3 pagi",
+   "description": "Rencana malam sederhana di Kuta: pantai saat golden hour, makan malam, bowl santai, dan kalau mau, klub.",
+   "lead": "Kuta adalah bagian Bali yang tidak pernah benar-benar tidur. Ini satu cara mudah menikmati malam di sana tanpa perjalanan jauh.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Sunset",
+       "≈ 18.00 – 18.30"
+      ],
+      [
+       "Jalan kaki ke pantai",
+       "Jl. Pantai Kuta"
+      ],
+      [
+       "Transportasi",
+       "Grab, Gojek, jalan kaki"
+      ],
+      [
+       "Kami tutup",
+       "03.00"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "17.30 · Golden hour di Pantai Kuta"
+    ],
+    [
+     "p",
+     "Kuta menghadap ke barat, jadi matahari tenggelam langsung ke laut. Lepas sepatu, cari tempat di pasir, dan tonton para peselancar mengejar ombak terakhir. Di Bali matahari terbenam sekitar pukul enam sepanjang tahun, jadi tidak perlu terburu-buru."
+    ],
+    [
+     "h",
+     "19.00 · Makan malam"
+    ],
+    [
+     "p",
+     "Susuri Jl. Pantai Kuta dan temukan apa saja, dari food court mal sampai warung lokal. Coba nasi campur, sate lilit, atau kelapa muda. Harga di warung hanya sebagian kecil dari harga restoran turis."
+    ],
+    [
+     "h",
+     "21.00 · Bowl santai"
+    ],
+    [
+     "p",
+     "Di sinilah kami berperan. Bean bag di teras, meja rendah di dalam, bowl Darkside diracik sesuai kekuatanmu. Koktail cocok untuk menemaninya: tanyakan <b>paket koktail 3+1</b>, beli tiga dan yang keempat gratis."
+    ],
+    [
+     "img",
+     "j-cocktails",
+     "Tropical Cocktail Collective: beli tiga, yang keempat gratis.",
+     "poster"
+    ],
+    [
+     "h",
+     "00.00 · Lebih ramai, atau tetap di sini"
+    ],
+    [
+     "p",
+     "Kalau mau berdansa, klub-klub di Jl. Legian cuma sebentar naik kendaraan. Kalau tidak, tetaplah di sini: kami buka sampai jam tiga, playlist-nya makin enak setelah tengah malam, dan sofanya tetap nyaman."
+    ],
+    [
+     "h",
+     "Untuk pasangan"
+    ],
+    [
+     "p",
+     "Ganti klub dengan jalan-jalan larut malam di pantai, lalu minta sofa sudut ke kami. Satu bowl, dua selang, tidak ada yang terburu-buru."
+    ],
+    [
+     "img",
+     "j-door",
+     "Pintu yang menyala di Jl. Pantai Kuta. Buka setiap hari sampai 03.00.",
+     "wide"
+    ],
+    [
+     "tip",
+     "Lalu lintas di Jl. Pantai Kuta padat setelah sunset. Kalau datang dari Seminyak atau Canggu, berangkatlah sedikit lebih awal atau naik ojek Gojek atau Grab."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Apakah Kuta seru di malam hari?",
+       "Ya, kalau kamu suka pantai, jajanan kaki lima, dan tempat yang buka sampai larut, semuanya berdekatan. Setiap titik di rute ini hanya beberapa menit satu sama lain."
+      ],
+      [
+       "Apa yang buka sampai larut di Kuta?",
+       "Bar dan klub di Jl. Legian, ditambah lounge seperti kami sampai pukul 03.00."
+      ],
+      [
+       "Aman jalan kaki di malam hari?",
+       "Jalan-jalan utama ramai dan terang. Jaga ponsel dan tasmu, seperti di kawasan hiburan malam mana pun."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Jadikan kami tujuanmu jam 21.00",
+     "Kirim jamnya lewat WhatsApp dan kami siapkan meja untukmu."
+    ]
+   ]
+  },
+  "ru": {
+   "title": "Кута ночью: от заката до трёх утра",
+   "description": "Простой план вечера в Куте: пляж на закате, ужин, неспешный кальян и, если хочется, клубы.",
+   "lead": "Кута — часть Бали, которая толком не ложится спать. Вот простой способ провести здесь ночь без долгих поездок.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Закат",
+       "≈ 18:00 – 18:30"
+      ],
+      [
+       "До пляжа",
+       "пешком по Jl. Pantai Kuta"
+      ],
+      [
+       "Передвижение",
+       "Grab, Gojek, пешком"
+      ],
+      [
+       "Мы закрываемся",
+       "в 03:00"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "17:30 · Золотой час на пляже Кута"
+    ],
+    [
+     "p",
+     "Кута смотрит на запад, поэтому солнце садится прямо в океан. Снимите обувь, найдите место на песке и посмотрите, как сёрферы ловят последние волны. На Бали солнце круглый год садится около шести, так что спешить некуда."
+    ],
+    [
+     "h",
+     "19:00 · Ужин"
+    ],
+    [
+     "p",
+     "Прогуляйтесь по Jl. Pantai Kuta: тут есть всё, от фудкорта в торговом центре до местного варунга. Попробуйте наси чампур, сате лилит или свежий кокос. В варунге цены в разы ниже, чем в туристическом ресторане."
+    ],
+    [
+     "h",
+     "21:00 · Неспешный кальян"
+    ],
+    [
+     "p",
+     "Тут появляемся мы. Бинбэги на террасе, низкие столы внутри, Darkside с нужной вам крепостью. С кальяном хорошо идут коктейли: спросите про <b>сет 3+1</b>, берёте три, четвёртый бесплатно."
+    ],
+    [
+     "img",
+     "j-cocktails",
+     "Tropical Cocktail Collective: три коктейля и четвёртый в подарок.",
+     "poster"
+    ],
+    [
+     "h",
+     "00:00 · Громче или остаться"
+    ],
+    [
+     "p",
+     "Если хочется танцевать, клубы на Jl. Legian в паре минут езды. Если нет, оставайтесь: мы работаем до трёх, после полуночи плейлист только лучше, а диваны не становятся менее удобными."
+    ],
+    [
+     "h",
+     "Для пар"
+    ],
+    [
+     "p",
+     "Замените клубы ночной прогулкой по пляжу и попросите угловой диван. Один кальян, две трубки, никто никуда не торопится."
+    ],
+    [
+     "img",
+     "j-door",
+     "Светящаяся дверь на Jl. Pantai Kuta. Открыто каждый день до 03:00.",
+     "wide"
+    ],
+    [
+     "tip",
+     "После заката на Jl. Pantai Kuta пробки. Если едете из Семиньяка или Чангу, выезжайте пораньше или берите байк-такси в Gojek или Grab."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Стоит ли ехать в Куту вечером?",
+       "Да, если любите пляж, уличную еду и поздние заведения рядом друг с другом. Всё на этом маршруте в паре минут."
+      ],
+      [
+       "Что открыто допоздна в Куте?",
+       "Бары и клубы на Jl. Legian и лаунжи вроде нашего до 03:00."
+      ],
+      [
+       "Безопасно ли гулять ночью?",
+       "Главные улицы людные и освещены. Держите телефон и сумку при себе, как в любом тусовочном районе."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Сделайте нас остановкой на 21:00",
+     "Напишите время в WhatsApp, и мы придержим для вас стол."
+    ]
+   ]
+  },
+  "fr": {
+   "title": "Kuta la nuit : du coucher du soleil à 3 h du matin",
+   "description": "Un plan de soirée simple à Kuta : la plage à l'heure dorée, le dîner, une chicha tranquille et, si l'envie vous prend, les clubs.",
+   "lead": "Kuta est la partie de Bali qui ne dort jamais vraiment. Voici une façon simple d'y passer la nuit sans un seul long trajet.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Coucher du soleil",
+       "≈ 18 h – 18 h 30"
+      ],
+      [
+       "À pied jusqu'à la plage",
+       "Jl. Pantai Kuta"
+      ],
+      [
+       "Se déplacer",
+       "Grab, Gojek, à pied"
+      ],
+      [
+       "Fermeture",
+       "3 h"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "17 h 30 · L'heure dorée sur Kuta Beach"
+    ],
+    [
+     "p",
+     "Kuta est orientée à l'ouest : le soleil se couche directement dans l'océan. Enlevez vos chaussures, trouvez une place sur le sable et regardez les surfeurs attraper les dernières vagues. À Bali, le soleil se couche vers 18 h toute l'année, inutile de se presser."
+    ],
+    [
+     "h",
+     "19 h · Le dîner"
+    ],
+    [
+     "p",
+     "Longez Jl. Pantai Kuta : vous trouverez de tout, de l'aire de restauration d'un centre commercial au warung local. Goûtez le nasi campur, le sate lilit ou une noix de coco fraîche. Dans un warung, les prix ne représentent qu'une fraction de ceux d'un restaurant touristique."
+    ],
+    [
+     "h",
+     "21 h · Une chicha tranquille"
+    ],
+    [
+     "p",
+     "C'est là que nous entrons en scène. Des poufs sur la terrasse, des tables basses à l'intérieur, un foyer Darkside préparé selon l'intensité de votre choix. Les cocktails l'accompagnent bien : demandez la <b>formule cocktails 3+1</b>, trois achetés, le quatrième offert."
+    ],
+    [
+     "img",
+     "j-cocktails",
+     "Tropical Cocktail Collective : trois achetés, le quatrième offert.",
+     "poster"
+    ],
+    [
+     "h",
+     "Minuit · Plus fort, ou on reste"
+    ],
+    [
+     "p",
+     "Si vous voulez danser, les clubs de Jl. Legian sont à quelques minutes. Sinon, restez : nous sommes ouverts jusqu'à 3 h, la playlist s'améliore après minuit et les canapés ne perdent rien de leur confort."
+    ],
+    [
+     "h",
+     "Pour les couples"
+    ],
+    [
+     "p",
+     "Remplacez les clubs par une balade tardive sur la plage et demandez-nous un canapé d'angle. Une chicha, deux tuyaux, personne de pressé."
+    ],
+    [
+     "img",
+     "j-door",
+     "La porte allumée de Jl. Pantai Kuta. Ouvert tous les jours jusqu'à 3 h.",
+     "wide"
+    ],
+    [
+     "tip",
+     "La circulation est lente sur Jl. Pantai Kuta après le coucher du soleil. Si vous venez de Seminyak ou de Canggu, partez un peu plus tôt ou prenez un moto-taxi Gojek ou Grab."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Kuta vaut-elle le détour la nuit ?",
+       "Oui, si vous aimez les plages, la cuisine de rue et les lieux ouverts tard, tous proches les uns des autres. Chaque étape de cet itinéraire est à quelques minutes de la suivante."
+      ],
+      [
+       "Qu'est-ce qui est ouvert tard à Kuta ?",
+       "Les bars et clubs de Jl. Legian, et des lounges comme le nôtre jusqu'à 3 h."
+      ],
+      [
+       "Peut-on marcher la nuit en sécurité ?",
+       "Les rues principales sont animées et éclairées. Gardez téléphone et sac près de vous, comme dans n'importe quel quartier de sortie."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Faites de nous votre étape de 21 h",
+     "Envoyez l'heure sur WhatsApp et nous vous garderons une table."
+    ]
+   ]
+  },
+  "zh": {
+   "title": "库塔之夜：从日落到凌晨三点",
+   "description": "库塔的简单夜晚计划：黄金时刻的海滩、晚餐、一碗慢慢抽的水烟，想去的话再去夜店。",
+   "lead": "库塔是巴厘岛上从不真正入睡的地方。这里有一条轻松的夜晚路线，全程不用长途奔波。",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "日落",
+       "约 18:00 – 18:30"
+      ],
+      [
+       "步行到海滩",
+       "Jl. Pantai Kuta"
+      ],
+      [
+       "交通",
+       "Grab、Gojek、步行"
+      ],
+      [
+       "我们打烊",
+       "03:00"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "17:30 · 库塔海滩的黄金时刻"
+    ],
+    [
+     "p",
+     "库塔面朝西方，太阳直接落入大海。脱掉鞋子，在沙滩上找个位置，看冲浪者赶最后几道浪。巴厘岛全年日落都在六点左右，不必着急。"
+    ],
+    [
+     "h",
+     "19:00 · 晚餐"
+    ],
+    [
+     "p",
+     "沿着 Jl. Pantai Kuta 走一走，从商场美食广场到本地小吃店（warung）应有尽有。试试什锦饭（nasi campur）、巴厘鱼肉沙爹（sate lilit）或一个新鲜椰子。小吃店的价格只是游客餐厅的零头。"
+    ],
+    [
+     "h",
+     "21:00 · 一碗慢慢抽的水烟"
+    ],
+    [
+     "p",
+     "这就轮到我们了。露台上的懒人沙发、室内的矮桌，一碗按你口味浓度装好的 Darkside。鸡尾酒和水烟很搭：问问 <b>3+1 鸡尾酒套餐</b>，买三杯送一杯。"
+    ],
+    [
+     "img",
+     "j-cocktails",
+     "Tropical Cocktail Collective：买三送一。",
+     "poster"
+    ],
+    [
+     "h",
+     "00:00 · 更热闹，还是留下"
+    ],
+    [
+     "p",
+     "想跳舞的话，Jl. Legian 上的夜店离这里只有几分钟车程。不想的话就留下：我们营业到三点，午夜后的歌单更好听，沙发也一样舒服。"
+    ],
+    [
+     "h",
+     "情侣版"
+    ],
+    [
+     "p",
+     "把夜店换成海边夜间散步，再向我们要一个角落沙发。一碗水烟，两根烟管，谁也不赶时间。"
+    ],
+    [
+     "img",
+     "j-door",
+     "Jl. Pantai Kuta 上那扇亮着灯的门。每天营业至 03:00。",
+     "wide"
+    ],
+    [
+     "tip",
+     "日落后 Jl. Pantai Kuta 交通很慢。如果从水明漾（Seminyak）或仓古（Canggu）过来，请早点出发，或在 Gojek、Grab 上叫摩托出租车。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "晚上值得去库塔吗？",
+       "值得，如果你喜欢海滩、街头美食和集中在一起的深夜场所。这条路线上的每一站都只隔几分钟。"
+      ],
+      [
+       "库塔有哪些营业到很晚的地方？",
+       "Jl. Legian 上的酒吧和夜店，以及像我们这样营业到 03:00 的酒廊。"
+      ],
+      [
+       "晚上步行安全吗？",
+       "主要街道人多且有照明。和在任何夜生活区一样，看好手机和包。"
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "把我们定为 21:00 的一站",
+     "在 WhatsApp 上告诉我们时间，我们为你保留座位。"
+    ]
+   ]
+  },
+  "ja": {
+   "title": "夜のクタ：夕日から午前3時まで",
+   "description": "クタのシンプルな夜プラン。ゴールデンアワーのビーチ、ディナー、ゆっくりシーシャ、気が向けばクラブへ。",
+   "lead": "クタは、バリ島で本当に眠ることのない場所。長距離移動なしで夜を過ごす、簡単なルートをご紹介します。",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "日の入り",
+       "≈ 18:00 – 18:30"
+      ],
+      [
+       "ビーチまで徒歩",
+       "Jl. Pantai Kuta"
+      ],
+      [
+       "移動手段",
+       "Grab、Gojek、徒歩"
+      ],
+      [
+       "閉店",
+       "03:00"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "17:30 · クタビーチのゴールデンアワー"
+    ],
+    [
+     "p",
+     "クタは西向きなので、太陽はまっすぐ海に沈みます。靴を脱いで砂浜に座り、サーファーが最後の波に乗るのを眺めましょう。バリ島の日没は一年中6時ごろなので、急ぐ必要はありません。"
+    ],
+    [
+     "h",
+     "19:00 · ディナー"
+    ],
+    [
+     "p",
+     "Jl. Pantai Kuta を歩けば、モールのフードコートから地元のワルンまで何でもあります。ナシチャンプル、サテリリット、新鮮なココナッツをぜひ。ワルンの料金は観光客向けレストランのほんの一部です。"
+    ],
+    [
+     "h",
+     "21:00 · ゆっくりシーシャ"
+    ],
+    [
+     "p",
+     "ここで当店の出番です。テラスのビーズクッション、店内のローテーブル、好みの強さで詰めたDarkside。カクテルとも相性抜群です。<b>カクテル3+1セット</b>をお尋ねください。3杯頼むと4杯目が無料です。"
+    ],
+    [
+     "img",
+     "j-cocktails",
+     "Tropical Cocktail Collective：3杯注文で4杯目無料。",
+     "poster"
+    ],
+    [
+     "h",
+     "00:00 · もっと賑やかに、またはこのまま"
+    ],
+    [
+     "p",
+     "踊りたいなら、Jl. Legian のクラブはすぐそこ。そうでなければこのままどうぞ。当店は3時まで営業、深夜を過ぎるとプレイリストはさらに良くなり、ソファの心地よさも変わりません。"
+    ],
+    [
+     "h",
+     "カップルなら"
+    ],
+    [
+     "p",
+     "クラブの代わりに夜のビーチを散歩して、当店で角のソファをリクエスト。ボウルはひとつ、ホースは2本、誰も急ぎません。"
+    ],
+    [
+     "img",
+     "j-door",
+     "Jl. Pantai Kuta の灯りのともる扉。毎日03:00まで営業。",
+     "wide"
+    ],
+    [
+     "tip",
+     "日没後の Jl. Pantai Kuta は渋滞します。スミニャックやチャングーから来るなら、少し早めに出るか、GojekやGrabのバイクタクシーを。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "夜のクタは行く価値がある？",
+       "あります。ビーチ、屋台料理、深夜営業の店が近くに集まっているのが好きなら。このルートはどこも数分の距離です。"
+      ],
+      [
+       "クタで遅くまで開いている店は？",
+       "Jl. Legian のバーやクラブ、そして当店のように03:00まで営業するラウンジです。"
+      ],
+      [
+       "夜歩いても安全？",
+       "大通りは人通りが多く明るいです。どのナイトライフエリアと同じく、スマホとバッグは身近に。"
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "21:00の立ち寄り先に",
+     "WhatsAppで時間を送っていただければ、席をお取りします。"
+    ]
+   ]
+  },
+  "ar": {
+   "title": "كوتا ليلًا: من الغروب حتى الثالثة فجرًا",
+   "description": "خطة مسائية بسيطة في كوتا: الشاطئ في الساعة الذهبية، والعشاء، وشيشة على مهل، والنوادي إن رغبت.",
+   "lead": "كوتا هي الجزء من بالي الذي لا ينام فعلًا. إليك طريقة سهلة لقضاء الليل فيها دون أي مشوار طويل.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "الغروب",
+       "≈ 18:00 – 18:30"
+      ],
+      [
+       "إلى الشاطئ سيرًا",
+       "Jl. Pantai Kuta"
+      ],
+      [
+       "التنقل",
+       "Grab وGojek وسيرًا"
+      ],
+      [
+       "نغلق",
+       "03:00"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "17:30 · الساعة الذهبية على شاطئ كوتا"
+    ],
+    [
+     "p",
+     "تواجه كوتا الغرب، فتغرب الشمس مباشرة في المحيط. اخلع حذاءك، واجلس على الرمل، وشاهد راكبي الأمواج يلحقون آخر الموجات. تغرب الشمس في بالي نحو السادسة طوال العام، فلا داعي للعجلة."
+    ],
+    [
+     "h",
+     "19:00 · العشاء"
+    ],
+    [
+     "p",
+     "تمشَّ على Jl. Pantai Kuta لتجد كل شيء، من ردهة الطعام في المول إلى الوارونغ المحلي. جرّب ناسي تشامبور أو ساتيه ليليت أو جوز هند طازجًا. الأسعار في الوارونغ جزء صغير من أسعار المطاعم السياحية."
+    ],
+    [
+     "h",
+     "21:00 · شيشة على مهل"
+    ],
+    [
+     "p",
+     "هنا يأتي دورنا. أكياس جلوس على الشرفة، وطاولات منخفضة في الداخل، ورأس Darkside بالقوة التي تحبها. الكوكتيلات تناسب الشيشة: اسأل عن <b>عرض 3+1</b>، اشترِ ثلاثة والرابع مجانًا."
+    ],
+    [
+     "img",
+     "j-cocktails",
+     "Tropical Cocktail Collective: اشترِ ثلاثة واحصل على الرابع مجانًا.",
+     "poster"
+    ],
+    [
+     "h",
+     "00:00 · صخب أكثر أم البقاء"
+    ],
+    [
+     "p",
+     "إن أردت الرقص، فنوادي Jl. Legian على بعد مشوار قصير. وإن لم ترغب، فابقَ: نحن مفتوحون حتى الثالثة، وقائمة الأغاني تتحسن بعد منتصف الليل، والكنب لا يصبح أقل راحة."
+    ],
+    [
+     "h",
+     "للأزواج"
+    ],
+    [
+     "p",
+     "استبدل النوادي بنزهة متأخرة على الشاطئ، واطلب منا كنبة في الزاوية. رأس واحد، وخرطومان، ولا أحد مستعجل."
+    ],
+    [
+     "img",
+     "j-door",
+     "الباب المضاء في Jl. Pantai Kuta. مفتوح يوميًا حتى 03:00.",
+     "wide"
+    ],
+    [
+     "tip",
+     "حركة السير على Jl. Pantai Kuta بطيئة بعد الغروب. إن كنت قادمًا من سمينياك أو تشانغو، فانطلق أبكر قليلًا أو اطلب دراجة أجرة عبر Gojek أو Grab."
+    ],
+    [
+     "faq",
+     [
+      [
+       "هل تستحق كوتا الزيارة ليلًا؟",
+       "نعم، إن كنت تحب الشاطئ وطعام الشارع والأماكن المتأخرة القريبة من بعضها. كل محطة في هذا المسار على بعد دقائق."
+      ],
+      [
+       "ما الذي يبقى مفتوحًا لوقت متأخر في كوتا؟",
+       "البارات والنوادي في Jl. Legian، وصالات مثل صالتنا حتى 03:00."
+      ],
+      [
+       "هل المشي ليلًا آمن؟",
+       "الشوارع الرئيسية مزدحمة ومضاءة. احتفظ بهاتفك وحقيبتك قريبين منك كما في أي منطقة سهر."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "اجعلنا محطتك في 21:00",
+     "أرسل لنا الوقت على واتساب وسنحجز لك طاولة."
+    ]
+   ]
+  }
+ }
+}

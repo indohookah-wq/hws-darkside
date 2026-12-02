@@ -1,0 +1,622 @@
+{
+ "slug": "hookah-shisha-tea",
+ "date": "2026-10-17",
+ "updated": "2026-12-02",
+ "venue": "both",
+ "image": "j-tea",
+ "card": "j-tea-card",
+ "minutes": 5,
+ "i18n": {
+  "en": {
+   "title": "Hookah, shisha, nargile: what is the difference?",
+   "description": "One pipe, many names. What is really in the bowl, how it is heated, and why we pour tea next to it.",
+   "lead": "Hookah, shisha, nargile, hubbly-bubbly. You can order any of them with us and get the same thing. The names just travelled different roads.",
+   "body": [
+    [
+     "h",
+     "One pipe, many names"
+    ],
+    [
+     "list",
+     [
+      "<b>Hookah</b> comes from India, from the Hindi word <i>huqqa</i>. It is what most English speakers say.",
+      "<b>Shisha</b> comes from the Persian word for glass, <i>shisheh</i>. It is used across the Arab world, the UK and Southeast Asia, including Bali.",
+      "<b>Nargile</b> comes from <i>nargil</i>, coconut, because the first water bases were made from coconut shells. It is the word in Turkey and the Levant."
+     ]
+    ],
+    [
+     "p",
+     "So the difference between a hookah and a shisha is geography, not the pipe."
+    ],
+    [
+     "h",
+     "What is in the bowl"
+    ],
+    [
+     "p",
+     "Flavoured tobacco leaf mixed with glycerin and molasses or honey. We use <b>Darkside</b>, made from darker, stronger leaf than classic sweet shisha, so the flavour lasts and stays clean."
+    ],
+    [
+     "p",
+     "The bowl is heated by <b>natural coconut-shell coals</b>, not quick-light tablets. Indonesia is one of the world's biggest makers of them, so ours come from close by."
+    ],
+    [
+     "h",
+     "Does shisha have nicotine?"
+    ],
+    [
+     "p",
+     "Yes. Shisha tobacco contains nicotine, and the water does not filter it out. A long session also means a lot of smoke: the World Health Organization notes that one hour of hookah can mean inhaling far more smoke than a single cigarette. We serve guests over 18 only, and we are always happy to make your bowl lighter."
+    ],
+    [
+     "h",
+     "Why we pour tea"
+    ],
+    [
+     "img",
+     "j-cloud",
+     "Tea & Cloud Harmony Set: a bowl and a pot of Chinese tea.",
+     "poster"
+    ],
+    [
+     "p",
+     "Hot tea and a hookah is the oldest pairing there is, from Istanbul tea houses to Chinese tea rooms. Warm tea keeps your mouth from drying out and resets your taste between puffs."
+    ],
+    [
+     "p",
+     "Our <b>Tea & Cloud Harmony Set</b> puts a bowl next to a pot of Chinese tea: roasted Da Hong Pao oolong, earthy pu-erh, or jasmine pearls that open in the water. Ask the master which tea goes with your mix."
+    ],
+    [
+     "tip",
+     "Dark, strong mixes go well with roasted oolong or pu-erh. Fruity, light mixes go well with jasmine or green tea."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Is hookah the same as shisha?",
+       "Yes. It is the same water pipe; the names come from different languages."
+      ],
+      [
+       "Is shisha safer than cigarettes?",
+       "No. It contains nicotine and produces a lot of smoke. If you smoke, a lighter bowl and shorter sessions are kinder to you."
+      ],
+      [
+       "What does shisha taste like?",
+       "Like the flavour you choose, from mango and berries to mint and tea, on a soft tobacco base."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Try a bowl with tea",
+     "Ask for the Tea & Cloud Harmony Set when you book."
+    ]
+   ]
+  },
+  "id": {
+   "title": "Hookah, shisha, nargile: apa bedanya?",
+   "description": "Satu pipa, banyak nama. Apa sebenarnya isi bowl, bagaimana cara memanaskannya, dan kenapa kami menyajikan teh di sampingnya.",
+   "lead": "Hookah, shisha, nargile, hubbly-bubbly. Kamu bisa memesan yang mana saja di tempat kami dan mendapatkan hal yang sama. Namanya saja yang menempuh jalan berbeda.",
+   "body": [
+    [
+     "h",
+     "Satu pipa, banyak nama"
+    ],
+    [
+     "list",
+     [
+      "<b>Hookah</b> berasal dari India, dari kata Hindi <i>huqqa</i>. Ini sebutan yang paling sering dipakai penutur bahasa Inggris.",
+      "<b>Shisha</b> berasal dari kata Persia untuk kaca, <i>shisheh</i>. Sebutan ini dipakai di dunia Arab, Inggris, dan Asia Tenggara, termasuk Bali.",
+      "<b>Nargile</b> berasal dari <i>nargil</i>, kelapa, karena wadah air pertama dibuat dari batok kelapa. Ini sebutannya di Turki dan Levant."
+     ]
+    ],
+    [
+     "p",
+     "Jadi perbedaan antara hookah dan shisha adalah soal geografi, bukan pipanya."
+    ],
+    [
+     "h",
+     "Apa isi bowl"
+    ],
+    [
+     "p",
+     "Daun tembakau beraroma yang dicampur gliserin dan molase atau madu. Kami memakai <b>Darkside</b>, dibuat dari daun yang lebih gelap dan kuat dibanding shisha manis klasik, sehingga rasanya bertahan lama dan tetap bersih."
+    ],
+    [
+     "p",
+     "Bowl dipanaskan dengan <b>arang alami dari batok kelapa</b>, bukan tablet yang cepat menyala. Indonesia adalah salah satu produsen terbesar di dunia, jadi arang kami berasal dari dekat sini."
+    ],
+    [
+     "h",
+     "Apakah shisha mengandung nikotin?"
+    ],
+    [
+     "p",
+     "Ya. Tembakau shisha mengandung nikotin, dan air tidak menyaringnya. Sesi yang panjang juga berarti banyak asap: Organisasi Kesehatan Dunia mencatat bahwa satu jam hookah bisa berarti menghirup asap jauh lebih banyak daripada satu batang rokok. Kami hanya melayani tamu berusia di atas 18 tahun, dan kami selalu senang membuat bowl-mu lebih ringan."
+    ],
+    [
+     "h",
+     "Kenapa kami menyajikan teh"
+    ],
+    [
+     "img",
+     "j-cloud",
+     "Tea & Cloud Harmony Set: satu bowl dan satu teko teh Tiongkok.",
+     "poster"
+    ],
+    [
+     "p",
+     "Teh panas dan hookah adalah pasangan tertua, dari kedai teh di Istanbul sampai ruang teh di Tiongkok. Teh hangat menjaga mulut tidak kering dan menyegarkan rasa di antara isapan."
+    ],
+    [
+     "p",
+     "<b>Tea & Cloud Harmony Set</b> kami menyandingkan bowl dengan teko teh Tiongkok: oolong Da Hong Pao panggang, pu-erh yang earthy, atau jasmine pearls yang mekar di dalam air. Tanyakan ke master teh mana yang cocok dengan racikanmu."
+    ],
+    [
+     "tip",
+     "Racikan gelap dan kuat cocok dengan oolong panggang atau pu-erh. Racikan buah yang ringan cocok dengan teh melati atau teh hijau."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Apakah hookah sama dengan shisha?",
+       "Ya. Pipa airnya sama; namanya berasal dari bahasa yang berbeda."
+      ],
+      [
+       "Apakah shisha lebih aman daripada rokok?",
+       "Tidak. Shisha mengandung nikotin dan menghasilkan banyak asap. Kalau kamu merokok, bowl yang lebih ringan dan sesi yang lebih singkat lebih baik untukmu."
+      ],
+      [
+       "Seperti apa rasa shisha?",
+       "Seperti rasa yang kamu pilih, dari mangga dan beri sampai mint dan teh, di atas dasar tembakau yang lembut."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Coba bowl dengan teh",
+     "Minta Tea & Cloud Harmony Set saat memesan."
+    ]
+   ]
+  },
+  "ru": {
+   "title": "Кальян, шиша, наргиле: в чём разница?",
+   "description": "Одна трубка, много имён. Что на самом деле в чаше, чем её греют и зачем мы наливаем к ней чай.",
+   "lead": "Кальян, шиша, хука, наргиле. Закажите у нас любое и получите одно и то же. Просто названия пришли разными дорогами.",
+   "body": [
+    [
+     "h",
+     "Одна трубка, много имён"
+    ],
+    [
+     "list",
+     [
+      "<b>Hookah (хука)</b> пришло из Индии, от хинди <i>huqqa</i>. Так говорит большинство англоязычных гостей.",
+      "<b>Шиша</b> — от персидского <i>shisheh</i>, «стекло». Так говорят в арабском мире, Британии и Юго-Восточной Азии, в том числе на Бали.",
+      "<b>Наргиле</b> — от <i>nargil</i>, «кокос»: первые колбы делали из скорлупы кокоса. Так говорят в Турции и на Ближнем Востоке.",
+      "<b>Кальян</b> — персидское <i>qalyān</i>, слово, которое прижилось в русском языке."
+     ]
+    ],
+    [
+     "p",
+     "Так что разница между кальяном и шишей в географии, а не в самой трубке."
+    ],
+    [
+     "h",
+     "Что в чаше"
+    ],
+    [
+     "p",
+     "Ароматизированный табачный лист с глицерином и патокой или мёдом. Мы используем <b>Darkside</b> из более тёмного и крепкого листа, чем классическая сладкая шиша, поэтому вкус держится дольше и остаётся чистым."
+    ],
+    [
+     "p",
+     "Чашу греют <b>натуральные угли из кокосовой скорлупы</b>, а не быстроразжигаемые таблетки. Индонезия — один из крупнейших производителей таких углей в мире, так что наши везут недалеко."
+    ],
+    [
+     "h",
+     "Есть ли в шише никотин?"
+    ],
+    [
+     "p",
+     "Да. В табаке для кальяна есть никотин, и вода его не отфильтровывает. Долгая сессия — это ещё и много дыма: по данным Всемирной организации здравоохранения, за час кальяна вдыхается гораздо больше дыма, чем от одной сигареты. Мы обслуживаем только гостей старше 18 лет и всегда рады сделать забивку легче."
+    ],
+    [
+     "h",
+     "Зачем мы наливаем чай"
+    ],
+    [
+     "img",
+     "j-cloud",
+     "Tea & Cloud Harmony Set: кальян и чайник китайского чая.",
+     "poster"
+    ],
+    [
+     "p",
+     "Горячий чай и кальян — самая старая пара на свете, от стамбульских чайхан до китайских чайных. Тёплый чай не даёт пересохнуть во рту и освежает вкус между затяжками."
+    ],
+    [
+     "p",
+     "Наш <b>Tea & Cloud Harmony Set</b> — это кальян и чайник китайского чая: прожаренный улун Да Хун Пао, землистый пуэр или жасминовые жемчужины, которые раскрываются в воде. Спросите мастера, какой чай подойдёт к вашему миксу."
+    ],
+    [
+     "tip",
+     "К тёмным крепким миксам хорошо идут прожаренный улун или пуэр. К фруктовым и лёгким — жасминовый или зелёный."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Кальян и шиша — это одно и то же?",
+       "Да. Это одна и та же трубка с водой, названия пришли из разных языков."
+      ],
+      [
+       "Шиша безопаснее сигарет?",
+       "Нет. В ней есть никотин и много дыма. Если курите, лёгкая забивка и короткие сессии щадят вас больше."
+      ],
+      [
+       "Какой вкус у шиши?",
+       "Тот, что выберете: от манго и ягод до мяты и чая, на мягкой табачной основе."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Попробуйте кальян с чаем",
+     "При бронировании попросите Tea & Cloud Harmony Set."
+    ]
+   ]
+  },
+  "fr": {
+   "title": "Hookah, chicha, narguilé : quelle différence ?",
+   "description": "Une pipe, plusieurs noms. Ce qu'il y a vraiment dans le foyer, comment il est chauffé et pourquoi nous servons du thé à côté.",
+   "lead": "Hookah, chicha, shisha, narguilé, hubbly-bubbly. Vous pouvez commander n'importe lequel chez nous et recevoir la même chose. Les noms ont simplement voyagé par des routes différentes.",
+   "body": [
+    [
+     "h",
+     "Une pipe, plusieurs noms"
+    ],
+    [
+     "list",
+     [
+      "<b>Hookah</b> vient d'Inde, du mot hindi <i>huqqa</i>. C'est le terme le plus utilisé par les anglophones.",
+      "<b>Chicha</b> (ou <i>shisha</i>) vient du mot persan pour « verre », <i>shisheh</i>. On l'emploie dans le monde arabe, au Royaume-Uni, en France et en Asie du Sud-Est, y compris à Bali.",
+      "<b>Narguilé</b> vient de <i>nargil</i>, « noix de coco », car les premières bases à eau étaient faites de coques de noix de coco. C'est le mot utilisé en Turquie et au Levant."
+     ]
+    ],
+    [
+     "p",
+     "La différence entre un hookah et une chicha est donc une question de géographie, pas de pipe."
+    ],
+    [
+     "h",
+     "Qu'y a-t-il dans le foyer"
+    ],
+    [
+     "p",
+     "Des feuilles de tabac aromatisées mélangées à de la glycérine et à de la mélasse ou du miel. Nous utilisons <b>Darkside</b>, issu d'une feuille plus sombre et plus forte que la chicha sucrée classique : la saveur dure plus longtemps et reste nette."
+    ],
+    [
+     "p",
+     "Le foyer est chauffé avec des <b>charbons naturels en coque de noix de coco</b>, pas avec des pastilles à allumage rapide. L'Indonésie en est l'un des plus grands producteurs au monde, les nôtres viennent donc de tout près."
+    ],
+    [
+     "h",
+     "La chicha contient-elle de la nicotine ?"
+    ],
+    [
+     "p",
+     "Oui. Le tabac à chicha contient de la nicotine, et l'eau ne la filtre pas. Une longue session signifie aussi beaucoup de fumée : l'Organisation mondiale de la santé souligne qu'une heure de chicha peut faire inhaler bien plus de fumée qu'une seule cigarette. Nous ne servons que les personnes de plus de 18 ans, et nous sommes toujours ravis d'alléger votre foyer."
+    ],
+    [
+     "h",
+     "Pourquoi nous servons du thé"
+    ],
+    [
+     "img",
+     "j-cloud",
+     "Tea & Cloud Harmony Set : une chicha et une théière de thé chinois.",
+     "poster"
+    ],
+    [
+     "p",
+     "Le thé chaud et la chicha forment le plus vieux duo qui soit, des maisons de thé d'Istanbul aux salons de thé chinois. Le thé chaud évite que la bouche ne se dessèche et rafraîchit le palais entre deux bouffées."
+    ],
+    [
+     "p",
+     "Notre <b>Tea & Cloud Harmony Set</b> associe une chicha à une théière de thé chinois : oolong Da Hong Pao torréfié, pu-erh aux notes terreuses ou perles de jasmin qui s'ouvrent dans l'eau. Demandez au maître chicha quel thé s'accorde avec votre mélange."
+    ],
+    [
+     "tip",
+     "Les mélanges sombres et forts vont bien avec un oolong torréfié ou un pu-erh. Les mélanges fruités et légers, avec un thé au jasmin ou un thé vert."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Hookah et chicha, c'est la même chose ?",
+       "Oui. C'est la même pipe à eau ; les noms viennent de langues différentes."
+      ],
+      [
+       "La chicha est-elle moins dangereuse que la cigarette ?",
+       "Non. Elle contient de la nicotine et produit beaucoup de fumée. Si vous fumez, un foyer plus léger et des sessions plus courtes vous ménagent davantage."
+      ],
+      [
+       "Quel goût a la chicha ?",
+       "Celui de la saveur que vous choisissez, de la mangue et des fruits rouges à la menthe et au thé, sur une base de tabac douce."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Essayez une chicha avec du thé",
+     "Demandez le Tea & Cloud Harmony Set en réservant."
+    ]
+   ]
+  },
+  "zh": {
+   "title": "Hookah、Shisha、Nargile：有什么区别？",
+   "description": "同一种烟具，多种名字。烟碗里到底是什么，用什么加热，以及为什么我们会配上茶。",
+   "lead": "Hookah、shisha、nargile，在我们这里点哪个都一样。这些名字只是沿着不同的路传到了今天。",
+   "body": [
+    [
+     "h",
+     "同一种烟具，多种名字"
+    ],
+    [
+     "list",
+     [
+      "<b>Hookah</b> 源自印度，来自印地语 <i>huqqa</i>，是大多数英语使用者的说法。",
+      "<b>Shisha</b> 来自波斯语 <i>shisheh</i>，意为“玻璃”。阿拉伯世界、英国和东南亚（包括巴厘岛）都这么叫。",
+      "<b>Nargile</b> 来自 <i>nargil</i>，意为“椰子”，因为最早的水瓶是用椰壳做的。土耳其和黎凡特地区用这个词。",
+      "中文常说的<b>水烟</b>，指的也是同一种烟具。"
+     ]
+    ],
+    [
+     "p",
+     "所以 hookah 和 shisha 的区别在于地理，而不在于烟具本身。"
+    ],
+    [
+     "h",
+     "烟碗里装的是什么"
+    ],
+    [
+     "p",
+     "加入甘油和糖蜜或蜂蜜的调味烟叶。我们使用 <b>Darkside</b>，它的烟叶比传统的甜味 shisha 更深、更浓，所以味道更持久、更纯净。"
+    ],
+    [
+     "p",
+     "烟碗用 <b>天然椰壳炭</b> 加热，而不是速燃炭片。印度尼西亚是全球最大的椰壳炭生产国之一，所以我们的炭就产自附近。"
+    ],
+    [
+     "h",
+     "Shisha 含尼古丁吗？"
+    ],
+    [
+     "p",
+     "含有。水烟烟草中含有尼古丁，水并不能把它过滤掉。长时间吸食也意味着大量烟雾：世界卫生组织指出，抽一小时水烟吸入的烟雾远多于一支香烟。我们只接待 18 岁以上的客人，也随时乐意把烟调淡。"
+    ],
+    [
+     "h",
+     "为什么我们会配茶"
+    ],
+    [
+     "img",
+     "j-cloud",
+     "Tea & Cloud Harmony Set：一碗水烟配一壶中国茶。",
+     "poster"
+    ],
+    [
+     "p",
+     "热茶配水烟是最古老的搭配，从伊斯坦布尔的茶馆到中国的茶室皆是如此。热茶能防止口干，并在两口之间让味觉重新清爽。"
+    ],
+    [
+     "p",
+     "我们的 <b>Tea & Cloud Harmony Set</b> 是一碗水烟配一壶中国茶：焙火的大红袍乌龙、醇厚的普洱，或在水中舒展开的茉莉龙珠。问问水烟师哪款茶最配你的口味。"
+    ],
+    [
+     "tip",
+     "浓郁的深色配方适合焙火乌龙或普洱；果味清淡的配方适合茉莉花茶或绿茶。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "Hookah 和 shisha 是一样的吗？",
+       "是的。它们是同一种水烟具，名字来自不同的语言。"
+      ],
+      [
+       "Shisha 比香烟更安全吗？",
+       "不是。它含有尼古丁，并会产生大量烟雾。如果你吸烟，淡一些的配方和较短的时间对你更友好。"
+      ],
+      [
+       "Shisha 是什么味道？",
+       "取决于你选的口味，从芒果、莓果到薄荷和茶，底子是柔和的烟草味。"
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "试试水烟配茶",
+     "订位时请点 Tea & Cloud Harmony Set。"
+    ]
+   ]
+  },
+  "ja": {
+   "title": "フーカー、シーシャ、ナルギレの違いとは？",
+   "description": "ひとつのパイプに、たくさんの名前。ボウルの中身、温め方、そして私たちがお茶を添える理由。",
+   "lead": "フーカー、シーシャ、ナルギレ。当店ではどれを頼んでも同じものが出てきます。名前が違う道を旅してきただけです。",
+   "body": [
+    [
+     "h",
+     "ひとつのパイプ、たくさんの名前"
+    ],
+    [
+     "list",
+     [
+      "<b>フーカー（Hookah）</b>はインド由来、ヒンディー語の <i>huqqa</i> から。英語圏で最も一般的な呼び方です。",
+      "<b>シーシャ（Shisha）</b>はペルシア語で「ガラス」を意味する <i>shisheh</i> から。アラブ世界、英国、そしてバリ島を含む東南アジアで使われます。日本でもこの呼び方が定着しています。",
+      "<b>ナルギレ（Nargile）</b>は「ココナッツ」を意味する <i>nargil</i> から。最初の水ボトルがココナッツの殻で作られたためで、トルコやレバント地方の呼び方です。"
+     ]
+    ],
+    [
+     "p",
+     "つまり、フーカーとシーシャの違いはパイプではなく地域なのです。"
+    ],
+    [
+     "h",
+     "ボウルの中身"
+    ],
+    [
+     "p",
+     "グリセリンと糖蜜またははちみつを混ぜた、フレーバー付きのタバコ葉です。当店の<b>Darkside</b>は、昔ながらの甘いシーシャよりも濃く強い葉を使っているので、味が長持ちし、クリアなままです。"
+    ],
+    [
+     "p",
+     "ボウルは速燃性のタブレット炭ではなく、<b>天然のココナッツシェル炭</b>で温めます。インドネシアは世界有数の生産国なので、当店の炭はすぐ近くから届きます。"
+    ],
+    [
+     "h",
+     "シーシャにニコチンは含まれる？"
+    ],
+    [
+     "p",
+     "含まれます。シーシャ用タバコにはニコチンが含まれ、水では取り除かれません。長いセッションは大量の煙を意味します。世界保健機関（WHO）によると、1時間のシーシャではタバコ1本よりはるかに多くの煙を吸い込むことがあります。当店は18歳以上のお客様のみご利用いただけます。ボウルを軽くするのもいつでも歓迎です。"
+    ],
+    [
+     "h",
+     "なぜお茶を添えるのか"
+    ],
+    [
+     "img",
+     "j-cloud",
+     "Tea & Cloud Harmony Set：シーシャと中国茶のポット。",
+     "poster"
+    ],
+    [
+     "p",
+     "熱いお茶とシーシャは、イスタンブールのチャイハネから中国の茶館まで続く最古の組み合わせ。温かいお茶は口の渇きを防ぎ、ひと吸いごとに味覚をリセットしてくれます。"
+    ],
+    [
+     "p",
+     "<b>Tea & Cloud Harmony Set</b>は、シーシャに中国茶のポットを添えたセット。焙煎の効いた大紅袍（ウーロン茶）、土の香りのプーアル茶、お湯の中でほどけるジャスミンパール。どのお茶がミックスに合うか、マスターにお尋ねください。"
+    ],
+    [
+     "tip",
+     "濃く強いミックスには焙煎ウーロンやプーアル茶。フルーティーで軽いミックスにはジャスミン茶や緑茶を。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "フーカーとシーシャは同じもの？",
+       "はい。同じ水パイプで、名前の由来となった言語が違うだけです。"
+      ],
+      [
+       "シーシャはタバコより安全？",
+       "いいえ。ニコチンを含み、多くの煙を出します。吸うなら、軽めのボウルと短めのセッションのほうが体に優しいです。"
+      ],
+      [
+       "シーシャはどんな味？",
+       "選んだフレーバーの味です。マンゴーやベリーからミントやお茶まで、やわらかなタバコのベースにのせて。"
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "お茶と一緒にシーシャを",
+     "ご予約の際に Tea & Cloud Harmony Set をお申し付けください。"
+    ]
+   ]
+  },
+  "ar": {
+   "title": "هوكا، شيشة، نرجيلة: ما الفرق؟",
+   "description": "أداة واحدة وأسماء كثيرة. ما الذي في الرأس فعلًا، وكيف يُسخَّن، ولماذا نقدّم الشاي بجانبه.",
+   "lead": "هوكا، شيشة، نرجيلة. اطلب أيًّا منها عندنا وستحصل على الشيء نفسه. الأسماء فقط سلكت طرقًا مختلفة.",
+   "body": [
+    [
+     "h",
+     "أداة واحدة وأسماء كثيرة"
+    ],
+    [
+     "list",
+     [
+      "<b>هوكا</b> جاءت من الهند، من الكلمة الهندية <i>huqqa</i>، وهي ما يقوله معظم المتحدثين بالإنجليزية.",
+      "<b>شيشة</b> من الكلمة الفارسية <i>shisheh</i> وتعني «زجاج»، وتُستخدم في العالم العربي وبريطانيا وجنوب شرق آسيا، ومنها بالي.",
+      "<b>نرجيلة</b> من <i>nargil</i> أي «جوز الهند»، لأن أولى القواعد المائية صُنعت من قشر جوز الهند، وهي الكلمة المستخدمة في تركيا وبلاد الشام."
+     ]
+    ],
+    [
+     "p",
+     "إذن الفرق بين الهوكا والشيشة هو الجغرافيا، لا الأداة."
+    ],
+    [
+     "h",
+     "ما الذي في الرأس"
+    ],
+    [
+     "p",
+     "أوراق تبغ منكّهة ممزوجة بالغليسرين والدبس أو العسل. نستخدم <b>Darkside</b> المصنوع من أوراق أغمق وأقوى من الشيشة الحلوة التقليدية، فتدوم النكهة وتبقى نقية."
+    ],
+    [
+     "p",
+     "يُسخَّن الرأس بـ <b>فحم طبيعي من قشر جوز الهند</b>، لا بأقراص الإشعال السريع. وإندونيسيا من أكبر منتجيه في العالم، لذا يأتي فحمنا من مكان قريب."
+    ],
+    [
+     "h",
+     "هل تحتوي الشيشة على النيكوتين؟"
+    ],
+    [
+     "p",
+     "نعم. يحتوي تبغ الشيشة على النيكوتين، والماء لا يصفّيه. والجلسة الطويلة تعني كثيرًا من الدخان: تشير منظمة الصحة العالمية إلى أن ساعة من الشيشة قد تعني استنشاق دخان أكثر بكثير من سيجارة واحدة. نخدم الضيوف فوق 18 عامًا فقط، ويسعدنا دائمًا تخفيف رأسك."
+    ],
+    [
+     "h",
+     "لماذا نقدّم الشاي"
+    ],
+    [
+     "img",
+     "j-cloud",
+     "Tea & Cloud Harmony Set: رأس شيشة وإبريق شاي صيني.",
+     "poster"
+    ],
+    [
+     "p",
+     "الشاي الساخن مع الشيشة أقدم ثنائي على الإطلاق، من مقاهي إسطنبول إلى غرف الشاي الصينية. يمنع الشاي الدافئ جفاف الفم وينعش التذوق بين الأنفاس."
+    ],
+    [
+     "p",
+     "يضع <b>Tea & Cloud Harmony Set</b> رأس شيشة بجانب إبريق شاي صيني: أولونغ دا هونغ باو المحمّص، أو بو-إره الترابي، أو لآلئ الياسمين التي تتفتح في الماء. اسأل المعلم أي شاي يناسب خلطتك."
+    ],
+    [
+     "tip",
+     "الخلطات الداكنة القوية تناسبها أولونغ المحمّص أو بو-إره. والخلطات الفاكهية الخفيفة يناسبها الياسمين أو الشاي الأخضر."
+    ],
+    [
+     "faq",
+     [
+      [
+       "هل الهوكا هي نفسها الشيشة؟",
+       "نعم. هي الأداة المائية نفسها، والأسماء من لغات مختلفة."
+      ],
+      [
+       "هل الشيشة أكثر أمانًا من السجائر؟",
+       "لا. فهي تحتوي على النيكوتين وتنتج كثيرًا من الدخان. إن كنت تدخن، فالرأس الأخف والجلسات الأقصر أرفق بك."
+      ],
+      [
+       "ما طعم الشيشة؟",
+       "طعم النكهة التي تختارها، من المانجو والتوت إلى النعناع والشاي، على قاعدة تبغ ناعمة."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "جرّب الشيشة مع الشاي",
+     "اطلب Tea & Cloud Harmony Set عند الحجز."
+    ]
+   ]
+  }
+ }
+}

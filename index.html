@@ -583,6 +583,7 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
       <h3 class="title" data-t="journal.title">Notes from the <em>island</em></h3>
       <p class="intro" data-t="journal.intro">Short reads for guests: where to watch the sunset before you come over, and how we pack a bowl.</p>
       <div class="posts" id="journal-posts"></div>
+      <p style="margin-top:28px"><a class="btn" href="/journal/" data-jall data-t="journal.all">All articles →</a></p>
     </div>
   </section>
 
@@ -773,6 +774,7 @@ const sel=document.getElementById('lang-select');
 function setLang(l){if(!I18N[l])l='en';LANG=l;const d=I18N[l];
   document.documentElement.lang=l;document.documentElement.dir=d._dir;
   document.querySelectorAll('[data-faq]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/faq/');
+  document.querySelectorAll('[data-jall]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/journal/');
   document.querySelectorAll('[data-t]').forEach(el=>{const v=T(el.dataset.t);if(typeof v==='string')el.innerHTML=gfill(v)});
   document.querySelectorAll('[data-t-ph]').forEach(el=>el.placeholder=T(el.dataset.tPh));
   document.querySelectorAll('[data-t-alt]').forEach(el=>el.alt=T(el.dataset.tAlt));

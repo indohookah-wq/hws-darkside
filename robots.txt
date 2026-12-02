@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /content/
+Disallow: /tools/
+Disallow: /CLAUDE.md
+Disallow: /README.md
 
 Sitemap: https://hws-darkside.com/sitemap.xml

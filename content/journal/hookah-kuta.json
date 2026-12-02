@@ -1,0 +1,746 @@
+{
+ "slug": "hookah-kuta",
+ "date": "2026-10-17",
+ "updated": "2026-12-02",
+ "venue": "kuta",
+ "image": "j-hookah",
+ "card": "j-hookah-card",
+ "minutes": 5,
+ "i18n": {
+  "en": {
+   "title": "Hookah in Kuta, 2026: prices, hours and what you get",
+   "description": "What a bowl costs on Bali, how late lounges stay open, and how to order the strength you like.",
+   "lead": "Most people search for this an hour before they want to sit down. So here is the short version first, and the details after.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Open",
+       "Daily 15:00 – 03:00"
+      ],
+      [
+       "Average bill",
+       "from IDR 250,000 / person"
+      ],
+      [
+       "Where",
+       "Jl. Pantai Kuta, Kuta"
+      ],
+      [
+       "Rating",
+       "★ {kr} · {kn} Google reviews"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "What a hookah costs on Bali"
+    ],
+    [
+     "p",
+     "Prices on the island depend on where you sit. Beach bars and street cafés are the cheapest, premium lounges with heavy tobacco and a dedicated hookah master cost more, and delivery to a villa sits in between. Before you go anywhere, ask what is included: the bowl, the coals refresh, a fresh mouth tip, and how long the bowl is meant to last."
+    ],
+    [
+     "p",
+     "With us an evening usually comes to <b>IDR 250,000 per person and up</b>, with drinks. Message us on WhatsApp and the team will send the current menu with prices."
+    ],
+    [
+     "h",
+     "What is in the bowl"
+    ],
+    [
+     "p",
+     "We pack <b>Darkside</b>, a dense, dark-leaf tobacco known for strong, clean flavour. That is why your master starts by asking one question: <i>how strong do you like it?</i> Light mixes are softened with fruit-forward leaf; strong ones keep more of the dark."
+    ],
+    [
+     "quote",
+     "The hookah is excellent, and they asked right away what strength I wanted. That alone earns a plus.",
+     "Natalia K., Google review"
+    ],
+    [
+     "h",
+     "Hookah and cocktail, together"
+    ],
+    [
+     "img",
+     "j-combo",
+     "Hookah & Cocktail Combo: a bowl and a drink, one order.",
+     "poster"
+    ],
+    [
+     "p",
+     "Most guests pair a bowl with something cold. Ask the bar for the <b>Hookah & Cocktail Combo</b>, and keep the loyalty card: <b>every sixth hookah is on us</b>."
+    ],
+    [
+     "h",
+     "How late you can stay"
+    ],
+    [
+     "p",
+     "We open at 15:00 and the last guests leave at 03:00, every day. Early evening is quiet and good for laptops; after 22:00 the music gets louder and the big tables fill up."
+    ],
+    [
+     "tip",
+     "Coming as a group of four or more on Friday or Saturday? Book the table on WhatsApp so a big sofa is waiting."
+    ],
+    [
+     "faq",
+     [
+      [
+       "How much is a hookah in Kuta?",
+       "It depends on the venue and the tobacco. Ask for the current menu on WhatsApp; an evening with us is usually from IDR 250,000 per person with drinks."
+      ],
+      [
+       "Can I choose how strong it is?",
+       "Yes. The master asks before packing and can make it lighter or stronger during the session."
+      ],
+      [
+       "Do you take cards?",
+       "Yes, cards and NFC payments, as well as cash."
+      ],
+      [
+       "Is there Wi-Fi?",
+       "Free Wi-Fi throughout the lounge."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Your table on Jl. Pantai Kuta",
+     "Tell us the time and how many of you are coming. We will have the bowl ready."
+    ]
+   ]
+  },
+  "id": {
+   "title": "Hookah di Kuta 2026: harga, jam buka, dan apa yang kamu dapat",
+   "description": "Berapa harga satu bowl di Bali, sampai jam berapa lounge buka, dan cara memesan kekuatan yang kamu suka.",
+   "lead": "Kebanyakan orang mencari ini satu jam sebelum ingin duduk. Jadi ini versi singkatnya dulu, detailnya menyusul.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Buka",
+       "Setiap hari 15.00 – 03.00"
+      ],
+      [
+       "Rata-rata tagihan",
+       "mulai Rp250.000 / orang"
+      ],
+      [
+       "Lokasi",
+       "Jl. Pantai Kuta, Kuta"
+      ],
+      [
+       "Rating",
+       "★ {kr} · {kn} ulasan Google"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Berapa harga hookah di Bali"
+    ],
+    [
+     "p",
+     "Harga di pulau ini tergantung di mana kamu duduk. Bar pantai dan kafe pinggir jalan paling murah, lounge premium dengan tembakau berat dan hookah master khusus lebih mahal, sementara layanan antar ke vila ada di tengah-tengah. Sebelum pergi ke mana pun, tanyakan apa saja yang termasuk: bowl, penggantian arang, mouth tip baru, dan berapa lama satu bowl bertahan."
+    ],
+    [
+     "p",
+     "Di tempat kami, satu malam biasanya sekitar <b>Rp250.000 per orang ke atas</b>, sudah dengan minuman. Kirim pesan WhatsApp dan tim kami akan mengirimkan menu terbaru beserta harganya."
+    ],
+    [
+     "h",
+     "Apa isi bowl"
+    ],
+    [
+     "p",
+     "Kami memakai <b>Darkside</b>, tembakau daun gelap yang padat dan dikenal dengan rasa yang kuat dan bersih. Karena itu master kami selalu memulai dengan satu pertanyaan: <i>seberapa kuat yang kamu suka?</i> Racikan ringan dilembutkan dengan daun yang lebih fruity; racikan kuat mempertahankan lebih banyak daun gelap."
+    ],
+    [
+     "quote",
+     "Hookah-nya luar biasa, dan mereka langsung bertanya seberapa kuat yang saya mau. Itu saja sudah nilai plus.",
+     "Natalia K., ulasan Google"
+    ],
+    [
+     "h",
+     "Hookah dan koktail, sekaligus"
+    ],
+    [
+     "img",
+     "j-combo",
+     "Hookah & Cocktail Combo: satu bowl dan satu minuman, sekali pesan.",
+     "poster"
+    ],
+    [
+     "p",
+     "Kebanyakan tamu menikmati bowl dengan minuman dingin. Tanyakan <b>Hookah & Cocktail Combo</b> ke bar, dan simpan kartu loyalitasmu: <b>setiap hookah keenam gratis dari kami</b>."
+    ],
+    [
+     "h",
+     "Sampai jam berapa bisa di sini"
+    ],
+    [
+     "p",
+     "Kami buka pukul 15.00 dan tamu terakhir pulang pukul 03.00, setiap hari. Sore hari suasananya tenang dan cocok untuk kerja dengan laptop; setelah pukul 22.00 musiknya makin keras dan meja-meja besar mulai penuh."
+    ],
+    [
+     "tip",
+     "Datang berempat atau lebih di hari Jumat atau Sabtu? Pesan meja lewat WhatsApp supaya sofa besar sudah menunggu."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Berapa harga hookah di Kuta?",
+       "Tergantung tempat dan tembakaunya. Minta menu terbaru lewat WhatsApp; satu malam di tempat kami biasanya mulai Rp250.000 per orang, sudah dengan minuman."
+      ],
+      [
+       "Bisa pilih seberapa kuat?",
+       "Bisa. Master akan bertanya sebelum meracik dan bisa membuatnya lebih ringan atau lebih kuat selama sesi."
+      ],
+      [
+       "Bisa bayar pakai kartu?",
+       "Bisa, kartu dan pembayaran NFC, juga tunai."
+      ],
+      [
+       "Ada Wi-Fi?",
+       "Wi-Fi gratis di seluruh lounge."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Mejamu di Jl. Pantai Kuta",
+     "Kabari kami jam berapa dan berapa orang yang datang. Bowl-nya akan kami siapkan."
+    ]
+   ]
+  },
+  "ru": {
+   "title": "Кальян в Куте в 2026: цены, часы работы и что входит",
+   "description": "Сколько стоит кальян на Бали, до скольки работают лаунжи и как заказать нужную крепость.",
+   "lead": "Обычно это гуглят за час до того, как хочется сесть. Поэтому сначала коротко, а подробности ниже.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Открыто",
+       "Ежедневно 15:00 – 03:00"
+      ],
+      [
+       "Средний чек",
+       "от 250 000 Rp на человека"
+      ],
+      [
+       "Где",
+       "Jl. Pantai Kuta, Кута"
+      ],
+      [
+       "Рейтинг",
+       "★ {kr} · отзывы в Google: {kn}"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Сколько стоит кальян на Бали"
+    ],
+    [
+     "p",
+     "Цена на острове зависит от места. Дешевле всего в пляжных барах и уличных кафе, дороже в премиальных лаунжах с крепким табаком и отдельным кальянщиком, доставка на виллу где-то посередине. Прежде чем заказывать, уточните, что входит: чаша, замена углей, новый мундштук и сколько примерно курится забивка."
+    ],
+    [
+     "p",
+     "У нас вечер обычно выходит <b>от 250 000 Rp на человека</b> с напитками. Напишите в WhatsApp, и команда пришлёт актуальное меню с ценами."
+    ],
+    [
+     "h",
+     "Что в чаше"
+    ],
+    [
+     "p",
+     "Мы забиваем <b>Darkside</b>: плотный тёмный лист с насыщенным чистым вкусом. Поэтому мастер сначала задаёт один вопрос: <i>какую крепость любите?</i> В лёгких миксах тёмный лист смягчают фруктовым, в крепких его оставляют больше."
+    ],
+    [
+     "quote",
+     "Кальян прекрасный, уточнили сразу, какая нужна крепость, — за это сразу плюсик.",
+     "Наталья К., отзыв в Google"
+    ],
+    [
+     "h",
+     "Кальян и коктейль вместе"
+    ],
+    [
+     "img",
+     "j-combo",
+     "Hookah & Cocktail Combo: кальян и напиток одним заказом.",
+     "poster"
+    ],
+    [
+     "p",
+     "Большинство гостей берут к кальяну что-то холодное. Спросите у бара <b>Hookah & Cocktail Combo</b> и сохраните карту лояльности: <b>каждый шестой кальян бесплатно</b>."
+    ],
+    [
+     "h",
+     "До скольки можно сидеть"
+    ],
+    [
+     "p",
+     "Открываемся в 15:00, последние гости уходят в 03:00, каждый день. Ранним вечером тихо и удобно с ноутбуком, после 22:00 музыка громче и большие столы заполняются."
+    ],
+    [
+     "tip",
+     "Идёте компанией от четырёх человек в пятницу или субботу? Забронируйте стол в WhatsApp, и большой диван будет ждать."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Сколько стоит кальян в Куте?",
+       "Зависит от заведения и табака. Попросите актуальное меню в WhatsApp; вечер у нас обычно от 250 000 Rp на человека с напитками."
+      ],
+      [
+       "Можно выбрать крепость?",
+       "Да. Мастер спрашивает до забивки и может сделать легче или крепче прямо по ходу."
+      ],
+      [
+       "Можно оплатить картой?",
+       "Да, картой и NFC, наличные тоже принимаем."
+      ],
+      [
+       "Есть Wi-Fi?",
+       "Бесплатный Wi-Fi во всём лаунже."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Ваш стол на Jl. Pantai Kuta",
+     "Напишите время и сколько вас будет. Кальян будет готов к приходу."
+    ]
+   ]
+  },
+  "fr": {
+   "title": "Chicha à Kuta en 2026 : prix, horaires et ce que vous obtenez",
+   "description": "Combien coûte une chicha à Bali, jusqu'à quelle heure les lounges restent ouverts et comment commander l'intensité qui vous plaît.",
+   "lead": "La plupart des gens cherchent cela une heure avant de vouloir s'asseoir. Voici donc d'abord la version courte, puis les détails.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Ouvert",
+       "Tous les jours, 15 h – 3 h"
+      ],
+      [
+       "Addition moyenne",
+       "dès 250 000 IDR / personne"
+      ],
+      [
+       "Adresse",
+       "Jl. Pantai Kuta, Kuta"
+      ],
+      [
+       "Note",
+       "★ {kr} · {kn} avis Google"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Combien coûte une chicha à Bali"
+    ],
+    [
+     "p",
+     "Sur l'île, les prix dépendent de l'endroit où vous vous asseyez. Les bars de plage et les cafés de rue sont les moins chers, les lounges haut de gamme avec un tabac corsé et un maître chicha dédié coûtent plus cher, et la livraison en villa se situe entre les deux. Avant d'aller où que ce soit, demandez ce qui est compris : le foyer, le changement des charbons, un embout neuf et la durée prévue de la session."
+    ],
+    [
+     "p",
+     "Chez nous, une soirée revient généralement à <b>250 000 IDR par personne et plus</b>, boissons comprises. Écrivez-nous sur WhatsApp et l'équipe vous enverra la carte actuelle avec les prix."
+    ],
+    [
+     "h",
+     "Qu'y a-t-il dans le foyer"
+    ],
+    [
+     "p",
+     "Nous utilisons <b>Darkside</b>, un tabac dense à feuille sombre, connu pour sa saveur puissante et nette. C'est pourquoi votre maître chicha commence toujours par une question : <i>quelle intensité aimez-vous ?</i> Les mélanges légers sont adoucis avec une feuille plus fruitée ; les plus forts gardent davantage de feuille sombre."
+    ],
+    [
+     "quote",
+     "La chicha est excellente, et on m'a tout de suite demandé quelle intensité je voulais. Rien que pour ça, c'est un plus.",
+     "Natalia K., avis Google"
+    ],
+    [
+     "h",
+     "Chicha et cocktail, ensemble"
+    ],
+    [
+     "img",
+     "j-combo",
+     "Hookah & Cocktail Combo : une chicha et un verre, en une seule commande.",
+     "poster"
+    ],
+    [
+     "p",
+     "La plupart de nos hôtes accompagnent leur chicha d'une boisson fraîche. Demandez au bar le <b>Hookah & Cocktail Combo</b>, et gardez votre carte de fidélité : <b>chaque sixième chicha est offerte</b>."
+    ],
+    [
+     "h",
+     "Jusqu'à quelle heure rester"
+    ],
+    [
+     "p",
+     "Nous ouvrons à 15 h et les derniers clients partent à 3 h, tous les jours. En début de soirée, c'est calme et idéal pour travailler sur son ordinateur ; après 22 h, la musique monte et les grandes tables se remplissent."
+    ],
+    [
+     "tip",
+     "Vous venez à quatre ou plus un vendredi ou un samedi ? Réservez votre table sur WhatsApp pour qu'un grand canapé vous attende."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Combien coûte une chicha à Kuta ?",
+       "Cela dépend du lieu et du tabac. Demandez la carte actuelle sur WhatsApp ; chez nous, une soirée revient généralement à partir de 250 000 IDR par personne, boissons comprises."
+      ],
+      [
+       "Puis-je choisir l'intensité ?",
+       "Oui. Le maître chicha vous demande avant de préparer le foyer et peut l'alléger ou le renforcer pendant la session."
+      ],
+      [
+       "Acceptez-vous la carte bancaire ?",
+       "Oui, la carte et le paiement sans contact, ainsi que les espèces."
+      ],
+      [
+       "Y a-t-il du Wi-Fi ?",
+       "Wi-Fi gratuit dans tout le lounge."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Votre table sur Jl. Pantai Kuta",
+     "Dites-nous l'heure et combien vous serez. Nous préparerons la chicha."
+    ]
+   ]
+  },
+  "zh": {
+   "title": "2026 年库塔水烟：价格、营业时间与套餐内容",
+   "description": "巴厘岛一份水烟多少钱、酒廊营业到几点，以及如何点到合适的浓度。",
+   "lead": "大多数人都是在想坐下来的前一小时才搜索这个问题。所以先给简短答案，细节在后面。",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "营业时间",
+       "每天 15:00 – 03:00"
+      ],
+      [
+       "人均消费",
+       "每人 250,000 印尼盾起"
+      ],
+      [
+       "地址",
+       "Jl. Pantai Kuta，库塔"
+      ],
+      [
+       "评分",
+       "★ {kr} · {kn} 条 Google 评价"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "巴厘岛水烟的价格"
+    ],
+    [
+     "p",
+     "岛上的价格取决于你坐在哪里。海滩酒吧和街边咖啡馆最便宜；使用浓烈烟草并配有专属水烟师的高端酒廊更贵；送到别墅的外送介于两者之间。点单前先问清楚包含什么：烟碗、换炭、新的烟嘴，以及一碗大约能抽多久。"
+    ],
+    [
+     "p",
+     "在我们这里，含饮品的一晚通常 <b>每人 250,000 印尼盾起</b>。通过 WhatsApp 联系我们，团队会发送最新的价目表。"
+    ],
+    [
+     "h",
+     "烟碗里装的是什么"
+    ],
+    [
+     "p",
+     "我们使用 <b>Darkside</b>：一种浓密的深色烟叶，以浓郁而纯净的味道著称。所以水烟师会先问你一个问题：<i>喜欢多浓？</i> 淡味配方会加入果香型烟叶来柔化，浓味配方则保留更多深色烟叶。"
+    ],
+    [
+     "quote",
+     "水烟非常好，一开始就问了想要的浓度，这一点加分。",
+     "Natalia K.，Google 评价"
+    ],
+    [
+     "h",
+     "水烟配鸡尾酒"
+    ],
+    [
+     "img",
+     "j-combo",
+     "Hookah & Cocktail Combo：一份水烟加一杯饮品，一次点齐。",
+     "poster"
+    ],
+    [
+     "p",
+     "大多数客人会配一杯冰饮。向吧台询问 <b>Hookah & Cocktail Combo</b>，并保留会员卡：<b>每第六份水烟免费</b>。"
+    ],
+    [
+     "h",
+     "可以待到几点"
+    ],
+    [
+     "p",
+     "我们每天 15:00 开门，最后一批客人 03:00 离开。傍晚很安静，适合带笔记本工作；22:00 以后音乐变大，大桌也会坐满。"
+    ],
+    [
+     "tip",
+     "周五或周六四人以上一起来？请提前通过 WhatsApp 订位，大沙发会为你留着。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "库塔的水烟多少钱？",
+       "取决于场所和烟草。可在 WhatsApp 上索取最新菜单；在我们这里，含饮品的一晚通常每人 250,000 印尼盾起。"
+      ],
+      [
+       "可以选择浓度吗？",
+       "可以。水烟师在装碗前会询问，过程中也可以调淡或调浓。"
+      ],
+      [
+       "可以刷卡吗？",
+       "可以，支持银行卡和 NFC 支付，也收现金。"
+      ],
+      [
+       "有 Wi-Fi 吗？",
+       "整个酒廊都有免费 Wi-Fi。"
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Jl. Pantai Kuta 上的专属座位",
+     "告诉我们时间和人数，我们会提前备好水烟。"
+    ]
+   ]
+  },
+  "ja": {
+   "title": "2026年版 クタのシーシャ：料金・営業時間・内容",
+   "description": "バリ島のシーシャの相場、ラウンジは何時まで開いているか、好みの強さの頼み方。",
+   "lead": "たいていの人は、座りたくなる1時間前にこれを検索します。だから先に要点を、詳細はそのあとで。",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "営業時間",
+       "毎日 15:00 – 03:00"
+      ],
+      [
+       "平均予算",
+       "お一人様 250,000ルピア〜"
+      ],
+      [
+       "場所",
+       "Jl. Pantai Kuta、クタ"
+      ],
+      [
+       "評価",
+       "★ {kr} · Googleレビュー{kn}件"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "バリ島のシーシャの料金"
+    ],
+    [
+     "p",
+     "島での料金は座る場所次第です。ビーチバーや路面カフェがいちばん安く、強めのタバコと専属のシーシャマスターがいるプレミアムラウンジは高め、ヴィラへのデリバリーはその中間です。注文前に、ボウル、炭の交換、新しいマウスピース、そして1ボウルの持ち時間が含まれるか確認しましょう。"
+    ],
+    [
+     "p",
+     "当店ではドリンク込みで<b>お一人様 250,000ルピア〜</b>が目安です。WhatsAppでご連絡いただければ、最新の料金表をお送りします。"
+    ],
+    [
+     "h",
+     "ボウルの中身"
+    ],
+    [
+     "p",
+     "当店は<b>Darkside</b>を使います。濃厚でクリアな味わいで知られる、密度の高いダークリーフのタバコです。だからマスターはまずひとつ質問します。<i>強さはどのくらいがお好みですか？</i> 軽めのミックスはフルーティーな葉でやわらげ、強めのミックスはダークリーフを多めに残します。"
+    ],
+    [
+     "quote",
+     "シーシャは最高で、最初に好みの強さを聞いてくれたのが嬉しいポイント。",
+     "Natalia K.、Googleレビュー"
+    ],
+    [
+     "h",
+     "シーシャとカクテルを一緒に"
+    ],
+    [
+     "img",
+     "j-combo",
+     "Hookah & Cocktail Combo：シーシャとドリンクをひとつの注文で。",
+     "poster"
+    ],
+    [
+     "p",
+     "多くのゲストは冷たいドリンクを合わせます。バーで<b>Hookah & Cocktail Combo</b>をお尋ねください。ポイントカードもお忘れなく。<b>6本目のシーシャは無料</b>です。"
+    ],
+    [
+     "h",
+     "何時までいられる？"
+    ],
+    [
+     "p",
+     "毎日15:00に開店し、最後のゲストが帰るのは03:00です。夕方は静かでノートパソコン作業にぴったり。22:00を過ぎると音楽が大きくなり、大きなテーブルが埋まっていきます。"
+    ],
+    [
+     "tip",
+     "金曜・土曜に4名以上でお越しなら、WhatsAppで予約を。大きなソファをご用意しておきます。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "クタのシーシャはいくら？",
+       "お店とタバコによります。WhatsAppで最新メニューをお問い合わせください。当店ではドリンク込みでお一人様 250,000ルピア〜が目安です。"
+      ],
+      [
+       "強さは選べますか？",
+       "はい。マスターが詰める前にお聞きし、途中で軽くも強くも調整できます。"
+      ],
+      [
+       "カードは使えますか？",
+       "はい、カードとNFC決済、現金もご利用いただけます。"
+      ],
+      [
+       "Wi-Fiはありますか？",
+       "ラウンジ全体で無料Wi-Fiをご利用いただけます。"
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Jl. Pantai Kuta であなたの席を",
+     "時間と人数を教えてください。到着に合わせてボウルをご用意します。"
+    ]
+   ]
+  },
+  "ar": {
+   "title": "الشيشة في كوتا 2026: الأسعار وساعات العمل وما تحصل عليه",
+   "description": "كم تكلف الشيشة في بالي، وحتى متى تبقى الصالات مفتوحة، وكيف تطلب القوة التي تحبها.",
+   "lead": "يبحث معظم الناس عن هذا قبل ساعة من رغبتهم في الجلوس. لذلك إليك الخلاصة أولًا، ثم التفاصيل.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "مفتوح",
+       "يوميًا 15:00 – 03:00"
+      ],
+      [
+       "متوسط الفاتورة",
+       "من 250,000 روبية للشخص"
+      ],
+      [
+       "العنوان",
+       "Jl. Pantai Kuta، كوتا"
+      ],
+      [
+       "التقييم",
+       "★ {kr} · مراجعات Google‏: {kn}"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "كم تكلف الشيشة في بالي"
+    ],
+    [
+     "p",
+     "تعتمد الأسعار في الجزيرة على المكان. بارات الشاطئ ومقاهي الشارع هي الأرخص، والصالات الفاخرة ذات التبغ القوي ومعلم الشيشة المخصص أغلى، والتوصيل إلى الفيلا بينهما. قبل الطلب اسأل عمّا يشمله السعر: الرأس، وتبديل الفحم، ومبسم جديد، وكم يدوم الرأس تقريبًا."
+    ],
+    [
+     "p",
+     "عندنا تبلغ السهرة عادةً <b>من 250,000 روبية للشخص</b> مع المشروبات. راسلنا على واتساب وسيرسل لك الفريق القائمة الحالية بالأسعار."
+    ],
+    [
+     "h",
+     "ما الذي في الرأس"
+    ],
+    [
+     "p",
+     "نحضّر <b>Darkside</b>، وهو تبغ كثيف داكن الأوراق معروف بنكهة قوية ونقية. لذلك يبدأ المعلم بسؤال واحد: <i>ما القوة التي تفضلها؟</i> الخلطات الخفيفة تُلطَّف بأوراق فاكهية، والقوية تحتفظ بالمزيد من الورق الداكن."
+    ],
+    [
+     "quote",
+     "الشيشة ممتازة، وسألوا فورًا عن القوة المطلوبة، وهذه نقطة تُحسب لهم.",
+     "ناتاليا ك.، مراجعة على Google"
+    ],
+    [
+     "h",
+     "الشيشة والكوكتيل معًا"
+    ],
+    [
+     "img",
+     "j-combo",
+     "Hookah & Cocktail Combo: رأس شيشة ومشروب في طلب واحد.",
+     "poster"
+    ],
+    [
+     "p",
+     "يطلب معظم الضيوف مشروبًا باردًا مع الشيشة. اسأل البار عن <b>Hookah & Cocktail Combo</b>، واحتفظ ببطاقة الولاء: <b>كل شيشة سادسة على حسابنا</b>."
+    ],
+    [
+     "h",
+     "حتى متى يمكنك البقاء"
+    ],
+    [
+     "p",
+     "نفتح في 15:00 ويغادر آخر الضيوف في 03:00، كل يوم. بداية المساء هادئة ومناسبة للعمل على الحاسوب، وبعد 22:00 ترتفع الموسيقى وتمتلئ الطاولات الكبيرة."
+    ],
+    [
+     "tip",
+     "ستأتون أربعة أشخاص أو أكثر يوم الجمعة أو السبت؟ احجزوا الطاولة عبر واتساب ليكون الكنب الكبير بانتظاركم."
+    ],
+    [
+     "faq",
+     [
+      [
+       "كم سعر الشيشة في كوتا؟",
+       "يعتمد على المكان ونوع التبغ. اطلب القائمة الحالية عبر واتساب؛ السهرة عندنا عادةً من 250,000 روبية للشخص مع المشروبات."
+      ],
+      [
+       "هل يمكنني اختيار القوة؟",
+       "نعم. يسألك المعلم قبل التحضير، ويمكنه جعلها أخف أو أقوى أثناء الجلسة."
+      ],
+      [
+       "هل تقبلون البطاقات؟",
+       "نعم، البطاقات والدفع عبر NFC، وكذلك النقد."
+      ],
+      [
+       "هل يوجد واي فاي؟",
+       "واي فاي مجاني في كامل الصالة."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "طاولتك في Jl. Pantai Kuta",
+     "أخبرنا بالوقت وعدد الأشخاص، وسيكون الرأس جاهزًا عند وصولك."
+    ]
+   ]
+  }
+ }
+}

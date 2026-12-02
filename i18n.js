@@ -815,3 +815,17 @@ ja: {
 };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* ---- Dec 2026: link to the static journal (/journal/) ---- */
+(() => {
+  const X = {
+    en: { "journal.all": "All articles →" },
+    id: { "journal.all": "Semua artikel →" },
+    ru: { "journal.all": "Все статьи →" },
+    fr: { "journal.all": "Tous les articles →" },
+    zh: { "journal.all": "全部文章 →" },
+    ja: { "journal.all": "記事一覧 →" },
+    ar: { "journal.all": "كل المقالات ←" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();

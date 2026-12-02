@@ -1,0 +1,60 @@
+# hws-darkside.com: working notes for Claude
+
+Static site of HWS & Darkside Lounge Bar, two shisha lounges in Bali (Kuta and Seminyak).
+Hosted on GitHub Pages from `main`, root folder. Every push to `main` goes live in about a minute.
+The owner (Alex) reads Russian on a tablet. Reply to him briefly in Russian and give a Russian translation of any English text you show him.
+
+## Layout
+- `index.html` (English) and `id/ ru/ fr/ zh/ ja/ ar/index.html`: the main page. The language copies differ only in `window.FORCE_LANG`, title, description, canonical and og tags. If you change the main page, apply the same change to all 7 files.
+- `i18n.js`: all main-page texts (`window.I18N`), added as blocks at the end of the file. `articles.js`: the 3 in-page journal cards on the main page.
+- `faq/` and `<lang>/faq/`: static FAQ pages.
+- `journal/`, `<lang>/journal/`: static journal. **Generated, do not edit by hand.** Source: `content/journal/<slug>.json`. Build: `python3 tools/build_journal.py` (it also rewrites `sitemap.xml`; non-journal entries are kept). `--check` only validates.
+- `photos/`: images (`.webp`). `f/`, `p/`: frames of the hero video. `menu/`: menu page for table QR codes.
+- `CNAME` (hws-darkside.com) and `.nojekyll` must stay in the root.
+
+## Article format (`content/journal/<slug>.json`)
+```json
+{
+ "slug": "kuta-rainy-evening",          // = file name, lowercase latin, hyphens
+ "date": "2026-12-04",                  // YYYY-MM-DD, Bali date
+ "venue": "kuta",                       // kuta | seminyak | both (sets the booking buttons)
+ "image": "hall",                       // optional, a file in photos/ without .webp
+ "card": "hall-m",                      // optional, thumbnail for the list
+ "minutes": 4,                          // optional reading time
+ "i18n": {
+  "en": {"title": "...", "description": "...", "lead": "...", "body": [ ... ]},
+  "id": {...}, "ru": {...}, "fr": {...}, "zh": {...}, "ja": {...}, "ar": {...}
+ }
+}
+```
+All 7 languages are required. Title up to ~60 characters, description 120–160 characters.
+Body blocks: `["h", text]`, `["p", html]`, `["list", [html, ...]]`, `["tip", html]`, `["quote", text, who]`, `["facts", [[label, value], ...]]`, `["img", photo, caption, "wide"]`, `["faq", [[q, a], ...]]`, `["cta", title, text]`. Allowed inline HTML: `<b> <i> <a href>`.
+Rating tokens work in text: `{kr} {kn}` Kuta, `{sr} {sn}` Seminyak, `{tr} {tn}` both (filled live from the Google rating sheet).
+A booking box with WhatsApp and Google Maps buttons is added automatically at the end (or where a `cta` block stands).
+
+## Content rules (the build refuses articles that break the first five)
+1. Never mention VIP tables or VIP booking.
+2. Never mention the boarding-pass bonus (it was cancelled).
+3. Never mention taxes or service charge.
+4. No swearing, no calls to drink or get drunk. Alcohol can be named as a menu item, never pushed.
+5. Only WhatsApp numbers: Kuta +62 823-1475-0131 (`wa.me/6282314750131`), Seminyak +62 823-1475-0132 (`wa.me/6282314750132`).
+6. Only real facts. Use what is on this site (main page texts in `i18n.js`, FAQ pages, existing articles, menu) and the facts below. Never invent prices, dishes, events, opening dates, awards or reviews. Quotes only from real Google reviews already on the site, with the name as shown there.
+7. No keyword stuffing: write for a guest, mention the place name naturally, 1–3 times.
+8. Opening hours are always 15:00–03:00, every day. Kuta address: Jl. Pantai Kuta (do not invent a house number). Seminyak: Jl. Camplung Tanduk.
+9. Instagram: Kuta @hookahwelcomeshisha, Seminyak @hws_seminyak.
+10. Do not name staff, partners or promoters.
+
+## Facts you may use (besides the site)
+- Tobacco: Darkside. The shisha master asks how strong you like it.
+- Every Tuesday there is a bachata party at the Seminyak lounge (entry price and line-up: not known, do not state).
+- Seminyak has a kitchen with Indian dishes (Indian kitchen from 5 December 2026); do not name dishes unless they are on the site.
+- Live Google rating is on the site (use the tokens, never type the numbers).
+
+## Publishing an article
+1. Pick the topic: the first line in `content/journal/TOPICS.md` without a slug after it. Skip topics whose slug already exists.
+2. Write English first (600–900 words: lead, 3–5 sections, a tip, 3 FAQ items), then translate into id, ru, fr, zh (Simplified), ja, ar so each reads as if written by a native speaker for tourists. Arabic and Japanese: natural, not literal.
+3. Save `content/journal/<slug>.json`, run `python3 tools/build_journal.py`. Fix every error it prints.
+4. Mark the topic in TOPICS.md: append ` → <slug> (<date>)` to its line.
+5. Commit (`git -c user.name=indohookah-wq -c user.email=indohookah-wq@users.noreply.github.com commit`) and `git -c push.negotiate=true push origin main`.
+6. Check the deploy: `gh api repos/indohookah-wq/hws-darkside/actions/runs --jq '.workflow_runs[0] | [.status,.conclusion]'` until `completed success`.
+7. Tell Alex in Russian: title (with Russian translation), one-line summary, link `https://hws-darkside.com/ru/journal/<slug>/` and the English link.
