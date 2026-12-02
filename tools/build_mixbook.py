@@ -2,8 +2,7 @@
 """Build the Mixbook flip-book pages: mixbook/index.html and <lang>/mixbook/index.html.
 
 Page images live in mixbook/p/NN.webp (1000 px wide) and NN-z.webp (1654 px, for zoom).
-PAGES below sets the order. "cover" and "back" are drawn in HTML until the real
-cover files arrive; then put 01.webp / 16.webp into mixbook/p/ and use "01" / "16".
+PAGES below sets the order. "cover" / "back" entries draw an HTML placeholder page instead of an image.
 
 Run from the repository root:  python3 tools/build_mixbook.py
 """
@@ -15,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_journal import (ROOT, SITE, LANGS, HREFLANG, UI, esc, head, nav, footer,  # noqa: E402
                            cta_html, home_path)
 
-PAGES = ["cover"] + [f"{n:02d}" for n in range(2, 16)] + ["back"]
+PAGES = [f"{n:02d}" for n in range(1, 17)]  # our printed version (set.pdf, 02.12.2026) with HWS covers
 DARKSIDE_URL = "https://darkside.id/mixes/book"
 
 MB = {
