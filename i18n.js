@@ -843,3 +843,17 @@ ja: {
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* ---- Dec 2026: Mixbook in the menu and on the first screen ---- */
+(() => {
+  const X = {
+    en: { "nav.mixbook": "Mixbook", "btn.mixbook": "Open the Mixbook" },
+    id: { "nav.mixbook": "Mixbook", "btn.mixbook": "Buka Mixbook" },
+    ru: { "nav.mixbook": "Mixbook", "btn.mixbook": "Открыть Mixbook" },
+    fr: { "nav.mixbook": "Mixbook", "btn.mixbook": "Ouvrir le Mixbook" },
+    zh: { "nav.mixbook": "Mixbook", "btn.mixbook": "翻阅 Mixbook" },
+    ja: { "nav.mixbook": "Mixbook", "btn.mixbook": "Mixbookを見る" },
+    ar: { "nav.mixbook": "Mixbook", "btn.mixbook": "افتح Mixbook" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();
