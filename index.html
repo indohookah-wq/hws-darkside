@@ -560,6 +560,7 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
         <div class="mix"><h4>Tropical Pineapple Combo</h4><span class="meta" dir="ltr">IDR 400,000</span><p class="notes" data-t="n8">Shisha in a fresh mini pineapple with a pineapple cocktail on BOOGE arak, or a non-alcoholic version.</p></div>
       </div>
       <div class="sample" data-t="mixes.sample">Prices in IDR · ask your shisha master for today's flavours</div>
+      <p style="margin-top:24px"><a class="btn hot" href="/mixbook/" data-mbk data-t="mixes.book">Open the Mixbook →</a></p>
     </div>
   </section>
 
@@ -775,6 +776,7 @@ function setLang(l){if(!I18N[l])l='en';LANG=l;const d=I18N[l];
   document.documentElement.lang=l;document.documentElement.dir=d._dir;
   document.querySelectorAll('[data-faq]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/faq/');
   document.querySelectorAll('[data-jall]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/journal/');
+  document.querySelectorAll('[data-mbk]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/mixbook/');
   document.querySelectorAll('[data-t]').forEach(el=>{const v=T(el.dataset.t);if(typeof v==='string')el.innerHTML=gfill(v)});
   document.querySelectorAll('[data-t-ph]').forEach(el=>el.placeholder=T(el.dataset.tPh));
   document.querySelectorAll('[data-t-alt]').forEach(el=>el.alt=T(el.dataset.tAlt));

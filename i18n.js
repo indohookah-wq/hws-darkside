@@ -829,3 +829,17 @@ ja: {
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* ---- Dec 2026: link to the Mixbook flip-book (/mixbook/) ---- */
+(() => {
+  const X = {
+    en: { "mixes.book": "Open the Mixbook →" },
+    id: { "mixes.book": "Buka Mixbook →" },
+    ru: { "mixes.book": "Открыть Mixbook →" },
+    fr: { "mixes.book": "Ouvrir le Mixbook →" },
+    zh: { "mixes.book": "翻阅 Mixbook →" },
+    ja: { "mixes.book": "Mixbookを開く →" },
+    ar: { "mixes.book": "افتح Mixbook ←" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();
