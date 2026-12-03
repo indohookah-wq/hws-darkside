@@ -3,7 +3,7 @@
 Take the first line without "→". Each line: working slug | angle and who it is for.
 Already on the site: hookah-kuta, kuta-night, hookah-shisha-tea.
 
-1. seminyak-shisha-lounge | Seminyak at night on Jl. Camplung Tanduk: what the lounge is like, hours, how to book on WhatsApp. For Australians and Europeans staying in Seminyak.
+1. seminyak-shisha-lounge | Seminyak at night on Jl. Camplung Tanduk: what the lounge is like, hours, how to book on WhatsApp. For Australians and Europeans staying in Seminyak. → seminyak-shisha-lounge (2026-12-03)
 2. bachata-tuesday-seminyak | Tuesday bachata party in Seminyak: what to expect, beginners welcome, book a table on WhatsApp. No prices or names.
 3. shisha-strength-guide | Light, medium or strong: how to choose a bowl and tell the shisha master. For first-timers.
 4. shisha-first-time | First shisha in Bali: etiquette, how long a bowl lasts, sharing, what to ask. For Chinese and Japanese guests.
