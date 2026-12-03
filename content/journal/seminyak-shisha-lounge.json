@@ -98,7 +98,7 @@
     ],
     [
      "p",
-     "Hungry? The lounge has its own kitchen with European dishes, and Indian dishes join the menu from 5 December 2026. Dinner and the bowl can happen at the same table."
+     "Hungry? The lounge has its own kitchen, so dinner and the bowl can happen at the same table."
     ],
     [
      "h",
@@ -129,7 +129,7 @@
       ],
       [
        "Is there food and parking?",
-       "Yes. The kitchen serves European dishes, with Indian dishes from 5 December 2026. There is private guarded parking, and security looks after the bikes."
+       "Yes. The lounge has its own kitchen. There is also private guarded parking, and security looks after the bikes."
       ]
      ]
     ],
@@ -232,7 +232,7 @@
     ],
     [
      "p",
-     "Lapar? Lounge ini punya dapur sendiri dengan hidangan Eropa, dan mulai 5 Desember 2026 hidangan India juga masuk menu. Makan malam dan shisha bisa dinikmati di meja yang sama."
+     "Lapar? Lounge ini punya dapur sendiri, jadi makan malam dan shisha bisa dinikmati di meja yang sama."
     ],
     [
      "h",
@@ -263,7 +263,7 @@
       ],
       [
        "Apakah ada makanan dan parkir?",
-       "Ada. Dapur menyajikan hidangan Eropa, dan hidangan India mulai 5 Desember 2026. Tersedia parkir pribadi yang dijaga, dan petugas keamanan ikut mengawasi motor."
+       "Ada. Lounge ini punya dapur sendiri. Tersedia juga parkir pribadi yang dijaga, dan petugas keamanan ikut mengawasi motor."
       ]
      ]
     ],
@@ -366,7 +366,7 @@
     ],
     [
      "p",
-     "Проголодались? В лаунже своя кухня с европейскими блюдами, а с 5 декабря 2026 года в меню появятся и индийские. Ужин и кальян — за одним столом."
+     "Проголодались? В лаунже своя кухня, так что ужин и кальян — за одним столом."
     ],
     [
      "h",
@@ -397,7 +397,7 @@
       ],
       [
        "Есть ли еда и парковка?",
-       "Да. На кухне европейские блюда, а с 5 декабря 2026 года и индийские. Есть своя охраняемая парковка, охрана присматривает за байками."
+       "Да, в лаунже есть кухня. А ещё охраняемая парковка, охрана присматривает за байками."
       ]
      ]
     ],
@@ -500,7 +500,7 @@
     ],
     [
      "p",
-     "Un petit creux ? Le lounge a sa propre cuisine avec des plats européens, et les plats indiens arrivent à la carte à partir du 5 décembre 2026. Dîner et chicha, à la même table."
+     "Un petit creux ? Le lounge a sa propre cuisine : dîner et chicha, à la même table."
     ],
     [
      "h",
@@ -531,7 +531,7 @@
       ],
       [
        "Y a-t-il à manger et un parking ?",
-       "Oui. La cuisine propose des plats européens, et des plats indiens à partir du 5 décembre 2026. Il y a un parking privé gardé, et la sécurité surveille les scooters."
+       "Oui. Le lounge a sa propre cuisine. Il y a aussi un parking privé gardé, et la sécurité surveille les scooters."
       ]
      ]
     ],
@@ -634,7 +634,7 @@
     ],
     [
      "p",
-     "饿了？酒廊有自己的厨房，提供欧式菜肴，从 2026 年 12 月 5 日起还会加入印度菜。晚餐和水烟，在同一张桌上就能搞定。"
+     "饿了？酒廊有自己的厨房，晚餐和水烟在同一张桌上就能搞定。"
     ],
     [
      "h",
@@ -665,7 +665,7 @@
       ],
       [
        "有餐食和停车场吗？",
-       "有。厨房提供欧式菜肴，2026 年 12 月 5 日起还有印度菜。我们有专属的看管停车场，保安会照看摩托车。"
+       "有。酒廊有自己的厨房，还有专属的看管停车场，保安会照看摩托车。"
       ]
      ]
     ],
@@ -768,7 +768,7 @@
     ],
     [
      "p",
-     "お腹が空いたら、ラウンジのキッチンでヨーロッパ料理をどうぞ。2026年12月5日からはインド料理もメニューに加わります。ディナーもシーシャも、同じテーブルで。"
+     "お腹が空いても大丈夫。ラウンジには自前のキッチンがあるので、ディナーもシーシャも同じテーブルで楽しめます。"
     ],
     [
      "h",
@@ -799,7 +799,7 @@
       ],
       [
        "食事や駐車場はありますか？",
-       "はい。キッチンではヨーロッパ料理を、2026年12月5日からはインド料理もご用意します。警備員のいる専用駐車場があり、バイクも見守っています。"
+       "はい。ラウンジにはキッチンがあります。警備員のいる専用駐車場もあり、バイクも見守っています。"
       ]
      ]
     ],
@@ -902,7 +902,7 @@
     ],
     [
      "p",
-     "جائع؟ في الصالة مطبخ خاص يقدّم أطباقًا أوروبية، وتنضم الأطباق الهندية إلى القائمة ابتداءً من 5 ديسمبر 2026. العشاء والشيشة على الطاولة نفسها."
+     "جائع؟ في الصالة مطبخ خاص، فيكون العشاء والشيشة على الطاولة نفسها."
     ],
     [
      "h",
@@ -933,7 +933,7 @@
       ],
       [
        "هل يوجد طعام وموقف للسيارات؟",
-       "نعم. يقدّم المطبخ أطباقًا أوروبية، والأطباق الهندية ابتداءً من 5 ديسمبر 2026. لدينا موقف خاص بحراسة، ورجال الأمن يراقبون الدراجات."
+       "نعم. في الصالة مطبخ، ولدينا موقف خاص بحراسة، ورجال الأمن يراقبون الدراجات."
       ]
      ]
     ],

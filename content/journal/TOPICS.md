@@ -10,7 +10,7 @@ Already on the site: hookah-kuta, kuta-night, hookah-shisha-tea.
 5. rainy-evening-kuta | Rainy season evenings in Kuta (roughly November–March): an indoor plan with shisha and food.
 6. groups-big-table | Coming with friends: booking a big table for 4+ on Friday and Saturday, group offers from the site.
 7. sunset-to-shisha-seminyak | From sunset on the Seminyak beach to a late shisha: an easy evening route by Grab or Gojek.
-8. indian-kitchen-seminyak | Indian food with shisha in Seminyak: the kitchen, pairing spice and mixes. Only dishes listed on the site.
+8. indian-kitchen-seminyak | Indian food with shisha in Seminyak: the kitchen, pairing spice and mixes. Only dishes listed on the site. (on hold: Alex will confirm the kitchen setup)
 9. loyalty-sixth-hookah | Regulars: stamps and the free sixth hookah, how it works.
 10. laptop-early-evening | Early evening is quiet: working from the lounge after 15:00 before the music gets louder. For digital nomads.
 11. kuta-after-beachwalk | After the beach and Beachwalk mall on Jl. Pantai Kuta: where to sit down in the evening.

@@ -48,14 +48,14 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 ## Facts you may use (besides the site)
 - Tobacco: Darkside. The shisha master asks how strong you like it.
 - Every Tuesday there is a bachata party at the Seminyak lounge (entry price and line-up: not known, do not state).
-- Seminyak has a kitchen with Indian dishes (Indian kitchen from 5 December 2026); do not name dishes unless they are on the site.
+- Seminyak has its own kitchen. Write just "kitchen": never name cuisines (Indian, European, Indonesian or others), dishes or start dates, even if the FAQ pages name some. Alex will say when the kitchen setup is final.
 - Live Google rating is on the site (use the tokens, never type the numbers).
 - Kuta: free parking, a PS5 for guests, a short walk from Kuta Beach. Seminyak: a big hall, guests can put on their own music.
 - Big groups are welcome at both lounges: the team moves sofas and tables so the whole group sits together.
 - Every sixth hookah is free for regulars (stamp card).
 
 ## Publishing an article
-1. Pick the topic: the first line in `content/journal/TOPICS.md` without a slug after it. Skip topics whose slug already exists.
+1. Pick the topic: the first line in `content/journal/TOPICS.md` without a slug after it. Skip topics whose slug already exists and topics marked (on hold).
 2. Write English first (600–900 words: lead, 3–5 sections, a tip, 3 FAQ items), then translate into id, ru, fr, zh (Simplified), ja, ar so each reads as if written by a native speaker for tourists. Arabic and Japanese: natural, not literal.
 3. Save `content/journal/<slug>.json`, run `python3 tools/build_journal.py`. Fix every error it prints.
 4. Mark the topic in TOPICS.md: append ` → <slug> (<date>)` to its line.
