@@ -1,25 +1,33 @@
 # Journal topics (in order)
 
 Take the first line without "→". Each line: working slug | angle and who it is for.
+Skip lines marked "(on hold: ...)" and lines marked "(not before YYYY-MM-DD)" while the Bali date is earlier.
 Already on the site: hookah-kuta, kuta-night, hookah-shisha-tea.
 
+New Year 2027 lines (NY): the goal is early table bookings at both lounges. Seats are limited, Kuta has the fewest. Use only the New Year facts in CLAUDE.md; never state party prices, entry, program or line-up unless CLAUDE.md lists them.
+
 1. seminyak-shisha-lounge | Seminyak at night on Jl. Camplung Tanduk: what the lounge is like, hours, how to book on WhatsApp. For Australians and Europeans staying in Seminyak. → seminyak-shisha-lounge (2026-12-03)
-2. bachata-tuesday-seminyak | Tuesday bachata party in Seminyak: what to expect, beginners welcome, book a table on WhatsApp. No prices or names.
-3. shisha-strength-guide | Light, medium or strong: how to choose a bowl and tell the shisha master. For first-timers.
-4. shisha-first-time | First shisha in Bali: etiquette, how long a bowl lasts, sharing, what to ask. For Chinese and Japanese guests.
-5. rainy-evening-kuta | Rainy season evenings in Kuta (roughly November–March): an indoor plan with shisha and food.
-6. groups-big-table | Coming with friends: booking a big table for 4+ on Friday and Saturday, group offers from the site.
-7. sunset-to-shisha-seminyak | From sunset on the Seminyak beach to a late shisha: an easy evening route by Grab or Gojek.
-8. indian-kitchen-seminyak | Indian food with shisha in Seminyak: the kitchen, pairing spice and mixes. Only dishes listed on the site. (on hold: Alex will confirm the kitchen setup)
-9. loyalty-sixth-hookah | Regulars: stamps and the free sixth hookah, how it works.
-10. laptop-early-evening | Early evening is quiet: working from the lounge after 15:00 before the music gets louder. For digital nomads.
-11. kuta-after-beachwalk | After the beach and Beachwalk mall on Jl. Pantai Kuta: where to sit down in the evening.
-12. shisha-culture-arab-bali | Shisha traditions from the Arab world and how a Bali lounge serves it. For Arabic-speaking guests.
-13. shisha-japan-vs-bali | シーシャ in Tokyo vs Bali: what is different. For Japanese guests.
-14. canggu-to-seminyak-night | From Canggu to Seminyak for the night: getting there and back late. For Russian-speaking guests.
-15. soiree-seminyak | Une soirée à Seminyak: chicha, musique, fin de soirée tranquille. For French guests.
-16. late-night-kuta-3am | Open until 3 AM: what to do in Kuta when most places close.
-17. shisha-and-tea | Not drinking alcohol? Tea and soft drinks with shisha (only items from the site).
-18. birthday-at-the-lounge | Celebrating a birthday at the lounge: booking, a big table, what to tell us on WhatsApp.
-19. kuta-vs-seminyak-lounge | Kuta or Seminyak: which of our two lounges fits your evening.
-20. shisha-myths | Honest answers: nicotine, smoke, how to keep the session lighter. No health claims beyond facts.
+2. new-year-eve-bali | NY: New Year's Eve 2026 in Bali at our two lounges. Both are open, seats are limited (Kuta especially), Seminyak plans a New Year party with details coming on Instagram @hws_seminyak. Book on WhatsApp early. Venue: both. For all tourists.
+3. bachata-tuesday-seminyak | Tuesday bachata party in Seminyak: what to expect, beginners welcome, book a table on WhatsApp. No prices or names.
+4. shisha-strength-guide | Light, medium or strong: how to choose a bowl and tell the shisha master. For first-timers.
+5. new-year-kuta | NY: New Year's Eve in Kuta, a short walk from Kuta Beach: a cosy lounge with few tables, so book now on WhatsApp; free parking, PS5. Venue: kuta. (not before 2026-12-11)
+6. shisha-first-time | First shisha in Bali: etiquette, how long a bowl lasts, sharing, what to ask. For Chinese and Japanese guests.
+7. new-year-party-seminyak | NY: the New Year party in Seminyak: what is planned, how to get a table. Venue: seminyak. (on hold: Alex will give the party details)
+8. rainy-evening-kuta | Rainy season evenings in Kuta (roughly November–March): an indoor plan with shisha and food.
+9. new-year-with-friends | NY: New Year's Eve with your group: one big table for everyone (the team moves sofas and tables), tell us the number of guests on WhatsApp early. Venue: both. (not before 2026-12-17)
+10. sunset-to-shisha-seminyak | From sunset on the Seminyak beach to a late shisha: an easy evening route by Grab or Gojek.
+11. new-year-last-tables | NY: the last week before New Year's Eve: tables are going, message the lounge you want on WhatsApp today. Short and direct. Venue: both. (not before 2026-12-23)
+12. groups-big-table | Coming with friends: booking a big table for 4+ on Friday and Saturday, group offers from the site.
+13. indian-kitchen-seminyak | Indian food with shisha in Seminyak: the kitchen, pairing spice and mixes. Only dishes listed on the site. (on hold: Alex will confirm the kitchen setup)
+14. loyalty-sixth-hookah | Regulars: stamps and the free sixth hookah, how it works.
+15. laptop-early-evening | Early evening is quiet: working from the lounge after 15:00 before the music gets louder. For digital nomads.
+16. kuta-after-beachwalk | After the beach and Beachwalk mall on Jl. Pantai Kuta: where to sit down in the evening.
+17. shisha-culture-arab-bali | Shisha traditions from the Arab world and how a Bali lounge serves it. For Arabic-speaking guests.
+18. shisha-japan-vs-bali | シーシャ in Tokyo vs Bali: what is different. For Japanese guests.
+19. canggu-to-seminyak-night | From Canggu to Seminyak for the night: getting there and back late. For Russian-speaking guests.
+20. soiree-seminyak | Une soirée à Seminyak: chicha, musique, fin de soirée tranquille. For French guests.
+21. late-night-kuta-3am | Open until 3 AM: what to do in Kuta when most places close.
+22. shisha-and-tea | Not drinking alcohol? Tea and soft drinks with shisha (only items from the site).
+23. birthday-at-the-lounge | Celebrating a birthday at the lounge: booking, a big table, what to tell us on WhatsApp.
+24. kuta-vs-seminyak-lounge | Kuta or Seminyak: which of our two lounges fits your evening.
+25. shisha-myths | Honest answers: nicotine, smoke, how to keep the session lighter. No health claims beyond facts.

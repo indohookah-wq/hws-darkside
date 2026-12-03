@@ -53,9 +53,10 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 - Kuta: free parking, a PS5 for guests, a short walk from Kuta Beach. Seminyak: a big hall, guests can put on their own music.
 - Big groups are welcome at both lounges: the team moves sofas and tables so the whole group sits together.
 - Every sixth hookah is free for regulars (stamp card).
+- New Year's Eve, 31 December 2026: both lounges are open and take table bookings on WhatsApp. Seats are limited: Kuta has few tables; Seminyak has more room, but tables there should still be booked in advance. Seminyak will host a New Year party: program, entry, prices, line-up and end time are not known yet, do not state them (Alex will give details).
 
 ## Publishing an article
-1. Pick the topic: the first line in `content/journal/TOPICS.md` without a slug after it. Skip topics whose slug already exists and topics marked (on hold).
+1. Pick the topic: the first line in `content/journal/TOPICS.md` without a slug after it. Skip topics whose slug already exists, topics marked (on hold), and topics marked (not before YYYY-MM-DD) while the Bali date is earlier.
 2. Write English first (600–900 words: lead, 3–5 sections, a tip, 3 FAQ items), then translate into id, ru, fr, zh (Simplified), ja, ar so each reads as if written by a native speaker for tourists. Arabic and Japanese: natural, not literal.
 3. Save `content/journal/<slug>.json`, run `python3 tools/build_journal.py`. Fix every error it prints.
 4. Mark the topic in TOPICS.md: append ` → <slug> (<date>)` to its line.
