@@ -11,6 +11,7 @@ The owner (Alex) reads Russian on a tablet. Reply to him briefly in Russian and 
 - `journal/`, `<lang>/journal/`: static journal. **Generated, do not edit by hand.** Source: `content/journal/<slug>.json`. Build: `python3 tools/build_journal.py` (it also rewrites `sitemap.xml`; non-journal entries are kept). `--check` only validates.
 - `photos/`: images (`.webp`). `f/`, `p/`: frames of the hero video. `menu/`: menu page for table QR codes.
 - `mixbook/`, `<lang>/mixbook/`: Mixbook flip-book (shisha mix catalog by Darkside Indonesia with HWS covers). **Generated** by `python3 tools/build_mixbook.py`; page images in `mixbook/p/NN.webp` (1000 px) and `NN-z.webp` (1654 px, zoom). All 16 pages come from our printed version (HWS lion cover, hookah back cover). Link a page with `/mixbook/#p=5`.
+- `mixbook/new-year/`, `<lang>/mixbook/new-year/`: New Year Mixbook (12 pages: lion cover "NEW YEAR EDITION 2027", mixes 50–59 photos + cards, info page, back cover). Built by the same script; images in `mixbook/ny/`, mix list in `NY_MIXES`. Print PDF was made outside the repo (A4, 300 dpi).
 - `CNAME` (hws-darkside.com) and `.nojekyll` must stay in the root.
 
 ## Article format (`content/journal/<slug>.json`)

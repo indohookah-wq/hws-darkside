@@ -857,3 +857,17 @@ ja: {
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* ---- Dec 2026: New Year Mixbook (/mixbook/new-year/) ---- */
+(() => {
+  const X = {
+    en: { "mixes.ny": "New Year Mixbook →" },
+    id: { "mixes.ny": "Mixbook Tahun Baru →" },
+    ru: { "mixes.ny": "Новогодний Mixbook →" },
+    fr: { "mixes.ny": "Mixbook Nouvel An →" },
+    zh: { "mixes.ny": "新年 Mixbook →" },
+    ja: { "mixes.ny": "New Year Mixbook →" },
+    ar: { "mixes.ny": "Mixbook رأس السنة ←" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();

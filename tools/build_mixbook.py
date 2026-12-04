@@ -4,6 +4,9 @@
 Page images live in mixbook/p/NN.webp (1000 px wide) and NN-z.webp (1654 px, for zoom).
 PAGES below sets the order. "cover" / "back" entries draw an HTML placeholder page instead of an image.
 
+Two books: the main Mixbook (/mixbook/, images in mixbook/p/) and the New Year Mixbook
+(/mixbook/new-year/, images in mixbook/ny/, mixes listed in NY_MIXES).
+
 Run from the repository root:  python3 tools/build_mixbook.py
 """
 import re
@@ -16,6 +19,44 @@ from build_journal import (ROOT, SITE, LANGS, HREFLANG, UI, esc, head, nav, foot
 
 PAGES = [f"{n:02d}" for n in range(1, 17)]  # our printed version (set.pdf, 02.12.2026) with HWS covers
 DARKSIDE_URL = "https://darkside.id/mixes/book"
+
+# New Year Mixbook (12 pages, built 04.12.2026 from Alex's photos and cards 50-59)
+NY_PAGES = [f"{n:02d}" for n in range(1, 13)]
+NY_MIXES = [  # number, name, edition, flavours, page with the card
+    (50, "Christmas Gingerbread", "Special Edition", "Cinnamon, Vanilla, Honey, Cookie", 3),
+    (51, "Winter Cranberry", "Special Edition", "Cranberry, Orange, Cinnamon, Pomegranate", 3),
+    (52, "Santa's Chocolate", "Special Edition", "Chocolate, Vanilla, Mint, Cream", 5),
+    (53, "Winter Apple Pie", "Special Edition", "Apple, Pear, Vanilla, Honey, Cinnamon", 5),
+    (54, "Midnight Christmas", "Special Edition", "Blackberry, Blueberry, Mint, Blackcurrant", 7),
+    (55, "Golden Celebration", "New Year Edition", "Pear, Peach, Lemon, Elderflower", 7),
+    (56, "New Year's Paradise", "New Year Edition", "Mango, Passion Fruit, Coconut, Pineapple", 9),
+    (57, "Red Velvet Midnight", "New Year Edition", "Raspberry, Vanilla, Strawberry, Cream", 9),
+    (58, "Blue Countdown", "New Year Edition", "Blueberry, Lemon, Mint, Lime", 11),
+    (59, "Midnight Gold", "New Year Edition", "Black Cherry, Pomegranate, Vanilla, Grape", 11),
+]
+NY = {
+    "en": dict(title="New Year Mixbook: Christmas & New Year shisha mixes at HWS & Darkside, Bali",
+               desc="Ten festive shisha mixes for Christmas and New Year: gingerbread, cranberry, hot chocolate, apple pie, tropical fruit and more. Order them by number in Kuta and Seminyak.",
+               h1="New Year Mixbook", to_ny="New Year Mixbook: 10 festive mixes →", to_main="Main Mixbook →", mixes="Mixes in this book"),
+    "id": dict(title="Mixbook Tahun Baru: mix shisha Natal & Tahun Baru di HWS & Darkside, Bali",
+               desc="Sepuluh mix shisha untuk Natal dan Tahun Baru: gingerbread, cranberry, cokelat panas, pai apel, buah tropis, dan lainnya. Pesan berdasarkan nomor di Kuta dan Seminyak.",
+               h1="Mixbook Tahun Baru", to_ny="Mixbook Tahun Baru: 10 mix spesial →", to_main="Mixbook utama →", mixes="Mix di buku ini"),
+    "ru": dict(title="Новогодний Mixbook: праздничные кальянные миксы в HWS & Darkside, Бали",
+               desc="Десять праздничных миксов к Рождеству и Новому году: имбирное печенье, клюква, горячий шоколад, яблочный пирог, тропические фрукты и другие. Заказывайте по номеру в Куте и Семиньяке.",
+               h1="Новогодний Mixbook", to_ny="Новогодний Mixbook: 10 праздничных миксов →", to_main="Основной Mixbook →", mixes="Миксы в этой книге"),
+    "fr": dict(title="Mixbook Nouvel An : mélanges chicha de Noël et du Nouvel An chez HWS & Darkside, Bali",
+               desc="Dix mélanges chicha pour Noël et le Nouvel An : pain d'épices, canneberge, chocolat chaud, tarte aux pommes, fruits tropicaux et plus encore. Commandez-les par numéro à Kuta et à Seminyak.",
+               h1="Mixbook Nouvel An", to_ny="Mixbook Nouvel An : 10 mélanges festifs →", to_main="Mixbook principal →", mixes="Les mélanges de ce livre"),
+    "zh": dict(title="新年 Mixbook：HWS & Darkside 巴厘岛的圣诞与新年水烟口味",
+               desc="十款圣诞与新年节日水烟口味：姜饼、蔓越莓、热巧克力、苹果派、热带水果等。在库塔和水明漾两家店按编号点单。",
+               h1="新年 Mixbook", to_ny="新年 Mixbook：10 款节日口味 →", to_main="主 Mixbook →", mixes="本册口味"),
+    "ja": dict(title="New Year Mixbook：HWS & Darkside（バリ）のクリスマス＆新年シーシャミックス",
+               desc="クリスマスと新年のための10種類のシーシャミックス。ジンジャーブレッド、クランベリー、ホットチョコレート、アップルパイ、トロピカルフルーツなど。クタ店・スミニャック店で番号を伝えて注文できます。",
+               h1="New Year Mixbook", to_ny="New Year Mixbook：10種のホリデーミックス →", to_main="メインのMixbook →", mixes="この本のミックス"),
+    "ar": dict(title="Mixbook رأس السنة: خلطات شيشة لعيد الميلاد ورأس السنة في HWS & Darkside، بالي",
+               desc="عشر خلطات شيشة احتفالية لعيد الميلاد ورأس السنة: خبز الزنجبيل، التوت البري، الشوكولاتة الساخنة، فطيرة التفاح، الفواكه الاستوائية وغيرها. اطلبها برقمها في كوتا وسيمينياك.",
+               h1="Mixbook رأس السنة", to_ny="Mixbook رأس السنة: 10 خلطات احتفالية ←", to_main="Mixbook الرئيسي ←", mixes="الخلطات في هذا الكتاب"),
+}
 
 MB = {
     "en": dict(title="Mixbook: Darkside shisha mixes at HWS & Darkside, Bali",
@@ -95,6 +136,12 @@ CSS = """
 @media (max-width:899px){.mb-zoom img{width:200vw;max-width:none}}
 .mb-close{position:fixed;top:12px;right:12px;z-index:51;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:#fff;font-size:28px;cursor:pointer}
 .credit{color:var(--muted);font-size:14px}
+.mb-switch{display:inline-block;margin:4px 0 0;padding:10px 16px;border:1px solid var(--violet);border-radius:999px;text-decoration:none;color:var(--text);font-weight:600;font-size:15px}
+.mixes{list-style:none;padding:0;margin:8px 0 24px;display:grid;gap:8px}
+.mixes li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.mixes a{color:var(--text);text-decoration:none;font-weight:700}
+.mixes .n{display:inline-block;min-width:2.2em;color:#c9a66b;font-weight:800}
+.mixes small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
 """
 
 JS = r"""
@@ -143,12 +190,16 @@ addEventListener('keydown',e=>{if(!Z.hidden){if(e.key==='Escape')unzoom();return
   if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1)});
 mq.addEventListener('change',()=>{const p=page();sp=mq.matches;i=sp?Math.floor((p+1)/2):p;render()});
 function fromHash(){const h=/p=(\d+)/.exec(location.hash);if(h){const p=Math.min(N,Math.max(1,+h[1]))-1;i=sp?Math.floor((p+1)/2):p}}
-addEventListener('hashchange',()=>{fromHash();render()});fromHash();render()})();
+addEventListener('hashchange',()=>{fromHash();render();st.scrollIntoView({block:'center'})});fromHash();render()})();
 """
 
 
 def mixbook_path(lang):
     return "/mixbook/" if lang == "en" else f"/{lang}/mixbook/"
+
+
+def ny_path(lang):
+    return mixbook_path(lang) + "new-year/"
 
 
 def cover_html(kind, lang):
@@ -164,39 +215,57 @@ def cover_html(kind, lang):
             '<div class="ln">@hookahwelcomeshisha · @hws_seminyak</div></div>')
 
 
-def build_page(lang):
-    m = MB[lang]
+def build_page(lang, book="main"):
+    import json
+    m = dict(MB[lang])
+    ny = NY[lang]
+    if book == "ny":
+        m.update(title=ny["title"], desc=ny["desc"])
+        page_list, img_dir, path_fn, h1, og = NY_PAGES, "/mixbook/ny", ny_path, ny["h1"], "/mixbook/ny/03-z.webp"
+    else:
+        page_list, img_dir, path_fn, h1, og = PAGES, "/mixbook/p", mixbook_path, "Mixbook", "/mixbook/p/02-z.webp"
     pages = []
-    for idx, p in enumerate(PAGES, start=1):
+    for idx, p in enumerate(page_list, start=1):
         if p in ("cover", "back"):
             pages.append(cover_html(p, lang))
         else:
-            alt = f'Mixbook HWS x Darkside — {m["page"]} {idx}'
-            pages.append(f'<img class="pg" data-src="/mixbook/p/{p}.webp" data-zoom="/mixbook/p/{p}-z.webp" '
+            alt = f'{h1} HWS x Darkside — {m["page"]} {idx}'
+            pages.append(f'<img class="pg" data-src="{img_dir}/{p}.webp" data-zoom="{img_dir}/{p}-z.webp" '
                          f'alt="{esc(alt)}" width="1000" height="1414" decoding="async" draggable="false">')
     ld = {"@context": "https://schema.org", "@type": "WebPage", "inLanguage": HREFLANG[lang],
-          "name": m["title"], "description": m["desc"], "url": SITE + mixbook_path(lang),
+          "name": m["title"], "description": m["desc"], "url": SITE + path_fn(lang),
           "about": {"@type": "BarOrPub", "name": "HWS & Darkside Lounge Bar", "url": SITE + "/"}}
-    import json
     extra = (f"<style>{CSS}</style>" +
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
-    h = head(lang, m["title"], m["desc"], mixbook_path(lang), mixbook_path, "website",
-             "/mixbook/p/02-z.webp", extra)
-    body = (nav(lang, mixbook_path) +
-            f'<div class="txt"><h1>Mixbook</h1><p class="lead">{esc(m["desc"])}</p></div>'
-            f'<div class="mb" dir="ltr"><div class="mb-stage" id="mbStage" tabindex="0" aria-label="Mixbook">'
+    h = head(lang, m["title"], m["desc"], path_fn(lang), path_fn, "website", og, extra)
+    if book == "ny":
+        switch = f'<a class="mb-switch" href="{mixbook_path(lang)}">{esc(ny["to_main"])}</a>'
+    else:
+        switch = f'<a class="mb-switch" href="{ny_path(lang)}">{esc(ny["to_ny"])}</a>'
+    body = (nav(lang, path_fn) +
+            f'<div class="txt"><h1>{esc(h1)}</h1><p class="lead">{esc(m["desc"])}</p><p>{switch}</p></div>'
+            f'<div class="mb" dir="ltr"><div class="mb-stage" id="mbStage" tabindex="0" aria-label="{esc(h1)}">'
             f'<div class="mb-slot mb-l"></div><div class="mb-slot mb-r"></div></div>'
             f'<div class="mb-bar"><button class="mb-btn" id="mbPrev" type="button" aria-label="{esc(m["prev"])}">‹</button>'
-            f'<span id="mbCount" aria-live="polite">1 / {len(PAGES)}</span>'
+            f'<span id="mbCount" aria-live="polite">1 / {len(page_list)}</span>'
             f'<button class="mb-btn" id="mbNext" type="button" aria-label="{esc(m["next"])}">›</button></div>'
             f'<p class="mb-hint">{esc(m["hint"])}</p></div>'
             f'<div class="mb-pages" hidden>{"".join(pages)}</div>'
             f'<div class="mb-zoom" id="mbZoom" hidden><button class="mb-close" id="mbClose" type="button" aria-label="{esc(m["close"])}">×</button><img id="mbZimg" alt=""></div>'
-            f'<div class="txt"><p>{esc(m["order"])}</p>'
-            f'<p class="credit">{esc(m["credit"])} · <a href="{DARKSIDE_URL}" rel="noopener">darkside.id</a></p>'
-            + cta_html(lang, "both") + "</div>" +
+            f'<div class="txt"><p>{esc(m["order"])}</p>' + extra_list(lang, book) +
+            (f'<p class="credit">{esc(m["credit"])} · <a href="{DARKSIDE_URL}" rel="noopener">darkside.id</a></p>' if book == "main" else "")
+            + f"<p>{switch}</p>" + cta_html(lang, "both") + "</div>" +
             f"<script>{JS}</script>" + footer(lang))
     return h + body
+
+
+def extra_list(lang, book):
+    if book != "ny":
+        return ""
+    items = "".join(
+        f'<li><a href="#p={pg}"><span class="n">{n}</span>{esc(name)}</a>'
+        f'<small dir="ltr">{esc(ed)} · {esc(fl)}</small></li>' for n, name, ed, fl, pg in NY_MIXES)
+    return f'<h2>{esc(NY[lang]["mixes"])}</h2><ul class="mixes">{items}</ul>'
 
 
 def sitemap_update():
@@ -207,6 +276,7 @@ def sitemap_update():
     from datetime import date
     today = date.today().isoformat()
     add = [sitemap_block(mixbook_path(l), today, mixbook_path) for l in LANGS]
+    add += [sitemap_block(ny_path(l), today, ny_path) for l in LANGS]
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -219,12 +289,17 @@ def main():
             for suf in ("", "-z"):
                 if not (ROOT / "mixbook" / "p" / f"{p}{suf}.webp").exists():
                     sys.exit(f"missing mixbook/p/{p}{suf}.webp")
+    for p in NY_PAGES:
+        for suf in ("", "-z"):
+            if not (ROOT / "mixbook" / "ny" / f"{p}{suf}.webp").exists():
+                sys.exit(f"missing mixbook/ny/{p}{suf}.webp")
     for lang in LANGS:
-        out = ROOT / mixbook_path(lang).strip("/") / "index.html"
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(build_page(lang), encoding="utf-8")
+        for book, fn in (("main", mixbook_path), ("ny", ny_path)):
+            out = ROOT / fn(lang).strip("/") / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(build_page(lang, book), encoding="utf-8")
     sitemap_update()
-    print(f"OK: mixbook pages for {len(LANGS)} languages, {len(PAGES)} book pages, sitemap updated")
+    print(f"OK: 2 books x {len(LANGS)} languages ({len(PAGES)} + {len(NY_PAGES)} pages), sitemap updated")
 
 
 if __name__ == "__main__":
