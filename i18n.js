@@ -871,3 +871,17 @@ ja: {
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* ---- Dec 2026: Seminyak kitchen menu (/menu/seminyak/) ---- */
+(() => {
+  const X = {
+    en: { "sem.kitchen": "Kitchen menu →" },
+    id: { "sem.kitchen": "Menu dapur →" },
+    ru: { "sem.kitchen": "Меню кухни →" },
+    fr: { "sem.kitchen": "Carte de la cuisine →" },
+    zh: { "sem.kitchen": "厨房菜单 →" },
+    ja: { "sem.kitchen": "キッチンメニュー →" },
+    ar: { "sem.kitchen": "قائمة المطبخ ←" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();

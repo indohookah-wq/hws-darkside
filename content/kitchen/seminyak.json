@@ -1,0 +1,2061 @@
+{
+ "updated": "2026-12-05",
+ "groups": [
+  {
+   "id": "bites",
+   "title": "Snacks to share",
+   "subs": [
+    {
+     "title": "Small bites",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Classic French Fries",
+       "name": "Classic French Fries",
+       "price": "50K",
+       "desc": "Russet potatoes, vegetable oil, sea salt.",
+       "photo": "bites-1.webp"
+      },
+      {
+       "key": "Cheese Fries",
+       "name": "Cheese Fries",
+       "price": "55K",
+       "desc": "Crispy fries with melted cheddar sauce, parmesan and chives.",
+       "photo": "bites-2.webp"
+      },
+      {
+       "key": "Potato Wedges",
+       "name": "Potato Wedges",
+       "price": "55K",
+       "desc": "Skin-on potato wedges with olive oil, paprika, garlic, oregano and sea salt.",
+       "photo": null
+      },
+      {
+       "key": "Onion Rings",
+       "name": "Onion Rings",
+       "price": "50K",
+       "desc": "White onion rings in seasoned batter and breadcrumbs.",
+       "photo": "bites-3.webp"
+      },
+      {
+       "key": "Garlic Bread / Cheese Garlic Bread",
+       "name": "Garlic Bread / Cheese Garlic Bread",
+       "price": "50K / 55K",
+       "desc": "Toasted baguette with roasted garlic butter and parsley; cheese version with mozzarella and cheddar.",
+       "photo": null
+      },
+      {
+       "key": "Bruschetta",
+       "name": "Bruschetta",
+       "price": "55K",
+       "desc": "Grilled sourdough or baguette with Roma tomatoes, fresh basil, garlic, olive oil and balsamic glaze.",
+       "photo": "bites-4.webp"
+      }
+     ]
+    },
+    {
+     "title": "Small bites with chicken & seafood",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Chicken Nuggets (6 pcs)",
+       "name": "Chicken Nuggets (6 pcs)",
+       "price": "55K",
+       "desc": "Minced chicken breast in crispy panko breadcrumbs.",
+       "photo": null
+      },
+      {
+       "key": "BBQ Wings (6 pcs)",
+       "name": "BBQ Wings (6 pcs)",
+       "price": "60K",
+       "desc": "Chicken wings with smoky barbecue glaze, sesame seeds and spring onion.",
+       "photo": "bites-5.webp"
+      },
+      {
+       "key": "Chicken Wings Original (6 pcs)",
+       "name": "Chicken Wings Original (6 pcs)",
+       "price": "55K",
+       "desc": "Crispy chicken wings with garlic-herb seasoning, salt and black pepper.",
+       "photo": null
+      },
+      {
+       "key": "Fish Finger & Chips",
+       "name": "Fish Finger & Chips",
+       "price": "99K",
+       "desc": "Breaded white fish fillet (dory or cod), French fries, tartar sauce and lemon.",
+       "photo": null
+      },
+      {
+       "key": "Prawn Cocktail",
+       "name": "Prawn Cocktail",
+       "price": "85K",
+       "desc": "Poached prawns, crisp iceberg lettuce and Marie Rose sauce.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Dips",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Garlic Aioli",
+       "name": "Garlic Aioli",
+       "price": "20K",
+       "desc": "Mayonnaise, roasted garlic, lemon juice, olive oil and black pepper.",
+       "photo": null
+      },
+      {
+       "key": "Sriracha Mayo",
+       "name": "Sriracha Mayo",
+       "price": "20K",
+       "desc": "Mayonnaise, sriracha chilli sauce, lime juice and a pinch of garlic.",
+       "photo": null
+      },
+      {
+       "key": "Smoky BBQ",
+       "name": "Smoky BBQ",
+       "price": "20K",
+       "desc": "Tomato, brown sugar, apple cider vinegar, smoked paprika and Worcestershire sauce.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "starters",
+   "title": "Starters",
+   "subs": [
+    {
+     "title": "Vegetarian starters",
+     "veg": true,
+     "note": "Crispy bites to begin your meal.",
+     "items": [
+      {
+       "key": "Paneer Pakoda",
+       "name": "Paneer Pakoda",
+       "price": "70K",
+       "desc": "Cottage cheese slices dipped in spiced gram flour batter and fried until golden.",
+       "photo": null
+      },
+      {
+       "key": "Aloo Pakora",
+       "name": "Aloo Pakora",
+       "price": "55K",
+       "desc": "Crispy potato fritters in spiced gram flour batter.",
+       "photo": null
+      },
+      {
+       "key": "Mix Bhaji",
+       "name": "Mix Bhaji",
+       "price": "65K",
+       "desc": "Assorted vegetables dipped in chickpea flour batter and fried until crunchy.",
+       "photo": null
+      },
+      {
+       "key": "Onion Bhaji",
+       "name": "Onion Bhaji",
+       "price": "55K",
+       "desc": "Sliced onions mixed with gram flour, herbs and spices, fried crispy.",
+       "photo": null
+      },
+      {
+       "key": "Vegetable Samosa",
+       "name": "Vegetable Samosa",
+       "price": "60K",
+       "desc": "Crispy pastry filled with spiced potatoes, peas and traditional masala.",
+       "photo": null
+      },
+      {
+       "key": "Aloo Chaat / Channa",
+       "name": "Aloo Chaat / Channa",
+       "price": "55K",
+       "desc": "Tangy-sweet street-style snack with potatoes or chickpeas, chutneys, onion, tomato and spices.",
+       "photo": null
+      },
+      {
+       "key": "Pani Puri (5 pcs)",
+       "name": "Pani Puri (5 pcs)",
+       "price": "50K",
+       "desc": "Crisp shells filled with a savoury potato mix and zesty flavoured water.",
+       "photo": null
+      },
+      {
+       "key": "Hara Bhara Kebab",
+       "name": "Hara Bhara Kebab",
+       "price": "60K",
+       "desc": "Pan-fried patties of spinach, peas, potato and aromatic spices.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Chicken & seafood starters",
+     "veg": false,
+     "note": "Crispy appetizers to begin your meal.",
+     "items": [
+      {
+       "key": "Chicken Pakora",
+       "name": "Chicken Pakora",
+       "price": "80K",
+       "desc": "Chicken pieces in gram flour batter with chilli powder, deep fried.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Samosa",
+       "name": "Chicken Samosa",
+       "price": "75K",
+       "desc": "Crispy pastry filled with minced chicken, onion and garam masala.",
+       "photo": null
+      },
+      {
+       "key": "Prawns Koliwada",
+       "name": "Prawns Koliwada",
+       "price": "109K",
+       "desc": "Prawns marinated with chilli powder, garlic paste, lemon juice and gram flour.",
+       "photo": null
+      },
+      {
+       "key": "Fish Koliwada",
+       "name": "Fish Koliwada",
+       "price": "105K",
+       "desc": "Fish fillet marinated with red chilli, ginger-garlic paste and gram flour batter.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "indo-chinese-starters",
+   "title": "Indo-Chinese starters",
+   "subs": [
+    {
+     "title": "Vegetarian",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Chilli Paneer",
+       "name": "Chilli Paneer",
+       "price": "90K",
+       "desc": "Paneer cubes sautéed with capsicum, onion, garlic, chilli and soy sauce.",
+       "photo": "indo-chinese-starters-1.webp"
+      },
+      {
+       "key": "Chilli Mushroom",
+       "name": "Chilli Mushroom",
+       "price": "85K",
+       "desc": "Fresh mushrooms tossed with garlic, chilli, soy sauce and capsicum.",
+       "photo": null
+      },
+      {
+       "key": "Chilli Potato",
+       "name": "Chilli Potato",
+       "price": "65K",
+       "desc": "Crispy fried potato strips tossed in spicy chilli-garlic sauce.",
+       "photo": null
+      },
+      {
+       "key": "Veg Manchurian",
+       "name": "Veg Manchurian",
+       "price": "75K",
+       "desc": "Cabbage and carrot dumplings in a tangy soy-garlic sauce.",
+       "photo": null
+      },
+      {
+       "key": "Veg Crispy",
+       "name": "Veg Crispy",
+       "price": "75K",
+       "desc": "Crispy fried vegetables in corn flour batter and spices.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Crispy",
+       "name": "Paneer Crispy",
+       "price": "90K",
+       "desc": "Cottage cheese cubes in corn flour batter, fried and tossed in chilli sauce.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Chicken & seafood",
+     "veg": false,
+     "note": "Asian-style appetizers tossed in flavourful sauces.",
+     "items": [
+      {
+       "key": "Chicken Chilli",
+       "name": "Chicken Chilli",
+       "price": "95K",
+       "desc": "Chicken cubes sautéed with garlic, capsicum and chilli soy sauce.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Lollipop Fry",
+       "name": "Chicken Lollipop Fry",
+       "price": "90K",
+       "desc": "Crispy fried chicken wings marinated with spices and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Lollipop Schezwan",
+       "name": "Chicken Lollipop Schezwan",
+       "price": "95K",
+       "desc": "Fried chicken lollipops tossed in spicy Schezwan sauce.",
+       "photo": null
+      },
+      {
+       "key": "Chicken 65",
+       "name": "Chicken 65",
+       "price": "95K",
+       "desc": "Chicken marinated with yogurt, curry leaves, chilli powder and spices.",
+       "photo": null
+      },
+      {
+       "key": "Kung Pao Chicken",
+       "name": "Kung Pao Chicken",
+       "price": "95K",
+       "desc": "Chicken stir-fried with peanuts, dried chilli and soy sauce.",
+       "photo": null
+      },
+      {
+       "key": "Fish Chilli",
+       "name": "Fish Chilli",
+       "price": "105K",
+       "desc": "Fish fillet tossed with garlic, capsicum and chilli sauce.",
+       "photo": null
+      },
+      {
+       "key": "Prawn Chilli",
+       "name": "Prawn Chilli",
+       "price": "109K",
+       "desc": "Fresh prawns cooked with soy sauce, garlic and chilli sauce.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "tandoor",
+   "title": "Tandoor (clay oven)",
+   "subs": [
+    {
+     "title": "Vegetarian tandoor",
+     "veg": true,
+     "note": "Marinated in yogurt, herbs and traditional spices, then roasted in a clay oven. Flavours: Classic, Malai, Afghani, Lasooni, Hariyali.",
+     "items": [
+      {
+       "key": "Paneer Tikka",
+       "name": "Paneer Tikka",
+       "price": "105K",
+       "desc": "Cottage cheese cubes marinated with yogurt and spices, grilled in the tandoor.",
+       "photo": null
+      },
+      {
+       "key": "Mushroom Tikka",
+       "name": "Mushroom Tikka",
+       "price": "95K",
+       "desc": "Fresh mushrooms marinated with yogurt, cream and herbs, roasted in the clay oven.",
+       "photo": null
+      },
+      {
+       "key": "Soya Chaap Tikka",
+       "name": "Soya Chaap Tikka",
+       "price": "90K",
+       "desc": "Soya protein marinated with yogurt, cream and spices, grilled in the tandoor.",
+       "photo": null
+      },
+      {
+       "key": "Babycorn Tikka",
+       "name": "Babycorn Tikka",
+       "price": "80K",
+       "desc": "Tender baby corn marinated with yogurt and spices, roasted in the clay oven.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Chicken, mutton & seafood tandoor",
+     "veg": false,
+     "note": "Traditional clay-oven dishes.",
+     "items": [
+      {
+       "key": "Chicken Tandoori / Afghani (half / full)",
+       "name": "Chicken Tandoori / Afghani (half / full)",
+       "price": "125K / 160K",
+       "desc": "Chicken marinated with yogurt and spices, roasted in the clay oven.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Tikka",
+       "name": "Chicken Tikka",
+       "price": "109K",
+       "desc": "Boneless chicken marinated with yogurt and tandoori spices.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Malai Tikka",
+       "name": "Chicken Malai Tikka",
+       "price": "109K",
+       "desc": "Chicken marinated with cream, cheese, yogurt and mild spices.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Afghani Tikka",
+       "name": "Chicken Afghani Tikka",
+       "price": "109K",
+       "desc": "Chicken marinated with cream, cashew paste and mild herbs.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Hariyali Tikka",
+       "name": "Chicken Hariyali Tikka",
+       "price": "109K",
+       "desc": "Chicken marinated with mint, coriander and yogurt.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Lasooni Tikka",
+       "name": "Chicken Lasooni Tikka",
+       "price": "109K",
+       "desc": "Chicken marinated with garlic, yogurt and Indian spices.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Seekh Kebab",
+       "name": "Chicken Seekh Kebab",
+       "price": "109K",
+       "desc": "Minced chicken mixed with herbs and grilled on skewers.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Seekh Kebab",
+       "name": "Mutton Seekh Kebab",
+       "price": "120K",
+       "desc": "Minced mutton blended with spices and roasted in the tandoor.",
+       "photo": null
+      },
+      {
+       "key": "Fish Tikka",
+       "name": "Fish Tikka",
+       "price": "109K",
+       "desc": "Boneless fresh fish marinated with yogurt and tandoori spices.",
+       "photo": null
+      },
+      {
+       "key": "Prawns Tikka / Malai Tikka",
+       "name": "Prawns Tikka / Malai Tikka",
+       "price": "109K",
+       "desc": "Fresh prawns marinated with yogurt and spices or a cream marinade, grilled.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "pizza",
+   "title": "Pizza",
+   "subs": [
+    {
+     "title": "Pizza",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Margherita",
+       "name": "Margherita",
+       "price": "95K",
+       "desc": "Tomato sauce, fresh mozzarella, fresh basil, extra virgin olive oil.",
+       "photo": "pizza-1.webp"
+      },
+      {
+       "key": "Four Cheese",
+       "name": "Four Cheese",
+       "price": "115K",
+       "desc": "Tomato or garlic oil base, mozzarella, gorgonzola, parmesan and ricotta or provolone.",
+       "photo": null
+      },
+      {
+       "key": "Vegan Pizza",
+       "name": "Vegan Pizza",
+       "price": "100K",
+       "desc": "Tomato sauce, vegan cheese, bell peppers, onion, mushrooms, olives, cherry tomatoes and fresh herbs.",
+       "photo": "pizza-2.webp"
+      },
+      {
+       "key": "White Pizza (Bianca)",
+       "name": "White Pizza (Bianca)",
+       "price": "95K",
+       "desc": "Garlic-infused olive oil, ricotta, mozzarella, parmesan and fresh herbs, no tomato sauce.",
+       "photo": null
+      },
+      {
+       "key": "Pesto Pizza",
+       "name": "Pesto Pizza",
+       "price": "125K",
+       "desc": "Basil pesto, mozzarella, cherry tomatoes, parmesan and pine nuts.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Pizza with chicken, meat & seafood",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Hawaiian: Chicken / Seafood",
+       "name": "Hawaiian: Chicken / Seafood",
+       "price": "110K / 150K",
+       "desc": "Tomato sauce, mozzarella, diced chicken, pineapple, sweet corn or bell peppers.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Pizza",
+       "name": "Chicken Pizza",
+       "price": "115K",
+       "desc": "Tomato sauce, mozzarella, seasoned grilled chicken, onion and bell peppers.",
+       "photo": null
+      },
+      {
+       "key": "Seafood Lover",
+       "name": "Seafood Lover",
+       "price": "125K",
+       "desc": "Tomato or garlic sauce, mozzarella, mixed seafood (shrimp, squid, fish or mussels), garlic and parsley.",
+       "photo": null
+      },
+      {
+       "key": "Mix Meat",
+       "name": "Mix Meat",
+       "price": "150K",
+       "desc": "Tomato sauce, mozzarella, pepperoni, chicken, lamb and sausages.",
+       "photo": null
+      },
+      {
+       "key": "Salami Pizza",
+       "name": "Salami Pizza",
+       "price": "130K",
+       "desc": "Tomato sauce, mozzarella, sliced chicken salami and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Lamb Pizza",
+       "name": "Lamb Pizza",
+       "price": "135K",
+       "desc": "Tomato sauce, mozzarella, seasoned roasted lamb, onion and bell peppers.",
+       "photo": null
+      },
+      {
+       "key": "Prawn Pizza",
+       "name": "Prawn Pizza",
+       "price": "150K",
+       "desc": "Tomato or garlic butter sauce, mozzarella, fresh prawns, garlic, fresh herbs and lemon.",
+       "photo": "pizza-3.webp"
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "burgers",
+   "title": "Burgers & sandwiches",
+   "subs": [
+    {
+     "title": "Burgers",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Crispy Chicken Burger",
+       "name": "Crispy Chicken Burger",
+       "price": "95K",
+       "desc": "Crispy fried chicken breast, lettuce, tomato, mayonnaise or burger sauce.",
+       "photo": "burgers-1.webp"
+      },
+      {
+       "key": "Grilled Chicken Burger",
+       "name": "Grilled Chicken Burger",
+       "price": "120K",
+       "desc": "Grilled chicken breast, lettuce, tomato, onion and special sauce.",
+       "photo": null
+      },
+      {
+       "key": "Crispy Fish Burger",
+       "name": "Crispy Fish Burger",
+       "price": "130K",
+       "desc": "Crispy breaded fish fillet, lettuce and tartar sauce.",
+       "photo": null
+      },
+      {
+       "key": "Grilled Fish Burger",
+       "name": "Grilled Fish Burger",
+       "price": "135K",
+       "desc": "Grilled fish fillet, lettuce, tomato, tartar or herb sauce.",
+       "photo": null
+      },
+      {
+       "key": "Grilled Lamb Burger",
+       "name": "Grilled Lamb Burger",
+       "price": "155K",
+       "desc": "Lamb patty with garlic and herbs, lettuce, tomato, onion and house sauce or tzatziki.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Sandwiches",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Triple Decker Club Sandwich",
+       "name": "Triple Decker Club Sandwich",
+       "price": "120K",
+       "desc": "Toasted bread, grilled chicken, bacon or ham, fried egg, lettuce, tomato and mayonnaise.",
+       "photo": "burgers-3.webp"
+      },
+      {
+       "key": "Chicken Pesto Ciabatta Melt",
+       "name": "Chicken Pesto Ciabatta Melt",
+       "price": "120K",
+       "desc": "Ciabatta, sliced chicken, basil pesto, melted cheese and tomato.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Philly Cheesesteak",
+       "name": "Chicken Philly Cheesesteak",
+       "price": "120K",
+       "desc": "Sub roll, sliced chicken, melted cheese, bell peppers and onion.",
+       "photo": null
+      },
+      {
+       "key": "Lamb Sandwich",
+       "name": "Lamb Sandwich",
+       "price": "145K",
+       "desc": "Bread or sub roll, seasoned lamb or pork slices, lettuce, tomato and sauce.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": [
+    "burgers-2.webp"
+   ]
+  },
+  {
+   "id": "pasta",
+   "title": "Pasta",
+   "subs": [
+    {
+     "title": "Pasta",
+     "veg": false,
+     "note": "Sauce and meat can be changed or added to your taste: lamb +35K, fish or prawns +45K.",
+     "items": [
+      {
+       "key": "Spaghetti Carbonara",
+       "name": "Spaghetti Carbonara",
+       "price": "105K",
+       "desc": "Spaghetti, cured chicken, eggs, pecorino romano and black pepper.",
+       "photo": "pasta-1.webp"
+      },
+      {
+       "key": "Creamy Chicken Alfredo",
+       "name": "Creamy Chicken Alfredo",
+       "price": "95K",
+       "desc": "Fettuccine or spaghetti, grilled chicken breast, cream, butter, garlic, parmesan and parsley.",
+       "photo": "pasta-2.webp"
+      },
+      {
+       "key": "Chicken Bolognese",
+       "name": "Chicken Bolognese",
+       "price": "100K",
+       "desc": "Spaghetti, minced chicken in rich tomato ragù, garlic, onion, carrot, herbs and parmesan.",
+       "photo": "pasta-3.webp"
+      },
+      {
+       "key": "Penne Arrabbiata",
+       "name": "Penne Arrabbiata",
+       "price": "95K",
+       "desc": "Penne, spicy tomato sauce, garlic, red chilli flakes, fresh basil and olive oil.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "salads",
+   "title": "Salads",
+   "subs": [
+    {
+     "title": "Salads",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Green Salad",
+       "name": "Green Salad",
+       "price": "30K",
+       "desc": "Fresh cucumber, carrot, tomato, lemon and herbs.",
+       "photo": "salads-1.webp"
+      },
+      {
+       "key": "Cucumber Salad",
+       "name": "Cucumber Salad",
+       "price": "25K",
+       "desc": "Sliced cucumber tossed with lemon juice and mild spices.",
+       "photo": null
+      },
+      {
+       "key": "Kachumber Salad",
+       "name": "Kachumber Salad",
+       "price": "30K",
+       "desc": "Finely chopped tomato, cucumber, onion and coriander with lemon.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Salads with chicken & seafood",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Caesar Salad with Chicken",
+       "name": "Caesar Salad with Chicken",
+       "price": "80K",
+       "desc": "Romaine lettuce, grilled chicken, croutons, parmesan and Caesar dressing.",
+       "photo": "salads-2.webp"
+      },
+      {
+       "key": "Seafood Salad",
+       "name": "Seafood Salad",
+       "price": "90K",
+       "desc": "Mixed greens, fresh seafood (shrimp, squid, fish), cherry tomatoes and vinaigrette.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "soups",
+   "title": "Soups",
+   "subs": [
+    {
+     "title": "Vegetarian soups",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Dal Shorba",
+       "name": "Dal Shorba",
+       "price": "60K",
+       "desc": "Light lentil soup with cumin, garlic, turmeric and fresh herbs.",
+       "photo": null
+      },
+      {
+       "key": "Tomato Shorba",
+       "name": "Tomato Shorba",
+       "price": "60K",
+       "desc": "Creamy tomato soup with butter, garlic, cream and spices.",
+       "photo": null
+      },
+      {
+       "key": "Veg Manchow Soup",
+       "name": "Veg Manchow Soup",
+       "price": "60K",
+       "desc": "Mixed vegetables, garlic, soy sauce, chilli and crispy noodles.",
+       "photo": "soups-1.webp"
+      },
+      {
+       "key": "Hot & Sour Veg Soup",
+       "name": "Hot & Sour Veg Soup",
+       "price": "60K",
+       "desc": "Vegetables, vinegar, chilli sauce, soy sauce and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Sweet Corn Veg Soup",
+       "name": "Sweet Corn Veg Soup",
+       "price": "60K",
+       "desc": "Sweet corn, mixed vegetables, vegetable broth and light seasoning.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Chicken soups",
+     "veg": false,
+     "note": "Comforting soups made with rich broths and fresh ingredients.",
+     "items": [
+      {
+       "key": "Sweet Corn Chicken Soup",
+       "name": "Sweet Corn Chicken Soup",
+       "price": "70K",
+       "desc": "Chicken broth with sweet corn kernels, egg drop and mild seasoning.",
+       "photo": "soups-2.webp"
+      },
+      {
+       "key": "Chicken Manchow Soup",
+       "name": "Chicken Manchow Soup",
+       "price": "70K",
+       "desc": "Chicken soup with garlic, soy sauce and vegetables, topped with crispy noodles.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Hot & Sour Soup",
+       "name": "Chicken Hot & Sour Soup",
+       "price": "70K",
+       "desc": "Spicy and tangy soup with chicken broth, vinegar, chilli sauce and vegetables.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "veg-curries",
+   "title": "Vegetarian curries",
+   "subs": [
+    {
+     "title": "Vegetarian main course",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Mix Vegetable Curry",
+       "name": "Mix Vegetable Curry",
+       "price": "85K",
+       "desc": "Seasonal vegetables in onion-tomato gravy with traditional Indian spices.",
+       "photo": null
+      },
+      {
+       "key": "Aloo Gobhi",
+       "name": "Aloo Gobhi",
+       "price": "80K",
+       "desc": "Potatoes and cauliflower sautéed with turmeric, cumin and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Veg Jalfrezi",
+       "name": "Veg Jalfrezi",
+       "price": "85K",
+       "desc": "Mixed vegetables stir-fried with capsicum, tomato sauce and spices.",
+       "photo": null
+      },
+      {
+       "key": "Jeera Aloo",
+       "name": "Jeera Aloo",
+       "price": "85K",
+       "desc": "Potatoes sautéed with cumin seeds, coriander and mild spices.",
+       "photo": null
+      },
+      {
+       "key": "Navratan Korma",
+       "name": "Navratan Korma",
+       "price": "100K",
+       "desc": "Mixed vegetables in rich cashew cream gravy with aromatic spices.",
+       "photo": null
+      },
+      {
+       "key": "Malai Kofta",
+       "name": "Malai Kofta",
+       "price": "105K",
+       "desc": "Vegetable dumplings in creamy cashew-tomato gravy.",
+       "photo": "veg-curries-1.webp"
+      }
+     ]
+    },
+    {
+     "title": "Paneer specialties",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Paneer Butter Masala",
+       "name": "Paneer Butter Masala",
+       "price": "109K",
+       "desc": "Paneer in rich tomato butter gravy with cream and spices.",
+       "photo": "veg-curries-2.webp"
+      },
+      {
+       "key": "Paneer Tikka Masala",
+       "name": "Paneer Tikka Masala",
+       "price": "109K",
+       "desc": "Grilled paneer in spiced onion-tomato curry.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Kadhai",
+       "name": "Paneer Kadhai",
+       "price": "109K",
+       "desc": "Paneer with capsicum, onion, tomatoes and kadhai spices.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Palak",
+       "name": "Paneer Palak",
+       "price": "109K",
+       "desc": "Paneer cubes in creamy spinach gravy with garlic.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Bhurji",
+       "name": "Paneer Bhurji",
+       "price": "109K",
+       "desc": "Scrambled paneer with onion, tomato, green chilli and spices.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Do Pyaza",
+       "name": "Paneer Do Pyaza",
+       "price": "109K",
+       "desc": "Paneer in double-onion gravy with traditional spices.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Achari",
+       "name": "Paneer Achari",
+       "price": "109K",
+       "desc": "Paneer cooked with pickling spices, tangy and spicy.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Mushroom Mutter",
+       "name": "Paneer Mushroom Mutter",
+       "price": "109K",
+       "desc": "Paneer, mushrooms and green peas in rich onion-tomato gravy.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Kofta",
+       "name": "Paneer Kofta",
+       "price": "109K",
+       "desc": "Paneer dumplings in creamy cashew-tomato gravy.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Mushroom specialties",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Mushroom Masala",
+       "name": "Mushroom Masala",
+       "price": "105K",
+       "desc": "Fresh mushrooms in onion-tomato gravy and spices.",
+       "photo": "veg-curries-3.webp"
+      },
+      {
+       "key": "Mushroom Kadhai",
+       "name": "Mushroom Kadhai",
+       "price": "105K",
+       "desc": "Mushrooms sautéed with capsicum, onion and traditional spices.",
+       "photo": null
+      },
+      {
+       "key": "Mushroom Makhani",
+       "name": "Mushroom Makhani",
+       "price": "105K",
+       "desc": "Mushrooms in creamy tomato butter gravy.",
+       "photo": null
+      },
+      {
+       "key": "Mushroom Babycorn Masala",
+       "name": "Mushroom Babycorn Masala",
+       "price": "105K",
+       "desc": "Mushrooms and baby corn in a rich spicy gravy.",
+       "photo": null
+      },
+      {
+       "key": "Mushroom Achari",
+       "name": "Mushroom Achari",
+       "price": "105K",
+       "desc": "Mushrooms cooked with tangy Indian pickle spices.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Soya chaap",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Soya Chaap Masala",
+       "name": "Soya Chaap Masala",
+       "price": "95K",
+       "desc": "Soya chaap in onion-tomato gravy with garam masala.",
+       "photo": "veg-curries-4.webp"
+      },
+      {
+       "key": "Soya Chaap Korma",
+       "name": "Soya Chaap Korma",
+       "price": "95K",
+       "desc": "Soya chaap in rich cashew cream gravy.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Dal (lentils)",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Dal Tadka",
+       "name": "Dal Tadka",
+       "price": "80K",
+       "desc": "Yellow lentils tempered with cumin, garlic, butter and spices.",
+       "photo": null
+      },
+      {
+       "key": "Dal Fry",
+       "name": "Dal Fry",
+       "price": "80K",
+       "desc": "Lentils sautéed with onion, tomato, garlic and spices.",
+       "photo": null
+      },
+      {
+       "key": "Dal Makhani",
+       "name": "Dal Makhani",
+       "price": "85K",
+       "desc": "Slow-cooked black lentils with butter, cream and mild spices.",
+       "photo": "veg-curries-5.webp"
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "chicken",
+   "title": "Chicken curries",
+   "subs": [
+    {
+     "title": "Chicken main course",
+     "veg": false,
+     "note": "Rich curries cooked with aromatic Indian spices.",
+     "items": [
+      {
+       "key": "Chicken Curry (Home Style)",
+       "name": "Chicken Curry (Home Style)",
+       "price": "115K",
+       "desc": "Traditional home-style chicken curry with simple Indian spices.",
+       "photo": null
+      },
+      {
+       "key": "Butter Chicken",
+       "name": "Butter Chicken",
+       "price": "115K",
+       "desc": "Tandoori chicken in creamy tomato butter gravy.",
+       "photo": "chicken-1.webp"
+      },
+      {
+       "key": "Chicken Masala",
+       "name": "Chicken Masala",
+       "price": "115K",
+       "desc": "Chicken cooked in rich onion-tomato masala.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Kadai",
+       "name": "Chicken Kadai",
+       "price": "115K",
+       "desc": "Chicken with capsicum, onion and roasted kadai spices.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Handi",
+       "name": "Chicken Handi",
+       "price": "115K",
+       "desc": "Chicken slow-cooked in traditional handi-style gravy.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Do Pyaza",
+       "name": "Chicken Do Pyaza",
+       "price": "115K",
+       "desc": "Chicken cooked with double onions and aromatic spices.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Achari",
+       "name": "Chicken Achari",
+       "price": "115K",
+       "desc": "Chicken cooked with tangy Indian pickle spices.",
+       "photo": null
+      },
+      {
+       "key": "Bhuna Chicken",
+       "name": "Bhuna Chicken",
+       "price": "115K",
+       "desc": "Chicken slow-roasted in a thick spicy masala gravy.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "mutton-seafood",
+   "title": "Mutton, prawns & fish",
+   "subs": [
+    {
+     "title": "Mutton / lamb main course",
+     "veg": false,
+     "note": "Traditional mutton dishes cooked with rich Indian spices.",
+     "items": [
+      {
+       "key": "Mutton Curry (Home Style)",
+       "name": "Mutton Curry (Home Style)",
+       "price": "130K",
+       "desc": "Mutton, onion, tomato, ginger-garlic paste, turmeric, coriander, cumin, garam masala and fresh coriander.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Masala",
+       "name": "Mutton Masala",
+       "price": "130K",
+       "desc": "Mutton in onion-tomato masala gravy with ginger-garlic paste, red chilli and garam masala.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Rogan Josh",
+       "name": "Mutton Rogan Josh",
+       "price": "130K",
+       "desc": "Mutton, yogurt, Kashmiri red chilli, ginger-garlic paste, whole spices and onion gravy.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Handi",
+       "name": "Mutton Handi",
+       "price": "130K",
+       "desc": "Mutton slow-cooked with yogurt, onion, tomato, ginger-garlic paste, whole spices and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Kadai",
+       "name": "Mutton Kadai",
+       "price": "130K",
+       "desc": "Mutton, capsicum, onion, crushed coriander seeds, tomato gravy and garam masala.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Do Pyaza",
+       "name": "Mutton Do Pyaza",
+       "price": "130K",
+       "desc": "Mutton, double-onion gravy, tomato, ginger-garlic paste, cumin seeds and spices.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Achari",
+       "name": "Mutton Achari",
+       "price": "130K",
+       "desc": "Mutton cooked with mustard oil, pickle spices, fennel seeds and onion-tomato gravy.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Vindaloo",
+       "name": "Mutton Vindaloo",
+       "price": "130K",
+       "desc": "Mutton vindaloo curry.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Prawns",
+     "veg": false,
+     "note": "Fresh seafood cooked with aromatic Indian spices.",
+     "items": [
+      {
+       "key": "Prawns Curry (Home Style)",
+       "name": "Prawns Curry (Home Style)",
+       "price": "125K",
+       "desc": "Fresh prawns, onion, tomato, ginger-garlic paste, turmeric, coriander, cumin and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Prawns Masala",
+       "name": "Prawns Masala",
+       "price": "125K",
+       "desc": "Prawns in thick onion-tomato masala with ginger-garlic paste and spices.",
+       "photo": null
+      },
+      {
+       "key": "Prawns Kadai",
+       "name": "Prawns Kadai",
+       "price": "125K",
+       "desc": "Prawns, capsicum, onion, tomato gravy, crushed coriander seeds and garam masala.",
+       "photo": null
+      },
+      {
+       "key": "Prawns Achari",
+       "name": "Prawns Achari",
+       "price": "125K",
+       "desc": "Prawns cooked with mustard oil, pickle spices and onion-tomato gravy.",
+       "photo": null
+      },
+      {
+       "key": "Prawns Handi",
+       "name": "Prawns Handi",
+       "price": "125K",
+       "desc": "Prawns in onion-tomato gravy with yogurt, ginger-garlic paste and spices.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Fish",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Fish Curry (Home Style)",
+       "name": "Fish Curry (Home Style)",
+       "price": "120K",
+       "desc": "Fish fillet, onion, tomato gravy, turmeric, ginger-garlic paste and coriander.",
+       "photo": null
+      },
+      {
+       "key": "Fish Masala",
+       "name": "Fish Masala",
+       "price": "120K",
+       "desc": "Fish in thick onion-tomato masala with spices and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Fish Kadai",
+       "name": "Fish Kadai",
+       "price": "120K",
+       "desc": "Fish fillet, capsicum, onion, coriander seeds and tomato gravy.",
+       "photo": null
+      },
+      {
+       "key": "Fish Achari",
+       "name": "Fish Achari",
+       "price": "120K",
+       "desc": "Fish cooked in mustard oil, pickle spices and onion-tomato gravy.",
+       "photo": null
+      },
+      {
+       "key": "Fish Handi",
+       "name": "Fish Handi",
+       "price": "120K",
+       "desc": "Fish in traditional handi-style onion-tomato gravy with herbs.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Egg specialties",
+     "veg": false,
+     "note": "Popular egg dishes cooked with Indian spices.",
+     "items": [
+      {
+       "key": "Anda Ka Funda (Chef Special)",
+       "name": "Anda Ka Funda (Chef Special)",
+       "price": "70K",
+       "desc": "Eggs cooked with onion, tomato, green chilli, garam masala and the chef's special spices.",
+       "photo": null
+      },
+      {
+       "key": "Egg Curry",
+       "name": "Egg Curry",
+       "price": "70K",
+       "desc": "Boiled eggs in traditional onion-tomato curry with spices.",
+       "photo": null
+      },
+      {
+       "key": "Egg Handi",
+       "name": "Egg Handi",
+       "price": "70K",
+       "desc": "Eggs in creamy onion-tomato gravy with herbs and spices.",
+       "photo": null
+      },
+      {
+       "key": "Egg Bhurji",
+       "name": "Egg Bhurji",
+       "price": "65K",
+       "desc": "Scrambled eggs sautéed with onion, tomato, green chilli and coriander.",
+       "photo": null
+      },
+      {
+       "key": "Half-Fried Egg (Sunny Side Up)",
+       "name": "Half-Fried Egg (Sunny Side Up)",
+       "price": "50K",
+       "desc": "Fresh egg lightly fried with butter or oil, salt and pepper.",
+       "photo": null
+      },
+      {
+       "key": "Omelette",
+       "name": "Omelette",
+       "price": "50K",
+       "desc": "Eggs whisked with onion, green chilli, coriander and seasoning.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "biryani",
+   "title": "Rice & biryani",
+   "subs": [
+    {
+     "title": "Rice & vegetarian biryani",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Steamed Basmati Rice",
+       "name": "Steamed Basmati Rice",
+       "price": "60K",
+       "desc": "Long-grain basmati rice, steamed.",
+       "photo": null
+      },
+      {
+       "key": "Jeera Rice",
+       "name": "Jeera Rice",
+       "price": "65K",
+       "desc": "Basmati rice cooked with cumin seeds and butter.",
+       "photo": null
+      },
+      {
+       "key": "Curd Rice",
+       "name": "Curd Rice",
+       "price": "75K",
+       "desc": "Fragrant basmati rice with aromatic spices.",
+       "photo": null
+      },
+      {
+       "key": "Veg Pulao",
+       "name": "Veg Pulao",
+       "price": "75K",
+       "desc": "Rice cooked with vegetables, whole spices and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Veg Biryani",
+       "name": "Veg Biryani",
+       "price": "85K",
+       "desc": "Aromatic basmati rice with vegetables, saffron and biryani spices.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Biryani",
+       "name": "Paneer Biryani",
+       "price": "100K",
+       "desc": "Fragrant basmati rice layered with paneer, herbs and traditional biryani spices.",
+       "photo": null
+      },
+      {
+       "key": "Mushroom Biryani",
+       "name": "Mushroom Biryani",
+       "price": "95K",
+       "desc": "Basmati rice cooked with fresh mushrooms and aromatic spices.",
+       "photo": null
+      },
+      {
+       "key": "Hyderabadi Veg Biryani",
+       "name": "Hyderabadi Veg Biryani",
+       "price": "95K",
+       "desc": "Traditional dum-cooked basmati rice with vegetables, saffron and rich spices.",
+       "photo": null
+      },
+      {
+       "key": "Paneer Hyderabadi Biryani",
+       "name": "Paneer Hyderabadi Biryani",
+       "price": "105K",
+       "desc": "Hyderabadi-style dum biryani layered with paneer, herbs and spices.",
+       "photo": null
+      },
+      {
+       "key": "Mushroom Hyderabadi Biryani",
+       "name": "Mushroom Hyderabadi Biryani",
+       "price": "100K",
+       "desc": "Hyderabadi dum-style biryani with mushrooms and aromatic spices.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Chicken, mutton, prawn & egg biryani",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Chicken Biryani",
+       "name": "Chicken Biryani",
+       "price": "109K",
+       "desc": "Basmati rice layered with chicken, yogurt marinade, saffron and spices.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Tikka Biryani",
+       "name": "Chicken Tikka Biryani",
+       "price": "115K",
+       "desc": "Basmati rice with grilled chicken tikka pieces, herbs and spices.",
+       "photo": null
+      },
+      {
+       "key": "Hyderabadi Chicken Biryani",
+       "name": "Hyderabadi Chicken Biryani",
+       "price": "115K",
+       "desc": "Dum-cooked basmati rice layered with marinated chicken, saffron, mint and spices.",
+       "photo": null
+      },
+      {
+       "key": "Mutton Biryani",
+       "name": "Mutton Biryani",
+       "price": "130K",
+       "desc": "Basmati rice layered with tender mutton, fried onion, saffron and spices.",
+       "photo": null
+      },
+      {
+       "key": "Hyderabadi Mutton Biryani",
+       "name": "Hyderabadi Mutton Biryani",
+       "price": "135K",
+       "desc": "Dum-cooked rice with marinated mutton, yogurt, herbs and aromatic spices.",
+       "photo": null
+      },
+      {
+       "key": "Prawns Biryani",
+       "name": "Prawns Biryani",
+       "price": "135K",
+       "desc": "Basmati rice cooked with prawns, onion, herbs and biryani spices.",
+       "photo": null
+      },
+      {
+       "key": "Hyderabadi Prawns Biryani",
+       "name": "Hyderabadi Prawns Biryani",
+       "price": "135K",
+       "desc": "Dum-style basmati rice layered with marinated prawns and spices.",
+       "photo": null
+      },
+      {
+       "key": "Egg Biryani",
+       "name": "Egg Biryani",
+       "price": "95K",
+       "desc": "Basmati rice cooked with boiled eggs, onion, herbs and biryani masala.",
+       "photo": null
+      },
+      {
+       "key": "Hyderabadi Egg Biryani",
+       "name": "Hyderabadi Egg Biryani",
+       "price": "100K",
+       "desc": "Dum-cooked basmati rice layered with egg, saffron and spices.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "indo-chinese-rice",
+   "title": "Indo-Chinese rice & noodles",
+   "subs": [
+    {
+     "title": "Vegetarian",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Veg Fried Rice",
+       "name": "Veg Fried Rice",
+       "price": "75K",
+       "desc": "Stir-fried rice with mixed vegetables, soy sauce and spring onion.",
+       "photo": null
+      },
+      {
+       "key": "Schezwan Fried Rice",
+       "name": "Schezwan Fried Rice",
+       "price": "80K",
+       "desc": "Spicy fried rice with vegetables and Schezwan chilli sauce.",
+       "photo": null
+      },
+      {
+       "key": "Singapore Fried Rice",
+       "name": "Singapore Fried Rice",
+       "price": "85K",
+       "desc": "Fried rice with vegetables, curry flavour and Asian spices.",
+       "photo": null
+      },
+      {
+       "key": "Veg Triple Fried Rice",
+       "name": "Veg Triple Fried Rice",
+       "price": "95K",
+       "desc": "Indo-Chinese street-style rice stir-fried with vegetables, garlic, soy and chilli sauce, served with rich Manchurian gravy.",
+       "photo": null
+      },
+      {
+       "key": "Veg Noodles",
+       "name": "Veg Noodles",
+       "price": "75K",
+       "desc": "Stir-fried noodles with cabbage, carrot, capsicum and soy sauce.",
+       "photo": null
+      },
+      {
+       "key": "Schezwan Noodles",
+       "name": "Schezwan Noodles",
+       "price": "80K",
+       "desc": "Spicy noodles with vegetables and Schezwan sauce.",
+       "photo": null
+      },
+      {
+       "key": "Veg American Chopsuey",
+       "name": "Veg American Chopsuey",
+       "price": "95K",
+       "desc": "Crispy fried noodles topped with sweet-and-tangy vegetable gravy and Asian sauces.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "With egg / chicken / prawn",
+     "veg": false,
+     "note": "Prices: egg / chicken / prawn.",
+     "items": [
+      {
+       "key": "Fried Rice",
+       "name": "Fried Rice",
+       "price": "70K / 80K / 90K",
+       "desc": "Rice stir-fried with garlic, vegetables, soy sauce and spring onion.",
+       "photo": null
+      },
+      {
+       "key": "nv:Schezwan Fried Rice",
+       "name": "Schezwan Fried Rice",
+       "price": "75K / 85K / 95K",
+       "desc": "Rice stir-fried with Schezwan chilli sauce, garlic, vegetables and soy sauce.",
+       "photo": null
+      },
+      {
+       "key": "nv:Singapore Fried Rice",
+       "name": "Singapore Fried Rice",
+       "price": "80K / 90K / 100K",
+       "desc": "Rice cooked with vegetables, curry spices and Asian sauces.",
+       "photo": null
+      },
+      {
+       "key": "Triple Fried Rice",
+       "name": "Triple Fried Rice",
+       "price": "85K / 95K / 105K",
+       "desc": "Fried rice served with spicy gravy, garlic, vegetables and sauces.",
+       "photo": null
+      },
+      {
+       "key": "Noodles",
+       "name": "Noodles",
+       "price": "70K / 80K / 90K",
+       "desc": "Noodles stir-fried with vegetables, soy sauce and garlic.",
+       "photo": null
+      },
+      {
+       "key": "nv:Schezwan Noodles",
+       "name": "Schezwan Noodles",
+       "price": "75K / 85K / 95K",
+       "desc": "Noodles with Schezwan chilli sauce, garlic and vegetables.",
+       "photo": null
+      },
+      {
+       "key": "American Chopsuey",
+       "name": "American Chopsuey",
+       "price": "80K / 90K / 100K",
+       "desc": "Crispy fried noodles topped with sweet-and-sour vegetable gravy and Asian sauces.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": [
+    "indo-chinese-rice-1.webp",
+    "indo-chinese-rice-2.webp",
+    "indo-chinese-rice-3.webp"
+   ]
+  },
+  {
+   "id": "breads",
+   "title": "Breads",
+   "subs": [
+    {
+     "title": "Tandoor breads & stuffed paratha",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Paneer Paratha",
+       "name": "Paneer Paratha",
+       "price": "47K",
+       "desc": "Whole wheat flatbread stuffed with spiced cottage cheese, onion, coriander and mild Indian spices.",
+       "photo": null
+      },
+      {
+       "key": "Onion Paratha",
+       "name": "Onion Paratha",
+       "price": "42K",
+       "desc": "Layered flatbread stuffed with chopped onion, green chilli, coriander and traditional masala.",
+       "photo": null
+      },
+      {
+       "key": "Aloo Paratha",
+       "name": "Aloo Paratha",
+       "price": "42K",
+       "desc": "Classic Indian flatbread filled with mashed potato, cumin, coriander and spices.",
+       "photo": null
+      },
+      {
+       "key": "Mix Paratha",
+       "name": "Mix Paratha",
+       "price": "42K",
+       "desc": "Stuffed with mixed vegetables, herbs and aromatic Indian spices.",
+       "photo": null
+      },
+      {
+       "key": "Tandoori Roti",
+       "name": "Tandoori Roti",
+       "price": "20K",
+       "desc": "Whole wheat bread baked in the clay oven.",
+       "photo": null
+      },
+      {
+       "key": "Butter Roti",
+       "name": "Butter Roti",
+       "price": "22K",
+       "desc": "Whole wheat roti brushed with melted butter.",
+       "photo": null
+      },
+      {
+       "key": "Chapati",
+       "name": "Chapati",
+       "price": "20K",
+       "desc": "Soft whole wheat flatbread cooked on a hot griddle.",
+       "photo": null
+      },
+      {
+       "key": "Butter Chapati",
+       "name": "Butter Chapati",
+       "price": "22K",
+       "desc": "Chapati finished with melted butter.",
+       "photo": null
+      },
+      {
+       "key": "Ghee Chapati",
+       "name": "Ghee Chapati",
+       "price": "24K",
+       "desc": "Whole wheat chapati brushed with pure ghee.",
+       "photo": null
+      },
+      {
+       "key": "Plain Naan",
+       "name": "Plain Naan",
+       "price": "24K",
+       "desc": "Soft white flour bread baked in the tandoor.",
+       "photo": null
+      },
+      {
+       "key": "Butter Naan",
+       "name": "Butter Naan",
+       "price": "30K",
+       "desc": "Tandoor naan finished with melted butter.",
+       "photo": null
+      },
+      {
+       "key": "Garlic Naan",
+       "name": "Garlic Naan",
+       "price": "34K",
+       "desc": "Naan topped with fresh garlic and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Garlic Cheese Naan",
+       "name": "Garlic Cheese Naan",
+       "price": "40K",
+       "desc": "Naan stuffed with cheese and topped with garlic butter.",
+       "photo": null
+      },
+      {
+       "key": "Cheese Naan",
+       "name": "Cheese Naan",
+       "price": "44K",
+       "desc": "Soft naan stuffed with melted cheese.",
+       "photo": null
+      },
+      {
+       "key": "Lachha Paratha",
+       "name": "Lachha Paratha",
+       "price": "34K",
+       "desc": "Layered whole wheat bread cooked with butter.",
+       "photo": null
+      },
+      {
+       "key": "Pudina Paratha",
+       "name": "Pudina Paratha",
+       "price": "40K",
+       "desc": "Layered wheat bread flavoured with fresh mint and spices.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Raita & papad",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Plain Dahi",
+       "name": "Plain Dahi",
+       "price": "30K",
+       "desc": "Homemade yogurt with light seasoning.",
+       "photo": null
+      },
+      {
+       "key": "Boondi Raita",
+       "name": "Boondi Raita",
+       "price": "35K",
+       "desc": "Yogurt with crispy gram flour pearls and cumin.",
+       "photo": "raita-1.webp"
+      },
+      {
+       "key": "Cucumber Raita",
+       "name": "Cucumber Raita",
+       "price": "35K",
+       "desc": "Yogurt with grated cucumber, roasted cumin and herbs.",
+       "photo": "raita-2.webp"
+      },
+      {
+       "key": "Mix Veg Raita",
+       "name": "Mix Veg Raita",
+       "price": "35K",
+       "desc": "Yogurt with fresh vegetables and spices.",
+       "photo": null
+      },
+      {
+       "key": "Pineapple Raita",
+       "name": "Pineapple Raita",
+       "price": "40K",
+       "desc": "Yogurt with sweet pineapple and mild spices.",
+       "photo": null
+      },
+      {
+       "key": "Roasted Papad",
+       "name": "Roasted Papad",
+       "price": "20K",
+       "desc": "Thin crispy lentil wafer.",
+       "photo": "raita-3.webp"
+      },
+      {
+       "key": "Fried Papad",
+       "name": "Fried Papad",
+       "price": "25K",
+       "desc": "Deep-fried crunchy lentil wafer.",
+       "photo": null
+      },
+      {
+       "key": "Masala Papad",
+       "name": "Masala Papad",
+       "price": "30K",
+       "desc": "Crispy papad topped with tomato, onion, coriander and spices.",
+       "photo": "raita-4.webp"
+      }
+     ]
+    }
+   ],
+   "strip": [
+    "breads-1.webp",
+    "breads-2.webp",
+    "breads-3.webp",
+    "breads-4.webp"
+   ]
+  },
+  {
+   "id": "thali",
+   "title": "Thali sets",
+   "subs": [
+    {
+     "title": "Vegetarian thali",
+     "veg": true,
+     "note": "A full Indian meal on one platter.",
+     "items": [
+      {
+       "key": "Vegetarian Thali",
+       "name": "Vegetarian Thali",
+       "price": "185K",
+       "desc": "Paneer dish of the day, mixed vegetables, dal, Indian bread (2 roti, 2 chapati or 1 butter naan), steamed rice, papad, fresh salad and pickle.",
+       "photo": null
+      },
+      {
+       "key": "Special Vegetarian Thali",
+       "name": "Special Vegetarian Thali",
+       "price": "205K",
+       "desc": "Paneer tikka (2 pcs), mixed vegetables, paneer dish of the day, dal tadka or dal makhani, Indian bread, jeera or biryani rice, papad, fresh salad, pickle and dessert of the day.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Non-veg thali",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Non-Veg Thali",
+       "name": "Non-Veg Thali",
+       "price": "205K",
+       "desc": "Chicken curry, mixed vegetable masala, dal, Indian bread (2 roti, 2 chapati or 1 butter naan), steamed rice, papad, fresh salad and pickle.",
+       "photo": "thali-1.webp"
+      },
+      {
+       "key": "Special Non-Veg Thali",
+       "name": "Special Non-Veg Thali",
+       "price": "225K",
+       "desc": "Chicken tikka (2 pcs), mutton or chicken curry, egg curry, dal tadka or dal makhani, Indian bread, jeera or biryani rice, papad, fresh salad, pickle and dessert of the day.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "desserts",
+   "title": "Desserts",
+   "subs": [
+    {
+     "title": "Desserts",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Gulab Jamun",
+       "name": "Gulab Jamun",
+       "price": "40K",
+       "desc": "Warm sweet milk dumplings in sugar syrup.",
+       "photo": null
+      },
+      {
+       "key": "Kulfi Kesar / Malai",
+       "name": "Kulfi Kesar / Malai",
+       "price": "40K",
+       "desc": "Rich and creamy traditional Indian frozen dessert, saffron or cream.",
+       "photo": null
+      },
+      {
+       "key": "Chocolate Cake (1 pc)",
+       "name": "Chocolate Cake (1 pc)",
+       "price": "60K",
+       "desc": "Rich chocolate fudge cake.",
+       "photo": "desserts-1.webp"
+      },
+      {
+       "key": "Tiramisu (1 pc)",
+       "name": "Tiramisu (1 pc)",
+       "price": "65K",
+       "desc": "Classic Italian coffee-flavoured dessert.",
+       "photo": null
+      },
+      {
+       "key": "Panna Cotta",
+       "name": "Panna Cotta",
+       "price": "65K",
+       "desc": "Creamy chilled dessert with berry coulis.",
+       "photo": null
+      },
+      {
+       "key": "Ice Cream (Vanilla / Chocolate)",
+       "name": "Ice Cream (Vanilla / Chocolate)",
+       "price": "35K",
+       "desc": "",
+       "photo": "desserts-2.webp"
+      }
+     ]
+    }
+   ],
+   "strip": []
+  }
+ ],
+ "photo_size": {
+  "bites-1.webp": [
+   114,
+   157
+  ],
+  "bites-2.webp": [
+   160,
+   173
+  ],
+  "bites-3.webp": [
+   152,
+   173
+  ],
+  "bites-4.webp": [
+   160,
+   173
+  ],
+  "bites-5.webp": [
+   161,
+   173
+  ],
+  "indo-chinese-starters-1.webp": [
+   358,
+   172
+  ],
+  "pizza-1.webp": [
+   270,
+   185
+  ],
+  "pizza-2.webp": [
+   250,
+   172
+  ],
+  "pizza-3.webp": [
+   270,
+   185
+  ],
+  "burgers-1.webp": [
+   202,
+   179
+  ],
+  "burgers-2.webp": [
+   202,
+   181
+  ],
+  "burgers-3.webp": [
+   210,
+   181
+  ],
+  "pasta-1.webp": [
+   266,
+   245
+  ],
+  "pasta-2.webp": [
+   280,
+   250
+  ],
+  "pasta-3.webp": [
+   268,
+   247
+  ],
+  "salads-1.webp": [
+   413,
+   193
+  ],
+  "salads-2.webp": [
+   203,
+   180
+  ],
+  "soups-1.webp": [
+   318,
+   253
+  ],
+  "soups-2.webp": [
+   318,
+   251
+  ],
+  "veg-curries-1.webp": [
+   318,
+   150
+  ],
+  "veg-curries-2.webp": [
+   310,
+   135
+  ],
+  "veg-curries-3.webp": [
+   392,
+   255
+  ],
+  "veg-curries-4.webp": [
+   357,
+   267
+  ],
+  "veg-curries-5.webp": [
+   408,
+   231
+  ],
+  "chicken-1.webp": [
+   349,
+   212
+  ],
+  "indo-chinese-rice-1.webp": [
+   195,
+   151
+  ],
+  "indo-chinese-rice-2.webp": [
+   194,
+   151
+  ],
+  "indo-chinese-rice-3.webp": [
+   195,
+   133
+  ],
+  "breads-1.webp": [
+   192,
+   163
+  ],
+  "breads-2.webp": [
+   191,
+   164
+  ],
+  "breads-3.webp": [
+   176,
+   149
+  ],
+  "breads-4.webp": [
+   195,
+   139
+  ],
+  "raita-1.webp": [
+   291,
+   162
+  ],
+  "raita-2.webp": [
+   291,
+   160
+  ],
+  "raita-3.webp": [
+   291,
+   150
+  ],
+  "raita-4.webp": [
+   291,
+   161
+  ],
+  "thali-1.webp": [
+   307,
+   242
+  ],
+  "thali-2.webp": [
+   362,
+   269
+  ],
+  "desserts-1.webp": [
+   204,
+   141
+  ],
+  "desserts-2.webp": [
+   218,
+   141
+  ]
+ }
+}

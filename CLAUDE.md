@@ -12,6 +12,7 @@ The owner (Alex) reads Russian on a tablet. Reply to him briefly in Russian and 
 - `photos/`: images (`.webp`). `f/`, `p/`: frames of the hero video. `menu/`: menu page for table QR codes.
 - `mixbook/`, `<lang>/mixbook/`: Mixbook flip-book (shisha mix catalog by Darkside Indonesia with HWS covers). **Generated** by `python3 tools/build_mixbook.py`; page images in `mixbook/p/NN.webp` (1000 px) and `NN-z.webp` (1654 px, zoom). All 16 pages come from our printed version (HWS lion cover, hookah back cover). Link a page with `/mixbook/#p=5`.
 - `mixbook/new-year/`, `<lang>/mixbook/new-year/`: New Year Mixbook (12 pages: lion cover "NEW YEAR EDITION 2027", mixes 50–59 photos + cards, info page, back cover). Built by the same script; images in `mixbook/ny/`, mix list in `NY_MIXES`. Print PDF was made outside the repo (A4, 300 dpi).
+- `menu/seminyak/`, `<lang>/menu/seminyak/`: Seminyak kitchen menu (food and desserts, 215 dishes, prices). **Generated** by `python3 tools/build_kitchen.py` from `content/kitchen/seminyak.json` and `content/kitchen/i18n/<lang>.json` (dish names stay English; descriptions translated). Photos in `menu/seminyak/img/` (cut from the kitchen's PDF, to be replaced by Alex's own photos). `menu/index.html` itself stays the redirect for table QR codes. Linked from the Seminyak block of the main page (`sem.kitchen`).
 - `CNAME` (hws-darkside.com) and `.nojekyll` must stay in the root.
 
 ## Photos for articles (`photos/`, use the name without `.webp`)
@@ -58,7 +59,7 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 ## Facts you may use (besides the site)
 - Tobacco: Darkside. The shisha master asks how strong you like it.
 - Every Tuesday there is a bachata party at the Seminyak lounge (entry price and line-up: not known, do not state).
-- Seminyak has its own kitchen. Write just "kitchen": never name cuisines (Indian, European, Indonesian or others), dishes or start dates, even if the FAQ pages name some. Alex will say when the kitchen setup is final.
+- Seminyak has its own kitchen. Its menu page is `/menu/seminyak/` (link to it if useful). In articles and posts write just "kitchen": never name cuisines, dishes or start dates, and do not write articles about the kitchen (Alex, 05.12.2026). Never name the kitchen partners or their brand, phone or Instagram.
 - Live Google rating is on the site (use the tokens, never type the numbers).
 - Kuta: free parking, a PS5 for guests, a short walk from Kuta Beach. Seminyak: a big hall, guests can put on their own music.
 - Big groups are welcome at both lounges: the team moves sofas and tables so the whole group sits together.
