@@ -2,6 +2,295 @@
  "updated": "2026-12-05",
  "groups": [
   {
+   "id": "pizza",
+   "title": "Pizza",
+   "subs": [
+    {
+     "title": "Pizza",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Margherita",
+       "name": "Margherita",
+       "price": "95K",
+       "desc": "Tomato sauce, fresh mozzarella, fresh basil, extra virgin olive oil.",
+       "photo": "pizza-1.webp"
+      },
+      {
+       "key": "Four Cheese",
+       "name": "Four Cheese",
+       "price": "115K",
+       "desc": "Tomato or garlic oil base, mozzarella, gorgonzola, parmesan and ricotta or provolone.",
+       "photo": null
+      },
+      {
+       "key": "Vegan Pizza",
+       "name": "Vegan Pizza",
+       "price": "100K",
+       "desc": "Tomato sauce, vegan cheese, bell peppers, onion, mushrooms, olives, cherry tomatoes and fresh herbs.",
+       "photo": "pizza-2.webp"
+      },
+      {
+       "key": "White Pizza (Bianca)",
+       "name": "White Pizza (Bianca)",
+       "price": "95K",
+       "desc": "Garlic-infused olive oil, ricotta, mozzarella, parmesan and fresh herbs, no tomato sauce.",
+       "photo": null
+      },
+      {
+       "key": "Pesto Pizza",
+       "name": "Pesto Pizza",
+       "price": "125K",
+       "desc": "Basil pesto, mozzarella, cherry tomatoes, parmesan and pine nuts.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Pizza with chicken, meat & seafood",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Hawaiian: Chicken / Seafood",
+       "name": "Hawaiian: Chicken / Seafood",
+       "price": "110K / 150K",
+       "desc": "Tomato sauce, mozzarella, diced chicken, pineapple, sweet corn or bell peppers.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Pizza",
+       "name": "Chicken Pizza",
+       "price": "115K",
+       "desc": "Tomato sauce, mozzarella, seasoned grilled chicken, onion and bell peppers.",
+       "photo": null
+      },
+      {
+       "key": "Seafood Lover",
+       "name": "Seafood Lover",
+       "price": "125K",
+       "desc": "Tomato or garlic sauce, mozzarella, mixed seafood (shrimp, squid, fish or mussels), garlic and parsley.",
+       "photo": null
+      },
+      {
+       "key": "Mix Meat",
+       "name": "Mix Meat",
+       "price": "150K",
+       "desc": "Tomato sauce, mozzarella, pepperoni, chicken, lamb and sausages.",
+       "photo": null
+      },
+      {
+       "key": "Salami Pizza",
+       "name": "Salami Pizza",
+       "price": "130K",
+       "desc": "Tomato sauce, mozzarella, sliced chicken salami and herbs.",
+       "photo": null
+      },
+      {
+       "key": "Lamb Pizza",
+       "name": "Lamb Pizza",
+       "price": "135K",
+       "desc": "Tomato sauce, mozzarella, seasoned roasted lamb, onion and bell peppers.",
+       "photo": null
+      },
+      {
+       "key": "Prawn Pizza",
+       "name": "Prawn Pizza",
+       "price": "150K",
+       "desc": "Tomato or garlic butter sauce, mozzarella, fresh prawns, garlic, fresh herbs and lemon.",
+       "photo": "pizza-3.webp"
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "burgers",
+   "title": "Burgers & sandwiches",
+   "subs": [
+    {
+     "title": "Burgers",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Crispy Chicken Burger",
+       "name": "Crispy Chicken Burger",
+       "price": "95K",
+       "desc": "Crispy fried chicken breast, lettuce, tomato, mayonnaise or burger sauce.",
+       "photo": "burgers-1.webp"
+      },
+      {
+       "key": "Grilled Chicken Burger",
+       "name": "Grilled Chicken Burger",
+       "price": "120K",
+       "desc": "Grilled chicken breast, lettuce, tomato, onion and special sauce.",
+       "photo": null
+      },
+      {
+       "key": "Crispy Fish Burger",
+       "name": "Crispy Fish Burger",
+       "price": "130K",
+       "desc": "Crispy breaded fish fillet, lettuce and tartar sauce.",
+       "photo": null
+      },
+      {
+       "key": "Grilled Fish Burger",
+       "name": "Grilled Fish Burger",
+       "price": "135K",
+       "desc": "Grilled fish fillet, lettuce, tomato, tartar or herb sauce.",
+       "photo": null
+      },
+      {
+       "key": "Grilled Lamb Burger",
+       "name": "Grilled Lamb Burger",
+       "price": "155K",
+       "desc": "Lamb patty with garlic and herbs, lettuce, tomato, onion and house sauce or tzatziki.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Sandwiches",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Triple Decker Club Sandwich",
+       "name": "Triple Decker Club Sandwich",
+       "price": "120K",
+       "desc": "Toasted bread, grilled chicken, bacon or ham, fried egg, lettuce, tomato and mayonnaise.",
+       "photo": "burgers-3.webp"
+      },
+      {
+       "key": "Chicken Pesto Ciabatta Melt",
+       "name": "Chicken Pesto Ciabatta Melt",
+       "price": "120K",
+       "desc": "Ciabatta, sliced chicken, basil pesto, melted cheese and tomato.",
+       "photo": null
+      },
+      {
+       "key": "Chicken Philly Cheesesteak",
+       "name": "Chicken Philly Cheesesteak",
+       "price": "120K",
+       "desc": "Sub roll, sliced chicken, melted cheese, bell peppers and onion.",
+       "photo": null
+      },
+      {
+       "key": "Lamb Sandwich",
+       "name": "Lamb Sandwich",
+       "price": "145K",
+       "desc": "Bread or sub roll, seasoned lamb or pork slices, lettuce, tomato and sauce.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": [
+    "burgers-2.webp"
+   ]
+  },
+  {
+   "id": "pasta",
+   "title": "Pasta",
+   "subs": [
+    {
+     "title": "Pasta",
+     "veg": false,
+     "note": "Sauce and meat can be changed or added to your taste: lamb +35K, fish or prawns +45K.",
+     "items": [
+      {
+       "key": "Spaghetti Carbonara",
+       "name": "Spaghetti Carbonara",
+       "price": "105K",
+       "desc": "Spaghetti, cured chicken, eggs, pecorino romano and black pepper.",
+       "photo": "pasta-1.webp"
+      },
+      {
+       "key": "Creamy Chicken Alfredo",
+       "name": "Creamy Chicken Alfredo",
+       "price": "95K",
+       "desc": "Fettuccine or spaghetti, grilled chicken breast, cream, butter, garlic, parmesan and parsley.",
+       "photo": "pasta-2.webp"
+      },
+      {
+       "key": "Chicken Bolognese",
+       "name": "Chicken Bolognese",
+       "price": "100K",
+       "desc": "Spaghetti, minced chicken in rich tomato ragù, garlic, onion, carrot, herbs and parmesan.",
+       "photo": "pasta-3.webp"
+      },
+      {
+       "key": "Penne Arrabbiata",
+       "name": "Penne Arrabbiata",
+       "price": "95K",
+       "desc": "Penne, spicy tomato sauce, garlic, red chilli flakes, fresh basil and olive oil.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
+   "id": "salads",
+   "title": "Salads",
+   "subs": [
+    {
+     "title": "Salads with chicken & seafood",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "Caesar Salad with Chicken",
+       "name": "Caesar Salad with Chicken",
+       "price": "80K",
+       "desc": "Romaine lettuce, grilled chicken, croutons, parmesan and Caesar dressing.",
+       "photo": "salads-2.webp"
+      },
+      {
+       "key": "Seafood Salad",
+       "name": "Seafood Salad",
+       "price": "90K",
+       "desc": "Mixed greens, fresh seafood (shrimp, squid, fish), cherry tomatoes and vinaigrette.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Salads",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Green Salad",
+       "name": "Green Salad",
+       "price": "30K",
+       "desc": "Fresh cucumber, carrot, tomato, lemon and herbs.",
+       "photo": "salads-1.webp"
+      },
+      {
+       "key": "Cucumber Salad",
+       "name": "Cucumber Salad",
+       "price": "25K",
+       "desc": "Sliced cucumber tossed with lemon juice and mild spices.",
+       "photo": null
+      },
+      {
+       "key": "Kachumber Salad",
+       "name": "Kachumber Salad",
+       "price": "30K",
+       "desc": "Finely chopped tomato, cucumber, onion and coriander with lemon.",
+       "photo": null
+      }
+     ]
+    }
+   ],
+   "strip": []
+  },
+  {
    "id": "bites",
    "title": "Snacks to share",
    "subs": [
@@ -456,295 +745,6 @@
        "name": "Prawns Tikka / Malai Tikka",
        "price": "109K",
        "desc": "Fresh prawns marinated with yogurt and spices or a cream marinade, grilled.",
-       "photo": null
-      }
-     ]
-    }
-   ],
-   "strip": []
-  },
-  {
-   "id": "pizza",
-   "title": "Pizza",
-   "subs": [
-    {
-     "title": "Pizza",
-     "veg": true,
-     "note": "",
-     "items": [
-      {
-       "key": "Margherita",
-       "name": "Margherita",
-       "price": "95K",
-       "desc": "Tomato sauce, fresh mozzarella, fresh basil, extra virgin olive oil.",
-       "photo": "pizza-1.webp"
-      },
-      {
-       "key": "Four Cheese",
-       "name": "Four Cheese",
-       "price": "115K",
-       "desc": "Tomato or garlic oil base, mozzarella, gorgonzola, parmesan and ricotta or provolone.",
-       "photo": null
-      },
-      {
-       "key": "Vegan Pizza",
-       "name": "Vegan Pizza",
-       "price": "100K",
-       "desc": "Tomato sauce, vegan cheese, bell peppers, onion, mushrooms, olives, cherry tomatoes and fresh herbs.",
-       "photo": "pizza-2.webp"
-      },
-      {
-       "key": "White Pizza (Bianca)",
-       "name": "White Pizza (Bianca)",
-       "price": "95K",
-       "desc": "Garlic-infused olive oil, ricotta, mozzarella, parmesan and fresh herbs, no tomato sauce.",
-       "photo": null
-      },
-      {
-       "key": "Pesto Pizza",
-       "name": "Pesto Pizza",
-       "price": "125K",
-       "desc": "Basil pesto, mozzarella, cherry tomatoes, parmesan and pine nuts.",
-       "photo": null
-      }
-     ]
-    },
-    {
-     "title": "Pizza with chicken, meat & seafood",
-     "veg": false,
-     "note": "",
-     "items": [
-      {
-       "key": "Hawaiian: Chicken / Seafood",
-       "name": "Hawaiian: Chicken / Seafood",
-       "price": "110K / 150K",
-       "desc": "Tomato sauce, mozzarella, diced chicken, pineapple, sweet corn or bell peppers.",
-       "photo": null
-      },
-      {
-       "key": "Chicken Pizza",
-       "name": "Chicken Pizza",
-       "price": "115K",
-       "desc": "Tomato sauce, mozzarella, seasoned grilled chicken, onion and bell peppers.",
-       "photo": null
-      },
-      {
-       "key": "Seafood Lover",
-       "name": "Seafood Lover",
-       "price": "125K",
-       "desc": "Tomato or garlic sauce, mozzarella, mixed seafood (shrimp, squid, fish or mussels), garlic and parsley.",
-       "photo": null
-      },
-      {
-       "key": "Mix Meat",
-       "name": "Mix Meat",
-       "price": "150K",
-       "desc": "Tomato sauce, mozzarella, pepperoni, chicken, lamb and sausages.",
-       "photo": null
-      },
-      {
-       "key": "Salami Pizza",
-       "name": "Salami Pizza",
-       "price": "130K",
-       "desc": "Tomato sauce, mozzarella, sliced chicken salami and herbs.",
-       "photo": null
-      },
-      {
-       "key": "Lamb Pizza",
-       "name": "Lamb Pizza",
-       "price": "135K",
-       "desc": "Tomato sauce, mozzarella, seasoned roasted lamb, onion and bell peppers.",
-       "photo": null
-      },
-      {
-       "key": "Prawn Pizza",
-       "name": "Prawn Pizza",
-       "price": "150K",
-       "desc": "Tomato or garlic butter sauce, mozzarella, fresh prawns, garlic, fresh herbs and lemon.",
-       "photo": "pizza-3.webp"
-      }
-     ]
-    }
-   ],
-   "strip": []
-  },
-  {
-   "id": "burgers",
-   "title": "Burgers & sandwiches",
-   "subs": [
-    {
-     "title": "Burgers",
-     "veg": false,
-     "note": "",
-     "items": [
-      {
-       "key": "Crispy Chicken Burger",
-       "name": "Crispy Chicken Burger",
-       "price": "95K",
-       "desc": "Crispy fried chicken breast, lettuce, tomato, mayonnaise or burger sauce.",
-       "photo": "burgers-1.webp"
-      },
-      {
-       "key": "Grilled Chicken Burger",
-       "name": "Grilled Chicken Burger",
-       "price": "120K",
-       "desc": "Grilled chicken breast, lettuce, tomato, onion and special sauce.",
-       "photo": null
-      },
-      {
-       "key": "Crispy Fish Burger",
-       "name": "Crispy Fish Burger",
-       "price": "130K",
-       "desc": "Crispy breaded fish fillet, lettuce and tartar sauce.",
-       "photo": null
-      },
-      {
-       "key": "Grilled Fish Burger",
-       "name": "Grilled Fish Burger",
-       "price": "135K",
-       "desc": "Grilled fish fillet, lettuce, tomato, tartar or herb sauce.",
-       "photo": null
-      },
-      {
-       "key": "Grilled Lamb Burger",
-       "name": "Grilled Lamb Burger",
-       "price": "155K",
-       "desc": "Lamb patty with garlic and herbs, lettuce, tomato, onion and house sauce or tzatziki.",
-       "photo": null
-      }
-     ]
-    },
-    {
-     "title": "Sandwiches",
-     "veg": false,
-     "note": "",
-     "items": [
-      {
-       "key": "Triple Decker Club Sandwich",
-       "name": "Triple Decker Club Sandwich",
-       "price": "120K",
-       "desc": "Toasted bread, grilled chicken, bacon or ham, fried egg, lettuce, tomato and mayonnaise.",
-       "photo": "burgers-3.webp"
-      },
-      {
-       "key": "Chicken Pesto Ciabatta Melt",
-       "name": "Chicken Pesto Ciabatta Melt",
-       "price": "120K",
-       "desc": "Ciabatta, sliced chicken, basil pesto, melted cheese and tomato.",
-       "photo": null
-      },
-      {
-       "key": "Chicken Philly Cheesesteak",
-       "name": "Chicken Philly Cheesesteak",
-       "price": "120K",
-       "desc": "Sub roll, sliced chicken, melted cheese, bell peppers and onion.",
-       "photo": null
-      },
-      {
-       "key": "Lamb Sandwich",
-       "name": "Lamb Sandwich",
-       "price": "145K",
-       "desc": "Bread or sub roll, seasoned lamb or pork slices, lettuce, tomato and sauce.",
-       "photo": null
-      }
-     ]
-    }
-   ],
-   "strip": [
-    "burgers-2.webp"
-   ]
-  },
-  {
-   "id": "pasta",
-   "title": "Pasta",
-   "subs": [
-    {
-     "title": "Pasta",
-     "veg": false,
-     "note": "Sauce and meat can be changed or added to your taste: lamb +35K, fish or prawns +45K.",
-     "items": [
-      {
-       "key": "Spaghetti Carbonara",
-       "name": "Spaghetti Carbonara",
-       "price": "105K",
-       "desc": "Spaghetti, cured chicken, eggs, pecorino romano and black pepper.",
-       "photo": "pasta-1.webp"
-      },
-      {
-       "key": "Creamy Chicken Alfredo",
-       "name": "Creamy Chicken Alfredo",
-       "price": "95K",
-       "desc": "Fettuccine or spaghetti, grilled chicken breast, cream, butter, garlic, parmesan and parsley.",
-       "photo": "pasta-2.webp"
-      },
-      {
-       "key": "Chicken Bolognese",
-       "name": "Chicken Bolognese",
-       "price": "100K",
-       "desc": "Spaghetti, minced chicken in rich tomato ragù, garlic, onion, carrot, herbs and parmesan.",
-       "photo": "pasta-3.webp"
-      },
-      {
-       "key": "Penne Arrabbiata",
-       "name": "Penne Arrabbiata",
-       "price": "95K",
-       "desc": "Penne, spicy tomato sauce, garlic, red chilli flakes, fresh basil and olive oil.",
-       "photo": null
-      }
-     ]
-    }
-   ],
-   "strip": []
-  },
-  {
-   "id": "salads",
-   "title": "Salads",
-   "subs": [
-    {
-     "title": "Salads",
-     "veg": true,
-     "note": "",
-     "items": [
-      {
-       "key": "Green Salad",
-       "name": "Green Salad",
-       "price": "30K",
-       "desc": "Fresh cucumber, carrot, tomato, lemon and herbs.",
-       "photo": "salads-1.webp"
-      },
-      {
-       "key": "Cucumber Salad",
-       "name": "Cucumber Salad",
-       "price": "25K",
-       "desc": "Sliced cucumber tossed with lemon juice and mild spices.",
-       "photo": null
-      },
-      {
-       "key": "Kachumber Salad",
-       "name": "Kachumber Salad",
-       "price": "30K",
-       "desc": "Finely chopped tomato, cucumber, onion and coriander with lemon.",
-       "photo": null
-      }
-     ]
-    },
-    {
-     "title": "Salads with chicken & seafood",
-     "veg": false,
-     "note": "",
-     "items": [
-      {
-       "key": "Caesar Salad with Chicken",
-       "name": "Caesar Salad with Chicken",
-       "price": "80K",
-       "desc": "Romaine lettuce, grilled chicken, croutons, parmesan and Caesar dressing.",
-       "photo": "salads-2.webp"
-      },
-      {
-       "key": "Seafood Salad",
-       "name": "Seafood Salad",
-       "price": "90K",
-       "desc": "Mixed greens, fresh seafood (shrimp, squid, fish), cherry tomatoes and vinaigrette.",
        "photo": null
       }
      ]
@@ -1849,20 +1849,6 @@
      "note": "",
      "items": [
       {
-       "key": "Gulab Jamun",
-       "name": "Gulab Jamun",
-       "price": "40K",
-       "desc": "Warm sweet milk dumplings in sugar syrup.",
-       "photo": null
-      },
-      {
-       "key": "Kulfi Kesar / Malai",
-       "name": "Kulfi Kesar / Malai",
-       "price": "40K",
-       "desc": "Rich and creamy traditional Indian frozen dessert, saffron or cream.",
-       "photo": null
-      },
-      {
        "key": "Chocolate Cake (1 pc)",
        "name": "Chocolate Cake (1 pc)",
        "price": "60K",
@@ -1889,6 +1875,20 @@
        "price": "35K",
        "desc": "",
        "photo": "desserts-2.webp"
+      },
+      {
+       "key": "Gulab Jamun",
+       "name": "Gulab Jamun",
+       "price": "40K",
+       "desc": "Warm sweet milk dumplings in sugar syrup.",
+       "photo": null
+      },
+      {
+       "key": "Kulfi Kesar / Malai",
+       "name": "Kulfi Kesar / Malai",
+       "price": "40K",
+       "desc": "Rich and creamy traditional Indian frozen dessert, saffron or cream.",
+       "photo": null
       }
      ]
     }
