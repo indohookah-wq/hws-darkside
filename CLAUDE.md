@@ -14,6 +14,13 @@ The owner (Alex) reads Russian on a tablet. Reply to him briefly in Russian and 
 - `mixbook/new-year/`, `<lang>/mixbook/new-year/`: New Year Mixbook (12 pages: lion cover "NEW YEAR EDITION 2027", mixes 50–59 photos + cards, info page, back cover). Built by the same script; images in `mixbook/ny/`, mix list in `NY_MIXES`. Print PDF was made outside the repo (A4, 300 dpi).
 - `CNAME` (hws-darkside.com) and `.nojekyll` must stay in the root.
 
+## Photos for articles (`photos/`, use the name without `.webp`)
+Pick photos of the venue the article is about. `-m` is the smaller version for `card`. The hero is cropped to 16:9 from the centre, so portrait photos marked "inline" work better as `img` blocks.
+- Kuta: `exterior` (facade at blue hour, HOOKAH / WELCOME / SHISHA signs, bean bags; `j-door` is a 16:9 version), `hall` (main hall, grey sofas, live-edge tables), `arch` (brick arch, two hookahs under a backlit portrait, inline). More Kuta photos are coming from Alex.
+- Seminyak: `sem-courtyard` (Santorini courtyard at night, neon bar stools; hero ok; `sem-night` is a landscape take of the same view), `sem-sign` (lit lion sign on the street, inline), `sem-fountain` (statue fountain in fog), `sem-bar` (round neon bar with stools, inline), `sem-bar-logo` (bar front with the HWS x Darkside Indonesia logo; hero ok), `sem-bar-rack` (round rack with glasses over the bar, hookahs on the counter, inline), `sem-terrace` (covered terrace with stools along the neon bar, dark, inline), `sem-hall` (hall with grey sofas and arches), `sem-hall-screen` (hall with sofas and the projector screen, dark, inline).
+- Seminyak light show (photos from Sept 2026): `sem-show-hws` (two dancers on the bar with LED "HWS" props; hero ok), `sem-show-fans` (LED fans, inline), `sem-show-blue` (blue LED fans, inline), `sem-show-pose` (two dancers in neon wigs at the logo, inline). Use them for parties, music and light shows. Captions must not name the dancers or promise a show on a given date.
+- Not venue photos: `j-hookah` (hookah and a glass on black), `j-tea` (tea set), `j-night` (sunset over jungle and sea, generic Bali). Promo graphics with text (`j-cloud`, `j-combo`, `j-cocktails`): only for an article about that exact offer.
+
 ## Article format (`content/journal/<slug>.json`)
 ```json
 {
