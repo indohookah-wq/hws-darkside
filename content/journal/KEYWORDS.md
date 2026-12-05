@@ -14,6 +14,13 @@ Update this file when new monthly data arrives.
 - Seminyak: bar 628, bars 145, shisha 113, кальянная 82, hookah 69, bar seminyak 63, bar near me 46, seminyak bar 44, кальян 40, hookah place 38, бар 37, hookah bar 34, shisha cafe 34, shisha bar 33, shisha seminyak 27, bar di seminyak 25, hiburan malam 23, shisha lounge 18, bar in seminyak 17, bars in seminyak 17.
 - Trends: Russian queries are growing fast (кальянная Seminyak 50 → 82). Chinese 酒吧 and Arabic شيشه appeared for the first time. Generic "shisha" fell, long phrases (hookah bar, shisha cafe, hookah place, shisha lounge) grew.
 
+## Monthly totals (sum of keyword searches, ~15+ users per keyword)
+| Month | Kuta | Seminyak |
+|---|---|---|
+| 2026-09 | ~2 690 | ~850 (card live from 10 Sep) |
+| 2026-10 | ~2 740 | ~1 890 |
+| 2026-11 | ~2 390 | ~1 960 |
+
 ## Phrases per language
 - en: shisha bar in Kuta, hookah bar in Kuta, bar near Kuta Beach, best bars in Kuta, shisha lounge in Seminyak, hookah place in Seminyak, shisha cafe in Seminyak, bar in Seminyak
 - id: bar di Kuta, bar di Seminyak, tempat shisha di Kuta, tempat shisha di Seminyak, hiburan malam di Kuta
