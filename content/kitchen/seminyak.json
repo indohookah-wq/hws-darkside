@@ -2,6 +2,132 @@
  "updated": "2026-12-05",
  "groups": [
   {
+   "id": "hookah",
+   "title": "Hookahs",
+   "strip": [],
+   "subs": [
+    {
+     "title": "Darkside hookahs",
+     "veg": false,
+     "note": "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.",
+     "items": [
+      {
+       "key": "hk:Express Hookah",
+       "name": "Express Hookah",
+       "price": "165K",
+       "desc": "A quick 25–35 minute session for a short break.",
+       "photo": null
+      },
+      {
+       "key": "hk:Classic",
+       "name": "Classic",
+       "price": "250K",
+       "desc": "60–80 minutes on a blend of Al Fakher and Adalya. Smooth and steady.",
+       "photo": null
+      },
+      {
+       "key": "hk:Signature Mix",
+       "name": "Signature Mix",
+       "price": "300K",
+       "desc": "Our curated Darkside blends, the juiciest mixes from the catalog.",
+       "photo": null
+      },
+      {
+       "key": "hk:Premium Hookah",
+       "name": "Premium Hookah",
+       "price": "300K",
+       "desc": "Your own mix built with our Brand Chef on elite Darkside tobacco, from fruity to extra strong.",
+       "photo": null
+      },
+      {
+       "key": "hk:Fruit Hookah",
+       "name": "Fruit Hookah",
+       "price": "350K",
+       "desc": "50–65 minutes on a fresh fruit bowl: dragon fruit, pineapple, orange, lemon, apple or grapefruit.",
+       "photo": null
+      },
+      {
+       "key": "hk:Electronic Hookah",
+       "name": "Electronic Hookah",
+       "price": "350K",
+       "desc": "A steady 45-minute session on Darkside tobacco, no coals.",
+       "photo": null
+      },
+      {
+       "key": "hk:Tea & Cloud Harmony Set",
+       "name": "Tea & Cloud Harmony Set",
+       "price": "400K",
+       "desc": "Electronic hookah with no combustion, paired with premium Chinese tea.",
+       "photo": null
+      },
+      {
+       "key": "hk:Tropical Pineapple Combo",
+       "name": "Tropical Pineapple Combo",
+       "price": "400K",
+       "desc": "Shisha in a fresh mini pineapple with a pineapple cocktail on BOOGE arak, or a non-alcoholic version.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beer",
+   "title": "Beer",
+   "strip": [],
+   "subs": [
+    {
+     "title": "Beer",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "beer:Bintang Radler 330 ml",
+       "name": "Bintang Radler 330 ml",
+       "price": "50K",
+       "desc": "Lemon radler from Bintang: light and citrusy.",
+       "photo": null
+      },
+      {
+       "key": "beer:Bintang Pilsner 330 ml",
+       "name": "Bintang Pilsner 330 ml",
+       "price": "50K",
+       "desc": "Classic Indonesian lager, served ice-cold.",
+       "photo": null
+      },
+      {
+       "key": "beer:Bintang Pilsner 620 ml",
+       "name": "Bintang Pilsner 620 ml",
+       "price": "70K",
+       "desc": "Large bottle of the classic Indonesian lager, good for sharing.",
+       "photo": null
+      },
+      {
+       "key": "beer:Bintang Crystal 330 ml",
+       "name": "Bintang Crystal 330 ml",
+       "price": "60K",
+       "desc": "Smooth, less bitter lager, served with a lime wedge.",
+       "photo": null
+      },
+      {
+       "key": "beer:Heineken 330 ml",
+       "name": "Heineken 330 ml",
+       "price": "60K",
+       "desc": "Imported lager, served ice-cold.",
+       "photo": null
+      },
+      {
+       "key": "beer:Singaraja 330 ml",
+       "name": "Singaraja 330 ml",
+       "price": "50K",
+       "desc": "Balinese pilsner, crisp and bold.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "pizza",
    "title": "Pizza",
    "subs": [

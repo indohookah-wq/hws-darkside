@@ -1,9 +1,9 @@
 {
  "ui": {
-  "title": "Меню кухни с ценами · HWS & Darkside Lounge Bar Seminyak",
-  "desc": "Меню кухни HWS & Darkside Lounge Bar Seminyak с ценами: пицца, бургеры, паста, салаты, закуски на компанию, тандыр, карри, бирьяни и десерты.",
-  "h1": "Меню кухни · Семиньяк",
-  "lead": "Еда и десерты в нашем лаундже на Jl. Camplung Tanduk, с ценами. Заказывайте у официанта или бронируйте стол в WhatsApp.",
+  "title": "Меню с ценами · HWS & Darkside Lounge Bar Seminyak",
+  "desc": "Меню HWS & Darkside Lounge Bar Seminyak с ценами: кальяны Darkside, пиво, пицца, бургеры, паста, салаты, закуски, тандыр, карри, бирьяни и десерты.",
+  "h1": "Меню · Семиньяк",
+  "lead": "Кальяны, напитки, еда и десерты в нашем лаундже на Jl. Camplung Tanduk, с ценами. Заказывайте у официанта или бронируйте стол в WhatsApp.",
   "veg": "Вег.",
   "photos_note": "Фото для примера: мы снимаем свои блюда и скоро их заменим.",
   "sections": "Разделы меню"
@@ -25,7 +25,9 @@
   "indo-chinese-rice": "Индо-китайский рис и лапша",
   "breads": "Лепёшки",
   "thali": "Тали (сеты)",
-  "desserts": "Десерты"
+  "desserts": "Десерты",
+  "hookah": "Кальяны",
+  "beer": "Пиво"
  },
  "subs": {
   "Small bites": "Закуски",
@@ -63,7 +65,9 @@
   "Raita & papad": "Райта и папад",
   "Vegetarian thali": "Вегетарианский тали",
   "Non-veg thali": "Мясной тали",
-  "Desserts": "Десерты"
+  "Desserts": "Десерты",
+  "Darkside hookahs": "Кальяны на Darkside",
+  "Beer": "Пиво"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Хрустящие закуски для начала вечера.",
@@ -78,7 +82,8 @@
   "Fresh seafood cooked with aromatic Indian spices.": "Морепродукты с ароматными индийскими специями.",
   "Popular egg dishes cooked with Indian spices.": "Популярные блюда из яиц с индийскими специями.",
   "Prices: egg / chicken / prawn.": "Цены: яйцо / курица / креветки.",
-  "A full Indian meal on one platter.": "Полноценный индийский обед на одном подносе."
+  "A full Indian meal on one platter.": "Полноценный индийский обед на одном подносе.",
+  "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Чаши Darkside забиваем вручную. Скажи кальянщику, какую крепость любишь, и он подстроит забивку."
  },
  "items": {
   "Classic French Fries": "Картофель фри: картофель, растительное масло, морская соль.",
@@ -294,6 +299,20 @@
   "Kulfi Kesar / Malai": "Кулфи — индийское сливочное мороженое, с шафраном или сливочное.",
   "Chocolate Cake (1 pc)": "Насыщенный шоколадный торт-фадж.",
   "Tiramisu (1 pc)": "Классический итальянский кофейный десерт.",
-  "Panna Cotta": "Охлаждённая сливочная панна котта с ягодным соусом."
+  "Panna Cotta": "Охлаждённая сливочная панна котта с ягодным соусом.",
+  "hk:Express Hookah": "Быстрая сессия 25–35 минут, если время поджимает.",
+  "hk:Classic": "60–80 минут на миксе Al Fakher и Adalya. Мягко и ровно.",
+  "hk:Signature Mix": "Авторские миксы Darkside: самые сочные сочетания из каталога.",
+  "hk:Premium Hookah": "Свой микс вместе с нашим бренд-шефом на элитном Darkside, от фруктового до очень крепкого.",
+  "hk:Fruit Hookah": "50–65 минут на свежем фрукте: питахайя, ананас, апельсин, лимон, яблоко или грейпфрут.",
+  "hk:Electronic Hookah": "Ровная 45-минутная сессия на табаке Darkside, без углей.",
+  "hk:Tea & Cloud Harmony Set": "Электронный кальян без горения и премиальный китайский чай.",
+  "hk:Tropical Pineapple Combo": "Кальян в свежем мини-ананасе и ананасовый коктейль на араке BOOGE или безалкогольная версия.",
+  "beer:Bintang Radler 330 ml": "Лимонный радлер Bintang: лёгкий и цитрусовый.",
+  "beer:Bintang Pilsner 330 ml": "Классический индонезийский лагер, подаётся ледяным.",
+  "beer:Bintang Pilsner 620 ml": "Большая бутылка классического индонезийского лагера, удобно на компанию.",
+  "beer:Bintang Crystal 330 ml": "Мягкий, менее горький лагер, подаётся с долькой лайма.",
+  "beer:Heineken 330 ml": "Импортный лагер, подаётся ледяным.",
+  "beer:Singaraja 330 ml": "Балийский пилснер, бодрый и насыщенный."
  }
 }

@@ -1,9 +1,9 @@
 {
  "ui": {
-  "title": "キッチンメニューと料金 · HWS & Darkside Lounge Bar スミニャック",
-  "desc": "HWS & Darkside Lounge Bar スミニャック店のキッチンメニューと料金。ピザ、バーガー、パスタ、サラダ、シェアスナック、タンドール料理、カレー、ビリヤニ、デザート。",
-  "h1": "キッチンメニュー · スミニャック",
-  "lead": "Jl. Camplung Tanduk のラウンジで楽しめるフードとデザートを料金つきでご紹介。ご注文はスタッフへ、お席の予約は WhatsApp からどうぞ。",
+  "title": "メニューと料金 · HWS & Darkside Lounge Bar スミニャック",
+  "desc": "HWS & Darkside Lounge Bar スミニャック店のメニューと料金。Darkside のシーシャ、ビール、ピザ、バーガー、パスタ、サラダ、スナック、タンドール料理、カレー、ビリヤニ、デザート。",
+  "h1": "メニュー · スミニャック",
+  "lead": "Jl. Camplung Tanduk のラウンジで楽しめるシーシャ、ドリンク、フード、デザートを料金つきでご紹介。ご注文はスタッフへ、お席の予約は WhatsApp からどうぞ。",
   "veg": "ベジ",
   "photos_note": "写真はイメージです。自店の料理写真を撮影中です。",
   "sections": "メニューのカテゴリー"
@@ -25,7 +25,9 @@
   "indo-chinese-rice": "インド中華のライス＆麺",
   "breads": "パン",
   "thali": "ターリーセット",
-  "desserts": "デザート"
+  "desserts": "デザート",
+  "hookah": "シーシャ",
+  "beer": "ビール"
  },
  "subs": {
   "Small bites": "スナック",
@@ -63,7 +65,9 @@
   "Raita & papad": "ライタ＆パパド",
   "Vegetarian thali": "ベジタリアン・ターリー",
   "Non-veg thali": "ノンベジ・ターリー",
-  "Desserts": "デザート"
+  "Desserts": "デザート",
+  "Darkside hookahs": "Darkside シーシャ",
+  "Beer": "ビール"
  },
  "notes": {
   "Crispy bites to begin your meal.": "最初の一品にぴったりのカリッとしたスナック。",
@@ -78,7 +82,8 @@
   "Fresh seafood cooked with aromatic Indian spices.": "香り高いインドスパイスで仕上げるシーフード。",
   "Popular egg dishes cooked with Indian spices.": "インドスパイスで作る人気の卵料理。",
   "Prices: egg / chicken / prawn.": "料金：卵 / チキン / 海老。",
-  "A full Indian meal on one platter.": "インドの食事をひと皿で味わえるセット。"
+  "A full Indian meal on one platter.": "インドの食事をひと皿で味わえるセット。",
+  "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Darksideのボウルはすべて手詰め。好みの強さを伝えれば、詰め方を調整します。"
  },
  "items": {
   "Classic French Fries": "ラセットポテト、植物油、海塩。",
@@ -294,6 +299,20 @@
   "Kulfi Kesar / Malai": "濃厚でなめらかなインドの伝統アイス。サフランまたはクリーム。",
   "Chocolate Cake (1 pc)": "濃厚なチョコレートファッジケーキ。",
   "Tiramisu (1 pc)": "イタリアの定番コーヒーデザート。",
-  "Panna Cotta": "ベリーソースを添えたなめらかな冷たいデザート。"
+  "Panna Cotta": "ベリーソースを添えたなめらかな冷たいデザート。",
+  "hk:Express Hookah": "25〜35分のクイックセッション。ちょっとした休憩に。",
+  "hk:Classic": "Al FakherとAdalyaのブレンドで60〜80分。なめらかで安定した味わい。",
+  "hk:Signature Mix": "Darksideの厳選シグネチャーミックス。カタログから最もジューシーな組み合わせを。",
+  "hk:Premium Hookah": "ブランドシェフと一緒に、最高級Darksideでオリジナルミックスを。フルーティーから超ストロングまで。",
+  "hk:Fruit Hookah": "新鮮なフルーツボウルで50〜65分：ドラゴンフルーツ、パイナップル、オレンジ、レモン、りんご、グレープフルーツ。",
+  "hk:Electronic Hookah": "Darksideタバコで安定した45分。炭は使いません。",
+  "hk:Tea & Cloud Harmony Set": "燃焼のない電子シーシャと上質な中国茶のセット。",
+  "hk:Tropical Pineapple Combo": "新鮮なミニパイナップルのシーシャに、BOOGEアラックのパイナップルカクテルまたはノンアルコール版を。",
+  "beer:Bintang Radler 330 ml": "ビンタンのレモンラドラー。軽くて爽やか。",
+  "beer:Bintang Pilsner 330 ml": "インドネシア定番のラガー。よく冷やして。",
+  "beer:Bintang Pilsner 620 ml": "定番インドネシアラガーの大瓶。シェアにおすすめ。",
+  "beer:Bintang Crystal 330 ml": "苦みが少なくまろやかなラガー。ライム添え。",
+  "beer:Heineken 330 ml": "輸入ラガー。よく冷やして。",
+  "beer:Singaraja 330 ml": "バリのピルスナー。キレがありしっかりした味。"
  }
 }

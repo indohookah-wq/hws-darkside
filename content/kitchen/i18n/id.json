@@ -1,9 +1,9 @@
 {
  "ui": {
-  "title": "Menu dapur dengan harga · HWS & Darkside Lounge Bar Seminyak",
-  "desc": "Menu dapur HWS & Darkside Lounge Bar Seminyak dengan harga: pizza, burger, pasta, salad, camilan untuk berbagi, tandoor, kari, biryani, dan dessert.",
-  "h1": "Menu dapur · Seminyak",
-  "lead": "Makanan dan dessert di lounge kami di Jl. Camplung Tanduk, lengkap dengan harga. Pesan ke pelayan, atau reservasi meja lewat WhatsApp.",
+  "title": "Menu dengan harga · HWS & Darkside Lounge Bar Seminyak",
+  "desc": "Menu HWS & Darkside Lounge Bar Seminyak dengan harga: shisha Darkside, bir, pizza, burger, pasta, salad, camilan, tandoor, kari, biryani, dan dessert.",
+  "h1": "Menu · Seminyak",
+  "lead": "Shisha, minuman, makanan dan dessert di lounge kami di Jl. Camplung Tanduk, lengkap dengan harga. Pesan ke pelayan, atau reservasi meja lewat WhatsApp.",
   "veg": "Vegetarian",
   "photos_note": "Foto hanya ilustrasi; kami sedang memotret hidangan kami sendiri.",
   "sections": "Bagian menu"
@@ -25,7 +25,9 @@
   "indo-chinese-rice": "Nasi & mi Indo-Chinese",
   "breads": "Roti",
   "thali": "Paket thali",
-  "desserts": "Dessert"
+  "desserts": "Dessert",
+  "hookah": "Shisha",
+  "beer": "Bir"
  },
  "subs": {
   "Small bites": "Camilan",
@@ -63,7 +65,9 @@
   "Raita & papad": "Raita & papad",
   "Vegetarian thali": "Thali vegetarian",
   "Non-veg thali": "Thali non-vegetarian",
-  "Desserts": "Dessert"
+  "Desserts": "Dessert",
+  "Darkside hookahs": "Shisha Darkside",
+  "Beer": "Bir"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Camilan renyah untuk memulai.",
@@ -78,7 +82,8 @@
   "Fresh seafood cooked with aromatic Indian spices.": "Seafood dengan rempah India yang harum.",
   "Popular egg dishes cooked with Indian spices.": "Hidangan telur populer dengan rempah India.",
   "Prices: egg / chicken / prawn.": "Harga: telur / ayam / udang.",
-  "A full Indian meal on one platter.": "Satu set makanan India lengkap dalam satu nampan."
+  "A full Indian meal on one platter.": "Satu set makanan India lengkap dalam satu nampan.",
+  "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Bowl Darkside diracik dengan tangan. Bilang ke shisha master seberapa kuat yang kamu suka, racikannya akan disesuaikan."
  },
  "items": {
   "Classic French Fries": "Kentang russet, minyak sayur, garam laut.",
@@ -294,6 +299,20 @@
   "Kulfi Kesar / Malai": "Es krim tradisional India yang kaya dan lembut, rasa saffron atau krim.",
   "Chocolate Cake (1 pc)": "Kue cokelat fudge yang kaya rasa.",
   "Tiramisu (1 pc)": "Dessert kopi klasik Italia.",
-  "Panna Cotta": "Puding krim dingin dengan saus beri."
+  "Panna Cotta": "Puding krim dingin dengan saus beri.",
+  "hk:Express Hookah": "Sesi singkat 25–35 menit untuk rehat sebentar.",
+  "hk:Classic": "60–80 menit dengan campuran Al Fakher dan Adalya. Lembut dan stabil.",
+  "hk:Signature Mix": "Racikan Darkside pilihan kami, campuran paling juicy dari katalog.",
+  "hk:Premium Hookah": "Racikan pribadimu bersama Brand Chef kami dengan tembakau Darkside elite, dari rasa buah sampai ekstra kuat.",
+  "hk:Fruit Hookah": "50–65 menit dengan bowl buah segar: buah naga, nanas, jeruk, lemon, apel, atau grapefruit.",
+  "hk:Electronic Hookah": "Sesi stabil 45 menit dengan tembakau Darkside, tanpa arang.",
+  "hk:Tea & Cloud Harmony Set": "Hookah elektrik tanpa pembakaran, disajikan dengan teh Tiongkok premium.",
+  "hk:Tropical Pineapple Combo": "Shisha di dalam nanas mini segar dengan koktail nanas berbahan arak BOOGE, atau versi tanpa alkohol.",
+  "beer:Bintang Radler 330 ml": "Radler lemon dari Bintang: ringan dan segar.",
+  "beer:Bintang Pilsner 330 ml": "Lager klasik Indonesia, disajikan dingin.",
+  "beer:Bintang Pilsner 620 ml": "Botol besar lager klasik Indonesia, pas untuk berbagi.",
+  "beer:Bintang Crystal 330 ml": "Lager lembut yang kurang pahit, disajikan dengan irisan jeruk nipis.",
+  "beer:Heineken 330 ml": "Lager impor, disajikan dingin.",
+  "beer:Singaraja 330 ml": "Pilsner Bali yang segar dan mantap."
  }
 }

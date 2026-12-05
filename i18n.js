@@ -875,13 +875,13 @@ ja: {
 /* ---- Dec 2026: Seminyak kitchen menu (/menu/seminyak/) ---- */
 (() => {
   const X = {
-    en: { "sem.kitchen": "Kitchen menu →" },
-    id: { "sem.kitchen": "Menu dapur →" },
-    ru: { "sem.kitchen": "Меню кухни →" },
-    fr: { "sem.kitchen": "Carte de la cuisine →" },
-    zh: { "sem.kitchen": "厨房菜单 →" },
-    ja: { "sem.kitchen": "キッチンメニュー →" },
-    ar: { "sem.kitchen": "قائمة المطبخ ←" }
+    en: { "sem.kitchen": "Seminyak menu →" },
+    id: { "sem.kitchen": "Menu Seminyak →" },
+    ru: { "sem.kitchen": "Меню Семиньяка →" },
+    fr: { "sem.kitchen": "La carte de Seminyak →" },
+    zh: { "sem.kitchen": "水明漾店菜单 →" },
+    ja: { "sem.kitchen": "スミニャック店のメニュー →" },
+    ar: { "sem.kitchen": "قائمة سيمينياك ←" }
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();

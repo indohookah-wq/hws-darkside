@@ -1,9 +1,9 @@
 {
  "ui": {
-  "title": "قائمة المطبخ والأسعار · HWS & Darkside Lounge Bar سيمينياك",
-  "desc": "قائمة مطبخ HWS & Darkside Lounge Bar في سيمينياك مع الأسعار: بيتزا، برغر، باستا، سلطات، مقبلات للمشاركة، تندور، كاري، برياني وحلويات.",
-  "h1": "قائمة المطبخ · سيمينياك",
-  "lead": "الأطباق والحلويات في صالتنا بشارع Jl. Camplung Tanduk مع الأسعار. اطلب من النادل أو احجز طاولة عبر واتساب.",
+  "title": "القائمة والأسعار · HWS & Darkside Lounge Bar سيمينياك",
+  "desc": "قائمة HWS & Darkside Lounge Bar في سيمينياك مع الأسعار: شيشة Darkside، بيرة، بيتزا، برغر، باستا، سلطات، مقبلات، تندور، كاري، برياني وحلويات.",
+  "h1": "القائمة · سيمينياك",
+  "lead": "الشيشة والمشروبات والأطباق والحلويات في صالتنا بشارع Jl. Camplung Tanduk مع الأسعار. اطلب من النادل أو احجز طاولة عبر واتساب.",
   "veg": "نباتي",
   "photos_note": "الصور للتوضيح فقط، ونقوم حاليًا بتصوير أطباقنا.",
   "sections": "أقسام القائمة"
@@ -25,7 +25,9 @@
   "indo-chinese-rice": "أرز ونودلز هندي صيني",
   "breads": "خبز",
   "thali": "أطباق ثالي",
-  "desserts": "حلويات"
+  "desserts": "حلويات",
+  "hookah": "الشيشة",
+  "beer": "بيرة"
  },
  "subs": {
   "Small bites": "مقبلات خفيفة",
@@ -63,7 +65,9 @@
   "Raita & papad": "رايتا وباباد",
   "Vegetarian thali": "ثالي نباتي",
   "Non-veg thali": "ثالي باللحوم",
-  "Desserts": "حلويات"
+  "Desserts": "حلويات",
+  "Darkside hookahs": "شيشة Darkside",
+  "Beer": "بيرة"
  },
  "notes": {
   "Crispy bites to begin your meal.": "لقيمات مقرمشة لبداية السهرة.",
@@ -78,7 +82,8 @@
   "Fresh seafood cooked with aromatic Indian spices.": "مأكولات بحرية بالتوابل الهندية العطرة.",
   "Popular egg dishes cooked with Indian spices.": "أطباق بيض محبوبة بالتوابل الهندية.",
   "Prices: egg / chicken / prawn.": "الأسعار: بيض / دجاج / روبيان.",
-  "A full Indian meal on one platter.": "وجبة هندية كاملة في صينية واحدة."
+  "A full Indian meal on one platter.": "وجبة هندية كاملة في صينية واحدة.",
+  "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "نحشو رؤوس Darkside يدويًا. أخبر معلم الشيشة بالقوة التي تفضلها وسيضبط الحشوة."
  },
  "items": {
   "Classic French Fries": "بطاطس روسيت، زيت نباتي، ملح بحري.",
@@ -294,6 +299,20 @@
   "Kulfi Kesar / Malai": "آيس كريم هندي تقليدي غني وكريمي، بالزعفران أو بالقشطة.",
   "Chocolate Cake (1 pc)": "كعكة شوكولاتة فدج غنية.",
   "Tiramisu (1 pc)": "حلوى إيطالية كلاسيكية بنكهة القهوة.",
-  "Panna Cotta": "حلوى كريمية باردة مع صلصة التوت."
+  "Panna Cotta": "حلوى كريمية باردة مع صلصة التوت.",
+  "hk:Express Hookah": "جلسة سريعة من 25 إلى 35 دقيقة لاستراحة قصيرة.",
+  "hk:Classic": "من 60 إلى 80 دقيقة بخلطة الفاخر وأداليا. نكهة ناعمة وثابتة.",
+  "hk:Signature Mix": "خلطات Darkside المميزة، أشهى التوليفات من الكتالوج.",
+  "hk:Premium Hookah": "خلطتك الخاصة مع الشيف المختص بتبغ Darkside الفاخر، من الفواكه إلى القوي جدًا.",
+  "hk:Fruit Hookah": "من 50 إلى 65 دقيقة على رأس من الفاكهة الطازجة: فاكهة التنين أو الأناناس أو البرتقال أو الليمون أو التفاح أو الجريب فروت.",
+  "hk:Electronic Hookah": "جلسة ثابتة لمدة 45 دقيقة بتبغ Darkside ومن دون فحم.",
+  "hk:Tea & Cloud Harmony Set": "شيشة إلكترونية بلا احتراق مع شاي صيني فاخر.",
+  "hk:Tropical Pineapple Combo": "شيشة في أناناس صغير طازج مع كوكتيل أناناس بعرق BOOGE أو نسخة بدون كحول.",
+  "beer:Bintang Radler 330 ml": "رادلر بنكهة الليمون من بنتانغ، خفيف ومنعش.",
+  "beer:Bintang Pilsner 330 ml": "بيرة لاغر إندونيسية كلاسيكية تُقدَّم مثلجة.",
+  "beer:Bintang Pilsner 620 ml": "زجاجة كبيرة من اللاغر الإندونيسية الكلاسيكية، مناسبة للمشاركة.",
+  "beer:Bintang Crystal 330 ml": "لاغر ناعمة وأقل مرارة تُقدَّم مع شريحة لايم.",
+  "beer:Heineken 330 ml": "بيرة لاغر مستوردة تُقدَّم مثلجة.",
+  "beer:Singaraja 330 ml": "بيرة بلزنر بالية، منعشة وقوية."
  }
 }

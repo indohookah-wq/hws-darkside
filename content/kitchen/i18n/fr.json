@@ -1,9 +1,9 @@
 {
  "ui": {
-  "title": "Carte de la cuisine et prix · HWS & Darkside Lounge Bar Seminyak",
-  "desc": "La carte de la cuisine du HWS & Darkside Lounge Bar Seminyak avec les prix : pizzas, burgers, pâtes, salades, snacks à partager, tandoor, currys, biryani et desserts.",
-  "h1": "Carte de la cuisine · Seminyak",
-  "lead": "Plats et desserts de notre lounge sur Jl. Camplung Tanduk, avec les prix. Commandez auprès du serveur ou réservez une table sur WhatsApp.",
+  "title": "Carte et prix · HWS & Darkside Lounge Bar Seminyak",
+  "desc": "La carte du HWS & Darkside Lounge Bar Seminyak et ses prix : chichas Darkside, bières, pizzas, burgers, pâtes, salades, snacks, currys, biryani et desserts.",
+  "h1": "La carte · Seminyak",
+  "lead": "Chichas, boissons, plats et desserts de notre lounge sur Jl. Camplung Tanduk, avec les prix. Commandez auprès du serveur ou réservez une table sur WhatsApp.",
   "veg": "Végé",
   "photos_note": "Photos à titre indicatif ; nous photographions nos propres plats.",
   "sections": "Rubriques de la carte"
@@ -25,7 +25,9 @@
   "indo-chinese-rice": "Riz et nouilles indo-chinois",
   "breads": "Pains",
   "thali": "Thalis",
-  "desserts": "Desserts"
+  "desserts": "Desserts",
+  "hookah": "Chichas",
+  "beer": "Bières"
  },
  "subs": {
   "Small bites": "Petites bouchées",
@@ -63,7 +65,9 @@
   "Raita & papad": "Raïta et papad",
   "Vegetarian thali": "Thali végétarien",
   "Non-veg thali": "Thali avec viande",
-  "Desserts": "Desserts"
+  "Desserts": "Desserts",
+  "Darkside hookahs": "Chichas Darkside",
+  "Beer": "Bières"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Des bouchées croustillantes pour commencer.",
@@ -78,7 +82,8 @@
   "Fresh seafood cooked with aromatic Indian spices.": "Fruits de mer aux épices indiennes parfumées.",
   "Popular egg dishes cooked with Indian spices.": "Plats d'œufs aux épices indiennes.",
   "Prices: egg / chicken / prawn.": "Prix : œuf / poulet / crevettes.",
-  "A full Indian meal on one platter.": "Un repas indien complet sur un seul plateau."
+  "A full Indian meal on one platter.": "Un repas indien complet sur un seul plateau.",
+  "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Des foyers Darkside garnis à la main. Dites à votre maître chicha quelle intensité vous aimez, il ajustera la préparation."
  },
  "items": {
   "Classic French Fries": "Pommes de terre russet, huile végétale, sel de mer.",
@@ -294,6 +299,20 @@
   "Kulfi Kesar / Malai": "Glace indienne traditionnelle, riche et crémeuse, au safran ou à la crème.",
   "Chocolate Cake (1 pc)": "Gâteau fondant au chocolat.",
   "Tiramisu (1 pc)": "Dessert italien classique au café.",
-  "Panna Cotta": "Dessert crémeux et frais au coulis de fruits rouges."
+  "Panna Cotta": "Dessert crémeux et frais au coulis de fruits rouges.",
+  "hk:Express Hookah": "Une session rapide de 25 à 35 minutes pour une courte pause.",
+  "hk:Classic": "60 à 80 minutes sur un mélange Al Fakher et Adalya. Doux et régulier.",
+  "hk:Signature Mix": "Nos mélanges Darkside signature, les plus juteux du catalogue.",
+  "hk:Premium Hookah": "Votre propre mélange, créé avec notre Brand Chef sur du tabac Darkside haut de gamme, du fruité à l'extra-fort.",
+  "hk:Fruit Hookah": "50 à 65 minutes sur un foyer en fruit frais : fruit du dragon, ananas, orange, citron, pomme ou pamplemousse.",
+  "hk:Electronic Hookah": "Une session régulière de 45 minutes sur tabac Darkside, sans charbon.",
+  "hk:Tea & Cloud Harmony Set": "Chicha électronique sans combustion, accompagnée d'un thé chinois premium.",
+  "hk:Tropical Pineapple Combo": "Une chicha dans un mini-ananas frais avec un cocktail à l'ananas à base d'arak BOOGE, ou une version sans alcool.",
+  "beer:Bintang Radler 330 ml": "Panaché citron de Bintang, léger et acidulé.",
+  "beer:Bintang Pilsner 330 ml": "Lager indonésienne classique, servie bien fraîche.",
+  "beer:Bintang Pilsner 620 ml": "Grande bouteille de la lager indonésienne classique, à partager.",
+  "beer:Bintang Crystal 330 ml": "Lager douce et peu amère, servie avec un quartier de citron vert.",
+  "beer:Heineken 330 ml": "Lager importée, servie bien fraîche.",
+  "beer:Singaraja 330 ml": "Pils balinaise, vive et corsée."
  }
 }

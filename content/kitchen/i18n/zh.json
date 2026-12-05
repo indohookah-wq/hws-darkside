@@ -1,9 +1,9 @@
 {
  "ui": {
-  "title": "厨房菜单与价格 · HWS & Darkside Lounge Bar 水明漾店",
-  "desc": "HWS & Darkside Lounge Bar 水明漾店厨房菜单及价格：披萨、汉堡、意面、沙拉、分享小食、坦都烤炉、咖喱、印度香饭和甜品。",
-  "h1": "厨房菜单 · 水明漾",
-  "lead": "我们位于 Jl. Camplung Tanduk 的酒廊提供的餐点和甜品，附价格。可向服务员点餐，或通过 WhatsApp 预订座位。",
+  "title": "菜单与价格 · HWS & Darkside Lounge Bar 水明漾店",
+  "desc": "HWS & Darkside Lounge Bar 水明漾店菜单及价格：Darkside 水烟、啤酒、披萨、汉堡、意面、沙拉、小食、坦都烤炉、咖喱、印度香饭和甜品。",
+  "h1": "菜单 · 水明漾",
+  "lead": "我们位于 Jl. Camplung Tanduk 的酒廊提供的水烟、饮品、餐点和甜品，附价格。可向服务员点单，或通过 WhatsApp 预订座位。",
   "veg": "素食",
   "photos_note": "图片仅供参考，我们正在拍摄自己的菜品照片。",
   "sections": "菜单分类"
@@ -25,7 +25,9 @@
   "indo-chinese-rice": "印式中餐炒饭与炒面",
   "breads": "饼类",
   "thali": "塔利套餐",
-  "desserts": "甜品"
+  "desserts": "甜品",
+  "hookah": "水烟",
+  "beer": "啤酒"
  },
  "subs": {
   "Small bites": "小食",
@@ -63,7 +65,9 @@
   "Raita & papad": "酸奶沙拉与薄脆饼",
   "Vegetarian thali": "素食塔利",
   "Non-veg thali": "荤食塔利",
-  "Desserts": "甜品"
+  "Desserts": "甜品",
+  "Darkside hookahs": "Darkside 水烟",
+  "Beer": "啤酒"
  },
  "notes": {
   "Crispy bites to begin your meal.": "香脆小食，开启美好夜晚。",
@@ -78,7 +82,8 @@
   "Fresh seafood cooked with aromatic Indian spices.": "海鲜以芬芳的印度香料烹制。",
   "Popular egg dishes cooked with Indian spices.": "人气鸡蛋菜肴，以印度香料烹制。",
   "Prices: egg / chicken / prawn.": "价格：鸡蛋 / 鸡肉 / 大虾。",
-  "A full Indian meal on one platter.": "一盘尽享完整的印度餐。"
+  "A full Indian meal on one platter.": "一盘尽享完整的印度餐。",
+  "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Darkside 烟锅全部手工装填。告诉水烟师你喜欢的浓度，他会帮你调整。"
  },
  "items": {
   "Classic French Fries": "褐皮土豆、植物油、海盐。",
@@ -294,6 +299,20 @@
   "Kulfi Kesar / Malai": "浓郁顺滑的传统印度冰淇淋，藏红花或奶油口味。",
   "Chocolate Cake (1 pc)": "浓郁巧克力软糖蛋糕。",
   "Tiramisu (1 pc)": "经典意式咖啡甜品。",
-  "Panna Cotta": "冰凉奶油布丁配莓果酱。"
+  "Panna Cotta": "冰凉奶油布丁配莓果酱。",
+  "hk:Express Hookah": "25–35 分钟的快速水烟，适合短暂休息。",
+  "hk:Classic": "60–80 分钟，Al Fakher 与 Adalya 混合烟草，顺滑稳定。",
+  "hk:Signature Mix": "精选 Darkside 招牌混合口味，目录里最多汁的搭配。",
+  "hk:Premium Hookah": "与品牌主厨一起用顶级 Darkside 烟草调出你的专属口味，从果味到超浓。",
+  "hk:Fruit Hookah": "50–65 分钟新鲜水果烟锅：火龙果、菠萝、橙子、柠檬、苹果或葡萄柚。",
+  "hk:Electronic Hookah": "稳定 45 分钟，使用 Darkside 烟草，无需炭火。",
+  "hk:Tea & Cloud Harmony Set": "无燃烧电子水烟，搭配优质中国茶。",
+  "hk:Tropical Pineapple Combo": "新鲜迷你菠萝烟锅，搭配 BOOGE 亚力酒菠萝鸡尾酒或无酒精版本。",
+  "beer:Bintang Radler 330 ml": "Bintang 柠檬拉德勒啤酒，清爽带柑橘香。",
+  "beer:Bintang Pilsner 330 ml": "经典印尼拉格啤酒，冰镇供应。",
+  "beer:Bintang Pilsner 620 ml": "大瓶经典印尼拉格啤酒，适合分享。",
+  "beer:Bintang Crystal 330 ml": "口感顺滑、苦味较轻的拉格，配青柠角。",
+  "beer:Heineken 330 ml": "进口拉格啤酒，冰镇供应。",
+  "beer:Singaraja 330 ml": "巴厘岛皮尔森啤酒，爽脆浓郁。"
  }
 }
