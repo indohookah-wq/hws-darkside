@@ -50,7 +50,7 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 4. No swearing, no calls to drink or get drunk. Alcohol can be named as a menu item, never pushed.
 5. Only WhatsApp numbers: Kuta +62 823-1475-0131 (`wa.me/6282314750131`), Seminyak +62 823-1475-0132 (`wa.me/6282314750132`).
 6. Only real facts. Use what is on this site (main page texts in `i18n.js`, FAQ pages, existing articles, menu) and the facts below. Never invent prices, dishes, events, opening dates, awards or reviews. Quotes only from real Google reviews already on the site, with the name as shown there.
-7. No keyword stuffing: write for a guest, mention the place name naturally, 1–3 times.
+7. No keyword stuffing: write for a guest, mention the place name naturally, 1–3 times. Use 2–4 real search phrases per language from `content/journal/KEYWORDS.md` (see the rules there).
 8. Opening hours are always 15:00–03:00, every day. Kuta address: Jl. Pantai Kuta (do not invent a house number). Seminyak: Jl. Camplung Tanduk.
 9. Instagram: Kuta @hookahwelcomeshisha, Seminyak @hws_seminyak.
 10. Do not name staff, partners or promoters.
@@ -67,7 +67,7 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 
 ## Publishing an article
 1. Pick the topic: the first line in `content/journal/TOPICS.md` without a slug after it. Skip topics whose slug already exists, topics marked (on hold), and topics marked (not before YYYY-MM-DD) while the Bali date is earlier.
-2. Write English first (600–900 words: lead, 3–5 sections, a tip, 3 FAQ items), then translate into id, ru, fr, zh (Simplified), ja, ar so each reads as if written by a native speaker for tourists. Arabic and Japanese: natural, not literal.
+2. Read `content/journal/KEYWORDS.md`. Write English first (600–900 words: lead, 3–5 sections, a tip, 3 FAQ items) with 2–4 of its phrases, then translate into id, ru, fr, zh (Simplified), ja, ar so each reads as if written by a native speaker for tourists. Arabic and Japanese: natural, not literal.
 3. Save `content/journal/<slug>.json`, run `python3 tools/build_journal.py`. Fix every error it prints.
 4. Mark the topic in TOPICS.md: append ` → <slug> (<date>)` to its line.
 5. Commit (`git -c user.name=indohookah-wq -c user.email=indohookah-wq@users.noreply.github.com commit`) and `git -c push.negotiate=true push origin main`.
