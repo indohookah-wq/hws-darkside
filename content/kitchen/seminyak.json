@@ -72,6 +72,132 @@
    ]
   },
   {
+   "id": "cocktails",
+   "title": "Cocktails",
+   "strip": [],
+   "subs": [
+    {
+     "title": "Signature cocktails",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "bar:Classic Mojito",
+       "name": "Classic Mojito",
+       "price": "125K",
+       "desc": "Light rum, fresh mint, lime, a touch of sweetness and soda.",
+       "photo": null
+      },
+      {
+       "key": "bar:Blue Fire (Blue Lagoon)",
+       "name": "Blue Fire (Blue Lagoon)",
+       "price": "125K",
+       "desc": "Vodka, Blue Curaçao and fresh lemon juice with a citrus fizz.",
+       "photo": null
+      },
+      {
+       "key": "bar:Strawberry Daiquiri",
+       "name": "Strawberry Daiquiri",
+       "price": "125K",
+       "desc": "Frozen cocktail with white rum, strawberry and fresh lime.",
+       "photo": null
+      },
+      {
+       "key": "bar:Japanese Iced Tea",
+       "name": "Japanese Iced Tea",
+       "price": "125K",
+       "desc": "A Long Island-style mix with melon liqueur.",
+       "photo": null
+      },
+      {
+       "key": "bar:Long Island Iced Tea",
+       "name": "Long Island Iced Tea",
+       "price": "125K",
+       "desc": "Five spirits balanced with cola and fresh lemon juice.",
+       "photo": null
+      },
+      {
+       "key": "bar:Margarita",
+       "name": "Margarita",
+       "price": "125K",
+       "desc": "Tequila and freshly squeezed lime juice.",
+       "photo": null
+      },
+      {
+       "key": "bar:Mai Tai",
+       "name": "Mai Tai",
+       "price": "125K",
+       "desc": "Light and dark rum, almond notes and fresh lime.",
+       "photo": null
+      },
+      {
+       "key": "bar:Negroni Sbagliato",
+       "name": "Negroni Sbagliato",
+       "price": "125K",
+       "desc": "Gin, Campari and sweet vermouth.",
+       "photo": null
+      },
+      {
+       "key": "bar:Classic Cosmopolitan",
+       "name": "Classic Cosmopolitan",
+       "price": "125K",
+       "desc": "Vodka classic with cranberry and fresh lime.",
+       "photo": null
+      },
+      {
+       "key": "bar:Classic Gin & Tonic",
+       "name": "Classic Gin & Tonic",
+       "price": "125K",
+       "desc": "Dry gin, ice-cold tonic and fresh citrus.",
+       "photo": null
+      },
+      {
+       "key": "bar:Flaming Sambuca",
+       "name": "Flaming Sambuca",
+       "price": "125K",
+       "desc": "Sambuca served flaming at your table.",
+       "photo": null
+      },
+      {
+       "key": "bar:Neon Berry Crush (1 L pitcher)",
+       "name": "Neon Berry Crush (1 L pitcher)",
+       "price": "120K",
+       "desc": "1-litre strawberry mojito pitcher with mint and lime, for the table.",
+       "photo": null
+      },
+      {
+       "key": "bar:Tropical Squad Goals: 3+1 set",
+       "name": "Tropical Squad Goals: 3+1 set",
+       "price": "333K",
+       "desc": "Mix and match four signature cocktails for your group.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Alcohol-free",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "bar:Neon Cosmopolitan",
+       "name": "Neon Cosmopolitan",
+       "price": "60K",
+       "desc": "Alcohol-free cosmopolitan with cranberry nectar and fresh lime.",
+       "photo": null
+      },
+      {
+       "key": "bar:Neon Virgin Mojito",
+       "name": "Neon Virgin Mojito",
+       "price": "60K",
+       "desc": "Alcohol-free mojito with fresh mint and lime.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "beer",
    "title": "Beer",
    "strip": [],
@@ -121,6 +247,384 @@
        "name": "Singaraja 330 ml",
        "price": "50K",
        "desc": "Balinese pilsner, crisp and bold.",
+       "photo": null
+      },
+      {
+       "key": "beer:Singaraja 620 ml",
+       "name": "Singaraja 620 ml",
+       "price": "70K",
+       "desc": "Large bottle of the Balinese lager, good for sharing.",
+       "photo": null
+      },
+      {
+       "key": "beer:König Ludwig Weissbier 0.33 L",
+       "name": "König Ludwig Weissbier 0.33 L",
+       "price": "60K",
+       "desc": "Bavarian wheat beer.",
+       "photo": null
+      },
+      {
+       "key": "beer:San Miguel Pale Pilsen 330 ml",
+       "name": "San Miguel Pale Pilsen 330 ml",
+       "price": "60K",
+       "desc": "Classic pale pilsen lager, smooth and malty.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coffee",
+   "title": "Coffee",
+   "strip": [],
+   "subs": [
+    {
+     "title": "Coffee",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "bar:Espresso 30 ml",
+       "name": "Espresso 30 ml",
+       "price": "35K",
+       "desc": "A single shot of espresso with a dense crema.",
+       "photo": null
+      },
+      {
+       "key": "bar:Double Espresso",
+       "name": "Double Espresso",
+       "price": "70K",
+       "desc": "Two shots of espresso.",
+       "photo": null
+      },
+      {
+       "key": "bar:Americano",
+       "name": "Americano",
+       "price": "45K",
+       "desc": "Espresso topped with hot water.",
+       "photo": null
+      },
+      {
+       "key": "bar:Latte 150 ml",
+       "name": "Latte 150 ml",
+       "price": "50K",
+       "desc": "Espresso with velvety steamed milk.",
+       "photo": null
+      },
+      {
+       "key": "bar:Iced Latte",
+       "name": "Iced Latte",
+       "price": "50K",
+       "desc": "Espresso with chilled milk over ice.",
+       "photo": null
+      },
+      {
+       "key": "bar:Bumble Coffee",
+       "name": "Bumble Coffee",
+       "price": "50K",
+       "desc": "Layered iced espresso drink, refreshing and bright.",
+       "photo": null
+      },
+      {
+       "key": "bar:Iced Avocado Coffee",
+       "name": "Iced Avocado Coffee",
+       "price": "50K",
+       "desc": "Ripe avocado blended with milk, poured over ice and topped with coffee.",
+       "photo": null
+      },
+      {
+       "key": "bar:Iced Banana Coffee",
+       "name": "Iced Banana Coffee",
+       "price": "50K",
+       "desc": "Ripe banana blended with milk, poured over ice and topped with coffee.",
+       "photo": null
+      },
+      {
+       "key": "bar:Matcha",
+       "name": "Matcha",
+       "price": "50K",
+       "desc": "Japanese green tea powder whisked with milk.",
+       "photo": null
+      }
+     ]
+    },
+    {
+     "title": "Extras",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "bar:Fresh farm milk 50 ml",
+       "name": "Fresh farm milk 50 ml",
+       "price": "5K",
+       "desc": "Extra fresh milk for your coffee or tea.",
+       "photo": null
+      },
+      {
+       "key": "bar:Premium syrup 10 ml",
+       "name": "Premium syrup 10 ml",
+       "price": "7K",
+       "desc": "A shot of flavour syrup for coffee, tea or drinks.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tea",
+   "title": "Tea",
+   "strip": [],
+   "subs": [
+    {
+     "title": "Chinese tea",
+     "veg": false,
+     "note": "Served as a gongfu tea set at your table.",
+     "items": [
+      {
+       "key": "bar:Nai Xiang Milk Oolong",
+       "name": "Nai Xiang Milk Oolong",
+       "price": "100K",
+       "desc": "Creamy, smooth milk oolong.",
+       "photo": null
+      },
+      {
+       "key": "bar:Da Hong Pao Vintage Oolong",
+       "name": "Da Hong Pao Vintage Oolong",
+       "price": "100K",
+       "desc": "Deeply roasted dark oolong with warm woody notes.",
+       "photo": null
+      },
+      {
+       "key": "bar:Jasmine Dragon Ball",
+       "name": "Jasmine Dragon Ball",
+       "price": "100K",
+       "desc": "Hand-rolled green tea pearls scented with jasmine.",
+       "photo": null
+      },
+      {
+       "key": "bar:GABA Jiai \"Ruby\" Oolong",
+       "name": "GABA Jiai \"Ruby\" Oolong",
+       "price": "100K",
+       "desc": "Taiwanese high-mountain GABA oolong.",
+       "photo": null
+      },
+      {
+       "key": "bar:Royal Earl Grey Black Tea",
+       "name": "Royal Earl Grey Black Tea",
+       "price": "100K",
+       "desc": "Black tea with bergamot.",
+       "photo": null
+      },
+      {
+       "key": "bar:Gong Ting Palace Shu Puer",
+       "name": "Gong Ting Palace Shu Puer",
+       "price": "100K",
+       "desc": "Aged palace-grade shu puer, rich and earthy.",
+       "photo": null
+      },
+      {
+       "key": "bar:Dian Hong Premium Black Tea",
+       "name": "Dian Hong Premium Black Tea",
+       "price": "100K",
+       "desc": "Yunnan black tea.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fresh",
+   "title": "Fresh juices",
+   "strip": [],
+   "subs": [
+    {
+     "title": "Fresh juices & shakes",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "bar:Dragon Fruit Fresh & Creamy",
+       "name": "Dragon Fruit Fresh & Creamy",
+       "price": "50K",
+       "desc": "Red dragon fruit blended until creamy, served ice-cold.",
+       "photo": null
+      },
+      {
+       "key": "bar:Dragon Fruit & Mango",
+       "name": "Dragon Fruit & Mango",
+       "price": "50K",
+       "desc": "Red dragon fruit with sweet local mango.",
+       "photo": null
+      },
+      {
+       "key": "bar:Mango Shake",
+       "name": "Mango Shake",
+       "price": "50K",
+       "desc": "Creamy shake of ripe local mango.",
+       "photo": null
+      },
+      {
+       "key": "bar:Orange Fresh",
+       "name": "Orange Fresh",
+       "price": "50K",
+       "desc": "Freshly squeezed local oranges.",
+       "photo": null
+      },
+      {
+       "key": "bar:Pineapple Fresh",
+       "name": "Pineapple Fresh",
+       "price": "50K",
+       "desc": "Fresh juice of ripe Bali pineapples.",
+       "photo": null
+      },
+      {
+       "key": "bar:Watermelon Fresh",
+       "name": "Watermelon Fresh",
+       "price": "50K",
+       "desc": "Fresh watermelon juice.",
+       "photo": null
+      },
+      {
+       "key": "bar:Velvet Melon",
+       "name": "Velvet Melon",
+       "price": "50K",
+       "desc": "Thick fresh melon juice.",
+       "photo": null
+      },
+      {
+       "key": "bar:Be the Creator",
+       "name": "Be the Creator",
+       "price": "60K",
+       "desc": "Your own fresh mix: pick the fruits you like.",
+       "photo": null
+      },
+      {
+       "key": "bar:Tropical Pineapple Juice Bowl",
+       "name": "Tropical Pineapple Juice Bowl",
+       "price": "80K",
+       "desc": "Fresh pineapple juice served in a whole pineapple.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "title": "Water & soft drinks",
+   "strip": [],
+   "subs": [
+    {
+     "title": "Water & soft drinks",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "bar:Aqua Reflections 380 ml",
+       "name": "Aqua Reflections 380 ml",
+       "price": "30K",
+       "desc": "Still mineral water in a glass bottle.",
+       "photo": null
+      },
+      {
+       "key": "bar:Aqua Reflections Sparkling 380 ml",
+       "name": "Aqua Reflections Sparkling 380 ml",
+       "price": "35K",
+       "desc": "Sparkling mineral water in a glass bottle.",
+       "photo": null
+      },
+      {
+       "key": "bar:Coca-Cola 330 ml",
+       "name": "Coca-Cola 330 ml",
+       "price": "30K",
+       "desc": "",
+       "photo": null
+      },
+      {
+       "key": "bar:Coca-Cola Zero 330 ml",
+       "name": "Coca-Cola Zero 330 ml",
+       "price": "30K",
+       "desc": "",
+       "photo": null
+      },
+      {
+       "key": "bar:Sprite",
+       "name": "Sprite",
+       "price": "25K",
+       "desc": "",
+       "photo": null
+      },
+      {
+       "key": "bar:Fanta Orange",
+       "name": "Fanta Orange",
+       "price": "25K",
+       "desc": "",
+       "photo": null
+      },
+      {
+       "key": "bar:Fanta Strawberry",
+       "name": "Fanta Strawberry",
+       "price": "25K",
+       "desc": "",
+       "photo": null
+      },
+      {
+       "key": "bar:Schweppes Tonic & Lime",
+       "name": "Schweppes Tonic & Lime",
+       "price": "30K",
+       "desc": "Tonic water with lime.",
+       "photo": null
+      },
+      {
+       "key": "bar:Red Bull",
+       "name": "Red Bull",
+       "price": "60K",
+       "desc": "Energy drink, served chilled.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bar-snacks",
+   "title": "Bar snacks",
+   "strip": [],
+   "subs": [
+    {
+     "title": "Bar snacks",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "bar:Salted Peanuts 150 g",
+       "name": "Salted Peanuts 150 g",
+       "price": "50K",
+       "desc": "Roasted peanuts with sea salt.",
+       "photo": null
+      },
+      {
+       "key": "bar:BBQ Roasted Peanuts 150 g",
+       "name": "BBQ Roasted Peanuts 150 g",
+       "price": "50K",
+       "desc": "Peanuts with smoky barbecue seasoning.",
+       "photo": null
+      },
+      {
+       "key": "bar:Premium Roasted Cashews 120 g",
+       "name": "Premium Roasted Cashews 120 g",
+       "price": "60K",
+       "desc": "Whole roasted cashews, lightly salted.",
+       "photo": null
+      },
+      {
+       "key": "bar:Original Salted Potato Chips",
+       "name": "Original Salted Potato Chips",
+       "price": "30K",
+       "desc": "Thin-cut potato chips with sea salt.",
        "photo": null
       }
      ]
