@@ -35,7 +35,8 @@
   "tea": "茶",
   "fresh": "鲜榨果汁",
   "drinks": "水与软饮",
-  "bar-snacks": "酒吧小食"
+  "bar-snacks": "酒吧小食",
+  "offers": "优惠"
  },
  "subs": {
   "Small bites": "小食",
@@ -83,7 +84,8 @@
   "Chinese tea": "中国茶",
   "Fresh juices & shakes": "鲜榨果汁与奶昔",
   "Water & soft drinks": "水与软饮",
-  "Bar snacks": "酒吧小食"
+  "Bar snacks": "酒吧小食",
+  "In Kuta and Seminyak": "库塔店和水明漾店通用"
  },
  "notes": {
   "Crispy bites to begin your meal.": "香脆小食，开启美好夜晚。",
@@ -383,12 +385,22 @@
   "bar:Salted Peanuts 150 g": "海盐烤花生。",
   "bar:BBQ Roasted Peanuts 150 g": "烟熏烧烤味花生。",
   "bar:Premium Roasted Cashews 120 g": "整颗烤腰果，微咸。",
-  "bar:Original Salted Potato Chips": "海盐薄切薯片。"
+  "bar:Original Salted Potato Chips": "海盐薄切薯片。",
+  "offer:combo": "点任意一款水烟，可加点招牌鸡尾酒，只要 100K（原价 125K）。",
+  "offer:ehh1": "周二至周五，15:00–19:00 点单。电子水烟一节 50 分钟，含一杯自选饮品：美式咖啡（热或冰）、可口可乐、零度可乐、雪碧、芬达、怡泉汤力水，或矿泉水/气泡水。",
+  "offer:ehh2": "周二至周五，15:00–19:00 点单。两锅电子水烟，每锅 50 分钟，可以接着抽，也可以和朋友一起分享，含两杯饮品（从同一列表中任选）。",
+  "offer:6th": "常客福利：每点一份水烟，集点卡上盖一个章，第六份由我们请客。"
  },
  "ui_kuta": {
   "title": "菜单与价格 · HWS & Darkside Lounge Bar 库塔店",
   "h1": "菜单 · 库塔",
   "lead": "我们位于 Jl. Pantai Kuta 的酒廊提供的水烟、饮品、餐点和甜品，附价格。可向服务员点单，或通过 WhatsApp 预订座位。",
   "desc": "HWS & Darkside Lounge Bar 库塔店菜单及价格：Darkside 水烟、鸡尾酒、咖啡、茶、鲜榨果汁、披萨、汉堡、意面、咖喱和甜品。"
+ },
+ "names": {
+  "offer:combo": "水烟 + 招牌鸡尾酒",
+  "offer:6th": "第 6 份水烟免费",
+  "offer:ehh1": "Electric Happy Hour 1",
+  "offer:ehh2": "Electric Happy Hour 2"
  }
 }

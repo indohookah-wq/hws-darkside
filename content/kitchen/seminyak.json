@@ -2,6 +2,47 @@
  "updated": "2026-12-05",
  "groups": [
   {
+   "id": "offers",
+   "title": "Offers",
+   "subs": [
+    {
+     "title": "In Kuta and Seminyak",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "offer:combo",
+       "name": "Hookah + signature cocktail",
+       "price": "100K",
+       "desc": "Order any hookah and add a signature cocktail for 100K instead of 125K.",
+       "photo": "g-offer-hookah-cocktail-combo.webp"
+      },
+      {
+       "key": "offer:ehh1",
+       "name": "Electric Happy Hour 1",
+       "price": "250K",
+       "desc": "Tuesday to Friday, order between 15:00 and 19:00. One 50-minute session on an electronic hookah plus one drink of your choice: Americano (hot or iced), Coca-Cola, Coca-Cola Zero, Sprite, Fanta, Schweppes Tonic, or still or sparkling water.",
+       "photo": null
+      },
+      {
+       "key": "offer:ehh2",
+       "name": "Electric Happy Hour 2",
+       "price": "450K",
+       "desc": "Tuesday to Friday, order between 15:00 and 19:00. Two electronic hookah bowls, 50 minutes each, one after the other or shared with friends, plus two drinks from the same list.",
+       "photo": null
+      },
+      {
+       "key": "offer:6th",
+       "name": "Every 6th hookah free",
+       "price": "",
+       "desc": "For regulars: every hookah gets a stamp on your loyalty card, and the sixth one is on us.",
+       "photo": null
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "hookah",
    "title": "Hookahs",
    "strip": [],
@@ -3044,6 +3085,10 @@
    133
   ],
   "g-kulfi-kesar-malai.webp": [
+   133,
+   133
+  ],
+  "g-offer-hookah-cocktail-combo.webp": [
    133,
    133
   ]

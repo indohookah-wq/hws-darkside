@@ -35,7 +35,8 @@
   "tea": "Teh",
   "fresh": "Jus segar",
   "drinks": "Air & minuman ringan",
-  "bar-snacks": "Camilan bar"
+  "bar-snacks": "Camilan bar",
+  "offers": "Promo"
  },
  "subs": {
   "Small bites": "Camilan",
@@ -83,7 +84,8 @@
   "Chinese tea": "Teh Tiongkok",
   "Fresh juices & shakes": "Jus segar & shake",
   "Water & soft drinks": "Air & minuman ringan",
-  "Bar snacks": "Camilan bar"
+  "Bar snacks": "Camilan bar",
+  "In Kuta and Seminyak": "Di Kuta dan Seminyak"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Camilan renyah untuk memulai.",
@@ -383,12 +385,22 @@
   "bar:Salted Peanuts 150 g": "Kacang tanah sangrai dengan garam laut.",
   "bar:BBQ Roasted Peanuts 150 g": "Kacang dengan bumbu barbeku asap.",
   "bar:Premium Roasted Cashews 120 g": "Kacang mete utuh sangrai, sedikit asin.",
-  "bar:Original Salted Potato Chips": "Keripik kentang tipis dengan garam laut."
+  "bar:Original Salted Potato Chips": "Keripik kentang tipis dengan garam laut.",
+  "offer:combo": "Pesan shisha apa saja dan tambah koktail signature seharga 100K, bukan 125K.",
+  "offer:ehh1": "Selasa sampai Jumat, pesan pukul 15.00–19.00. Satu sesi shisha elektrik 50 menit plus satu minuman pilihan: Americano (panas atau dingin), Coca-Cola, Coca-Cola Zero, Sprite, Fanta, Schweppes Tonic, atau air mineral biasa atau bersoda.",
+  "offer:ehh2": "Selasa sampai Jumat, pesan pukul 15.00–19.00. Dua bowl shisha elektrik, masing-masing 50 menit, berurutan atau dinikmati bersama teman, plus dua minuman dari daftar yang sama.",
+  "offer:6th": "Untuk pelanggan setia: setiap shisha dapat satu stempel di kartu loyalitas, dan shisha keenam dari kami."
  },
  "ui_kuta": {
   "title": "Menu dengan harga · HWS & Darkside Lounge Bar Kuta",
   "h1": "Menu · Kuta",
   "lead": "Shisha, minuman, makanan dan dessert di lounge kami di Jl. Pantai Kuta, lengkap dengan harga. Pesan ke pelayan, atau reservasi meja lewat WhatsApp.",
   "desc": "Menu HWS & Darkside Lounge Bar Kuta dengan harga: shisha Darkside, koktail, kopi, teh, jus segar, pizza, burger, pasta, kari, dan dessert."
+ },
+ "names": {
+  "offer:combo": "Shisha + koktail signature",
+  "offer:6th": "Setiap shisha ke-6 gratis",
+  "offer:ehh1": "Electric Happy Hour 1",
+  "offer:ehh2": "Electric Happy Hour 2"
  }
 }

@@ -114,11 +114,12 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                 parts.append(f'<p class="km-note">{esc(T("notes", s["note"], s["note"]))}</p>')
             for it in s["items"]:
                 d = T("items", it["key"], it["desc"]) if it["desc"] else ""
+                nm = T("names", it["key"], it["name"]) if it["key"].startswith("offer:") else it["name"]
                 ph = it.get("photo")
                 cls = "km-i ph" if ph else "km-i"
-                alt_img = (f'<img src="{IMG}{ph}" width="88" height="88" alt="{esc(it["name"])}" loading="lazy" decoding="async">'
+                alt_img = (f'<img src="{IMG}{ph}" width="88" height="88" alt="{esc(nm)}" loading="lazy" decoding="async">'
                            if ph else "")
-                parts.append(f'<div class="{cls}">{alt_img}<div class="km-n"><bdi>{esc(it["name"])}</bdi></div>'
+                parts.append(f'<div class="{cls}">{alt_img}<div class="km-n"><bdi>{esc(nm)}</bdi></div>'
                              f'<div class="km-p" dir="ltr">{esc(it["price"])}</div>'
                              + (f'<div class="km-d">{esc(d)}</div>' if d else "") + "</div>")
             parts.append("</div>")
@@ -131,8 +132,8 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                               "hasMenuItem": [{"@type": "MenuItem", "name": it["name"],
                                                "offers": {"@type": "Offer", "price": it["price"].split("/")[0].strip().replace("K", "000"),
                                                           "priceCurrency": "IDR"}}
-                                              for s in g["subs"] for it in s["items"]]}
-                             for g in data["groups"]]}
+                                              for s in g["subs"] for it in s["items"] if re.search(r"\d", it["price"])]}
+                             for g in data["groups"] if g["id"] != "offers"]}
     extra = f"<style>{CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra)
     page = (h + nav(lang, pv) +

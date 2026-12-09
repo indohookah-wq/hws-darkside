@@ -35,7 +35,8 @@
   "tea": "Thés",
   "fresh": "Jus frais",
   "drinks": "Eaux et sodas",
-  "bar-snacks": "Snacks du bar"
+  "bar-snacks": "Snacks du bar",
+  "offers": "Offres"
  },
  "subs": {
   "Small bites": "Petites bouchées",
@@ -83,7 +84,8 @@
   "Chinese tea": "Thés chinois",
   "Fresh juices & shakes": "Jus frais et milk-shakes",
   "Water & soft drinks": "Eaux et sodas",
-  "Bar snacks": "Snacks du bar"
+  "Bar snacks": "Snacks du bar",
+  "In Kuta and Seminyak": "À Kuta et à Seminyak"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Des bouchées croustillantes pour commencer.",
@@ -383,12 +385,22 @@
   "bar:Salted Peanuts 150 g": "Cacahuètes grillées au sel de mer.",
   "bar:BBQ Roasted Peanuts 150 g": "Cacahuètes à l'assaisonnement barbecue fumé.",
   "bar:Premium Roasted Cashews 120 g": "Noix de cajou entières grillées, légèrement salées.",
-  "bar:Original Salted Potato Chips": "Chips de pommes de terre fines au sel de mer."
+  "bar:Original Salted Potato Chips": "Chips de pommes de terre fines au sel de mer.",
+  "offer:combo": "Avec n'importe quelle chicha, ajoutez un cocktail signature à 100K au lieu de 125K.",
+  "offer:ehh1": "Du mardi au vendredi, commande entre 15 h et 19 h. Une séance de 50 minutes sur chicha électronique et une boisson au choix : americano (chaud ou glacé), Coca-Cola, Coca-Cola Zero, Sprite, Fanta, Schweppes Tonic, ou eau plate ou gazeuse.",
+  "offer:ehh2": "Du mardi au vendredi, commande entre 15 h et 19 h. Deux foyers de chicha électronique de 50 minutes chacun, l'un après l'autre ou à partager entre amis, et deux boissons de la même liste.",
+  "offer:6th": "Pour les habitués : un tampon sur la carte de fidélité à chaque chicha, et la sixième est pour nous."
  },
  "ui_kuta": {
   "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",
   "h1": "La carte · Kuta",
   "lead": "Chichas, boissons, plats et desserts de notre lounge sur Jl. Pantai Kuta, avec les prix. Commandez auprès du serveur ou réservez une table sur WhatsApp.",
   "desc": "La carte du HWS & Darkside Lounge Bar Kuta et ses prix : chichas Darkside, cocktails, cafés, thés, jus frais, pizzas, burgers, pâtes, currys et desserts."
+ },
+ "names": {
+  "offer:combo": "Chicha + cocktail signature",
+  "offer:6th": "Chaque 6e chicha offerte",
+  "offer:ehh1": "Electric Happy Hour 1",
+  "offer:ehh2": "Electric Happy Hour 2"
  }
 }
