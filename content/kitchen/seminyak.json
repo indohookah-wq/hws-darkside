@@ -16,56 +16,56 @@
        "name": "Express Hookah",
        "price": "165K",
        "desc": "A quick 25–35 minute session for a short break.",
-       "photo": null
+       "photo": "g-hk-express-hookah.webp"
       },
       {
        "key": "hk:Classic",
        "name": "Classic",
        "price": "250K",
        "desc": "60–80 minutes on a blend of Al Fakher and Adalya. Smooth and steady.",
-       "photo": null
+       "photo": "g-hk-classic.webp"
       },
       {
        "key": "hk:Signature Mix",
        "name": "Signature Mix",
        "price": "300K",
        "desc": "Our curated Darkside blends, the juiciest mixes from the catalog.",
-       "photo": null
+       "photo": "g-hk-signature-mix.webp"
       },
       {
        "key": "hk:Premium Hookah",
        "name": "Premium Hookah",
        "price": "300K",
        "desc": "Your own mix built with our Brand Chef on elite Darkside tobacco, from fruity to extra strong.",
-       "photo": null
+       "photo": "g-hk-premium-hookah.webp"
       },
       {
        "key": "hk:Fruit Hookah",
        "name": "Fruit Hookah",
        "price": "350K",
        "desc": "50–65 minutes on a fresh fruit bowl: dragon fruit, pineapple, orange, lemon, apple or grapefruit.",
-       "photo": null
+       "photo": "g-hk-fruit-hookah.webp"
       },
       {
        "key": "hk:Electronic Hookah",
        "name": "Electronic Hookah",
        "price": "350K",
        "desc": "A steady 45-minute session on Darkside tobacco, no coals.",
-       "photo": null
+       "photo": "g-hk-electronic-hookah.webp"
       },
       {
        "key": "hk:Tea & Cloud Harmony Set",
        "name": "Tea & Cloud Harmony Set",
        "price": "400K",
        "desc": "Electronic hookah with no combustion, paired with premium Chinese tea.",
-       "photo": null
+       "photo": "g-hk-tea-cloud-harmony-set.webp"
       },
       {
        "key": "hk:Tropical Pineapple Combo",
        "name": "Tropical Pineapple Combo",
        "price": "400K",
        "desc": "Shisha in a fresh mini pineapple with a pineapple cocktail on BOOGE arak, or a non-alcoholic version.",
-       "photo": null
+       "photo": "g-hk-tropical-pineapple-combo.webp"
       }
      ]
     }
@@ -86,70 +86,70 @@
        "name": "Classic Mojito",
        "price": "125K",
        "desc": "Light rum, fresh mint, lime, a touch of sweetness and soda.",
-       "photo": null
+       "photo": "g-bar-classic-mojito.webp"
       },
       {
        "key": "bar:Blue Fire (Blue Lagoon)",
        "name": "Blue Fire (Blue Lagoon)",
        "price": "125K",
        "desc": "Vodka, Blue Curaçao and fresh lemon juice with a citrus fizz.",
-       "photo": null
+       "photo": "g-bar-blue-fire-blue-lagoon.webp"
       },
       {
        "key": "bar:Strawberry Daiquiri",
        "name": "Strawberry Daiquiri",
        "price": "125K",
        "desc": "Frozen cocktail with white rum, strawberry and fresh lime.",
-       "photo": null
+       "photo": "g-bar-strawberry-daiquiri.webp"
       },
       {
        "key": "bar:Japanese Iced Tea",
        "name": "Japanese Iced Tea",
        "price": "125K",
        "desc": "A Long Island-style mix with melon liqueur.",
-       "photo": null
+       "photo": "g-bar-japanese-iced-tea.webp"
       },
       {
        "key": "bar:Long Island Iced Tea",
        "name": "Long Island Iced Tea",
        "price": "125K",
        "desc": "Five spirits balanced with cola and fresh lemon juice.",
-       "photo": null
+       "photo": "g-bar-long-island-iced-tea.webp"
       },
       {
        "key": "bar:Margarita",
        "name": "Margarita",
        "price": "125K",
        "desc": "Tequila and freshly squeezed lime juice.",
-       "photo": null
+       "photo": "g-bar-margarita.webp"
       },
       {
        "key": "bar:Mai Tai",
        "name": "Mai Tai",
        "price": "125K",
        "desc": "Light and dark rum, almond notes and fresh lime.",
-       "photo": null
+       "photo": "g-bar-mai-tai.webp"
       },
       {
        "key": "bar:Negroni Sbagliato",
        "name": "Negroni Sbagliato",
        "price": "125K",
        "desc": "Gin, Campari and sweet vermouth.",
-       "photo": null
+       "photo": "g-bar-negroni-sbagliato.webp"
       },
       {
        "key": "bar:Classic Cosmopolitan",
        "name": "Classic Cosmopolitan",
        "price": "125K",
        "desc": "Vodka classic with cranberry and fresh lime.",
-       "photo": null
+       "photo": "g-bar-classic-cosmopolitan.webp"
       },
       {
        "key": "bar:Classic Gin & Tonic",
        "name": "Classic Gin & Tonic",
        "price": "125K",
        "desc": "Dry gin, ice-cold tonic and fresh citrus.",
-       "photo": null
+       "photo": "g-bar-classic-gin-tonic.webp"
       },
       {
        "key": "bar:Flaming Sambuca",
@@ -163,14 +163,14 @@
        "name": "Neon Berry Crush (1 L pitcher)",
        "price": "120K",
        "desc": "1-litre strawberry mojito pitcher with mint and lime, for the table.",
-       "photo": null
+       "photo": "g-bar-neon-berry-crush-1-l-pitcher.webp"
       },
       {
        "key": "bar:Tropical Squad Goals: 3+1 set",
        "name": "Tropical Squad Goals: 3+1 set",
        "price": "333K",
        "desc": "Mix and match four signature cocktails for your group.",
-       "photo": null
+       "photo": "g-bar-tropical-squad-goals-3-1-set.webp"
       }
      ]
     },
@@ -191,7 +191,7 @@
        "name": "Neon Virgin Mojito",
        "price": "60K",
        "desc": "Alcohol-free mojito with fresh mint and lime.",
-       "photo": null
+       "photo": "g-bar-neon-virgin-mojito.webp"
       }
      ]
     }
@@ -212,63 +212,63 @@
        "name": "Bintang Radler 330 ml",
        "price": "50K",
        "desc": "Lemon radler from Bintang: light and citrusy.",
-       "photo": null
+       "photo": "g-beer-bintang-radler-330-ml.webp"
       },
       {
        "key": "beer:Bintang Pilsner 330 ml",
        "name": "Bintang Pilsner 330 ml",
        "price": "50K",
        "desc": "Classic Indonesian lager, served ice-cold.",
-       "photo": null
+       "photo": "g-beer-bintang-pilsner-330-ml.webp"
       },
       {
        "key": "beer:Bintang Pilsner 620 ml",
        "name": "Bintang Pilsner 620 ml",
        "price": "70K",
        "desc": "Large bottle of the classic Indonesian lager, good for sharing.",
-       "photo": null
+       "photo": "g-beer-bintang-pilsner-620-ml.webp"
       },
       {
        "key": "beer:Bintang Crystal 330 ml",
        "name": "Bintang Crystal 330 ml",
        "price": "60K",
        "desc": "Smooth, less bitter lager, served with a lime wedge.",
-       "photo": null
+       "photo": "g-beer-bintang-crystal-330-ml.webp"
       },
       {
        "key": "beer:Heineken 330 ml",
        "name": "Heineken 330 ml",
        "price": "60K",
        "desc": "Imported lager, served ice-cold.",
-       "photo": null
+       "photo": "g-beer-heineken-330-ml.webp"
       },
       {
        "key": "beer:Singaraja 330 ml",
        "name": "Singaraja 330 ml",
        "price": "50K",
        "desc": "Balinese pilsner, crisp and bold.",
-       "photo": null
+       "photo": "g-beer-singaraja-330-ml.webp"
       },
       {
        "key": "beer:Singaraja 620 ml",
        "name": "Singaraja 620 ml",
        "price": "70K",
        "desc": "Large bottle of the Balinese lager, good for sharing.",
-       "photo": null
+       "photo": "g-beer-singaraja-620-ml.webp"
       },
       {
        "key": "beer:König Ludwig Weissbier 0.33 L",
        "name": "König Ludwig Weissbier 0.33 L",
        "price": "60K",
        "desc": "Bavarian wheat beer.",
-       "photo": null
+       "photo": "g-beer-k-nig-ludwig-weissbier-0-33-l.webp"
       },
       {
        "key": "beer:San Miguel Pale Pilsen 330 ml",
        "name": "San Miguel Pale Pilsen 330 ml",
        "price": "60K",
        "desc": "Classic pale pilsen lager, smooth and malty.",
-       "photo": null
+       "photo": "g-beer-san-miguel-pale-pilsen-330-ml.webp"
       }
      ]
     }
@@ -296,56 +296,56 @@
        "name": "Double Espresso",
        "price": "70K",
        "desc": "Two shots of espresso.",
-       "photo": null
+       "photo": "g-bar-double-espresso.webp"
       },
       {
        "key": "bar:Americano",
        "name": "Americano",
        "price": "45K",
        "desc": "Espresso topped with hot water.",
-       "photo": null
+       "photo": "g-bar-americano.webp"
       },
       {
        "key": "bar:Latte 150 ml",
        "name": "Latte 150 ml",
        "price": "50K",
        "desc": "Espresso with velvety steamed milk.",
-       "photo": null
+       "photo": "g-bar-latte-150-ml.webp"
       },
       {
        "key": "bar:Iced Latte",
        "name": "Iced Latte",
        "price": "50K",
        "desc": "Espresso with chilled milk over ice.",
-       "photo": null
+       "photo": "g-bar-iced-latte.webp"
       },
       {
        "key": "bar:Bumble Coffee",
        "name": "Bumble Coffee",
        "price": "50K",
        "desc": "Layered iced espresso drink, refreshing and bright.",
-       "photo": null
+       "photo": "g-bar-bumble-coffee.webp"
       },
       {
        "key": "bar:Iced Avocado Coffee",
        "name": "Iced Avocado Coffee",
        "price": "50K",
        "desc": "Ripe avocado blended with milk, poured over ice and topped with coffee.",
-       "photo": null
+       "photo": "g-bar-iced-avocado-coffee.webp"
       },
       {
        "key": "bar:Iced Banana Coffee",
        "name": "Iced Banana Coffee",
        "price": "50K",
        "desc": "Ripe banana blended with milk, poured over ice and topped with coffee.",
-       "photo": null
+       "photo": "g-bar-iced-banana-coffee.webp"
       },
       {
        "key": "bar:Matcha",
        "name": "Matcha",
        "price": "50K",
        "desc": "Japanese green tea powder whisked with milk.",
-       "photo": null
+       "photo": "g-bar-matcha.webp"
       }
      ]
     },
@@ -359,14 +359,14 @@
        "name": "Fresh farm milk 50 ml",
        "price": "5K",
        "desc": "Extra fresh milk for your coffee or tea.",
-       "photo": null
+       "photo": "g-bar-fresh-farm-milk-50-ml.webp"
       },
       {
        "key": "bar:Premium syrup 10 ml",
        "name": "Premium syrup 10 ml",
        "price": "7K",
        "desc": "A shot of flavour syrup for coffee, tea or drinks.",
-       "photo": null
+       "photo": "g-bar-premium-syrup-10-ml.webp"
       }
      ]
     }
@@ -387,49 +387,49 @@
        "name": "Nai Xiang Milk Oolong",
        "price": "100K",
        "desc": "Creamy, smooth milk oolong.",
-       "photo": null
+       "photo": "g-bar-nai-xiang-milk-oolong.webp"
       },
       {
        "key": "bar:Da Hong Pao Vintage Oolong",
        "name": "Da Hong Pao Vintage Oolong",
        "price": "100K",
        "desc": "Deeply roasted dark oolong with warm woody notes.",
-       "photo": null
+       "photo": "g-bar-da-hong-pao-vintage-oolong.webp"
       },
       {
        "key": "bar:Jasmine Dragon Ball",
        "name": "Jasmine Dragon Ball",
        "price": "100K",
        "desc": "Hand-rolled green tea pearls scented with jasmine.",
-       "photo": null
+       "photo": "g-bar-jasmine-dragon-ball.webp"
       },
       {
        "key": "bar:GABA Jiai \"Ruby\" Oolong",
        "name": "GABA Jiai \"Ruby\" Oolong",
        "price": "100K",
        "desc": "Taiwanese high-mountain GABA oolong.",
-       "photo": null
+       "photo": "g-bar-gaba-jiai-ruby-oolong.webp"
       },
       {
        "key": "bar:Royal Earl Grey Black Tea",
        "name": "Royal Earl Grey Black Tea",
        "price": "100K",
        "desc": "Black tea with bergamot.",
-       "photo": null
+       "photo": "g-bar-royal-earl-grey-black-tea.webp"
       },
       {
        "key": "bar:Gong Ting Palace Shu Puer",
        "name": "Gong Ting Palace Shu Puer",
        "price": "100K",
        "desc": "Aged palace-grade shu puer, rich and earthy.",
-       "photo": null
+       "photo": "g-bar-gong-ting-palace-shu-puer.webp"
       },
       {
        "key": "bar:Dian Hong Premium Black Tea",
        "name": "Dian Hong Premium Black Tea",
        "price": "100K",
        "desc": "Yunnan black tea.",
-       "photo": null
+       "photo": "g-bar-dian-hong-premium-black-tea.webp"
       }
      ]
     }
@@ -450,21 +450,21 @@
        "name": "Dragon Fruit Fresh & Creamy",
        "price": "50K",
        "desc": "Red dragon fruit blended until creamy, served ice-cold.",
-       "photo": null
+       "photo": "g-bar-dragon-fruit-fresh-creamy.webp"
       },
       {
        "key": "bar:Dragon Fruit & Mango",
        "name": "Dragon Fruit & Mango",
        "price": "50K",
        "desc": "Red dragon fruit with sweet local mango.",
-       "photo": null
+       "photo": "g-bar-dragon-fruit-mango.webp"
       },
       {
        "key": "bar:Mango Shake",
        "name": "Mango Shake",
        "price": "50K",
        "desc": "Creamy shake of ripe local mango.",
-       "photo": null
+       "photo": "g-bar-mango-shake.webp"
       },
       {
        "key": "bar:Orange Fresh",
@@ -485,28 +485,28 @@
        "name": "Watermelon Fresh",
        "price": "50K",
        "desc": "Fresh watermelon juice.",
-       "photo": null
+       "photo": "g-bar-watermelon-fresh.webp"
       },
       {
        "key": "bar:Velvet Melon",
        "name": "Velvet Melon",
        "price": "50K",
        "desc": "Thick fresh melon juice.",
-       "photo": null
+       "photo": "g-bar-velvet-melon.webp"
       },
       {
        "key": "bar:Be the Creator",
        "name": "Be the Creator",
        "price": "60K",
        "desc": "Your own fresh mix: pick the fruits you like.",
-       "photo": null
+       "photo": "g-bar-be-the-creator.webp"
       },
       {
        "key": "bar:Tropical Pineapple Juice Bowl",
        "name": "Tropical Pineapple Juice Bowl",
        "price": "80K",
        "desc": "Fresh pineapple juice served in a whole pineapple.",
-       "photo": null
+       "photo": "g-bar-tropical-pineapple-juice-bowl.webp"
       }
      ]
     }
@@ -541,21 +541,21 @@
        "name": "Coca-Cola 330 ml",
        "price": "30K",
        "desc": "",
-       "photo": null
+       "photo": "g-bar-coca-cola-330-ml.webp"
       },
       {
        "key": "bar:Coca-Cola Zero 330 ml",
        "name": "Coca-Cola Zero 330 ml",
        "price": "30K",
        "desc": "",
-       "photo": null
+       "photo": "g-bar-coca-cola-zero-330-ml.webp"
       },
       {
        "key": "bar:Sprite",
        "name": "Sprite",
        "price": "25K",
        "desc": "",
-       "photo": null
+       "photo": "g-bar-sprite.webp"
       },
       {
        "key": "bar:Fanta Orange",
@@ -576,14 +576,14 @@
        "name": "Schweppes Tonic & Lime",
        "price": "30K",
        "desc": "Tonic water with lime.",
-       "photo": null
+       "photo": "g-bar-schweppes-tonic-lime.webp"
       },
       {
        "key": "bar:Red Bull",
        "name": "Red Bull",
        "price": "60K",
        "desc": "Energy drink, served chilled.",
-       "photo": null
+       "photo": "g-bar-red-bull.webp"
       }
      ]
     }
@@ -604,28 +604,28 @@
        "name": "Salted Peanuts 150 g",
        "price": "50K",
        "desc": "Roasted peanuts with sea salt.",
-       "photo": null
+       "photo": "g-bar-salted-peanuts-150-g.webp"
       },
       {
        "key": "bar:BBQ Roasted Peanuts 150 g",
        "name": "BBQ Roasted Peanuts 150 g",
        "price": "50K",
        "desc": "Peanuts with smoky barbecue seasoning.",
-       "photo": null
+       "photo": "g-bar-bbq-roasted-peanuts-150-g.webp"
       },
       {
        "key": "bar:Premium Roasted Cashews 120 g",
        "name": "Premium Roasted Cashews 120 g",
        "price": "60K",
        "desc": "Whole roasted cashews, lightly salted.",
-       "photo": null
+       "photo": "g-bar-premium-roasted-cashews-120-g.webp"
       },
       {
        "key": "bar:Original Salted Potato Chips",
        "name": "Original Salted Potato Chips",
        "price": "30K",
        "desc": "Thin-cut potato chips with sea salt.",
-       "photo": null
+       "photo": "g-bar-original-salted-potato-chips.webp"
       }
      ]
     }
@@ -645,7 +645,7 @@
        "name": "Margherita",
        "price": "95K",
        "desc": "Tomato sauce, fresh mozzarella, fresh basil, extra virgin olive oil.",
-       "photo": "pizza-1.webp"
+       "photo": "g-margherita.webp"
       },
       {
        "key": "Four Cheese",
@@ -659,21 +659,21 @@
        "name": "Vegan Pizza",
        "price": "100K",
        "desc": "Tomato sauce, vegan cheese, bell peppers, onion, mushrooms, olives, cherry tomatoes and fresh herbs.",
-       "photo": "pizza-2.webp"
+       "photo": "g-vegan-pizza.webp"
       },
       {
        "key": "White Pizza (Bianca)",
        "name": "White Pizza (Bianca)",
        "price": "95K",
        "desc": "Garlic-infused olive oil, ricotta, mozzarella, parmesan and fresh herbs, no tomato sauce.",
-       "photo": null
+       "photo": "g-white-pizza-bianca.webp"
       },
       {
        "key": "Pesto Pizza",
        "name": "Pesto Pizza",
        "price": "125K",
        "desc": "Basil pesto, mozzarella, cherry tomatoes, parmesan and pine nuts.",
-       "photo": null
+       "photo": "g-pesto-pizza.webp"
       }
      ]
     },
@@ -687,42 +687,42 @@
        "name": "Hawaiian: Chicken / Seafood",
        "price": "110K / 150K",
        "desc": "Tomato sauce, mozzarella, diced chicken, pineapple, sweet corn or bell peppers.",
-       "photo": null
+       "photo": "g-hawaiian-chicken-seafood.webp"
       },
       {
        "key": "Chicken Pizza",
        "name": "Chicken Pizza",
        "price": "115K",
        "desc": "Tomato sauce, mozzarella, seasoned grilled chicken, onion and bell peppers.",
-       "photo": null
+       "photo": "g-chicken-pizza.webp"
       },
       {
        "key": "Seafood Lover",
        "name": "Seafood Lover",
        "price": "125K",
        "desc": "Tomato or garlic sauce, mozzarella, mixed seafood (shrimp, squid, fish or mussels), garlic and parsley.",
-       "photo": null
+       "photo": "g-seafood-lover.webp"
       },
       {
        "key": "Mix Meat",
        "name": "Mix Meat",
        "price": "150K",
        "desc": "Tomato sauce, mozzarella, pepperoni, chicken, lamb and sausages.",
-       "photo": null
+       "photo": "g-mix-meat.webp"
       },
       {
        "key": "Salami Pizza",
        "name": "Salami Pizza",
        "price": "130K",
        "desc": "Tomato sauce, mozzarella, sliced chicken salami and herbs.",
-       "photo": null
+       "photo": "g-salami-pizza.webp"
       },
       {
        "key": "Lamb Pizza",
        "name": "Lamb Pizza",
        "price": "135K",
        "desc": "Tomato sauce, mozzarella, seasoned roasted lamb, onion and bell peppers.",
-       "photo": null
+       "photo": "g-lamb-pizza.webp"
       },
       {
        "key": "Prawn Pizza",
@@ -750,35 +750,35 @@
        "name": "Crispy Chicken Burger",
        "price": "95K",
        "desc": "Crispy fried chicken breast, lettuce, tomato, mayonnaise or burger sauce.",
-       "photo": "burgers-1.webp"
+       "photo": "g-crispy-chicken-burger.webp"
       },
       {
        "key": "Grilled Chicken Burger",
        "name": "Grilled Chicken Burger",
        "price": "120K",
        "desc": "Grilled chicken breast, lettuce, tomato, onion and special sauce.",
-       "photo": null
+       "photo": "g-grilled-chicken-burger.webp"
       },
       {
        "key": "Crispy Fish Burger",
        "name": "Crispy Fish Burger",
        "price": "130K",
        "desc": "Crispy breaded fish fillet, lettuce and tartar sauce.",
-       "photo": null
+       "photo": "g-crispy-fish-burger.webp"
       },
       {
        "key": "Grilled Fish Burger",
        "name": "Grilled Fish Burger",
        "price": "135K",
        "desc": "Grilled fish fillet, lettuce, tomato, tartar or herb sauce.",
-       "photo": null
+       "photo": "g-grilled-fish-burger.webp"
       },
       {
        "key": "Grilled Lamb Burger",
        "name": "Grilled Lamb Burger",
        "price": "155K",
        "desc": "Lamb patty with garlic and herbs, lettuce, tomato, onion and house sauce or tzatziki.",
-       "photo": null
+       "photo": "g-grilled-lamb-burger.webp"
       }
      ]
     },
@@ -799,7 +799,7 @@
        "name": "Chicken Pesto Ciabatta Melt",
        "price": "120K",
        "desc": "Ciabatta, sliced chicken, basil pesto, melted cheese and tomato.",
-       "photo": null
+       "photo": "g-chicken-pesto-ciabatta-melt.webp"
       },
       {
        "key": "Chicken Philly Cheesesteak",
@@ -836,28 +836,28 @@
        "name": "Spaghetti Carbonara",
        "price": "105K",
        "desc": "Spaghetti, cured chicken, eggs, pecorino romano and black pepper.",
-       "photo": "pasta-1.webp"
+       "photo": "g-spaghetti-carbonara.webp"
       },
       {
        "key": "Creamy Chicken Alfredo",
        "name": "Creamy Chicken Alfredo",
        "price": "95K",
        "desc": "Fettuccine or spaghetti, grilled chicken breast, cream, butter, garlic, parmesan and parsley.",
-       "photo": "pasta-2.webp"
+       "photo": "g-creamy-chicken-alfredo.webp"
       },
       {
        "key": "Chicken Bolognese",
        "name": "Chicken Bolognese",
        "price": "100K",
        "desc": "Spaghetti, minced chicken in rich tomato ragù, garlic, onion, carrot, herbs and parmesan.",
-       "photo": "pasta-3.webp"
+       "photo": "g-chicken-bolognese.webp"
       },
       {
        "key": "Penne Arrabbiata",
        "name": "Penne Arrabbiata",
        "price": "95K",
        "desc": "Penne, spicy tomato sauce, garlic, red chilli flakes, fresh basil and olive oil.",
-       "photo": null
+       "photo": "g-penne-arrabbiata.webp"
       }
      ]
     }
@@ -878,14 +878,14 @@
        "name": "Caesar Salad with Chicken",
        "price": "80K",
        "desc": "Romaine lettuce, grilled chicken, croutons, parmesan and Caesar dressing.",
-       "photo": "salads-2.webp"
+       "photo": "g-caesar-salad-with-chicken.webp"
       },
       {
        "key": "Seafood Salad",
        "name": "Seafood Salad",
        "price": "90K",
        "desc": "Mixed greens, fresh seafood (shrimp, squid, fish), cherry tomatoes and vinaigrette.",
-       "photo": null
+       "photo": "g-seafood-salad.webp"
       }
      ]
     },
@@ -934,7 +934,7 @@
        "name": "Classic French Fries",
        "price": "50K",
        "desc": "Russet potatoes, vegetable oil, sea salt.",
-       "photo": "bites-1.webp"
+       "photo": "g-classic-french-fries.webp"
       },
       {
        "key": "Cheese Fries",
@@ -948,28 +948,28 @@
        "name": "Potato Wedges",
        "price": "55K",
        "desc": "Skin-on potato wedges with olive oil, paprika, garlic, oregano and sea salt.",
-       "photo": null
+       "photo": "g-potato-wedges.webp"
       },
       {
        "key": "Onion Rings",
        "name": "Onion Rings",
        "price": "50K",
        "desc": "White onion rings in seasoned batter and breadcrumbs.",
-       "photo": "bites-3.webp"
+       "photo": "g-onion-rings.webp"
       },
       {
        "key": "Garlic Bread / Cheese Garlic Bread",
        "name": "Garlic Bread / Cheese Garlic Bread",
        "price": "50K / 55K",
        "desc": "Toasted baguette with roasted garlic butter and parsley; cheese version with mozzarella and cheddar.",
-       "photo": null
+       "photo": "g-garlic-bread-cheese-garlic-bread.webp"
       },
       {
        "key": "Bruschetta",
        "name": "Bruschetta",
        "price": "55K",
        "desc": "Grilled sourdough or baguette with Roma tomatoes, fresh basil, garlic, olive oil and balsamic glaze.",
-       "photo": "bites-4.webp"
+       "photo": "g-bruschetta.webp"
       }
      ]
     },
@@ -983,21 +983,21 @@
        "name": "Chicken Nuggets (6 pcs)",
        "price": "55K",
        "desc": "Minced chicken breast in crispy panko breadcrumbs.",
-       "photo": null
+       "photo": "g-chicken-nuggets-6-pcs.webp"
       },
       {
        "key": "BBQ Wings (6 pcs)",
        "name": "BBQ Wings (6 pcs)",
        "price": "60K",
        "desc": "Chicken wings with smoky barbecue glaze, sesame seeds and spring onion.",
-       "photo": "bites-5.webp"
+       "photo": "g-bbq-wings-6-pcs.webp"
       },
       {
        "key": "Chicken Wings Original (6 pcs)",
        "name": "Chicken Wings Original (6 pcs)",
        "price": "55K",
        "desc": "Crispy chicken wings with garlic-herb seasoning, salt and black pepper.",
-       "photo": null
+       "photo": "g-chicken-wings-original-6-pcs.webp"
       },
       {
        "key": "Fish Finger & Chips",
@@ -1011,7 +1011,7 @@
        "name": "Prawn Cocktail",
        "price": "85K",
        "desc": "Poached prawns, crisp iceberg lettuce and Marie Rose sauce.",
-       "photo": null
+       "photo": "g-prawn-cocktail.webp"
       }
      ]
     },
@@ -1025,21 +1025,21 @@
        "name": "Garlic Aioli",
        "price": "20K",
        "desc": "Mayonnaise, roasted garlic, lemon juice, olive oil and black pepper.",
-       "photo": null
+       "photo": "g-garlic-aioli.webp"
       },
       {
        "key": "Sriracha Mayo",
        "name": "Sriracha Mayo",
        "price": "20K",
        "desc": "Mayonnaise, sriracha chilli sauce, lime juice and a pinch of garlic.",
-       "photo": null
+       "photo": "g-sriracha-mayo.webp"
       },
       {
        "key": "Smoky BBQ",
        "name": "Smoky BBQ",
        "price": "20K",
        "desc": "Tomato, brown sugar, apple cider vinegar, smoked paprika and Worcestershire sauce.",
-       "photo": null
+       "photo": "g-smoky-bbq.webp"
       }
      ]
     }
@@ -1403,7 +1403,7 @@
        "name": "Tomato Shorba",
        "price": "60K",
        "desc": "Creamy tomato soup with butter, garlic, cream and spices.",
-       "photo": null
+       "photo": "g-tomato-shorba.webp"
       },
       {
        "key": "Veg Manchow Soup",
@@ -2483,14 +2483,14 @@
        "name": "Chocolate Cake (1 pc)",
        "price": "60K",
        "desc": "Rich chocolate fudge cake.",
-       "photo": "desserts-1.webp"
+       "photo": "g-chocolate-cake-1-pc.webp"
       },
       {
        "key": "Tiramisu (1 pc)",
        "name": "Tiramisu (1 pc)",
        "price": "65K",
        "desc": "Classic Italian coffee-flavoured dessert.",
-       "photo": null
+       "photo": "g-tiramisu-1-pc.webp"
       },
       {
        "key": "Panna Cotta",
@@ -2504,21 +2504,21 @@
        "name": "Ice Cream (Vanilla / Chocolate)",
        "price": "35K",
        "desc": "",
-       "photo": "desserts-2.webp"
+       "photo": "g-ice-cream-vanilla-chocolate.webp"
       },
       {
        "key": "Gulab Jamun",
        "name": "Gulab Jamun",
        "price": "40K",
        "desc": "Warm sweet milk dumplings in sugar syrup.",
-       "photo": null
+       "photo": "g-gulab-jamun.webp"
       },
       {
        "key": "Kulfi Kesar / Malai",
        "name": "Kulfi Kesar / Malai",
        "price": "40K",
        "desc": "Rich and creamy traditional Indian frozen dessert, saffron or cream.",
-       "photo": null
+       "photo": "g-kulfi-kesar-malai.webp"
       }
      ]
     }
@@ -2527,45 +2527,17 @@
   }
  ],
  "photo_size": {
-  "bites-1.webp": [
-   114,
-   157
-  ],
   "bites-2.webp": [
    160,
-   173
-  ],
-  "bites-3.webp": [
-   152,
-   173
-  ],
-  "bites-4.webp": [
-   160,
-   173
-  ],
-  "bites-5.webp": [
-   161,
    173
   ],
   "indo-chinese-starters-1.webp": [
    358,
    172
   ],
-  "pizza-1.webp": [
-   270,
-   185
-  ],
-  "pizza-2.webp": [
-   250,
-   172
-  ],
   "pizza-3.webp": [
    270,
    185
-  ],
-  "burgers-1.webp": [
-   202,
-   179
   ],
   "burgers-2.webp": [
    202,
@@ -2575,25 +2547,9 @@
    210,
    181
   ],
-  "pasta-1.webp": [
-   266,
-   245
-  ],
-  "pasta-2.webp": [
-   280,
-   250
-  ],
-  "pasta-3.webp": [
-   268,
-   247
-  ],
   "salads-1.webp": [
    413,
    193
-  ],
-  "salads-2.webp": [
-   203,
-   180
   ],
   "soups-1.webp": [
    318,
@@ -2679,13 +2635,417 @@
    362,
    269
   ],
-  "desserts-1.webp": [
-   204,
-   141
+  "g-hk-express-hookah.webp": [
+   133,
+   133
   ],
-  "desserts-2.webp": [
-   218,
-   141
+  "g-hk-classic.webp": [
+   133,
+   133
+  ],
+  "g-hk-signature-mix.webp": [
+   133,
+   133
+  ],
+  "g-hk-premium-hookah.webp": [
+   133,
+   133
+  ],
+  "g-hk-fruit-hookah.webp": [
+   133,
+   133
+  ],
+  "g-hk-electronic-hookah.webp": [
+   133,
+   133
+  ],
+  "g-hk-tea-cloud-harmony-set.webp": [
+   133,
+   133
+  ],
+  "g-hk-tropical-pineapple-combo.webp": [
+   133,
+   133
+  ],
+  "g-bar-classic-mojito.webp": [
+   133,
+   133
+  ],
+  "g-bar-blue-fire-blue-lagoon.webp": [
+   133,
+   133
+  ],
+  "g-bar-strawberry-daiquiri.webp": [
+   133,
+   133
+  ],
+  "g-bar-japanese-iced-tea.webp": [
+   133,
+   133
+  ],
+  "g-bar-long-island-iced-tea.webp": [
+   133,
+   133
+  ],
+  "g-bar-margarita.webp": [
+   133,
+   133
+  ],
+  "g-bar-mai-tai.webp": [
+   133,
+   133
+  ],
+  "g-bar-negroni-sbagliato.webp": [
+   133,
+   133
+  ],
+  "g-bar-classic-cosmopolitan.webp": [
+   133,
+   133
+  ],
+  "g-bar-classic-gin-tonic.webp": [
+   133,
+   133
+  ],
+  "g-bar-neon-berry-crush-1-l-pitcher.webp": [
+   133,
+   133
+  ],
+  "g-bar-tropical-squad-goals-3-1-set.webp": [
+   133,
+   133
+  ],
+  "g-bar-neon-virgin-mojito.webp": [
+   133,
+   133
+  ],
+  "g-beer-bintang-radler-330-ml.webp": [
+   133,
+   133
+  ],
+  "g-beer-bintang-pilsner-330-ml.webp": [
+   133,
+   133
+  ],
+  "g-beer-bintang-pilsner-620-ml.webp": [
+   133,
+   133
+  ],
+  "g-beer-bintang-crystal-330-ml.webp": [
+   133,
+   133
+  ],
+  "g-beer-heineken-330-ml.webp": [
+   133,
+   133
+  ],
+  "g-beer-singaraja-330-ml.webp": [
+   133,
+   133
+  ],
+  "g-beer-singaraja-620-ml.webp": [
+   133,
+   133
+  ],
+  "g-beer-k-nig-ludwig-weissbier-0-33-l.webp": [
+   133,
+   133
+  ],
+  "g-beer-san-miguel-pale-pilsen-330-ml.webp": [
+   133,
+   133
+  ],
+  "g-bar-double-espresso.webp": [
+   133,
+   133
+  ],
+  "g-bar-americano.webp": [
+   133,
+   133
+  ],
+  "g-bar-latte-150-ml.webp": [
+   133,
+   133
+  ],
+  "g-bar-iced-latte.webp": [
+   133,
+   133
+  ],
+  "g-bar-bumble-coffee.webp": [
+   133,
+   133
+  ],
+  "g-bar-iced-avocado-coffee.webp": [
+   133,
+   133
+  ],
+  "g-bar-iced-banana-coffee.webp": [
+   133,
+   133
+  ],
+  "g-bar-matcha.webp": [
+   133,
+   133
+  ],
+  "g-bar-fresh-farm-milk-50-ml.webp": [
+   133,
+   133
+  ],
+  "g-bar-premium-syrup-10-ml.webp": [
+   133,
+   133
+  ],
+  "g-bar-nai-xiang-milk-oolong.webp": [
+   133,
+   133
+  ],
+  "g-bar-da-hong-pao-vintage-oolong.webp": [
+   133,
+   133
+  ],
+  "g-bar-jasmine-dragon-ball.webp": [
+   133,
+   133
+  ],
+  "g-bar-gaba-jiai-ruby-oolong.webp": [
+   133,
+   133
+  ],
+  "g-bar-royal-earl-grey-black-tea.webp": [
+   133,
+   133
+  ],
+  "g-bar-gong-ting-palace-shu-puer.webp": [
+   133,
+   133
+  ],
+  "g-bar-dian-hong-premium-black-tea.webp": [
+   133,
+   133
+  ],
+  "g-bar-dragon-fruit-fresh-creamy.webp": [
+   133,
+   133
+  ],
+  "g-bar-dragon-fruit-mango.webp": [
+   133,
+   133
+  ],
+  "g-bar-mango-shake.webp": [
+   133,
+   133
+  ],
+  "g-bar-watermelon-fresh.webp": [
+   133,
+   133
+  ],
+  "g-bar-velvet-melon.webp": [
+   133,
+   133
+  ],
+  "g-bar-be-the-creator.webp": [
+   133,
+   133
+  ],
+  "g-bar-tropical-pineapple-juice-bowl.webp": [
+   133,
+   133
+  ],
+  "g-bar-coca-cola-330-ml.webp": [
+   133,
+   133
+  ],
+  "g-bar-coca-cola-zero-330-ml.webp": [
+   133,
+   133
+  ],
+  "g-bar-sprite.webp": [
+   133,
+   133
+  ],
+  "g-bar-schweppes-tonic-lime.webp": [
+   133,
+   133
+  ],
+  "g-bar-red-bull.webp": [
+   133,
+   133
+  ],
+  "g-bar-salted-peanuts-150-g.webp": [
+   133,
+   133
+  ],
+  "g-bar-bbq-roasted-peanuts-150-g.webp": [
+   133,
+   133
+  ],
+  "g-bar-premium-roasted-cashews-120-g.webp": [
+   133,
+   133
+  ],
+  "g-bar-original-salted-potato-chips.webp": [
+   133,
+   133
+  ],
+  "g-margherita.webp": [
+   133,
+   133
+  ],
+  "g-vegan-pizza.webp": [
+   133,
+   133
+  ],
+  "g-white-pizza-bianca.webp": [
+   133,
+   133
+  ],
+  "g-pesto-pizza.webp": [
+   133,
+   133
+  ],
+  "g-hawaiian-chicken-seafood.webp": [
+   133,
+   133
+  ],
+  "g-chicken-pizza.webp": [
+   133,
+   133
+  ],
+  "g-seafood-lover.webp": [
+   133,
+   133
+  ],
+  "g-mix-meat.webp": [
+   133,
+   133
+  ],
+  "g-salami-pizza.webp": [
+   133,
+   133
+  ],
+  "g-lamb-pizza.webp": [
+   133,
+   133
+  ],
+  "g-crispy-chicken-burger.webp": [
+   133,
+   133
+  ],
+  "g-grilled-chicken-burger.webp": [
+   133,
+   133
+  ],
+  "g-crispy-fish-burger.webp": [
+   133,
+   133
+  ],
+  "g-grilled-fish-burger.webp": [
+   133,
+   133
+  ],
+  "g-grilled-lamb-burger.webp": [
+   133,
+   133
+  ],
+  "g-chicken-pesto-ciabatta-melt.webp": [
+   133,
+   133
+  ],
+  "g-spaghetti-carbonara.webp": [
+   133,
+   133
+  ],
+  "g-creamy-chicken-alfredo.webp": [
+   133,
+   133
+  ],
+  "g-chicken-bolognese.webp": [
+   133,
+   133
+  ],
+  "g-penne-arrabbiata.webp": [
+   133,
+   133
+  ],
+  "g-caesar-salad-with-chicken.webp": [
+   133,
+   133
+  ],
+  "g-seafood-salad.webp": [
+   133,
+   133
+  ],
+  "g-classic-french-fries.webp": [
+   133,
+   133
+  ],
+  "g-potato-wedges.webp": [
+   133,
+   133
+  ],
+  "g-onion-rings.webp": [
+   133,
+   133
+  ],
+  "g-garlic-bread-cheese-garlic-bread.webp": [
+   133,
+   133
+  ],
+  "g-bruschetta.webp": [
+   133,
+   133
+  ],
+  "g-chicken-nuggets-6-pcs.webp": [
+   133,
+   133
+  ],
+  "g-bbq-wings-6-pcs.webp": [
+   133,
+   133
+  ],
+  "g-chicken-wings-original-6-pcs.webp": [
+   133,
+   133
+  ],
+  "g-prawn-cocktail.webp": [
+   133,
+   133
+  ],
+  "g-garlic-aioli.webp": [
+   133,
+   133
+  ],
+  "g-sriracha-mayo.webp": [
+   133,
+   133
+  ],
+  "g-smoky-bbq.webp": [
+   133,
+   133
+  ],
+  "g-tomato-shorba.webp": [
+   133,
+   133
+  ],
+  "g-chocolate-cake-1-pc.webp": [
+   133,
+   133
+  ],
+  "g-tiramisu-1-pc.webp": [
+   133,
+   133
+  ],
+  "g-ice-cream-vanilla-chocolate.webp": [
+   133,
+   133
+  ],
+  "g-gulab-jamun.webp": [
+   133,
+   133
+  ],
+  "g-kulfi-kesar-malai.webp": [
+   133,
+   133
   ]
  }
 }

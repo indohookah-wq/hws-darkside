@@ -134,7 +134,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                                               for s in g["subs"] for it in s["items"]]}
                              for g in data["groups"]]}
     extra = f"<style>{CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
-    h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", IMG + "pizza-1.webp", extra)
+    h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra)
     page = (h + nav(lang, pv) +
             f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
             f'<nav class="km-nav" aria-label="{esc(ui["sections"])}">{"".join(chips)}</nav>'
