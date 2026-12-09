@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu · HWS &amp; Darkside Lounge Bar Seminyak</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://hws-darkside.com/menu/seminyak/">
+<script>
+/* Table QR code in Seminyak: open the menu in the guest's phone language. */
+(function () {
+  var langs = ['id', 'ru', 'fr', 'zh', 'ja', 'ar'], alias = { 'in': 'id', 'ms': 'id' };
+  var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+  var path = '/menu/seminyak/';
+  for (var i = 0; i < list.length; i++) {
+    var c = String(list[i] || '').toLowerCase().slice(0, 2);
+    c = alias[c] || c;
+    if (c === 'en') break;
+    if (langs.indexOf(c) > -1) { path = '/' + c + '/menu/seminyak/'; break; }
+  }
+  location.replace(path);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/menu/seminyak/"></noscript>
+</head>
+<body style="background:#0c0912;color:#eee;font-family:system-ui,sans-serif;text-align:center;padding:40px">
+<p><a href="/menu/seminyak/" style="color:#c9a7ff">Open the menu</a></p>
+</body>
+</html>

@@ -197,7 +197,7 @@
        "name": "Flaming Sambuca",
        "price": "125K",
        "desc": "Sambuca served flaming at your table.",
-       "photo": null
+       "photo": "g-bar-flaming-sambuca.webp"
       },
       {
        "key": "bar:Neon Berry Crush (1 L pitcher)",
@@ -225,7 +225,7 @@
        "name": "Neon Cosmopolitan",
        "price": "60K",
        "desc": "Alcohol-free cosmopolitan with cranberry nectar and fresh lime.",
-       "photo": null
+       "photo": "g-bar-neon-cosmopolitan.webp"
       },
       {
        "key": "bar:Neon Virgin Mojito",
@@ -330,7 +330,7 @@
        "name": "Espresso 30 ml",
        "price": "35K",
        "desc": "A single shot of espresso with a dense crema.",
-       "photo": null
+       "photo": "g-bar-espresso-30-ml.webp"
       },
       {
        "key": "bar:Double Espresso",
@@ -568,14 +568,14 @@
        "name": "Aqua Reflections 380 ml",
        "price": "30K",
        "desc": "Still mineral water in a glass bottle.",
-       "photo": null
+       "photo": "g-bar-aqua-reflections-380-ml.webp"
       },
       {
        "key": "bar:Aqua Reflections Sparkling 380 ml",
        "name": "Aqua Reflections Sparkling 380 ml",
        "price": "35K",
        "desc": "Sparkling mineral water in a glass bottle.",
-       "photo": null
+       "photo": "g-bar-aqua-reflections-sparkling-380-ml.webp"
       },
       {
        "key": "bar:Coca-Cola 330 ml",
@@ -3091,6 +3091,26 @@
   "g-offer-hookah-cocktail-combo.webp": [
    133,
    133
+  ],
+  "g-bar-flaming-sambuca.webp": [
+   176,
+   176
+  ],
+  "g-bar-neon-cosmopolitan.webp": [
+   176,
+   176
+  ],
+  "g-bar-espresso-30-ml.webp": [
+   176,
+   176
+  ],
+  "g-bar-aqua-reflections-380-ml.webp": [
+   176,
+   176
+  ],
+  "g-bar-aqua-reflections-sparkling-380-ml.webp": [
+   176,
+   176
   ]
  }
 }
