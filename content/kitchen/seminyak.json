@@ -512,14 +512,14 @@
        "name": "Orange Fresh",
        "price": "50K",
        "desc": "Freshly squeezed local oranges.",
-       "photo": null
+       "photo": "g-bar-orange-fresh.webp"
       },
       {
        "key": "bar:Pineapple Fresh",
        "name": "Pineapple Fresh",
        "price": "50K",
        "desc": "Fresh juice of ripe Bali pineapples.",
-       "photo": null
+       "photo": "g-bar-pineapple-fresh.webp"
       },
       {
        "key": "bar:Watermelon Fresh",
@@ -603,14 +603,14 @@
        "name": "Fanta Orange",
        "price": "25K",
        "desc": "",
-       "photo": null
+       "photo": "g-bar-fanta-orange.webp"
       },
       {
        "key": "bar:Fanta Strawberry",
        "name": "Fanta Strawberry",
        "price": "25K",
        "desc": "",
-       "photo": null
+       "photo": "g-bar-fanta-strawberry.webp"
       },
       {
        "key": "bar:Schweppes Tonic & Lime",
@@ -693,7 +693,7 @@
        "name": "Four Cheese",
        "price": "115K",
        "desc": "Tomato or garlic oil base, mozzarella, gorgonzola, parmesan and ricotta or provolone.",
-       "photo": null
+       "photo": "g-four-cheese.webp"
       },
       {
        "key": "Vegan Pizza",
@@ -770,7 +770,7 @@
        "name": "Prawn Pizza",
        "price": "150K",
        "desc": "Tomato or garlic butter sauce, mozzarella, fresh prawns, garlic, fresh herbs and lemon.",
-       "photo": "pizza-3.webp"
+       "photo": "g-prawn-pizza.webp"
       }
      ]
     }
@@ -833,7 +833,7 @@
        "name": "Triple Decker Club Sandwich",
        "price": "120K",
        "desc": "Toasted bread, grilled chicken, bacon or ham, fried egg, lettuce, tomato and mayonnaise.",
-       "photo": "burgers-3.webp"
+       "photo": "g-triple-decker-club-sandwich.webp"
       },
       {
        "key": "Chicken Pesto Ciabatta Melt",
@@ -847,14 +847,14 @@
        "name": "Chicken Philly Cheesesteak",
        "price": "120K",
        "desc": "Sub roll, sliced chicken, melted cheese, bell peppers and onion.",
-       "photo": null
+       "photo": "g-chicken-philly-cheesesteak.webp"
       },
       {
        "key": "Lamb Sandwich",
        "name": "Lamb Sandwich",
        "price": "145K",
        "desc": "Bread or sub roll, seasoned lamb or pork slices, lettuce, tomato and sauce.",
-       "photo": null
+       "photo": "g-lamb-sandwich.webp"
       }
      ]
     }
@@ -982,7 +982,7 @@
        "name": "Cheese Fries",
        "price": "55K",
        "desc": "Crispy fries with melted cheddar sauce, parmesan and chives.",
-       "photo": "bites-2.webp"
+       "photo": "g-cheese-fries.webp"
       },
       {
        "key": "Potato Wedges",
@@ -1045,7 +1045,7 @@
        "name": "Fish Finger & Chips",
        "price": "99K",
        "desc": "Breaded white fish fillet (dory or cod), French fries, tartar sauce and lemon.",
-       "photo": null
+       "photo": "g-fish-finger-chips.webp"
       },
       {
        "key": "Prawn Cocktail",
@@ -2538,7 +2538,7 @@
        "name": "Panna Cotta",
        "price": "65K",
        "desc": "Creamy chilled dessert with berry coulis.",
-       "photo": null
+       "photo": "g-panna-cotta.webp"
       },
       {
        "key": "Ice Cream (Vanilla / Chocolate)",
@@ -2568,24 +2568,12 @@
   }
  ],
  "photo_size": {
-  "bites-2.webp": [
-   160,
-   173
-  ],
   "indo-chinese-starters-1.webp": [
    358,
    172
   ],
-  "pizza-3.webp": [
-   270,
-   185
-  ],
   "burgers-2.webp": [
    202,
-   181
-  ],
-  "burgers-3.webp": [
-   210,
    181
   ],
   "salads-1.webp": [
@@ -3109,6 +3097,54 @@
    176
   ],
   "g-bar-aqua-reflections-sparkling-380-ml.webp": [
+   176,
+   176
+  ],
+  "g-bar-fanta-orange.webp": [
+   176,
+   176
+  ],
+  "g-bar-fanta-strawberry.webp": [
+   176,
+   176
+  ],
+  "g-bar-orange-fresh.webp": [
+   176,
+   176
+  ],
+  "g-bar-pineapple-fresh.webp": [
+   176,
+   176
+  ],
+  "g-four-cheese.webp": [
+   176,
+   176
+  ],
+  "g-panna-cotta.webp": [
+   176,
+   176
+  ],
+  "g-chicken-philly-cheesesteak.webp": [
+   176,
+   176
+  ],
+  "g-lamb-sandwich.webp": [
+   176,
+   176
+  ],
+  "g-fish-finger-chips.webp": [
+   176,
+   176
+  ],
+  "g-prawn-pizza.webp": [
+   176,
+   176
+  ],
+  "g-cheese-fries.webp": [
+   176,
+   176
+  ],
+  "g-triple-decker-club-sandwich.webp": [
    176,
    176
   ]
