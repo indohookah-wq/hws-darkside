@@ -6,7 +6,9 @@
   "lead": "Jl. Camplung Tanduk のラウンジで楽しめるシーシャ、ドリンク、フード、デザートを料金つきでご紹介。ご注文はスタッフへ、お席の予約は WhatsApp からどうぞ。",
   "veg": "ベジ",
   "photos_note": "写真はイメージです。自店の料理写真を撮影中です。",
-  "sections": "メニューのカテゴリー"
+  "sections": "メニューのカテゴリー",
+  "to_kuta": "クタ店のメニュー →",
+  "to_sem": "スミニャック店のメニュー →"
  },
  "groups": {
   "bites": "シェアスナック",
@@ -382,5 +384,11 @@
   "bar:BBQ Roasted Peanuts 150 g": "スモーキーBBQ味のピーナッツ。",
   "bar:Premium Roasted Cashews 120 g": "ローストした丸ごとカシューナッツ、軽い塩味。",
   "bar:Original Salted Potato Chips": "海塩の薄切りポテトチップス。"
+ },
+ "ui_kuta": {
+  "title": "メニューと料金 · HWS & Darkside Lounge Bar クタ",
+  "h1": "メニュー · クタ",
+  "lead": "Jl. Pantai Kuta のラウンジで楽しめるシーシャ、ドリンク、フード、デザートを料金つきでご紹介。ご注文はスタッフへ、お席の予約は WhatsApp からどうぞ。",
+  "desc": "HWS & Darkside Lounge Bar クタ店のメニューと料金。Darkside のシーシャ、カクテル、コーヒー、お茶、フレッシュジュース、ピザ、バーガー、パスタ、カレー、デザート。"
  }
 }

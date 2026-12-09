@@ -6,7 +6,9 @@
   "lead": "Shisha, minuman, makanan dan dessert di lounge kami di Jl. Camplung Tanduk, lengkap dengan harga. Pesan ke pelayan, atau reservasi meja lewat WhatsApp.",
   "veg": "Vegetarian",
   "photos_note": "Foto hanya ilustrasi; kami sedang memotret hidangan kami sendiri.",
-  "sections": "Bagian menu"
+  "sections": "Bagian menu",
+  "to_kuta": "Menu lounge Kuta →",
+  "to_sem": "Menu lounge Seminyak →"
  },
  "groups": {
   "bites": "Camilan untuk berbagi",
@@ -382,5 +384,11 @@
   "bar:BBQ Roasted Peanuts 150 g": "Kacang dengan bumbu barbeku asap.",
   "bar:Premium Roasted Cashews 120 g": "Kacang mete utuh sangrai, sedikit asin.",
   "bar:Original Salted Potato Chips": "Keripik kentang tipis dengan garam laut."
+ },
+ "ui_kuta": {
+  "title": "Menu dengan harga · HWS & Darkside Lounge Bar Kuta",
+  "h1": "Menu · Kuta",
+  "lead": "Shisha, minuman, makanan dan dessert di lounge kami di Jl. Pantai Kuta, lengkap dengan harga. Pesan ke pelayan, atau reservasi meja lewat WhatsApp.",
+  "desc": "Menu HWS & Darkside Lounge Bar Kuta dengan harga: shisha Darkside, koktail, kopi, teh, jus segar, pizza, burger, pasta, kari, dan dessert."
  }
 }

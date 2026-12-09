@@ -6,6 +6,14 @@
   "lead": "Hookahs, drinks, food and desserts at our lounge on Jl. Camplung Tanduk, with prices. Order from your waiter, or book a table on WhatsApp.",
   "veg": "Veg",
   "photos_note": "Photos are for illustration only; we are taking photos of our own dishes.",
-  "sections": "Menu sections"
+  "sections": "Menu sections",
+  "to_kuta": "Kuta lounge menu →",
+  "to_sem": "Seminyak lounge menu →"
+ },
+ "ui_kuta": {
+  "title": "Menu with prices · HWS & Darkside Lounge Bar Kuta",
+  "h1": "Menu · Kuta",
+  "lead": "Hookahs, drinks, food and desserts at our lounge on Jl. Pantai Kuta, with prices. Order from your waiter, or book a table on WhatsApp.",
+  "desc": "Menu of HWS & Darkside Lounge Bar Kuta with prices: Darkside hookahs, cocktails, coffee, tea, fresh juices, pizza, burgers, pasta, curries and desserts."
  }
 }

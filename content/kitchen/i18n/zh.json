@@ -6,7 +6,9 @@
   "lead": "我们位于 Jl. Camplung Tanduk 的酒廊提供的水烟、饮品、餐点和甜品，附价格。可向服务员点单，或通过 WhatsApp 预订座位。",
   "veg": "素食",
   "photos_note": "图片仅供参考，我们正在拍摄自己的菜品照片。",
-  "sections": "菜单分类"
+  "sections": "菜单分类",
+  "to_kuta": "库塔店菜单 →",
+  "to_sem": "水明漾店菜单 →"
  },
  "groups": {
   "bites": "分享小食",
@@ -382,5 +384,11 @@
   "bar:BBQ Roasted Peanuts 150 g": "烟熏烧烤味花生。",
   "bar:Premium Roasted Cashews 120 g": "整颗烤腰果，微咸。",
   "bar:Original Salted Potato Chips": "海盐薄切薯片。"
+ },
+ "ui_kuta": {
+  "title": "菜单与价格 · HWS & Darkside Lounge Bar 库塔店",
+  "h1": "菜单 · 库塔",
+  "lead": "我们位于 Jl. Pantai Kuta 的酒廊提供的水烟、饮品、餐点和甜品，附价格。可向服务员点单，或通过 WhatsApp 预订座位。",
+  "desc": "HWS & Darkside Lounge Bar 库塔店菜单及价格：Darkside 水烟、鸡尾酒、咖啡、茶、鲜榨果汁、披萨、汉堡、意面、咖喱和甜品。"
  }
 }

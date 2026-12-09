@@ -6,7 +6,9 @@
   "lead": "Chichas, boissons, plats et desserts de notre lounge sur Jl. Camplung Tanduk, avec les prix. Commandez auprès du serveur ou réservez une table sur WhatsApp.",
   "veg": "Végé",
   "photos_note": "Photos à titre indicatif ; nous photographions nos propres plats.",
-  "sections": "Rubriques de la carte"
+  "sections": "Rubriques de la carte",
+  "to_kuta": "Carte du lounge de Kuta →",
+  "to_sem": "Carte du lounge de Seminyak →"
  },
  "groups": {
   "bites": "Snacks à partager",
@@ -382,5 +384,11 @@
   "bar:BBQ Roasted Peanuts 150 g": "Cacahuètes à l'assaisonnement barbecue fumé.",
   "bar:Premium Roasted Cashews 120 g": "Noix de cajou entières grillées, légèrement salées.",
   "bar:Original Salted Potato Chips": "Chips de pommes de terre fines au sel de mer."
+ },
+ "ui_kuta": {
+  "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",
+  "h1": "La carte · Kuta",
+  "lead": "Chichas, boissons, plats et desserts de notre lounge sur Jl. Pantai Kuta, avec les prix. Commandez auprès du serveur ou réservez une table sur WhatsApp.",
+  "desc": "La carte du HWS & Darkside Lounge Bar Kuta et ses prix : chichas Darkside, cocktails, cafés, thés, jus frais, pizzas, burgers, pâtes, currys et desserts."
  }
 }

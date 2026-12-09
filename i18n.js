@@ -885,3 +885,17 @@ ja: {
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* ---- Dec 2026: Kuta menu (/menu/kuta/), same menu as Seminyak ---- */
+(() => {
+  const X = {
+    en: { "kuta.menu": "Kuta menu →" },
+    id: { "kuta.menu": "Menu Kuta →" },
+    ru: { "kuta.menu": "Меню Куты →" },
+    fr: { "kuta.menu": "La carte de Kuta →" },
+    zh: { "kuta.menu": "库塔店菜单 →" },
+    ja: { "kuta.menu": "クタ店のメニュー →" },
+    ar: { "kuta.menu": "قائمة كوتا ←" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();

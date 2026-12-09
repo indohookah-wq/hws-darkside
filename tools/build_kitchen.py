@@ -3,7 +3,7 @@
 
 Source: content/kitchen/seminyak.json (dishes, prices, English descriptions, photos)
         content/kitchen/i18n/<lang>.json (translations of UI, group and subgroup titles, notes and descriptions)
-Output: menu/seminyak/index.html and <lang>/menu/seminyak/index.html, sitemap entries.
+Output: menu/<venue>/index.html and <lang>/menu/<venue>/index.html for venue in seminyak, kuta (same menu), sitemap entries.
 Photos: menu/seminyak/img/*.webp (cut from the kitchen's PDF on 05.12.2026, to be replaced by our own photos).
 Dish names stay in English in every language (that is how guests order them).
 
@@ -46,11 +46,16 @@ CSS = """
 .km-d{grid-column:1/-1;color:var(--muted);font-size:15px;line-height:1.5;margin-top:3px}
 .km-i.ph .km-d{grid-column:2/-1;align-self:start}
 .km-foot{color:var(--muted);font-size:14px;margin:22px 0 0}
+.km-switch{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:15px}
 """
 
 
-def path(lang):
-    return "/menu/seminyak/" if lang == "en" else f"/{lang}/menu/seminyak/"
+VENUES = ("seminyak", "kuta")  # same menu and prices in both lounges (Alex, 09.12.2026)
+UI_VENUE_KEYS = ("title", "desc", "h1", "lead")
+
+
+def path(lang, venue="seminyak"):
+    return f"/menu/{venue}/" if lang == "en" else f"/{lang}/menu/{venue}/"
 
 
 def load():
@@ -79,9 +84,15 @@ def make_t(lang, tr, missing):
     return get
 
 
-def build_page(lang, data, tr, missing):
+def build_page(lang, data, tr, missing, venue="seminyak"):
     T = make_t(lang, tr, missing)
-    ui = {k: T("ui", k, tr["en"]["ui"][k]) for k in UI_KEYS}
+    ui = {k: T("ui", k, tr["en"]["ui"][k]) for k in UI_KEYS + ["to_kuta", "to_sem"]}
+    if venue != "seminyak":
+        for k in UI_VENUE_KEYS:
+            ui[k] = tr[lang].get(f"ui_{venue}", {}).get(k) or tr["en"][f"ui_{venue}"][k]
+    pv = lambda l: path(l, venue)
+    other = "kuta" if venue == "seminyak" else "seminyak"
+    switch = f'<p><a class="km-switch" href="{path(lang, other)}">{esc(ui["to_kuta" if other == "kuta" else "to_sem"])}</a></p>'
     sizes = data["photo_size"]
 
     def img(name, cls=""):
@@ -115,7 +126,7 @@ def build_page(lang, data, tr, missing):
         body.append("".join(parts))
 
     ld = {"@context": "https://schema.org", "@type": "Menu", "name": ui["title"], "inLanguage": lang,
-          "url": SITE + path(lang), "description": ui["desc"],
+          "url": SITE + pv(lang), "description": ui["desc"],
           "hasMenuSection": [{"@type": "MenuSection", "name": T("groups", g["id"], g["title"]),
                               "hasMenuItem": [{"@type": "MenuItem", "name": it["name"],
                                                "offers": {"@type": "Offer", "price": it["price"].split("/")[0].strip().replace("K", "000"),
@@ -123,13 +134,13 @@ def build_page(lang, data, tr, missing):
                                               for s in g["subs"] for it in s["items"]]}
                              for g in data["groups"]]}
     extra = f"<style>{CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
-    h = head(lang, ui["title"], ui["desc"], path(lang), path, "website", IMG + "pizza-1.webp", extra)
-    page = (h + nav(lang, path) +
-            f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>'
+    h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", IMG + "pizza-1.webp", extra)
+    page = (h + nav(lang, pv) +
+            f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
             f'<nav class="km-nav" aria-label="{esc(ui["sections"])}">{"".join(chips)}</nav>'
             + "".join(body) +
             f'<p class="km-foot">{esc(ui["photos_note"])}</p>'
-            + cta_html(lang, "seminyak") + footer(lang))
+            + cta_html(lang, venue) + footer(lang))
     return page
 
 
@@ -143,8 +154,8 @@ def check(html, lang):
 def sitemap_update():
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     blocks = re.findall(r"  <url>.*?</url>", sm, flags=re.S)
-    keep = [b for b in blocks if "/menu/seminyak/" not in re.search(r"<loc>(.*?)</loc>", b).group(1)]
-    add = [sitemap_block(path(l), date.today().isoformat(), path) for l in LANGS]
+    keep = [b for b in blocks if not re.search(r"/menu/(seminyak|kuta)/", re.search(r"<loc>(.*?)</loc>", b).group(1))]
+    add = [sitemap_block(path(l, v), date.today().isoformat(), lambda x, v=v: path(x, v)) for v in VENUES for l in LANGS]
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -159,17 +170,17 @@ def main():
             if not (ROOT / IMG.strip("/") / p).exists():
                 sys.exit(f"missing photo {p}")
     missing = []
-    pages = {lang: build_page(lang, data, tr, missing) for lang in LANGS}
+    pages = {(lang, v): build_page(lang, data, tr, missing, v) for v in VENUES for lang in LANGS}
     if missing and not draft:
         sys.exit(f"{len(missing)} missing translations, first: {missing[:5]}")
-    for lang, html in pages.items():
+    for (lang, v), html in pages.items():
         check(html, lang)
-        out = ROOT / path(lang).strip("/") / "index.html"
+        out = ROOT / path(lang, v).strip("/") / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
     sitemap_update()
     n = sum(len(s["items"]) for g in data["groups"] for s in g["subs"])
-    print(f"OK: kitchen menu, {n} dishes, {len(LANGS)} languages" + (f", {len(missing)} missing translations (draft)" if missing else ""))
+    print(f"OK: menu, {n} items, {len(VENUES)} lounges x {len(LANGS)} languages" + (f", {len(missing)} missing translations (draft)" if missing else ""))
 
 
 if __name__ == "__main__":
