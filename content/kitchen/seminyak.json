@@ -22,21 +22,21 @@
        "name": "Electric Happy Hour 1",
        "price": "250K",
        "desc": "Tuesday to Friday, order between 15:00 and 19:00. One 50-minute session on an electronic hookah plus one drink of your choice: Americano (hot or iced), Coca-Cola, Coca-Cola Zero, Sprite, Fanta, Schweppes Tonic, or still or sparkling water.",
-       "photo": null
+       "photo": "g-hk-electronic-hookah.webp"
       },
       {
        "key": "offer:ehh2",
        "name": "Electric Happy Hour 2",
        "price": "450K",
        "desc": "Tuesday to Friday, order between 15:00 and 19:00. Two electronic hookah bowls, 50 minutes each, one after the other or shared with friends, plus two drinks from the same list.",
-       "photo": null
+       "photo": "g-hk-electronic-hookah.webp"
       },
       {
        "key": "offer:6th",
        "name": "Every 6th hookah free",
        "price": "",
        "desc": "For regulars: every hookah gets a stamp on your loyalty card, and the sixth one is on us.",
-       "photo": null
+       "photo": "g-hk-classic.webp"
       }
      ]
     }
@@ -56,56 +56,56 @@
        "key": "hk:Express Hookah",
        "name": "Express Hookah",
        "price": "165K",
-       "desc": "A quick 25–35 minute session for a short break.",
+       "desc": "A quick 25–35 minute session for a short break: a light smoke before dinner, between meetings or on your way out. The shisha master asks how strong you like it.",
        "photo": "g-hk-express-hookah.webp"
       },
       {
        "key": "hk:Classic",
        "name": "Classic",
        "price": "250K",
-       "desc": "60–80 minutes on a blend of Al Fakher and Adalya. Smooth and steady.",
+       "desc": "Our everyday hookah: 60–80 minutes on a blend of Al Fakher and Adalya, smooth and steady from the first puff to the last. A good choice if you are new to shisha.",
        "photo": "g-hk-classic.webp"
       },
       {
        "key": "hk:Signature Mix",
        "name": "Signature Mix",
        "price": "300K",
-       "desc": "Our curated Darkside blends, the juiciest mixes from the catalog.",
+       "desc": "Our curated Darkside blends: the juiciest, most popular mixes from our Mixbook catalog, put together by the team. Tell the shisha master which flavours you like.",
        "photo": "g-hk-signature-mix.webp"
       },
       {
        "key": "hk:Premium Hookah",
        "name": "Premium Hookah",
        "price": "300K",
-       "desc": "Your own mix built with our Brand Chef on elite Darkside tobacco, from fruity to extra strong.",
+       "desc": "Your own mix, built together with our Brand Chef on elite Darkside tobacco, from light and fruity to extra strong. For guests who know what they want, or want to discover something new.",
        "photo": "g-hk-premium-hookah.webp"
       },
       {
        "key": "hk:Fruit Hookah",
        "name": "Fruit Hookah",
        "price": "350K",
-       "desc": "50–65 minutes on a fresh fruit bowl: dragon fruit, pineapple, orange, lemon, apple or grapefruit.",
+       "desc": "50–65 minutes with the bowl carved from a fresh fruit: dragon fruit, pineapple, orange, lemon, apple or grapefruit. The fruit adds natural aroma and makes the smoke softer.",
        "photo": "g-hk-fruit-hookah.webp"
       },
       {
        "key": "hk:Electronic Hookah",
        "name": "Electronic Hookah",
        "price": "350K",
-       "desc": "A steady 45-minute session on Darkside tobacco, no coals.",
+       "desc": "A steady 45-minute session on Darkside tobacco with electric heating instead of coals: no coal smell, even flavour all the way through.",
        "photo": "g-hk-electronic-hookah.webp"
       },
       {
        "key": "hk:Tea & Cloud Harmony Set",
        "name": "Tea & Cloud Harmony Set",
        "price": "400K",
-       "desc": "Electronic hookah with no combustion, paired with premium Chinese tea.",
+       "desc": "An electronic hookah with no combustion, paired with premium Chinese tea from our tea list. A calm set for slow conversations.",
        "photo": "g-hk-tea-cloud-harmony-set.webp"
       },
       {
        "key": "hk:Tropical Pineapple Combo",
        "name": "Tropical Pineapple Combo",
        "price": "400K",
-       "desc": "Shisha in a fresh mini pineapple with a pineapple cocktail on BOOGE arak, or a non-alcoholic version.",
+       "desc": "Shisha served in a fresh mini pineapple, plus a pineapple cocktail on BOOGE arak, or an alcohol-free version. A tropical set that looks great on the table.",
        "photo": "g-hk-tropical-pineapple-combo.webp"
       }
      ]
@@ -126,91 +126,91 @@
        "key": "bar:Classic Mojito",
        "name": "Classic Mojito",
        "price": "125K",
-       "desc": "Light rum, fresh mint, lime, a touch of sweetness and soda.",
+       "desc": "The Cuban classic: light rum muddled with fresh mint and lime, a touch of sweetness, topped with soda over crushed ice. Fresh and easy.",
        "photo": "g-bar-classic-mojito.webp"
       },
       {
        "key": "bar:Blue Fire (Blue Lagoon)",
        "name": "Blue Fire (Blue Lagoon)",
        "price": "125K",
-       "desc": "Vodka, Blue Curaçao and fresh lemon juice with a citrus fizz.",
+       "desc": "Bright blue and citrusy: vodka with Blue Curaçao and fresh lemon juice, topped with fizz. Sweet-sour and refreshing.",
        "photo": "g-bar-blue-fire-blue-lagoon.webp"
       },
       {
        "key": "bar:Strawberry Daiquiri",
        "name": "Strawberry Daiquiri",
        "price": "125K",
-       "desc": "Frozen cocktail with white rum, strawberry and fresh lime.",
+       "desc": "A frozen cocktail of white rum, strawberries and fresh lime, blended with ice into a smooth, fruity slush.",
        "photo": "g-bar-strawberry-daiquiri.webp"
       },
       {
        "key": "bar:Japanese Iced Tea",
        "name": "Japanese Iced Tea",
        "price": "125K",
-       "desc": "A Long Island-style mix with melon liqueur.",
+       "desc": "A Long Island-style mix with melon liqueur: bright green, sweet-sour and stronger than it looks.",
        "photo": "g-bar-japanese-iced-tea.webp"
       },
       {
        "key": "bar:Long Island Iced Tea",
        "name": "Long Island Iced Tea",
        "price": "125K",
-       "desc": "Five spirits balanced with cola and fresh lemon juice.",
+       "desc": "The famous five-spirit classic, balanced with cola and fresh lemon juice. Tastes like iced tea, but it is a strong cocktail.",
        "photo": "g-bar-long-island-iced-tea.webp"
       },
       {
        "key": "bar:Margarita",
        "name": "Margarita",
        "price": "125K",
-       "desc": "Tequila and freshly squeezed lime juice.",
+       "desc": "Tequila shaken with freshly squeezed lime juice: the Mexican classic, tart and clean.",
        "photo": "g-bar-margarita.webp"
       },
       {
        "key": "bar:Mai Tai",
        "name": "Mai Tai",
        "price": "125K",
-       "desc": "Light and dark rum, almond notes and fresh lime.",
+       "desc": "A tiki classic: light and dark rum with almond notes and fresh lime. Fruity, nutty and tropical.",
        "photo": "g-bar-mai-tai.webp"
       },
       {
        "key": "bar:Negroni Sbagliato",
        "name": "Negroni Sbagliato",
        "price": "125K",
-       "desc": "Gin, Campari and sweet vermouth.",
+       "desc": "Gin, Campari and sweet vermouth: bittersweet and aromatic, an Italian aperitivo classic.",
        "photo": "g-bar-negroni-sbagliato.webp"
       },
       {
        "key": "bar:Classic Cosmopolitan",
        "name": "Classic Cosmopolitan",
        "price": "125K",
-       "desc": "Vodka classic with cranberry and fresh lime.",
+       "desc": "The vodka classic with cranberry and fresh lime, served in a martini glass. Light, tart and pink.",
        "photo": "g-bar-classic-cosmopolitan.webp"
       },
       {
        "key": "bar:Classic Gin & Tonic",
        "name": "Classic Gin & Tonic",
        "price": "125K",
-       "desc": "Dry gin, ice-cold tonic and fresh citrus.",
+       "desc": "Dry gin and ice-cold tonic with fresh citrus: simple, crisp and refreshing.",
        "photo": "g-bar-classic-gin-tonic.webp"
       },
       {
        "key": "bar:Flaming Sambuca",
        "name": "Flaming Sambuca",
        "price": "125K",
-       "desc": "Sambuca served flaming at your table.",
+       "desc": "Sambuca set alight right at your table: a short show with an anise-flavoured shot.",
        "photo": "g-bar-flaming-sambuca.webp"
       },
       {
        "key": "bar:Neon Berry Crush (1 L pitcher)",
        "name": "Neon Berry Crush (1 L pitcher)",
        "price": "120K",
-       "desc": "1-litre strawberry mojito pitcher with mint and lime, for the table.",
+       "desc": "A 1-litre strawberry mojito pitcher with fresh mint and lime, made for sharing at the table.",
        "photo": "g-bar-neon-berry-crush-1-l-pitcher.webp"
       },
       {
        "key": "bar:Tropical Squad Goals: 3+1 set",
        "name": "Tropical Squad Goals: 3+1 set",
        "price": "333K",
-       "desc": "Mix and match four signature cocktails for your group.",
+       "desc": "Mix and match four signature cocktails for your group: order three and the fourth comes with the set.",
        "photo": "g-bar-tropical-squad-goals-3-1-set.webp"
       }
      ]
@@ -224,14 +224,14 @@
        "key": "bar:Neon Cosmopolitan",
        "name": "Neon Cosmopolitan",
        "price": "60K",
-       "desc": "Alcohol-free cosmopolitan with cranberry nectar and fresh lime.",
+       "desc": "An alcohol-free cosmopolitan with cranberry nectar and fresh lime: all the colour and tartness, no alcohol.",
        "photo": "g-bar-neon-cosmopolitan.webp"
       },
       {
        "key": "bar:Neon Virgin Mojito",
        "name": "Neon Virgin Mojito",
        "price": "60K",
-       "desc": "Alcohol-free mojito with fresh mint and lime.",
+       "desc": "An alcohol-free mojito with fresh mint, lime and soda over ice. Fresh and cooling on a hot evening.",
        "photo": "g-bar-neon-virgin-mojito.webp"
       }
      ]
@@ -329,63 +329,63 @@
        "key": "bar:Espresso 30 ml",
        "name": "Espresso 30 ml",
        "price": "35K",
-       "desc": "A single shot of espresso with a dense crema.",
+       "desc": "A single 30 ml shot of espresso with a dense golden crema.",
        "photo": "g-bar-espresso-30-ml.webp"
       },
       {
        "key": "bar:Double Espresso",
        "name": "Double Espresso",
        "price": "70K",
-       "desc": "Two shots of espresso.",
+       "desc": "Two shots of espresso in one cup, for a stronger kick.",
        "photo": "g-bar-double-espresso.webp"
       },
       {
        "key": "bar:Americano",
        "name": "Americano",
        "price": "45K",
-       "desc": "Espresso topped with hot water.",
+       "desc": "Espresso topped with hot water: a lighter, longer black coffee.",
        "photo": "g-bar-americano.webp"
       },
       {
        "key": "bar:Latte 150 ml",
        "name": "Latte 150 ml",
        "price": "50K",
-       "desc": "Espresso with velvety steamed milk.",
+       "desc": "Espresso with velvety steamed milk and a thin layer of foam, 150 ml.",
        "photo": "g-bar-latte-150-ml.webp"
       },
       {
        "key": "bar:Iced Latte",
        "name": "Iced Latte",
        "price": "50K",
-       "desc": "Espresso with chilled milk over ice.",
+       "desc": "Espresso poured over chilled milk and ice: smooth and refreshing.",
        "photo": "g-bar-iced-latte.webp"
       },
       {
        "key": "bar:Bumble Coffee",
        "name": "Bumble Coffee",
        "price": "50K",
-       "desc": "Layered iced espresso drink, refreshing and bright.",
+       "desc": "A layered iced espresso drink: the coffee sits on top in its own layer. Refreshing and bright.",
        "photo": "g-bar-bumble-coffee.webp"
       },
       {
        "key": "bar:Iced Avocado Coffee",
        "name": "Iced Avocado Coffee",
        "price": "50K",
-       "desc": "Ripe avocado blended with milk, poured over ice and topped with coffee.",
+       "desc": "A Southeast Asian favourite: ripe avocado blended with milk, poured over ice and topped with coffee. Creamy, rich and filling.",
        "photo": "g-bar-iced-avocado-coffee.webp"
       },
       {
        "key": "bar:Iced Banana Coffee",
        "name": "Iced Banana Coffee",
        "price": "50K",
-       "desc": "Ripe banana blended with milk, poured over ice and topped with coffee.",
+       "desc": "Ripe banana blended with milk, poured over ice and topped with coffee: naturally sweet and creamy.",
        "photo": "g-bar-iced-banana-coffee.webp"
       },
       {
        "key": "bar:Matcha",
        "name": "Matcha",
        "price": "50K",
-       "desc": "Japanese green tea powder whisked with milk.",
+       "desc": "Japanese green tea powder whisked with milk: smooth, slightly grassy and gently energising.",
        "photo": "g-bar-matcha.webp"
       }
      ]
@@ -399,14 +399,14 @@
        "key": "bar:Fresh farm milk 50 ml",
        "name": "Fresh farm milk 50 ml",
        "price": "5K",
-       "desc": "Extra fresh milk for your coffee or tea.",
+       "desc": "Extra fresh milk, 50 ml, to add to your coffee or tea.",
        "photo": "g-bar-fresh-farm-milk-50-ml.webp"
       },
       {
        "key": "bar:Premium syrup 10 ml",
        "name": "Premium syrup 10 ml",
        "price": "7K",
-       "desc": "A shot of flavour syrup for coffee, tea or drinks.",
+       "desc": "A 10 ml shot of flavour syrup for coffee, tea or other drinks.",
        "photo": "g-bar-premium-syrup-10-ml.webp"
       }
      ]
@@ -427,49 +427,49 @@
        "key": "bar:Nai Xiang Milk Oolong",
        "name": "Nai Xiang Milk Oolong",
        "price": "100K",
-       "desc": "Creamy, smooth milk oolong.",
+       "desc": "A Taiwanese-style oolong with a natural creamy, milky aroma and a smooth, soft finish.",
        "photo": "g-bar-nai-xiang-milk-oolong.webp"
       },
       {
        "key": "bar:Da Hong Pao Vintage Oolong",
        "name": "Da Hong Pao Vintage Oolong",
        "price": "100K",
-       "desc": "Deeply roasted dark oolong with warm woody notes.",
+       "desc": "\"Big Red Robe\", a famous Wuyi rock oolong: deeply roasted, with warm woody and mineral notes.",
        "photo": "g-bar-da-hong-pao-vintage-oolong.webp"
       },
       {
        "key": "bar:Jasmine Dragon Ball",
        "name": "Jasmine Dragon Ball",
        "price": "100K",
-       "desc": "Hand-rolled green tea pearls scented with jasmine.",
+       "desc": "Hand-rolled green tea pearls scented with jasmine flowers. They slowly unfurl in hot water and give a delicate floral cup.",
        "photo": "g-bar-jasmine-dragon-ball.webp"
       },
       {
        "key": "bar:GABA Jiai \"Ruby\" Oolong",
        "name": "GABA Jiai \"Ruby\" Oolong",
        "price": "100K",
-       "desc": "Taiwanese high-mountain GABA oolong.",
+       "desc": "Taiwanese high-mountain GABA oolong: soft, fruity and gently sweet.",
        "photo": "g-bar-gaba-jiai-ruby-oolong.webp"
       },
       {
        "key": "bar:Royal Earl Grey Black Tea",
        "name": "Royal Earl Grey Black Tea",
        "price": "100K",
-       "desc": "Black tea with bergamot.",
+       "desc": "Classic black tea scented with bergamot: bright, citrusy and aromatic.",
        "photo": "g-bar-royal-earl-grey-black-tea.webp"
       },
       {
        "key": "bar:Gong Ting Palace Shu Puer",
        "name": "Gong Ting Palace Shu Puer",
        "price": "100K",
-       "desc": "Aged palace-grade shu puer, rich and earthy.",
+       "desc": "Aged palace-grade (gong ting) shu puer: dark, rich and earthy, very smooth.",
        "photo": "g-bar-gong-ting-palace-shu-puer.webp"
       },
       {
        "key": "bar:Dian Hong Premium Black Tea",
        "name": "Dian Hong Premium Black Tea",
        "price": "100K",
-       "desc": "Yunnan black tea.",
+       "desc": "Yunnan black tea: naturally sweet, with honey and malt notes.",
        "photo": "g-bar-dian-hong-premium-black-tea.webp"
       }
      ]
@@ -490,63 +490,63 @@
        "key": "bar:Dragon Fruit Fresh & Creamy",
        "name": "Dragon Fruit Fresh & Creamy",
        "price": "50K",
-       "desc": "Red dragon fruit blended until creamy, served ice-cold.",
+       "desc": "Red dragon fruit blended until creamy and served ice-cold: bright pink, lightly sweet and full of vitamins.",
        "photo": "g-bar-dragon-fruit-fresh-creamy.webp"
       },
       {
        "key": "bar:Dragon Fruit & Mango",
        "name": "Dragon Fruit & Mango",
        "price": "50K",
-       "desc": "Red dragon fruit with sweet local mango.",
+       "desc": "Red dragon fruit blended with sweet local mango: thick, fruity and tropical.",
        "photo": "g-bar-dragon-fruit-mango.webp"
       },
       {
        "key": "bar:Mango Shake",
        "name": "Mango Shake",
        "price": "50K",
-       "desc": "Creamy shake of ripe local mango.",
+       "desc": "A creamy shake of ripe local mango, thick and naturally sweet.",
        "photo": "g-bar-mango-shake.webp"
       },
       {
        "key": "bar:Orange Fresh",
        "name": "Orange Fresh",
        "price": "50K",
-       "desc": "Freshly squeezed local oranges.",
+       "desc": "Freshly squeezed local oranges, nothing added.",
        "photo": "g-bar-orange-fresh.webp"
       },
       {
        "key": "bar:Pineapple Fresh",
        "name": "Pineapple Fresh",
        "price": "50K",
-       "desc": "Fresh juice of ripe Bali pineapples.",
+       "desc": "Fresh juice of ripe Bali pineapples: sweet, slightly tart and very refreshing.",
        "photo": "g-bar-pineapple-fresh.webp"
       },
       {
        "key": "bar:Watermelon Fresh",
        "name": "Watermelon Fresh",
        "price": "50K",
-       "desc": "Fresh watermelon juice.",
+       "desc": "Fresh watermelon juice: light, sweet and thirst-quenching in the Bali heat.",
        "photo": "g-bar-watermelon-fresh.webp"
       },
       {
        "key": "bar:Velvet Melon",
        "name": "Velvet Melon",
        "price": "50K",
-       "desc": "Thick fresh melon juice.",
+       "desc": "Thick fresh melon juice with a smooth, velvety texture.",
        "photo": "g-bar-velvet-melon.webp"
       },
       {
        "key": "bar:Be the Creator",
        "name": "Be the Creator",
        "price": "60K",
-       "desc": "Your own fresh mix: pick the fruits you like.",
+       "desc": "Your own fresh mix: pick the fruits you like and we blend them for you.",
        "photo": "g-bar-be-the-creator.webp"
       },
       {
        "key": "bar:Tropical Pineapple Juice Bowl",
        "name": "Tropical Pineapple Juice Bowl",
        "price": "80K",
-       "desc": "Fresh pineapple juice served in a whole pineapple.",
+       "desc": "Fresh pineapple juice served right in a whole pineapple. Great for photos and for sharing.",
        "photo": "g-bar-tropical-pineapple-juice-bowl.webp"
       }
      ]
@@ -685,35 +685,35 @@
        "key": "Margherita",
        "name": "Margherita",
        "price": "95K",
-       "desc": "Tomato sauce, fresh mozzarella, fresh basil, extra virgin olive oil.",
+       "desc": "The Italian classic: pizza base with tomato sauce, fresh mozzarella, fresh basil leaves and a drizzle of extra virgin olive oil. Simple and always a safe choice.",
        "photo": "g-margherita.webp"
       },
       {
        "key": "Four Cheese",
        "name": "Four Cheese",
        "price": "115K",
-       "desc": "Tomato or garlic oil base, mozzarella, gorgonzola, parmesan and ricotta or provolone.",
+       "desc": "For cheese lovers: a tomato or garlic-oil base with four cheeses, mozzarella, gorgonzola, parmesan and ricotta or provolone. Creamy, rich and slightly sharp from the blue cheese.",
        "photo": "g-four-cheese.webp"
       },
       {
        "key": "Vegan Pizza",
        "name": "Vegan Pizza",
        "price": "100K",
-       "desc": "Tomato sauce, vegan cheese, bell peppers, onion, mushrooms, olives, cherry tomatoes and fresh herbs.",
+       "desc": "Fully plant-based: tomato sauce and vegan cheese topped with bell peppers, onion, mushrooms, olives, cherry tomatoes and fresh herbs.",
        "photo": "g-vegan-pizza.webp"
       },
       {
        "key": "White Pizza (Bianca)",
        "name": "White Pizza (Bianca)",
        "price": "95K",
-       "desc": "Garlic-infused olive oil, ricotta, mozzarella, parmesan and fresh herbs, no tomato sauce.",
+       "desc": "A white pizza with no tomato sauce: garlic-infused olive oil, ricotta, mozzarella, parmesan and fresh herbs. Light, creamy and garlicky.",
        "photo": "g-white-pizza-bianca.webp"
       },
       {
        "key": "Pesto Pizza",
        "name": "Pesto Pizza",
        "price": "125K",
-       "desc": "Basil pesto, mozzarella, cherry tomatoes, parmesan and pine nuts.",
+       "desc": "Green basil pesto instead of tomato sauce, with mozzarella, cherry tomatoes, parmesan and pine nuts. Fresh, herby and nutty.",
        "photo": "g-pesto-pizza.webp"
       }
      ]
@@ -727,49 +727,49 @@
        "key": "Hawaiian: Chicken / Seafood",
        "name": "Hawaiian: Chicken / Seafood",
        "price": "110K / 150K",
-       "desc": "Tomato sauce, mozzarella, diced chicken, pineapple, sweet corn or bell peppers.",
+       "desc": "Sweet and savoury: tomato sauce, mozzarella and pineapple with diced chicken or seafood, plus sweet corn or bell peppers. Choose chicken or seafood when you order.",
        "photo": "g-hawaiian-chicken-seafood.webp"
       },
       {
        "key": "Chicken Pizza",
        "name": "Chicken Pizza",
        "price": "115K",
-       "desc": "Tomato sauce, mozzarella, seasoned grilled chicken, onion and bell peppers.",
+       "desc": "Tomato sauce and mozzarella topped with seasoned grilled chicken, onion and bell peppers. A filling, crowd-pleasing pizza.",
        "photo": "g-chicken-pizza.webp"
       },
       {
        "key": "Seafood Lover",
        "name": "Seafood Lover",
        "price": "125K",
-       "desc": "Tomato or garlic sauce, mozzarella, mixed seafood (shrimp, squid, fish or mussels), garlic and parsley.",
+       "desc": "For seafood fans: tomato or garlic sauce, mozzarella and mixed seafood (shrimp, squid, fish or mussels), finished with garlic and parsley.",
        "photo": "g-seafood-lover.webp"
       },
       {
        "key": "Mix Meat",
        "name": "Mix Meat",
        "price": "150K",
-       "desc": "Tomato sauce, mozzarella, pepperoni, chicken, lamb and sausages.",
+       "desc": "The meatiest pizza on the menu: tomato sauce and mozzarella with pepperoni, chicken, lamb and sausages.",
        "photo": "g-mix-meat.webp"
       },
       {
        "key": "Salami Pizza",
        "name": "Salami Pizza",
        "price": "130K",
-       "desc": "Tomato sauce, mozzarella, sliced chicken salami and herbs.",
+       "desc": "Tomato sauce and mozzarella topped with sliced chicken salami and herbs.",
        "photo": "g-salami-pizza.webp"
       },
       {
        "key": "Lamb Pizza",
        "name": "Lamb Pizza",
        "price": "135K",
-       "desc": "Tomato sauce, mozzarella, seasoned roasted lamb, onion and bell peppers.",
+       "desc": "Tomato sauce and mozzarella with seasoned roasted lamb, onion and bell peppers: hearty and aromatic.",
        "photo": "g-lamb-pizza.webp"
       },
       {
        "key": "Prawn Pizza",
        "name": "Prawn Pizza",
        "price": "150K",
-       "desc": "Tomato or garlic butter sauce, mozzarella, fresh prawns, garlic, fresh herbs and lemon.",
+       "desc": "Tomato or garlic butter sauce, mozzarella and fresh prawns, finished with garlic, fresh herbs and a squeeze of lemon.",
        "photo": "g-prawn-pizza.webp"
       }
      ]
@@ -790,35 +790,35 @@
        "key": "Crispy Chicken Burger",
        "name": "Crispy Chicken Burger",
        "price": "95K",
-       "desc": "Crispy fried chicken breast, lettuce, tomato, mayonnaise or burger sauce.",
+       "desc": "Crispy fried chicken breast in a soft bun with lettuce, tomato and mayonnaise or burger sauce. Crunchy outside, juicy inside.",
        "photo": "g-crispy-chicken-burger.webp"
       },
       {
        "key": "Grilled Chicken Burger",
        "name": "Grilled Chicken Burger",
        "price": "120K",
-       "desc": "Grilled chicken breast, lettuce, tomato, onion and special sauce.",
+       "desc": "Grilled chicken breast in a bun with lettuce, tomato, onion and a special sauce. A lighter burger without frying.",
        "photo": "g-grilled-chicken-burger.webp"
       },
       {
        "key": "Crispy Fish Burger",
        "name": "Crispy Fish Burger",
        "price": "130K",
-       "desc": "Crispy breaded fish fillet, lettuce and tartar sauce.",
+       "desc": "A crispy breaded fish fillet in a bun with lettuce and creamy tartar sauce.",
        "photo": "g-crispy-fish-burger.webp"
       },
       {
        "key": "Grilled Fish Burger",
        "name": "Grilled Fish Burger",
        "price": "135K",
-       "desc": "Grilled fish fillet, lettuce, tomato, tartar or herb sauce.",
+       "desc": "Grilled fish fillet in a bun with lettuce, tomato and tartar or herb sauce. Light and fresh.",
        "photo": "g-grilled-fish-burger.webp"
       },
       {
        "key": "Grilled Lamb Burger",
        "name": "Grilled Lamb Burger",
        "price": "155K",
-       "desc": "Lamb patty with garlic and herbs, lettuce, tomato, onion and house sauce or tzatziki.",
+       "desc": "A juicy lamb patty seasoned with garlic and herbs, with lettuce, tomato, onion and house sauce or tzatziki.",
        "photo": "g-grilled-lamb-burger.webp"
       }
      ]
@@ -832,28 +832,28 @@
        "key": "Triple Decker Club Sandwich",
        "name": "Triple Decker Club Sandwich",
        "price": "120K",
-       "desc": "Toasted bread, grilled chicken, bacon or ham, fried egg, lettuce, tomato and mayonnaise.",
+       "desc": "Three layers of toasted bread with grilled chicken, bacon or ham, fried egg, lettuce, tomato and mayonnaise. A big, classic club.",
        "photo": "g-triple-decker-club-sandwich.webp"
       },
       {
        "key": "Chicken Pesto Ciabatta Melt",
        "name": "Chicken Pesto Ciabatta Melt",
        "price": "120K",
-       "desc": "Ciabatta, sliced chicken, basil pesto, melted cheese and tomato.",
+       "desc": "Toasted ciabatta with sliced chicken, basil pesto, melted cheese and tomato. Warm, cheesy and herby.",
        "photo": "g-chicken-pesto-ciabatta-melt.webp"
       },
       {
        "key": "Chicken Philly Cheesesteak",
        "name": "Chicken Philly Cheesesteak",
        "price": "120K",
-       "desc": "Sub roll, sliced chicken, melted cheese, bell peppers and onion.",
+       "desc": "Inspired by the Philadelphia classic: a soft sub roll filled with sliced chicken, melted cheese, sautéed bell peppers and onion.",
        "photo": "g-chicken-philly-cheesesteak.webp"
       },
       {
        "key": "Lamb Sandwich",
        "name": "Lamb Sandwich",
        "price": "145K",
-       "desc": "Bread or sub roll, seasoned lamb or pork slices, lettuce, tomato and sauce.",
+       "desc": "Bread or sub roll with seasoned lamb or pork slices, lettuce, tomato and sauce. Ask the team which meat is available today.",
        "photo": "g-lamb-sandwich.webp"
       }
      ]
@@ -876,28 +876,28 @@
        "key": "Spaghetti Carbonara",
        "name": "Spaghetti Carbonara",
        "price": "105K",
-       "desc": "Spaghetti, cured chicken, eggs, pecorino romano and black pepper.",
+       "desc": "Our take on the Roman classic: spaghetti with cured chicken, eggs, pecorino romano and black pepper in a silky egg-and-cheese sauce.",
        "photo": "g-spaghetti-carbonara.webp"
       },
       {
        "key": "Creamy Chicken Alfredo",
        "name": "Creamy Chicken Alfredo",
        "price": "95K",
-       "desc": "Fettuccine or spaghetti, grilled chicken breast, cream, butter, garlic, parmesan and parsley.",
+       "desc": "Fettuccine or spaghetti with grilled chicken breast in a rich sauce of cream, butter, garlic and parmesan, finished with parsley.",
        "photo": "g-creamy-chicken-alfredo.webp"
       },
       {
        "key": "Chicken Bolognese",
        "name": "Chicken Bolognese",
        "price": "100K",
-       "desc": "Spaghetti, minced chicken in rich tomato ragù, garlic, onion, carrot, herbs and parmesan.",
+       "desc": "Spaghetti with minced chicken slowly cooked in a rich tomato ragù with garlic, onion, carrot and herbs, topped with parmesan.",
        "photo": "g-chicken-bolognese.webp"
       },
       {
        "key": "Penne Arrabbiata",
        "name": "Penne Arrabbiata",
        "price": "95K",
-       "desc": "Penne, spicy tomato sauce, garlic, red chilli flakes, fresh basil and olive oil.",
+       "desc": "Penne in a spicy tomato sauce with garlic, red chilli flakes, fresh basil and olive oil. Pleasantly spicy.",
        "photo": "g-penne-arrabbiata.webp"
       }
      ]
@@ -918,14 +918,14 @@
        "key": "Caesar Salad with Chicken",
        "name": "Caesar Salad with Chicken",
        "price": "80K",
-       "desc": "Romaine lettuce, grilled chicken, croutons, parmesan and Caesar dressing.",
+       "desc": "Crisp romaine lettuce with grilled chicken, crunchy croutons and shaved parmesan, tossed in creamy Caesar dressing.",
        "photo": "g-caesar-salad-with-chicken.webp"
       },
       {
        "key": "Seafood Salad",
        "name": "Seafood Salad",
        "price": "90K",
-       "desc": "Mixed greens, fresh seafood (shrimp, squid, fish), cherry tomatoes and vinaigrette.",
+       "desc": "Mixed greens with fresh seafood (shrimp, squid, fish), cherry tomatoes and a light vinaigrette.",
        "photo": "g-seafood-salad.webp"
       }
      ]
@@ -939,21 +939,21 @@
        "key": "Green Salad",
        "name": "Green Salad",
        "price": "30K",
-       "desc": "Fresh cucumber, carrot, tomato, lemon and herbs.",
+       "desc": "A fresh, simple salad of cucumber, carrot and tomato with lemon and herbs. Light and vegetarian.",
        "photo": "salads-1.webp"
       },
       {
        "key": "Cucumber Salad",
        "name": "Cucumber Salad",
        "price": "25K",
-       "desc": "Sliced cucumber tossed with lemon juice and mild spices.",
+       "desc": "Sliced cucumber tossed with lemon juice and mild spices: cooling and light, good next to spicy Indian dishes.",
        "photo": null
       },
       {
        "key": "Kachumber Salad",
        "name": "Kachumber Salad",
        "price": "30K",
-       "desc": "Finely chopped tomato, cucumber, onion and coriander with lemon.",
+       "desc": "An Indian chopped salad: finely diced tomato, cucumber and onion with fresh coriander and lemon. Fresh and crunchy.",
        "photo": null
       }
      ]
@@ -974,42 +974,42 @@
        "key": "Classic French Fries",
        "name": "Classic French Fries",
        "price": "50K",
-       "desc": "Russet potatoes, vegetable oil, sea salt.",
+       "desc": "Golden fries from russet potatoes, cooked in vegetable oil and seasoned with sea salt. Great with one of our dips.",
        "photo": "g-classic-french-fries.webp"
       },
       {
        "key": "Cheese Fries",
        "name": "Cheese Fries",
        "price": "55K",
-       "desc": "Crispy fries with melted cheddar sauce, parmesan and chives.",
+       "desc": "Crispy fries smothered in melted cheddar sauce, topped with parmesan and chives. Made for sharing.",
        "photo": "g-cheese-fries.webp"
       },
       {
        "key": "Potato Wedges",
        "name": "Potato Wedges",
        "price": "55K",
-       "desc": "Skin-on potato wedges with olive oil, paprika, garlic, oregano and sea salt.",
+       "desc": "Skin-on potato wedges roasted with olive oil, paprika, garlic, oregano and sea salt: crisp edges, fluffy inside.",
        "photo": "g-potato-wedges.webp"
       },
       {
        "key": "Onion Rings",
        "name": "Onion Rings",
        "price": "50K",
-       "desc": "White onion rings in seasoned batter and breadcrumbs.",
+       "desc": "White onion rings in seasoned batter and breadcrumbs, fried until golden and crunchy.",
        "photo": "g-onion-rings.webp"
       },
       {
        "key": "Garlic Bread / Cheese Garlic Bread",
        "name": "Garlic Bread / Cheese Garlic Bread",
        "price": "50K / 55K",
-       "desc": "Toasted baguette with roasted garlic butter and parsley; cheese version with mozzarella and cheddar.",
+       "desc": "Toasted baguette with roasted garlic butter and parsley. The cheese version is topped with melted mozzarella and cheddar.",
        "photo": "g-garlic-bread-cheese-garlic-bread.webp"
       },
       {
        "key": "Bruschetta",
        "name": "Bruschetta",
        "price": "55K",
-       "desc": "Grilled sourdough or baguette with Roma tomatoes, fresh basil, garlic, olive oil and balsamic glaze.",
+       "desc": "Grilled sourdough or baguette topped with diced Roma tomatoes, fresh basil, garlic and olive oil, finished with balsamic glaze.",
        "photo": "g-bruschetta.webp"
       }
      ]
@@ -1023,35 +1023,35 @@
        "key": "Chicken Nuggets (6 pcs)",
        "name": "Chicken Nuggets (6 pcs)",
        "price": "55K",
-       "desc": "Minced chicken breast in crispy panko breadcrumbs.",
+       "desc": "Six nuggets of minced chicken breast in crispy panko breadcrumbs. Kids love them, adults too.",
        "photo": "g-chicken-nuggets-6-pcs.webp"
       },
       {
        "key": "BBQ Wings (6 pcs)",
        "name": "BBQ Wings (6 pcs)",
        "price": "60K",
-       "desc": "Chicken wings with smoky barbecue glaze, sesame seeds and spring onion.",
+       "desc": "Six chicken wings in a sticky, smoky barbecue glaze, sprinkled with sesame seeds and spring onion.",
        "photo": "g-bbq-wings-6-pcs.webp"
       },
       {
        "key": "Chicken Wings Original (6 pcs)",
        "name": "Chicken Wings Original (6 pcs)",
        "price": "55K",
-       "desc": "Crispy chicken wings with garlic-herb seasoning, salt and black pepper.",
+       "desc": "Six crispy chicken wings with garlic-herb seasoning, salt and black pepper. Simple and moreish.",
        "photo": "g-chicken-wings-original-6-pcs.webp"
       },
       {
        "key": "Fish Finger & Chips",
        "name": "Fish Finger & Chips",
        "price": "99K",
-       "desc": "Breaded white fish fillet (dory or cod), French fries, tartar sauce and lemon.",
+       "desc": "Breaded white fish fillet (dory or cod) with French fries, tartar sauce and a lemon wedge. A British pub classic.",
        "photo": "g-fish-finger-chips.webp"
       },
       {
        "key": "Prawn Cocktail",
        "name": "Prawn Cocktail",
        "price": "85K",
-       "desc": "Poached prawns, crisp iceberg lettuce and Marie Rose sauce.",
+       "desc": "A retro classic: poached prawns on crisp iceberg lettuce with pink Marie Rose sauce.",
        "photo": "g-prawn-cocktail.webp"
       }
      ]
@@ -1065,21 +1065,21 @@
        "key": "Garlic Aioli",
        "name": "Garlic Aioli",
        "price": "20K",
-       "desc": "Mayonnaise, roasted garlic, lemon juice, olive oil and black pepper.",
+       "desc": "Creamy dip of mayonnaise, roasted garlic, lemon juice, olive oil and black pepper. Great with fries and wings.",
        "photo": "g-garlic-aioli.webp"
       },
       {
        "key": "Sriracha Mayo",
        "name": "Sriracha Mayo",
        "price": "20K",
-       "desc": "Mayonnaise, sriracha chilli sauce, lime juice and a pinch of garlic.",
+       "desc": "Spicy-creamy dip of mayonnaise, sriracha chilli sauce, lime juice and a pinch of garlic.",
        "photo": "g-sriracha-mayo.webp"
       },
       {
        "key": "Smoky BBQ",
        "name": "Smoky BBQ",
        "price": "20K",
-       "desc": "Tomato, brown sugar, apple cider vinegar, smoked paprika and Worcestershire sauce.",
+       "desc": "Rich, smoky barbecue dip of tomato, brown sugar, apple cider vinegar, smoked paprika and Worcestershire sauce.",
        "photo": "g-smoky-bbq.webp"
       }
      ]
@@ -1100,56 +1100,56 @@
        "key": "Paneer Pakoda",
        "name": "Paneer Pakoda",
        "price": "70K",
-       "desc": "Cottage cheese slices dipped in spiced gram flour batter and fried until golden.",
+       "desc": "Slices of paneer (fresh Indian cottage cheese) dipped in spiced gram-flour batter and fried until golden. Crisp outside, soft and milky inside.",
        "photo": null
       },
       {
        "key": "Aloo Pakora",
        "name": "Aloo Pakora",
        "price": "55K",
-       "desc": "Crispy potato fritters in spiced gram flour batter.",
+       "desc": "Crispy potato fritters in spiced gram-flour batter: a classic Indian street snack.",
        "photo": null
       },
       {
        "key": "Mix Bhaji",
        "name": "Mix Bhaji",
        "price": "65K",
-       "desc": "Assorted vegetables dipped in chickpea flour batter and fried until crunchy.",
+       "desc": "Assorted vegetables dipped in chickpea-flour batter and fried until crunchy. A crispy vegetarian starter to share.",
        "photo": null
       },
       {
        "key": "Onion Bhaji",
        "name": "Onion Bhaji",
        "price": "55K",
-       "desc": "Sliced onions mixed with gram flour, herbs and spices, fried crispy.",
+       "desc": "Sliced onions mixed with gram flour, herbs and spices, fried into crispy, lacy fritters. One of India's best-loved snacks.",
        "photo": null
       },
       {
        "key": "Vegetable Samosa",
        "name": "Vegetable Samosa",
        "price": "60K",
-       "desc": "Crispy pastry filled with spiced potatoes, peas and traditional masala.",
+       "desc": "Golden, crispy pastry triangles filled with spiced potatoes, green peas and traditional masala.",
        "photo": null
       },
       {
        "key": "Aloo Chaat / Channa",
        "name": "Aloo Chaat / Channa",
        "price": "55K",
-       "desc": "Tangy-sweet street-style snack with potatoes or chickpeas, chutneys, onion, tomato and spices.",
+       "desc": "Chaat is India's favourite street snack: potatoes or chickpeas tossed with sweet and tangy chutneys, onion, tomato and spices. Sweet, sour and spicy in every bite.",
        "photo": null
       },
       {
        "key": "Pani Puri (5 pcs)",
        "name": "Pani Puri (5 pcs)",
        "price": "50K",
-       "desc": "Crisp shells filled with a savoury potato mix and zesty flavoured water.",
+       "desc": "Five crisp, hollow puri shells filled with a savoury potato mix and zesty flavoured water. Eat each one whole, in one bite.",
        "photo": null
       },
       {
        "key": "Hara Bhara Kebab",
        "name": "Hara Bhara Kebab",
        "price": "60K",
-       "desc": "Pan-fried patties of spinach, peas, potato and aromatic spices.",
+       "desc": "Green vegetarian patties of spinach, peas and potato with aromatic spices, pan-fried until crisp. The name means \"full of greens\".",
        "photo": null
       }
      ]
@@ -1163,28 +1163,28 @@
        "key": "Chicken Pakora",
        "name": "Chicken Pakora",
        "price": "80K",
-       "desc": "Chicken pieces in gram flour batter with chilli powder, deep fried.",
+       "desc": "Pieces of chicken coated in gram-flour batter with chilli powder and deep-fried until crunchy.",
        "photo": null
       },
       {
        "key": "Chicken Samosa",
        "name": "Chicken Samosa",
        "price": "75K",
-       "desc": "Crispy pastry filled with minced chicken, onion and garam masala.",
+       "desc": "Crispy pastry triangles filled with minced chicken, onion and garam masala.",
        "photo": null
       },
       {
        "key": "Prawns Koliwada",
        "name": "Prawns Koliwada",
        "price": "109K",
-       "desc": "Prawns marinated with chilli powder, garlic paste, lemon juice and gram flour.",
+       "desc": "A Mumbai fishermen's recipe: prawns marinated with chilli powder, garlic paste and lemon juice, coated in gram flour and fried crisp.",
        "photo": null
       },
       {
        "key": "Fish Koliwada",
        "name": "Fish Koliwada",
        "price": "105K",
-       "desc": "Fish fillet marinated with red chilli, ginger-garlic paste and gram flour batter.",
+       "desc": "Mumbai-style fried fish: fillet marinated with red chilli and ginger-garlic paste, coated in gram-flour batter and fried until crisp.",
        "photo": null
       }
      ]
@@ -1205,42 +1205,42 @@
        "key": "Chilli Paneer",
        "name": "Chilli Paneer",
        "price": "90K",
-       "desc": "Paneer cubes sautéed with capsicum, onion, garlic, chilli and soy sauce.",
+       "desc": "An Indo-Chinese favourite: cubes of paneer sautéed with capsicum, onion, garlic, chilli and soy sauce. Spicy, savoury and a little sticky.",
        "photo": "indo-chinese-starters-1.webp"
       },
       {
        "key": "Chilli Mushroom",
        "name": "Chilli Mushroom",
        "price": "85K",
-       "desc": "Fresh mushrooms tossed with garlic, chilli, soy sauce and capsicum.",
+       "desc": "Fresh mushrooms tossed in the wok with garlic, chilli, soy sauce and capsicum.",
        "photo": null
       },
       {
        "key": "Chilli Potato",
        "name": "Chilli Potato",
        "price": "65K",
-       "desc": "Crispy fried potato strips tossed in spicy chilli-garlic sauce.",
+       "desc": "Crispy fried potato strips tossed in a spicy chilli-garlic sauce. Crunchy, sticky and addictive.",
        "photo": null
       },
       {
        "key": "Veg Manchurian",
        "name": "Veg Manchurian",
        "price": "75K",
-       "desc": "Cabbage and carrot dumplings in a tangy soy-garlic sauce.",
+       "desc": "Indo-Chinese vegetable dumplings of cabbage and carrot in a tangy soy-garlic sauce.",
        "photo": null
       },
       {
        "key": "Veg Crispy",
        "name": "Veg Crispy",
        "price": "75K",
-       "desc": "Crispy fried vegetables in corn flour batter and spices.",
+       "desc": "Mixed vegetables coated in a light corn-flour batter with spices and fried until crispy.",
        "photo": null
       },
       {
        "key": "Paneer Crispy",
        "name": "Paneer Crispy",
        "price": "90K",
-       "desc": "Cottage cheese cubes in corn flour batter, fried and tossed in chilli sauce.",
+       "desc": "Cubes of paneer in corn-flour batter, fried until crisp and tossed in chilli sauce.",
        "photo": null
       }
      ]
@@ -1254,49 +1254,49 @@
        "key": "Chicken Chilli",
        "name": "Chicken Chilli",
        "price": "95K",
-       "desc": "Chicken cubes sautéed with garlic, capsicum and chilli soy sauce.",
+       "desc": "Chicken cubes sautéed with garlic, capsicum and chilli soy sauce: the Indo-Chinese classic.",
        "photo": null
       },
       {
        "key": "Chicken Lollipop Fry",
        "name": "Chicken Lollipop Fry",
        "price": "90K",
-       "desc": "Crispy fried chicken wings marinated with spices and herbs.",
+       "desc": "Chicken wings shaped into \"lollipops\", marinated with spices and herbs and fried until crispy. Easy to eat with your hands.",
        "photo": null
       },
       {
        "key": "Chicken Lollipop Schezwan",
        "name": "Chicken Lollipop Schezwan",
        "price": "95K",
-       "desc": "Fried chicken lollipops tossed in spicy Schezwan sauce.",
+       "desc": "Crispy fried chicken lollipops tossed in spicy Schezwan sauce, for those who like it hot.",
        "photo": null
       },
       {
        "key": "Chicken 65",
        "name": "Chicken 65",
        "price": "95K",
-       "desc": "Chicken marinated with yogurt, curry leaves, chilli powder and spices.",
+       "desc": "A famous South Indian starter: chicken marinated with yogurt, curry leaves, chilli powder and spices, then fried. Spicy and aromatic.",
        "photo": null
       },
       {
        "key": "Kung Pao Chicken",
        "name": "Kung Pao Chicken",
        "price": "95K",
-       "desc": "Chicken stir-fried with peanuts, dried chilli and soy sauce.",
+       "desc": "Chicken stir-fried with peanuts, dried chilli and soy sauce: savoury, nutty and a little spicy.",
        "photo": null
       },
       {
        "key": "Fish Chilli",
        "name": "Fish Chilli",
        "price": "105K",
-       "desc": "Fish fillet tossed with garlic, capsicum and chilli sauce.",
+       "desc": "Fish fillet tossed in the wok with garlic, capsicum and chilli sauce.",
        "photo": null
       },
       {
        "key": "Prawn Chilli",
        "name": "Prawn Chilli",
        "price": "109K",
-       "desc": "Fresh prawns cooked with soy sauce, garlic and chilli sauce.",
+       "desc": "Fresh prawns cooked with soy sauce, garlic and chilli sauce: spicy, garlicky and juicy.",
        "photo": null
       }
      ]
@@ -1317,28 +1317,28 @@
        "key": "Paneer Tikka",
        "name": "Paneer Tikka",
        "price": "105K",
-       "desc": "Cottage cheese cubes marinated with yogurt and spices, grilled in the tandoor.",
+       "desc": "Cubes of paneer (Indian cottage cheese) marinated in yogurt and spices, then grilled in the tandoor clay oven until smoky and lightly charred.",
        "photo": null
       },
       {
        "key": "Mushroom Tikka",
        "name": "Mushroom Tikka",
        "price": "95K",
-       "desc": "Fresh mushrooms marinated with yogurt, cream and herbs, roasted in the clay oven.",
+       "desc": "Fresh mushrooms marinated in yogurt, cream and herbs, roasted in the clay oven. Juicy, smoky and vegetarian.",
        "photo": null
       },
       {
        "key": "Soya Chaap Tikka",
        "name": "Soya Chaap Tikka",
        "price": "90K",
-       "desc": "Soya protein marinated with yogurt, cream and spices, grilled in the tandoor.",
+       "desc": "Soya chaap is a meaty plant-based protein: here marinated in yogurt, cream and spices and grilled in the tandoor. A favourite with vegetarians.",
        "photo": null
       },
       {
        "key": "Babycorn Tikka",
        "name": "Babycorn Tikka",
        "price": "80K",
-       "desc": "Tender baby corn marinated with yogurt and spices, roasted in the clay oven.",
+       "desc": "Tender baby corn marinated in yogurt and spices and roasted in the clay oven: sweet, smoky and lightly spiced.",
        "photo": null
       }
      ]
@@ -1352,70 +1352,70 @@
        "key": "Chicken Tandoori / Afghani (half / full)",
        "name": "Chicken Tandoori / Afghani (half / full)",
        "price": "125K / 160K",
-       "desc": "Chicken marinated with yogurt and spices, roasted in the clay oven.",
+       "desc": "Chicken on the bone marinated in yogurt and spices and roasted in the clay oven. Tandoori is the classic spiced red version, Afghani the mild creamy one. Half or whole chicken.",
        "photo": null
       },
       {
        "key": "Chicken Tikka",
        "name": "Chicken Tikka",
        "price": "109K",
-       "desc": "Boneless chicken marinated with yogurt and tandoori spices.",
+       "desc": "Boneless chicken pieces marinated in yogurt and tandoori spices and grilled on skewers in the tandoor. Smoky, juicy, a must-try.",
        "photo": null
       },
       {
        "key": "Chicken Malai Tikka",
        "name": "Chicken Malai Tikka",
        "price": "109K",
-       "desc": "Chicken marinated with cream, cheese, yogurt and mild spices.",
+       "desc": "Chicken marinated with cream, cheese, yogurt and mild spices: soft, creamy and mild.",
        "photo": null
       },
       {
        "key": "Chicken Afghani Tikka",
        "name": "Chicken Afghani Tikka",
        "price": "109K",
-       "desc": "Chicken marinated with cream, cashew paste and mild herbs.",
+       "desc": "Chicken marinated with cream, cashew paste and mild herbs, then roasted in the clay oven. Rich, nutty and mild.",
        "photo": null
       },
       {
        "key": "Chicken Hariyali Tikka",
        "name": "Chicken Hariyali Tikka",
        "price": "109K",
-       "desc": "Chicken marinated with mint, coriander and yogurt.",
+       "desc": "\"Green\" tikka: chicken marinated with fresh mint, coriander and yogurt, grilled in the tandoor. Fresh and herby.",
        "photo": null
       },
       {
        "key": "Chicken Lasooni Tikka",
        "name": "Chicken Lasooni Tikka",
        "price": "109K",
-       "desc": "Chicken marinated with garlic, yogurt and Indian spices.",
+       "desc": "Garlic lovers' tikka: chicken marinated with plenty of garlic, yogurt and Indian spices, roasted in the clay oven.",
        "photo": null
       },
       {
        "key": "Chicken Seekh Kebab",
        "name": "Chicken Seekh Kebab",
        "price": "109K",
-       "desc": "Minced chicken mixed with herbs and grilled on skewers.",
+       "desc": "Minced chicken mixed with herbs and spices, shaped on long skewers and grilled in the tandoor.",
        "photo": null
       },
       {
        "key": "Mutton Seekh Kebab",
        "name": "Mutton Seekh Kebab",
        "price": "120K",
-       "desc": "Minced mutton blended with spices and roasted in the tandoor.",
+       "desc": "Minced mutton blended with spices, shaped on skewers and roasted in the tandoor: juicy and aromatic.",
        "photo": null
       },
       {
        "key": "Fish Tikka",
        "name": "Fish Tikka",
        "price": "109K",
-       "desc": "Boneless fresh fish marinated with yogurt and tandoori spices.",
+       "desc": "Boneless fresh fish marinated in yogurt and tandoori spices and grilled in the clay oven.",
        "photo": null
       },
       {
        "key": "Prawns Tikka / Malai Tikka",
        "name": "Prawns Tikka / Malai Tikka",
        "price": "109K",
-       "desc": "Fresh prawns marinated with yogurt and spices or a cream marinade, grilled.",
+       "desc": "Fresh prawns grilled in the tandoor, either in a spiced yogurt marinade (tikka) or a mild cream marinade (malai tikka).",
        "photo": null
       }
      ]
@@ -1436,35 +1436,35 @@
        "key": "Dal Shorba",
        "name": "Dal Shorba",
        "price": "60K",
-       "desc": "Light lentil soup with cumin, garlic, turmeric and fresh herbs.",
+       "desc": "A light, warming Indian lentil soup with cumin, garlic, turmeric and fresh herbs.",
        "photo": null
       },
       {
        "key": "Tomato Shorba",
        "name": "Tomato Shorba",
        "price": "60K",
-       "desc": "Creamy tomato soup with butter, garlic, cream and spices.",
+       "desc": "A creamy Indian-style tomato soup with butter, garlic, cream and gentle spices.",
        "photo": "g-tomato-shorba.webp"
       },
       {
        "key": "Veg Manchow Soup",
        "name": "Veg Manchow Soup",
        "price": "60K",
-       "desc": "Mixed vegetables, garlic, soy sauce, chilli and crispy noodles.",
+       "desc": "A spicy Indo-Chinese soup of mixed vegetables, garlic, soy sauce and chilli, topped with crispy fried noodles.",
        "photo": "soups-1.webp"
       },
       {
        "key": "Hot & Sour Veg Soup",
        "name": "Hot & Sour Veg Soup",
        "price": "60K",
-       "desc": "Vegetables, vinegar, chilli sauce, soy sauce and herbs.",
+       "desc": "A spicy and tangy vegetable soup with vinegar, chilli sauce, soy sauce and herbs.",
        "photo": null
       },
       {
        "key": "Sweet Corn Veg Soup",
        "name": "Sweet Corn Veg Soup",
        "price": "60K",
-       "desc": "Sweet corn, mixed vegetables, vegetable broth and light seasoning.",
+       "desc": "A mild, comforting soup of sweet corn and mixed vegetables in vegetable broth, lightly seasoned.",
        "photo": null
       }
      ]
@@ -1478,21 +1478,21 @@
        "key": "Sweet Corn Chicken Soup",
        "name": "Sweet Corn Chicken Soup",
        "price": "70K",
-       "desc": "Chicken broth with sweet corn kernels, egg drop and mild seasoning.",
+       "desc": "Chicken broth with sweet corn kernels and silky egg drop, mildly seasoned. Gentle and comforting.",
        "photo": "soups-2.webp"
       },
       {
        "key": "Chicken Manchow Soup",
        "name": "Chicken Manchow Soup",
        "price": "70K",
-       "desc": "Chicken soup with garlic, soy sauce and vegetables, topped with crispy noodles.",
+       "desc": "A spicy Indo-Chinese chicken soup with garlic, soy sauce and vegetables, topped with crispy noodles.",
        "photo": null
       },
       {
        "key": "Chicken Hot & Sour Soup",
        "name": "Chicken Hot & Sour Soup",
        "price": "70K",
-       "desc": "Spicy and tangy soup with chicken broth, vinegar, chilli sauce and vegetables.",
+       "desc": "A spicy and tangy soup on chicken broth with vinegar, chilli sauce and vegetables.",
        "photo": null
       }
      ]
@@ -1513,42 +1513,42 @@
        "key": "Mix Vegetable Curry",
        "name": "Mix Vegetable Curry",
        "price": "85K",
-       "desc": "Seasonal vegetables in onion-tomato gravy with traditional Indian spices.",
+       "desc": "Seasonal vegetables simmered in an onion-tomato gravy with traditional Indian spices. A comforting vegetarian curry, good with naan or rice.",
        "photo": null
       },
       {
        "key": "Aloo Gobhi",
        "name": "Aloo Gobhi",
        "price": "80K",
-       "desc": "Potatoes and cauliflower sautéed with turmeric, cumin and herbs.",
+       "desc": "A North Indian home classic: potatoes and cauliflower sautéed with turmeric, cumin and herbs. Golden and fragrant.",
        "photo": null
       },
       {
        "key": "Veg Jalfrezi",
        "name": "Veg Jalfrezi",
        "price": "85K",
-       "desc": "Mixed vegetables stir-fried with capsicum, tomato sauce and spices.",
+       "desc": "Mixed vegetables stir-fried with capsicum, tomato sauce and spices: a lively, slightly tangy curry.",
        "photo": null
       },
       {
        "key": "Jeera Aloo",
        "name": "Jeera Aloo",
        "price": "85K",
-       "desc": "Potatoes sautéed with cumin seeds, coriander and mild spices.",
+       "desc": "Potatoes sautéed with cumin seeds (jeera), coriander and mild spices. Simple, aromatic and perfect with dal and roti.",
        "photo": null
       },
       {
        "key": "Navratan Korma",
        "name": "Navratan Korma",
        "price": "100K",
-       "desc": "Mixed vegetables in rich cashew cream gravy with aromatic spices.",
+       "desc": "\"Nine jewels\" korma: mixed vegetables in a rich, mild cashew-cream gravy with aromatic spices.",
        "photo": null
       },
       {
        "key": "Malai Kofta",
        "name": "Malai Kofta",
        "price": "105K",
-       "desc": "Vegetable dumplings in creamy cashew-tomato gravy.",
+       "desc": "Soft vegetable dumplings (kofta) in a creamy cashew-tomato gravy. Rich, mild and a vegetarian favourite.",
        "photo": "veg-curries-1.webp"
       }
      ]
@@ -1562,63 +1562,63 @@
        "key": "Paneer Butter Masala",
        "name": "Paneer Butter Masala",
        "price": "109K",
-       "desc": "Paneer in rich tomato butter gravy with cream and spices.",
+       "desc": "Cubes of paneer in a rich tomato-butter gravy with cream and spices: the vegetarian twin of butter chicken, creamy and mild.",
        "photo": "veg-curries-2.webp"
       },
       {
        "key": "Paneer Tikka Masala",
        "name": "Paneer Tikka Masala",
        "price": "109K",
-       "desc": "Grilled paneer in spiced onion-tomato curry.",
+       "desc": "Grilled paneer tikka finished in a spiced onion-tomato curry: smoky from the grill, rich from the sauce.",
        "photo": null
       },
       {
        "key": "Paneer Kadhai",
        "name": "Paneer Kadhai",
        "price": "109K",
-       "desc": "Paneer with capsicum, onion, tomatoes and kadhai spices.",
+       "desc": "Paneer cooked with capsicum, onion and tomatoes and kadhai spices, in the style of the Indian wok (kadhai).",
        "photo": null
       },
       {
        "key": "Paneer Palak",
        "name": "Paneer Palak",
        "price": "109K",
-       "desc": "Paneer cubes in creamy spinach gravy with garlic.",
+       "desc": "Cubes of paneer in a creamy spinach gravy with garlic: green, smooth and gently spiced.",
        "photo": null
       },
       {
        "key": "Paneer Bhurji",
        "name": "Paneer Bhurji",
        "price": "109K",
-       "desc": "Scrambled paneer with onion, tomato, green chilli and spices.",
+       "desc": "Scrambled paneer with onion, tomato, green chilli and spices: like Indian scrambled eggs, but made with cheese.",
        "photo": null
       },
       {
        "key": "Paneer Do Pyaza",
        "name": "Paneer Do Pyaza",
        "price": "109K",
-       "desc": "Paneer in double-onion gravy with traditional spices.",
+       "desc": "Paneer in a \"double onion\" gravy: onions cooked into the sauce and added again in chunks, with traditional spices.",
        "photo": null
       },
       {
        "key": "Paneer Achari",
        "name": "Paneer Achari",
        "price": "109K",
-       "desc": "Paneer cooked with pickling spices, tangy and spicy.",
+       "desc": "Paneer cooked with Indian pickling spices (achar): tangy, spicy and bold.",
        "photo": null
       },
       {
        "key": "Paneer Mushroom Mutter",
        "name": "Paneer Mushroom Mutter",
        "price": "109K",
-       "desc": "Paneer, mushrooms and green peas in rich onion-tomato gravy.",
+       "desc": "Paneer, mushrooms and green peas (mutter) in a rich onion-tomato gravy.",
        "photo": null
       },
       {
        "key": "Paneer Kofta",
        "name": "Paneer Kofta",
        "price": "109K",
-       "desc": "Paneer dumplings in creamy cashew-tomato gravy.",
+       "desc": "Soft paneer dumplings in a creamy cashew-tomato gravy. Rich and mild.",
        "photo": null
       }
      ]
@@ -1632,35 +1632,35 @@
        "key": "Mushroom Masala",
        "name": "Mushroom Masala",
        "price": "105K",
-       "desc": "Fresh mushrooms in onion-tomato gravy and spices.",
+       "desc": "Fresh mushrooms in an onion-tomato gravy with Indian spices. Hearty and vegetarian.",
        "photo": "veg-curries-3.webp"
       },
       {
        "key": "Mushroom Kadhai",
        "name": "Mushroom Kadhai",
        "price": "105K",
-       "desc": "Mushrooms sautéed with capsicum, onion and traditional spices.",
+       "desc": "Mushrooms sautéed with capsicum, onion and traditional kadhai spices.",
        "photo": null
       },
       {
        "key": "Mushroom Makhani",
        "name": "Mushroom Makhani",
        "price": "105K",
-       "desc": "Mushrooms in creamy tomato butter gravy.",
+       "desc": "Mushrooms in a creamy tomato-butter (makhani) gravy: mild, smooth and rich.",
        "photo": null
       },
       {
        "key": "Mushroom Babycorn Masala",
        "name": "Mushroom Babycorn Masala",
        "price": "105K",
-       "desc": "Mushrooms and baby corn in a rich spicy gravy.",
+       "desc": "Mushrooms and baby corn in a rich, spicy masala gravy.",
        "photo": null
       },
       {
        "key": "Mushroom Achari",
        "name": "Mushroom Achari",
        "price": "105K",
-       "desc": "Mushrooms cooked with tangy Indian pickle spices.",
+       "desc": "Mushrooms cooked with tangy Indian pickle spices: sour, spicy and aromatic.",
        "photo": null
       }
      ]
@@ -1674,14 +1674,14 @@
        "key": "Soya Chaap Masala",
        "name": "Soya Chaap Masala",
        "price": "95K",
-       "desc": "Soya chaap in onion-tomato gravy with garam masala.",
+       "desc": "Soya chaap, a meaty plant-based protein, in an onion-tomato gravy with garam masala.",
        "photo": "veg-curries-4.webp"
       },
       {
        "key": "Soya Chaap Korma",
        "name": "Soya Chaap Korma",
        "price": "95K",
-       "desc": "Soya chaap in rich cashew cream gravy.",
+       "desc": "Soya chaap in a rich, mild cashew-cream gravy.",
        "photo": null
       }
      ]
@@ -1695,21 +1695,21 @@
        "key": "Dal Tadka",
        "name": "Dal Tadka",
        "price": "80K",
-       "desc": "Yellow lentils tempered with cumin, garlic, butter and spices.",
+       "desc": "Yellow lentils finished with a sizzling tadka of cumin, garlic, butter and spices. Everyday Indian comfort food, best with rice or roti.",
        "photo": null
       },
       {
        "key": "Dal Fry",
        "name": "Dal Fry",
        "price": "80K",
-       "desc": "Lentils sautéed with onion, tomato, garlic and spices.",
+       "desc": "Lentils cooked with sautéed onion, tomato, garlic and spices: simple, warming and filling.",
        "photo": null
       },
       {
        "key": "Dal Makhani",
        "name": "Dal Makhani",
        "price": "85K",
-       "desc": "Slow-cooked black lentils with butter, cream and mild spices.",
+       "desc": "Black lentils slow-cooked with butter, cream and mild spices until velvety. A rich Punjabi classic.",
        "photo": "veg-curries-5.webp"
       }
      ]
@@ -1730,56 +1730,56 @@
        "key": "Chicken Curry (Home Style)",
        "name": "Chicken Curry (Home Style)",
        "price": "115K",
-       "desc": "Traditional home-style chicken curry with simple Indian spices.",
+       "desc": "Chicken curry the way it is cooked at home in India, with simple Indian spices. Comforting and not too heavy; good with rice or roti.",
        "photo": null
       },
       {
        "key": "Butter Chicken",
        "name": "Butter Chicken",
        "price": "115K",
-       "desc": "Tandoori chicken in creamy tomato butter gravy.",
+       "desc": "India's most famous curry: tandoori chicken in a creamy tomato-butter gravy. Mild, rich and loved by everyone, perfect with butter or garlic naan.",
        "photo": "chicken-1.webp"
       },
       {
        "key": "Chicken Masala",
        "name": "Chicken Masala",
        "price": "115K",
-       "desc": "Chicken cooked in rich onion-tomato masala.",
+       "desc": "Chicken cooked in a rich, thick onion-tomato masala with warm spices.",
        "photo": null
       },
       {
        "key": "Chicken Kadai",
        "name": "Chicken Kadai",
        "price": "115K",
-       "desc": "Chicken with capsicum, onion and roasted kadai spices.",
+       "desc": "Chicken with capsicum, onion and roasted kadai spices, cooked in an Indian wok.",
        "photo": null
       },
       {
        "key": "Chicken Handi",
        "name": "Chicken Handi",
        "price": "115K",
-       "desc": "Chicken slow-cooked in traditional handi-style gravy.",
+       "desc": "Chicken slow-cooked in a clay-pot (handi) style gravy: deep, rich and aromatic.",
        "photo": null
       },
       {
        "key": "Chicken Do Pyaza",
        "name": "Chicken Do Pyaza",
        "price": "115K",
-       "desc": "Chicken cooked with double onions and aromatic spices.",
+       "desc": "Chicken cooked with \"double onions\" and aromatic spices: sweet from the onions, warm from the spices.",
        "photo": null
       },
       {
        "key": "Chicken Achari",
        "name": "Chicken Achari",
        "price": "115K",
-       "desc": "Chicken cooked with tangy Indian pickle spices.",
+       "desc": "Chicken cooked with tangy Indian pickle spices: sour, spicy and full of character.",
        "photo": null
       },
       {
        "key": "Bhuna Chicken",
        "name": "Bhuna Chicken",
        "price": "115K",
-       "desc": "Chicken slow-roasted in a thick spicy masala gravy.",
+       "desc": "Chicken slow-roasted (bhuna) in a thick, spicy masala until the sauce clings to the meat.",
        "photo": null
       }
      ]
@@ -1800,56 +1800,56 @@
        "key": "Mutton Curry (Home Style)",
        "name": "Mutton Curry (Home Style)",
        "price": "130K",
-       "desc": "Mutton, onion, tomato, ginger-garlic paste, turmeric, coriander, cumin, garam masala and fresh coriander.",
+       "desc": "Home-style mutton curry with onion, tomato, ginger-garlic paste, turmeric, coriander, cumin and garam masala, finished with fresh coriander.",
        "photo": null
       },
       {
        "key": "Mutton Masala",
        "name": "Mutton Masala",
        "price": "130K",
-       "desc": "Mutton in onion-tomato masala gravy with ginger-garlic paste, red chilli and garam masala.",
+       "desc": "Mutton in a thick onion-tomato masala with ginger-garlic paste, red chilli and garam masala. Rich and spicy.",
        "photo": null
       },
       {
        "key": "Mutton Rogan Josh",
        "name": "Mutton Rogan Josh",
        "price": "130K",
-       "desc": "Mutton, yogurt, Kashmiri red chilli, ginger-garlic paste, whole spices and onion gravy.",
+       "desc": "A Kashmiri classic: mutton cooked with yogurt, Kashmiri red chilli, ginger-garlic paste and whole spices in an onion gravy. Deep red and aromatic.",
        "photo": null
       },
       {
        "key": "Mutton Handi",
        "name": "Mutton Handi",
        "price": "130K",
-       "desc": "Mutton slow-cooked with yogurt, onion, tomato, ginger-garlic paste, whole spices and herbs.",
+       "desc": "Mutton slow-cooked in the handi (clay-pot) style with yogurt, onion, tomato, ginger-garlic paste, whole spices and herbs.",
        "photo": null
       },
       {
        "key": "Mutton Kadai",
        "name": "Mutton Kadai",
        "price": "130K",
-       "desc": "Mutton, capsicum, onion, crushed coriander seeds, tomato gravy and garam masala.",
+       "desc": "Mutton with capsicum, onion and crushed coriander seeds in a tomato gravy with garam masala.",
        "photo": null
       },
       {
        "key": "Mutton Do Pyaza",
        "name": "Mutton Do Pyaza",
        "price": "130K",
-       "desc": "Mutton, double-onion gravy, tomato, ginger-garlic paste, cumin seeds and spices.",
+       "desc": "Mutton in a \"double onion\" gravy with tomato, ginger-garlic paste, cumin seeds and spices.",
        "photo": null
       },
       {
        "key": "Mutton Achari",
        "name": "Mutton Achari",
        "price": "130K",
-       "desc": "Mutton cooked with mustard oil, pickle spices, fennel seeds and onion-tomato gravy.",
+       "desc": "Mutton cooked with mustard oil, pickling spices and fennel seeds in an onion-tomato gravy: tangy and bold.",
        "photo": null
       },
       {
        "key": "Mutton Vindaloo",
        "name": "Mutton Vindaloo",
        "price": "130K",
-       "desc": "Mutton vindaloo curry.",
+       "desc": "Mutton vindaloo: a Goan-style curry, traditionally hot and tangy. For guests who like it spicy.",
        "photo": null
       }
      ]
@@ -1863,35 +1863,35 @@
        "key": "Prawns Curry (Home Style)",
        "name": "Prawns Curry (Home Style)",
        "price": "125K",
-       "desc": "Fresh prawns, onion, tomato, ginger-garlic paste, turmeric, coriander, cumin and herbs.",
+       "desc": "Fresh prawns in a home-style curry of onion, tomato, ginger-garlic paste, turmeric, coriander, cumin and herbs.",
        "photo": null
       },
       {
        "key": "Prawns Masala",
        "name": "Prawns Masala",
        "price": "125K",
-       "desc": "Prawns in thick onion-tomato masala with ginger-garlic paste and spices.",
+       "desc": "Prawns in a thick onion-tomato masala with ginger-garlic paste and spices.",
        "photo": null
       },
       {
        "key": "Prawns Kadai",
        "name": "Prawns Kadai",
        "price": "125K",
-       "desc": "Prawns, capsicum, onion, tomato gravy, crushed coriander seeds and garam masala.",
+       "desc": "Prawns with capsicum and onion in a tomato gravy with crushed coriander seeds and garam masala.",
        "photo": null
       },
       {
        "key": "Prawns Achari",
        "name": "Prawns Achari",
        "price": "125K",
-       "desc": "Prawns cooked with mustard oil, pickle spices and onion-tomato gravy.",
+       "desc": "Prawns cooked with mustard oil and pickling spices in an onion-tomato gravy: tangy and spicy.",
        "photo": null
       },
       {
        "key": "Prawns Handi",
        "name": "Prawns Handi",
        "price": "125K",
-       "desc": "Prawns in onion-tomato gravy with yogurt, ginger-garlic paste and spices.",
+       "desc": "Prawns in an onion-tomato gravy with yogurt, ginger-garlic paste and spices, handi style.",
        "photo": null
       }
      ]
@@ -1905,35 +1905,35 @@
        "key": "Fish Curry (Home Style)",
        "name": "Fish Curry (Home Style)",
        "price": "120K",
-       "desc": "Fish fillet, onion, tomato gravy, turmeric, ginger-garlic paste and coriander.",
+       "desc": "Fish fillet in a home-style onion-tomato gravy with turmeric, ginger-garlic paste and coriander.",
        "photo": null
       },
       {
        "key": "Fish Masala",
        "name": "Fish Masala",
        "price": "120K",
-       "desc": "Fish in thick onion-tomato masala with spices and herbs.",
+       "desc": "Fish in a thick onion-tomato masala with spices and herbs.",
        "photo": null
       },
       {
        "key": "Fish Kadai",
        "name": "Fish Kadai",
        "price": "120K",
-       "desc": "Fish fillet, capsicum, onion, coriander seeds and tomato gravy.",
+       "desc": "Fish fillet with capsicum, onion and coriander seeds in a tomato gravy.",
        "photo": null
       },
       {
        "key": "Fish Achari",
        "name": "Fish Achari",
        "price": "120K",
-       "desc": "Fish cooked in mustard oil, pickle spices and onion-tomato gravy.",
+       "desc": "Fish cooked in mustard oil with pickling spices in an onion-tomato gravy: tangy and aromatic.",
        "photo": null
       },
       {
        "key": "Fish Handi",
        "name": "Fish Handi",
        "price": "120K",
-       "desc": "Fish in traditional handi-style onion-tomato gravy with herbs.",
+       "desc": "Fish in a traditional handi-style onion-tomato gravy with herbs.",
        "photo": null
       }
      ]
@@ -1947,42 +1947,42 @@
        "key": "Anda Ka Funda (Chef Special)",
        "name": "Anda Ka Funda (Chef Special)",
        "price": "70K",
-       "desc": "Eggs cooked with onion, tomato, green chilli, garam masala and the chef's special spices.",
+       "desc": "The chef's special egg dish (anda means egg): eggs cooked with onion, tomato, green chilli, garam masala and the chef's own spice mix.",
        "photo": null
       },
       {
        "key": "Egg Curry",
        "name": "Egg Curry",
        "price": "70K",
-       "desc": "Boiled eggs in traditional onion-tomato curry with spices.",
+       "desc": "Boiled eggs in a traditional onion-tomato curry with spices.",
        "photo": null
       },
       {
        "key": "Egg Handi",
        "name": "Egg Handi",
        "price": "70K",
-       "desc": "Eggs in creamy onion-tomato gravy with herbs and spices.",
+       "desc": "Eggs in a creamy onion-tomato gravy with herbs and spices, handi style.",
        "photo": null
       },
       {
        "key": "Egg Bhurji",
        "name": "Egg Bhurji",
        "price": "65K",
-       "desc": "Scrambled eggs sautéed with onion, tomato, green chilli and coriander.",
+       "desc": "Indian-style scrambled eggs sautéed with onion, tomato, green chilli and coriander.",
        "photo": null
       },
       {
        "key": "Half-Fried Egg (Sunny Side Up)",
        "name": "Half-Fried Egg (Sunny Side Up)",
        "price": "50K",
-       "desc": "Fresh egg lightly fried with butter or oil, salt and pepper.",
+       "desc": "A fresh egg lightly fried in butter or oil, sunny side up, with salt and pepper.",
        "photo": null
       },
       {
        "key": "Omelette",
        "name": "Omelette",
        "price": "50K",
-       "desc": "Eggs whisked with onion, green chilli, coriander and seasoning.",
+       "desc": "Eggs whisked with onion, green chilli, coriander and seasoning: an Indian-style masala omelette.",
        "photo": null
       }
      ]
@@ -2003,63 +2003,63 @@
        "key": "Steamed Basmati Rice",
        "name": "Steamed Basmati Rice",
        "price": "60K",
-       "desc": "Long-grain basmati rice, steamed.",
+       "desc": "Fluffy long-grain basmati rice, simply steamed. The classic partner for any curry or dal.",
        "photo": null
       },
       {
        "key": "Jeera Rice",
        "name": "Jeera Rice",
        "price": "65K",
-       "desc": "Basmati rice cooked with cumin seeds and butter.",
+       "desc": "Basmati rice cooked with cumin seeds (jeera) and butter: lightly fragrant and a great match for curries.",
        "photo": null
       },
       {
        "key": "Curd Rice",
        "name": "Curd Rice",
        "price": "75K",
-       "desc": "Fragrant basmati rice with aromatic spices.",
+       "desc": "South Indian comfort food: fragrant basmati rice mixed with curd (yogurt) and aromatic spices. Cooling and mild, a good partner for spicy dishes.",
        "photo": null
       },
       {
        "key": "Veg Pulao",
        "name": "Veg Pulao",
        "price": "75K",
-       "desc": "Rice cooked with vegetables, whole spices and herbs.",
+       "desc": "Rice cooked together with vegetables, whole spices and herbs: lighter and milder than a biryani.",
        "photo": null
       },
       {
        "key": "Veg Biryani",
        "name": "Veg Biryani",
        "price": "85K",
-       "desc": "Aromatic basmati rice with vegetables, saffron and biryani spices.",
+       "desc": "Biryani is India's festive rice dish: aromatic basmati layered with vegetables, saffron and biryani spices.",
        "photo": null
       },
       {
        "key": "Paneer Biryani",
        "name": "Paneer Biryani",
        "price": "100K",
-       "desc": "Fragrant basmati rice layered with paneer, herbs and traditional biryani spices.",
+       "desc": "Fragrant basmati rice layered with paneer, herbs and traditional biryani spices. Filling and vegetarian.",
        "photo": null
       },
       {
        "key": "Mushroom Biryani",
        "name": "Mushroom Biryani",
        "price": "95K",
-       "desc": "Basmati rice cooked with fresh mushrooms and aromatic spices.",
+       "desc": "Basmati rice cooked with fresh mushrooms and aromatic biryani spices.",
        "photo": null
       },
       {
        "key": "Hyderabadi Veg Biryani",
        "name": "Hyderabadi Veg Biryani",
        "price": "95K",
-       "desc": "Traditional dum-cooked basmati rice with vegetables, saffron and rich spices.",
+       "desc": "Hyderabad-style biryani, cooked \"dum\" (slowly, in a sealed pot) so the rice soaks up the aroma: basmati with vegetables, saffron and rich spices.",
        "photo": null
       },
       {
        "key": "Paneer Hyderabadi Biryani",
        "name": "Paneer Hyderabadi Biryani",
        "price": "105K",
-       "desc": "Hyderabadi-style dum biryani layered with paneer, herbs and spices.",
+       "desc": "Hyderabadi dum biryani layered with paneer, herbs and spices.",
        "photo": null
       },
       {
@@ -2080,35 +2080,35 @@
        "key": "Chicken Biryani",
        "name": "Chicken Biryani",
        "price": "109K",
-       "desc": "Basmati rice layered with chicken, yogurt marinade, saffron and spices.",
+       "desc": "The most popular biryani: basmati rice layered with chicken in a yogurt marinade, saffron and spices.",
        "photo": null
       },
       {
        "key": "Chicken Tikka Biryani",
        "name": "Chicken Tikka Biryani",
        "price": "115K",
-       "desc": "Basmati rice with grilled chicken tikka pieces, herbs and spices.",
+       "desc": "Basmati rice with smoky grilled chicken tikka pieces, herbs and spices: two classics in one dish.",
        "photo": null
       },
       {
        "key": "Hyderabadi Chicken Biryani",
        "name": "Hyderabadi Chicken Biryani",
        "price": "115K",
-       "desc": "Dum-cooked basmati rice layered with marinated chicken, saffron, mint and spices.",
+       "desc": "Dum-cooked basmati rice layered with marinated chicken, saffron, mint and spices, in the famous Hyderabad style.",
        "photo": null
       },
       {
        "key": "Mutton Biryani",
        "name": "Mutton Biryani",
        "price": "130K",
-       "desc": "Basmati rice layered with tender mutton, fried onion, saffron and spices.",
+       "desc": "Basmati rice layered with tender mutton, crispy fried onion, saffron and spices. Rich and festive.",
        "photo": null
       },
       {
        "key": "Hyderabadi Mutton Biryani",
        "name": "Hyderabadi Mutton Biryani",
        "price": "135K",
-       "desc": "Dum-cooked rice with marinated mutton, yogurt, herbs and aromatic spices.",
+       "desc": "Dum-cooked rice with marinated mutton, yogurt, herbs and aromatic spices: the royal Hyderabadi classic.",
        "photo": null
       },
       {
@@ -2157,49 +2157,49 @@
        "key": "Veg Fried Rice",
        "name": "Veg Fried Rice",
        "price": "75K",
-       "desc": "Stir-fried rice with mixed vegetables, soy sauce and spring onion.",
+       "desc": "Wok-fried rice with mixed vegetables, soy sauce and spring onion, Indo-Chinese style.",
        "photo": null
       },
       {
        "key": "Schezwan Fried Rice",
        "name": "Schezwan Fried Rice",
        "price": "80K",
-       "desc": "Spicy fried rice with vegetables and Schezwan chilli sauce.",
+       "desc": "Spicy fried rice with vegetables and fiery Schezwan chilli sauce.",
        "photo": null
       },
       {
        "key": "Singapore Fried Rice",
        "name": "Singapore Fried Rice",
        "price": "85K",
-       "desc": "Fried rice with vegetables, curry flavour and Asian spices.",
+       "desc": "Fried rice with vegetables, a light curry flavour and Asian spices.",
        "photo": null
       },
       {
        "key": "Veg Triple Fried Rice",
        "name": "Veg Triple Fried Rice",
        "price": "95K",
-       "desc": "Indo-Chinese street-style rice stir-fried with vegetables, garlic, soy and chilli sauce, served with rich Manchurian gravy.",
+       "desc": "Indo-Chinese street-style rice stir-fried with vegetables, garlic, soy and chilli sauce, served with a rich Manchurian gravy. A full meal in one plate.",
        "photo": null
       },
       {
        "key": "Veg Noodles",
        "name": "Veg Noodles",
        "price": "75K",
-       "desc": "Stir-fried noodles with cabbage, carrot, capsicum and soy sauce.",
+       "desc": "Wok-fried noodles with cabbage, carrot, capsicum and soy sauce.",
        "photo": null
       },
       {
        "key": "Schezwan Noodles",
        "name": "Schezwan Noodles",
        "price": "80K",
-       "desc": "Spicy noodles with vegetables and Schezwan sauce.",
+       "desc": "Spicy noodles with vegetables and Schezwan sauce, for those who like heat.",
        "photo": null
       },
       {
        "key": "Veg American Chopsuey",
        "name": "Veg American Chopsuey",
        "price": "95K",
-       "desc": "Crispy fried noodles topped with sweet-and-tangy vegetable gravy and Asian sauces.",
+       "desc": "Crispy fried noodles topped with a sweet-and-tangy vegetable gravy and Asian sauces. Crunchy and saucy at the same time.",
        "photo": null
       }
      ]
@@ -2213,49 +2213,49 @@
        "key": "Fried Rice",
        "name": "Fried Rice",
        "price": "70K / 80K / 90K",
-       "desc": "Rice stir-fried with garlic, vegetables, soy sauce and spring onion.",
+       "desc": "Rice stir-fried with garlic, vegetables, soy sauce and spring onion, with egg, chicken or prawns.",
        "photo": null
       },
       {
        "key": "nv:Schezwan Fried Rice",
        "name": "Schezwan Fried Rice",
        "price": "75K / 85K / 95K",
-       "desc": "Rice stir-fried with Schezwan chilli sauce, garlic, vegetables and soy sauce.",
+       "desc": "Rice stir-fried with spicy Schezwan chilli sauce, garlic, vegetables and soy sauce, with egg, chicken or prawns.",
        "photo": null
       },
       {
        "key": "nv:Singapore Fried Rice",
        "name": "Singapore Fried Rice",
        "price": "80K / 90K / 100K",
-       "desc": "Rice cooked with vegetables, curry spices and Asian sauces.",
+       "desc": "Rice cooked with vegetables, curry spices and Asian sauces, with egg, chicken or prawns.",
        "photo": null
       },
       {
        "key": "Triple Fried Rice",
        "name": "Triple Fried Rice",
        "price": "85K / 95K / 105K",
-       "desc": "Fried rice served with spicy gravy, garlic, vegetables and sauces.",
+       "desc": "Fried rice served with a spicy gravy, garlic, vegetables and sauces, with egg, chicken or prawns. Filling.",
        "photo": null
       },
       {
        "key": "Noodles",
        "name": "Noodles",
        "price": "70K / 80K / 90K",
-       "desc": "Noodles stir-fried with vegetables, soy sauce and garlic.",
+       "desc": "Noodles stir-fried with vegetables, soy sauce and garlic, with egg, chicken or prawns.",
        "photo": null
       },
       {
        "key": "nv:Schezwan Noodles",
        "name": "Schezwan Noodles",
        "price": "75K / 85K / 95K",
-       "desc": "Noodles with Schezwan chilli sauce, garlic and vegetables.",
+       "desc": "Noodles with spicy Schezwan chilli sauce, garlic and vegetables, with egg, chicken or prawns.",
        "photo": null
       },
       {
        "key": "American Chopsuey",
        "name": "American Chopsuey",
        "price": "80K / 90K / 100K",
-       "desc": "Crispy fried noodles topped with sweet-and-sour vegetable gravy and Asian sauces.",
+       "desc": "Crispy fried noodles topped with a sweet-and-sour vegetable gravy and Asian sauces, with egg, chicken or prawns.",
        "photo": null
       }
      ]
@@ -2280,7 +2280,7 @@
        "key": "Paneer Paratha",
        "name": "Paneer Paratha",
        "price": "47K",
-       "desc": "Whole wheat flatbread stuffed with spiced cottage cheese, onion, coriander and mild Indian spices.",
+       "desc": "Whole-wheat flatbread stuffed with spiced paneer, onion, coriander and mild Indian spices. Filling enough to eat on its own.",
        "photo": null
       },
       {
@@ -2294,98 +2294,98 @@
        "key": "Aloo Paratha",
        "name": "Aloo Paratha",
        "price": "42K",
-       "desc": "Classic Indian flatbread filled with mashed potato, cumin, coriander and spices.",
+       "desc": "The classic Punjabi stuffed flatbread: filled with mashed potato, cumin, coriander and spices.",
        "photo": null
       },
       {
        "key": "Mix Paratha",
        "name": "Mix Paratha",
        "price": "42K",
-       "desc": "Stuffed with mixed vegetables, herbs and aromatic Indian spices.",
+       "desc": "Flatbread stuffed with mixed vegetables, herbs and aromatic Indian spices.",
        "photo": null
       },
       {
        "key": "Tandoori Roti",
        "name": "Tandoori Roti",
        "price": "20K",
-       "desc": "Whole wheat bread baked in the clay oven.",
+       "desc": "Whole-wheat bread baked on the wall of the clay oven: lightly crisp and smoky.",
        "photo": null
       },
       {
        "key": "Butter Roti",
        "name": "Butter Roti",
        "price": "22K",
-       "desc": "Whole wheat roti brushed with melted butter.",
+       "desc": "Tandoori whole-wheat roti brushed with melted butter.",
        "photo": null
       },
       {
        "key": "Chapati",
        "name": "Chapati",
        "price": "20K",
-       "desc": "Soft whole wheat flatbread cooked on a hot griddle.",
+       "desc": "Soft, thin whole-wheat flatbread cooked on a hot griddle. The everyday Indian bread.",
        "photo": null
       },
       {
        "key": "Butter Chapati",
        "name": "Butter Chapati",
        "price": "22K",
-       "desc": "Chapati finished with melted butter.",
+       "desc": "Soft chapati finished with melted butter.",
        "photo": null
       },
       {
        "key": "Ghee Chapati",
        "name": "Ghee Chapati",
        "price": "24K",
-       "desc": "Whole wheat chapati brushed with pure ghee.",
+       "desc": "Whole-wheat chapati brushed with pure ghee (clarified butter) for a nutty aroma.",
        "photo": null
       },
       {
        "key": "Plain Naan",
        "name": "Plain Naan",
        "price": "24K",
-       "desc": "Soft white flour bread baked in the tandoor.",
+       "desc": "Soft, fluffy white-flour bread baked in the tandoor. Perfect for scooping up curry.",
        "photo": null
       },
       {
        "key": "Butter Naan",
        "name": "Butter Naan",
        "price": "30K",
-       "desc": "Tandoor naan finished with melted butter.",
+       "desc": "Tandoor naan finished with melted butter: soft, warm and rich.",
        "photo": null
       },
       {
        "key": "Garlic Naan",
        "name": "Garlic Naan",
        "price": "34K",
-       "desc": "Naan topped with fresh garlic and herbs.",
+       "desc": "Naan topped with fresh garlic and herbs: soft, fragrant and great with any curry.",
        "photo": null
       },
       {
        "key": "Garlic Cheese Naan",
        "name": "Garlic Cheese Naan",
        "price": "40K",
-       "desc": "Naan stuffed with cheese and topped with garlic butter.",
+       "desc": "Naan stuffed with cheese and topped with garlic butter: cheesy inside, garlicky on top.",
        "photo": null
       },
       {
        "key": "Cheese Naan",
        "name": "Cheese Naan",
        "price": "44K",
-       "desc": "Soft naan stuffed with melted cheese.",
+       "desc": "Soft naan stuffed with melted cheese. Great on its own or with a curry.",
        "photo": null
       },
       {
        "key": "Lachha Paratha",
        "name": "Lachha Paratha",
        "price": "34K",
-       "desc": "Layered whole wheat bread cooked with butter.",
+       "desc": "Flaky, many-layered whole-wheat flatbread cooked with butter.",
        "photo": null
       },
       {
        "key": "Pudina Paratha",
        "name": "Pudina Paratha",
        "price": "40K",
-       "desc": "Layered wheat bread flavoured with fresh mint and spices.",
+       "desc": "Layered wheat flatbread flavoured with fresh mint (pudina) and spices.",
        "photo": null
       }
      ]
@@ -2399,56 +2399,56 @@
        "key": "Plain Dahi",
        "name": "Plain Dahi",
        "price": "30K",
-       "desc": "Homemade yogurt with light seasoning.",
+       "desc": "Homemade yogurt (dahi) with light seasoning: cooling next to spicy dishes.",
        "photo": null
       },
       {
        "key": "Boondi Raita",
        "name": "Boondi Raita",
        "price": "35K",
-       "desc": "Yogurt with crispy gram flour pearls and cumin.",
+       "desc": "Yogurt with tiny crispy gram-flour pearls (boondi) and cumin.",
        "photo": "raita-1.webp"
       },
       {
        "key": "Cucumber Raita",
        "name": "Cucumber Raita",
        "price": "35K",
-       "desc": "Yogurt with grated cucumber, roasted cumin and herbs.",
+       "desc": "Cool yogurt with grated cucumber, roasted cumin and herbs: the classic side to cool down spicy food.",
        "photo": "raita-2.webp"
       },
       {
        "key": "Mix Veg Raita",
        "name": "Mix Veg Raita",
        "price": "35K",
-       "desc": "Yogurt with fresh vegetables and spices.",
+       "desc": "Yogurt with fresh chopped vegetables and spices.",
        "photo": null
       },
       {
        "key": "Pineapple Raita",
        "name": "Pineapple Raita",
        "price": "40K",
-       "desc": "Yogurt with sweet pineapple and mild spices.",
+       "desc": "Yogurt with sweet pineapple and mild spices: sweet, fresh and cooling.",
        "photo": null
       },
       {
        "key": "Roasted Papad",
        "name": "Roasted Papad",
        "price": "20K",
-       "desc": "Thin crispy lentil wafer.",
+       "desc": "A thin, crispy lentil wafer roasted over the flame. A light snack before the meal.",
        "photo": "raita-3.webp"
       },
       {
        "key": "Fried Papad",
        "name": "Fried Papad",
        "price": "25K",
-       "desc": "Deep-fried crunchy lentil wafer.",
+       "desc": "A thin lentil wafer, deep-fried until crunchy and puffed.",
        "photo": null
       },
       {
        "key": "Masala Papad",
        "name": "Masala Papad",
        "price": "30K",
-       "desc": "Crispy papad topped with tomato, onion, coriander and spices.",
+       "desc": "Crispy papad topped with chopped tomato, onion, coriander and spices: like an Indian nacho.",
        "photo": "raita-4.webp"
       }
      ]
@@ -2474,14 +2474,14 @@
        "key": "Vegetarian Thali",
        "name": "Vegetarian Thali",
        "price": "185K",
-       "desc": "Paneer dish of the day, mixed vegetables, dal, Indian bread (2 roti, 2 chapati or 1 butter naan), steamed rice, papad, fresh salad and pickle.",
+       "desc": "A complete Indian meal on one platter: paneer dish of the day, mixed vegetables, dal, Indian bread (2 roti, 2 chapati or 1 butter naan), steamed rice, papad, fresh salad and pickle. The easiest way to taste a bit of everything.",
        "photo": null
       },
       {
        "key": "Special Vegetarian Thali",
        "name": "Special Vegetarian Thali",
        "price": "205K",
-       "desc": "Paneer tikka (2 pcs), mixed vegetables, paneer dish of the day, dal tadka or dal makhani, Indian bread, jeera or biryani rice, papad, fresh salad, pickle and dessert of the day.",
+       "desc": "The bigger vegetarian platter: paneer tikka (2 pcs), mixed vegetables, paneer dish of the day, dal tadka or dal makhani, Indian bread, jeera or biryani rice, papad, fresh salad, pickle and dessert of the day.",
        "photo": null
       }
      ]
@@ -2495,14 +2495,14 @@
        "key": "Non-Veg Thali",
        "name": "Non-Veg Thali",
        "price": "205K",
-       "desc": "Chicken curry, mixed vegetable masala, dal, Indian bread (2 roti, 2 chapati or 1 butter naan), steamed rice, papad, fresh salad and pickle.",
+       "desc": "A complete Indian meal on one platter: chicken curry, mixed vegetable masala, dal, Indian bread (2 roti, 2 chapati or 1 butter naan), steamed rice, papad, fresh salad and pickle.",
        "photo": "thali-1.webp"
       },
       {
        "key": "Special Non-Veg Thali",
        "name": "Special Non-Veg Thali",
        "price": "225K",
-       "desc": "Chicken tikka (2 pcs), mutton or chicken curry, egg curry, dal tadka or dal makhani, Indian bread, jeera or biryani rice, papad, fresh salad, pickle and dessert of the day.",
+       "desc": "The full feast: chicken tikka (2 pcs), mutton or chicken curry, egg curry, dal tadka or dal makhani, Indian bread, jeera or biryani rice, papad, fresh salad, pickle and dessert of the day.",
        "photo": null
       }
      ]
@@ -2523,42 +2523,42 @@
        "key": "Chocolate Cake (1 pc)",
        "name": "Chocolate Cake (1 pc)",
        "price": "60K",
-       "desc": "Rich chocolate fudge cake.",
+       "desc": "A slice of rich chocolate fudge cake: dense, moist and very chocolatey.",
        "photo": "g-chocolate-cake-1-pc.webp"
       },
       {
        "key": "Tiramisu (1 pc)",
        "name": "Tiramisu (1 pc)",
        "price": "65K",
-       "desc": "Classic Italian coffee-flavoured dessert.",
+       "desc": "The classic Italian dessert: coffee-soaked ladyfingers layered with mascarpone cream and dusted with cocoa.",
        "photo": "g-tiramisu-1-pc.webp"
       },
       {
        "key": "Panna Cotta",
        "name": "Panna Cotta",
        "price": "65K",
-       "desc": "Creamy chilled dessert with berry coulis.",
+       "desc": "A creamy, chilled Italian dessert with a silky texture, served with berry coulis.",
        "photo": "g-panna-cotta.webp"
       },
       {
        "key": "Ice Cream (Vanilla / Chocolate)",
        "name": "Ice Cream (Vanilla / Chocolate)",
        "price": "35K",
-       "desc": "",
+       "desc": "Vanilla or chocolate ice cream: a cool finish to a hot evening.",
        "photo": "g-ice-cream-vanilla-chocolate.webp"
       },
       {
        "key": "Gulab Jamun",
        "name": "Gulab Jamun",
        "price": "40K",
-       "desc": "Warm sweet milk dumplings in sugar syrup.",
+       "desc": "A favourite Indian sweet: soft fried milk dumplings soaked in warm sugar syrup. Served warm.",
        "photo": "g-gulab-jamun.webp"
       },
       {
        "key": "Kulfi Kesar / Malai",
        "name": "Kulfi Kesar / Malai",
        "price": "40K",
-       "desc": "Rich and creamy traditional Indian frozen dessert, saffron or cream.",
+       "desc": "Traditional Indian frozen dessert, denser and creamier than ice cream: kesar with saffron, or malai with cream.",
        "photo": "g-kulfi-kesar-malai.webp"
       }
      ]
@@ -2665,36 +2665,36 @@
    269
   ],
   "g-hk-express-hookah.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-hk-classic.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-hk-signature-mix.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-hk-premium-hookah.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-hk-fruit-hookah.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-hk-electronic-hookah.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-hk-tea-cloud-harmony-set.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-hk-tropical-pineapple-combo.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-classic-mojito.webp": [
    133,
@@ -2733,20 +2733,20 @@
    133
   ],
   "g-bar-classic-gin-tonic.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-neon-berry-crush-1-l-pitcher.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-tropical-squad-goals-3-1-set.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-neon-virgin-mojito.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-beer-bintang-radler-330-ml.webp": [
    133,
@@ -2757,8 +2757,8 @@
    133
   ],
   "g-beer-bintang-pilsner-620-ml.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-beer-bintang-crystal-330-ml.webp": [
    133,
@@ -2785,16 +2785,16 @@
    133
   ],
   "g-bar-double-espresso.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-americano.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-latte-150-ml.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-iced-latte.webp": [
    133,
@@ -2809,60 +2809,60 @@
    133
   ],
   "g-bar-iced-banana-coffee.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-matcha.webp": [
    133,
    133
   ],
   "g-bar-fresh-farm-milk-50-ml.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-premium-syrup-10-ml.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-nai-xiang-milk-oolong.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-da-hong-pao-vintage-oolong.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-jasmine-dragon-ball.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-gaba-jiai-ruby-oolong.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-royal-earl-grey-black-tea.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-gong-ting-palace-shu-puer.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-dian-hong-premium-black-tea.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-dragon-fruit-fresh-creamy.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-dragon-fruit-mango.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-mango-shake.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-watermelon-fresh.webp": [
    133,
@@ -2877,48 +2877,48 @@
    133
   ],
   "g-bar-tropical-pineapple-juice-bowl.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-coca-cola-330-ml.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-coca-cola-zero-330-ml.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-sprite.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-schweppes-tonic-lime.webp": [
    133,
    133
   ],
   "g-bar-red-bull.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-salted-peanuts-150-g.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-bbq-roasted-peanuts-150-g.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-premium-roasted-cashews-120-g.webp": [
    133,
    133
   ],
   "g-bar-original-salted-potato-chips.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-margherita.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-vegan-pizza.webp": [
    133,
