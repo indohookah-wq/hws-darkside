@@ -23,7 +23,7 @@
 <meta property="og:image" content="https://hws-darkside.com/photos/og.jpg">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
-<script>window.HOME_TITLE=document.title</script>
+<script>window.HOME_TITLE=document.title;document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BarOrPub", "@id": "https://hws-darkside.com/#kuta", "name": "HWS & Darkside Lounge Bar Kuta", "url": "https://hws-darkside.com/", "telephone": "+62 823-1475-0131", "image": "https://hws-darkside.com/photos/exterior.webp", "address": {"@type": "PostalAddress", "streetAddress": "Jl. Pantai Kuta No.10x", "addressLocality": "Kuta", "addressRegion": "Bali", "postalCode": "80361", "addressCountry": "ID"}, "geo": {"@type": "GeoCoordinates", "latitude": -8.7226218, "longitude": 115.1726711}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "15:00", "closes": "03:00"}], "hasMap": "https://maps.app.goo.gl/wMHHKimAWkpjFYsK8", "sameAs": ["https://www.instagram.com/hookahwelcomeshisha/"], "acceptsReservations": true}, {"@type": "BarOrPub", "@id": "https://hws-darkside.com/#seminyak", "name": "HWS & Darkside Lounge Bar Seminyak", "url": "https://hws-darkside.com/", "telephone": "+62 823-1475-0132", "address": {"@type": "PostalAddress", "streetAddress": "Jl. Camplung Tanduk", "addressLocality": "Seminyak", "addressRegion": "Bali", "postalCode": "80361", "addressCountry": "ID"}, "geo": {"@type": "GeoCoordinates", "latitude": -8.6911577, "longitude": 115.165305}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "15:00", "closes": "03:00"}], "hasMap": "https://maps.app.goo.gl/yQwFXuYr5A3mQApJ8", "image": "https://hws-darkside.com/photos/sem-night.webp", "sameAs": ["https://www.instagram.com/hws_seminyak/"], "acceptsReservations": true}]}</script>
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
 /* Dec 2026: last offer card fills the row */
@@ -92,6 +92,8 @@ a{color:inherit}
 .copy{position:absolute;left:0;right:0;padding-left:var(--gut-l);padding-right:var(--gut-r);will-change:opacity,transform;pointer-events:none}
 .copy .in{max-width:1200px;margin:0 auto}
 .copy.hero{top:50%;transform:translateY(-50%);text-align:center}
+/* hide the later story texts until the script runs, so they never pile up while the page loads (10.12.2026) */
+.js .copy:not(.hero){opacity:0;visibility:hidden}
 .copy.low{bottom:max(15vh,110px)}
 .eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);opacity:.85}
 .mark{font-family:var(--f-display);font-weight:800;font-size:clamp(52px,12vw,176px);line-height:.88;letter-spacing:-.02em;margin:.18em 0 .12em;text-wrap:balance;text-shadow:0 4px 40px rgba(0,0,0,.35)}
