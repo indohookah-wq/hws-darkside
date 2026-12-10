@@ -369,21 +369,21 @@
       },
       {
        "key": "bar:Double Espresso",
-       "name": "Double Espresso",
+       "name": "Double Espresso 60 ml",
        "price": "70K",
        "desc": "Two shots of espresso in one cup, for a stronger kick.",
        "photo": "g-bar-double-espresso.webp"
       },
       {
        "key": "bar:Americano",
-       "name": "Americano",
+       "name": "Americano 150 ml",
        "price": "45K",
        "desc": "Espresso topped with hot water: a lighter, longer black coffee.",
        "photo": "g-bar-americano.webp"
       },
       {
        "key": "bar:Bali Coffee",
-       "name": "Bali Coffee",
+       "name": "Bali Coffee 150 ml",
        "price": "35K",
        "desc": "Traditional Balinese black coffee, served hot. Local coffee from the island, strong and aromatic.",
        "photo": "g-bar-bali-coffee.webp"
@@ -397,42 +397,42 @@
       },
       {
        "key": "bar:Iced Latte",
-       "name": "Iced Latte",
+       "name": "Iced Latte 150 ml",
        "price": "50K",
        "desc": "Espresso poured over chilled milk and ice: smooth and refreshing.",
        "photo": "g-bar-iced-latte.webp"
       },
       {
        "key": "bar:Bumble Coffee",
-       "name": "Bumble Coffee",
+       "name": "Bumble Coffee 150 ml",
        "price": "50K",
        "desc": "A layered iced espresso drink: the coffee sits on top in its own layer. Refreshing and bright.",
        "photo": "g-bar-bumble-coffee.webp"
       },
       {
        "key": "bar:Iced Avocado Coffee",
-       "name": "Iced Avocado Coffee",
+       "name": "Iced Avocado Coffee 150 ml",
        "price": "50K",
        "desc": "A Southeast Asian favourite: ripe avocado blended with milk, poured over ice and topped with coffee. Creamy, rich and filling.",
        "photo": "g-bar-iced-avocado-coffee.webp"
       },
       {
        "key": "bar:Iced Banana Coffee",
-       "name": "Iced Banana Coffee",
+       "name": "Iced Banana Coffee 150 ml",
        "price": "50K",
        "desc": "Ripe banana blended with milk, poured over ice and topped with coffee: naturally sweet and creamy.",
        "photo": "g-bar-iced-banana-coffee.webp"
       },
       {
        "key": "bar:Iced Strawberry Coffee",
-       "name": "Iced Strawberry Coffee",
+       "name": "Iced Strawberry Coffee 150 ml",
        "price": "50K",
        "desc": "Iced coffee with natural strawberry, milk and a double espresso, served over ice.",
        "photo": "g-bar-iced-strawberry-coffee.webp"
       },
       {
        "key": "bar:Matcha",
-       "name": "Matcha",
+       "name": "Matcha 150 ml",
        "price": "50K",
        "desc": "Japanese green tea powder whisked with milk: smooth, slightly grassy and gently energising.",
        "photo": "g-bar-matcha.webp"
