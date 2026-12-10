@@ -144,13 +144,6 @@
        "photo": "g-bar-strawberry-daiquiri.webp"
       },
       {
-       "key": "bar:Japanese Iced Tea",
-       "name": "Japanese Iced Tea",
-       "price": "125K",
-       "desc": "A Long Island-style mix with melon liqueur: bright green, sweet-sour and stronger than it looks.",
-       "photo": "g-bar-japanese-iced-tea.webp"
-      },
-      {
        "key": "bar:Long Island Iced Tea",
        "name": "Long Island Iced Tea",
        "price": "125K",
@@ -163,6 +156,41 @@
        "price": "125K",
        "desc": "Tequila shaken with freshly squeezed lime juice: the Mexican classic, tart and clean.",
        "photo": "g-bar-margarita.webp"
+      },
+      {
+       "key": "bar:Espresso Martini",
+       "name": "Espresso Martini",
+       "price": "125K",
+       "desc": "The modern classic: vodka, coffee liqueur and fresh espresso, shaken into a velvety foam and topped with coffee beans.",
+       "photo": "g-bar-espresso-martini.webp"
+      },
+      {
+       "key": "bar:Pina Colada",
+       "name": "Piña Colada",
+       "price": "125K",
+       "desc": "The Caribbean favourite: rum, coconut cream and pineapple blended with ice. Creamy, sweet and tropical.",
+       "photo": "g-bar-pina-colada.webp"
+      },
+      {
+       "key": "bar:Whisky Sour",
+       "name": "Whisky Sour",
+       "price": "125K",
+       "desc": "Whisky shaken with fresh lemon juice and a touch of sweetness, finished with a silky foam and a dried orange slice.",
+       "photo": "g-bar-whisky-sour.webp"
+      },
+      {
+       "key": "bar:Tom Collins",
+       "name": "Tom Collins",
+       "price": "125K",
+       "desc": "Gin, fresh lemon juice and a little sweetness, topped with soda over ice. A tall, crisp and refreshing classic.",
+       "photo": "g-bar-tom-collins.webp"
+      },
+      {
+       "key": "bar:Sex on the Beach",
+       "name": "Sex on the Beach",
+       "price": "125K",
+       "desc": "Vodka and peach liqueur with orange and cranberry juice: a fruity sunset in a tall glass.",
+       "photo": "g-bar-sex-on-the-beach.webp"
       },
       {
        "key": "bar:Mai Tai",
@@ -2697,28 +2725,24 @@
    176
   ],
   "g-bar-classic-mojito.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-blue-fire-blue-lagoon.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-strawberry-daiquiri.webp": [
-   133,
-   133
-  ],
-  "g-bar-japanese-iced-tea.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-long-island-iced-tea.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-margarita.webp": [
-   133,
-   133
+   176,
+   176
   ],
   "g-bar-mai-tai.webp": [
    133,
@@ -3145,6 +3169,26 @@
    176
   ],
   "g-triple-decker-club-sandwich.webp": [
+   176,
+   176
+  ],
+  "g-bar-espresso-martini.webp": [
+   176,
+   176
+  ],
+  "g-bar-pina-colada.webp": [
+   176,
+   176
+  ],
+  "g-bar-whisky-sour.webp": [
+   176,
+   176
+  ],
+  "g-bar-tom-collins.webp": [
+   176,
+   176
+  ],
+  "g-bar-sex-on-the-beach.webp": [
    176,
    176
   ]

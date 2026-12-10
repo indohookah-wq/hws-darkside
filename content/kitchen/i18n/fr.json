@@ -336,7 +336,6 @@
   "bar:Classic Mojito": "Le classique cubain : rhum blanc pilé avec menthe fraîche et citron vert, une touche de sucre, allongé d'eau gazeuse sur glace pilée. Frais et facile.",
   "bar:Blue Fire (Blue Lagoon)": "Bleu éclatant et acidulé : vodka, Blue Curaçao et jus de citron frais, allongés de pétillant. Aigre-doux et rafraîchissant.",
   "bar:Strawberry Daiquiri": "Un cocktail glacé de rhum blanc, fraises et citron vert frais, mixé avec de la glace en une texture onctueuse et fruitée.",
-  "bar:Japanese Iced Tea": "Un mélange façon Long Island à la liqueur de melon : vert vif, aigre-doux et plus fort qu'il n'en a l'air.",
   "bar:Long Island Iced Tea": "Le célèbre classique aux cinq alcools, équilibré par du cola et du jus de citron frais. Il a le goût d'un thé glacé, mais c'est un cocktail fort.",
   "bar:Margarita": "Tequila frappée avec du jus de citron vert fraîchement pressé : le classique mexicain, acidulé et net.",
   "bar:Mai Tai": "Un classique tiki : rhum blanc et rhum ambré, notes d'amande et citron vert frais. Fruité, gourmand et tropical.",
@@ -390,7 +389,12 @@
   "offer:ehh1": "Du mardi au vendredi, commande entre 15 h et 19 h. Une séance de 50 minutes sur chicha électronique et une boisson au choix : americano (chaud ou glacé), Coca-Cola, Coca-Cola Zero, Sprite, Fanta, Schweppes Tonic, ou eau plate ou gazeuse.",
   "offer:ehh2": "Du mardi au vendredi, commande entre 15 h et 19 h. Deux foyers de chicha électronique de 50 minutes chacun, l'un après l'autre ou à partager entre amis, et deux boissons de la même liste.",
   "offer:6th": "Pour les habitués : un tampon sur la carte de fidélité à chaque chicha, et la sixième est pour nous.",
-  "Ice Cream (Vanilla / Chocolate)": "Glace vanille ou chocolat : une touche de fraîcheur pour finir une soirée chaude."
+  "Ice Cream (Vanilla / Chocolate)": "Glace vanille ou chocolat : une touche de fraîcheur pour finir une soirée chaude.",
+  "bar:Espresso Martini": "Le classique moderne : vodka, liqueur de café et expresso frais, frappés en une mousse veloutée et coiffés de grains de café.",
+  "bar:Pina Colada": "La star des Caraïbes : rhum, crème de coco et ananas mixés avec de la glace. Onctueuse, sucrée et tropicale.",
+  "bar:Whisky Sour": "Whisky frappé avec du jus de citron frais et une pointe de sucre, couronné d'une mousse soyeuse et d'une tranche d'orange séchée.",
+  "bar:Tom Collins": "Gin, jus de citron frais et une touche de sucre, allongés d'eau gazeuse sur glace. Un grand classique vif et rafraîchissant.",
+  "bar:Sex on the Beach": "Vodka et liqueur de pêche, jus d'orange et de canneberge : un coucher de soleil fruité dans un grand verre."
  },
  "ui_kuta": {
   "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",

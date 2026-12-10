@@ -336,7 +336,6 @@
   "bar:Classic Mojito": "Klasik dari Kuba: rum putih dengan mint segar dan jeruk nipis, sedikit manis, ditambah soda dan es serut. Segar dan ringan.",
   "bar:Blue Fire (Blue Lagoon)": "Biru terang dan segar: vodka dengan Blue Curaçao dan perasan lemon segar, ditambah soda. Asam manis dan menyegarkan.",
   "bar:Strawberry Daiquiri": "Koktail beku dari rum putih, stroberi, dan jeruk nipis segar, diblender dengan es hingga lembut dan fruity.",
-  "bar:Japanese Iced Tea": "Racikan ala Long Island dengan liqueur melon: hijau terang, asam manis, dan lebih kuat daripada kelihatannya.",
   "bar:Long Island Iced Tea": "Klasik terkenal dengan lima jenis spirit, diseimbangkan dengan cola dan perasan lemon segar. Rasanya seperti es teh, tapi ini koktail yang kuat.",
   "bar:Margarita": "Tequila dikocok dengan perasan jeruk nipis segar: klasik Meksiko yang asam dan bersih.",
   "bar:Mai Tai": "Klasik tiki: rum terang dan gelap dengan sentuhan almond dan jeruk nipis segar. Fruity, gurih kacang, dan tropis.",
@@ -390,7 +389,12 @@
   "offer:ehh1": "Selasa sampai Jumat, pesan pukul 15.00–19.00. Satu sesi shisha elektrik 50 menit plus satu minuman pilihan: Americano (panas atau dingin), Coca-Cola, Coca-Cola Zero, Sprite, Fanta, Schweppes Tonic, atau air mineral biasa atau bersoda.",
   "offer:ehh2": "Selasa sampai Jumat, pesan pukul 15.00–19.00. Dua bowl shisha elektrik, masing-masing 50 menit, berurutan atau dinikmati bersama teman, plus dua minuman dari daftar yang sama.",
   "offer:6th": "Untuk pelanggan setia: setiap shisha dapat satu stempel di kartu loyalitas, dan shisha keenam dari kami.",
-  "Ice Cream (Vanilla / Chocolate)": "Es krim vanila atau cokelat: penutup yang sejuk di malam yang hangat."
+  "Ice Cream (Vanilla / Chocolate)": "Es krim vanila atau cokelat: penutup yang sejuk di malam yang hangat.",
+  "bar:Espresso Martini": "Klasik modern: vodka, liqueur kopi, dan espresso segar, dikocok hingga berbusa lembut dan diberi biji kopi di atasnya.",
+  "bar:Pina Colada": "Favorit Karibia: rum, krim kelapa, dan nanas yang diblender dengan es. Creamy, manis, dan tropis.",
+  "bar:Whisky Sour": "Whisky dikocok dengan perasan lemon segar dan sedikit manis, dengan busa lembut dan irisan jeruk kering di atasnya.",
+  "bar:Tom Collins": "Gin, perasan lemon segar, dan sedikit manis, ditambah soda dan es. Klasik dalam gelas tinggi yang segar dan menyegarkan.",
+  "bar:Sex on the Beach": "Vodka dan liqueur persik dengan jus jeruk dan cranberry: matahari terbenam yang fruity dalam gelas tinggi."
  },
  "ui_kuta": {
   "title": "Menu dengan harga · HWS & Darkside Lounge Bar Kuta",
