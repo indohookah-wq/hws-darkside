@@ -905,25 +905,25 @@ ja: {
   const X = {
     en: { "amen.kuta": "Kuta", "amen.sem": "Seminyak", "a.hookah": "Hookah", "a.pay": "Cash, card &amp; QR payment",
           "ak.terrace": "Terrace with neon lights &amp; tropical plants", "ak.ps5": "PlayStation 5 for guests", "ak.art": "Neon art hall",
-          "as.terrace": "Terrace with a fountain", "as.projector": "Big projector screen", "as.dance": "Dance floor", "as.neonbar": "Neon bar" },
+          "as.terrace": "Terrace with a fountain", "as.projector": "Big screen for sports broadcasts &amp; movie nights — watch for announcements", "as.dance": "Dance floor", "as.neonbar": "Neon bar" },
     id: { "amen.kuta": "Kuta", "amen.sem": "Seminyak", "a.hookah": "Shisha", "a.pay": "Tunai, kartu &amp; QR",
           "ak.terrace": "Teras dengan lampu neon &amp; tanaman tropis", "ak.ps5": "PlayStation 5 untuk tamu", "ak.art": "Ruang seni neon",
-          "as.terrace": "Teras dengan air mancur", "as.projector": "Layar proyektor besar", "as.dance": "Lantai dansa", "as.neonbar": "Bar neon" },
+          "as.terrace": "Teras dengan air mancur", "as.projector": "Layar besar untuk siaran olahraga &amp; nonton film — pantau pengumuman kami", "as.dance": "Lantai dansa", "as.neonbar": "Bar neon" },
     ru: { "amen.kuta": "Кута", "amen.sem": "Семиньяк", "a.hookah": "Кальяны", "a.pay": "Оплата наличными, картой и по QR",
           "ak.terrace": "Терраса с неоном и тропическими растениями", "ak.ps5": "PlayStation 5 для гостей", "ak.art": "Неоновый арт-зал",
-          "as.terrace": "Терраса с фонтаном", "as.projector": "Большой проектор", "as.dance": "Танцпол", "as.neonbar": "Неоновый бар" },
+          "as.terrace": "Терраса с фонтаном", "as.projector": "Большой экран: спортивные трансляции и кино — следите за анонсами", "as.dance": "Танцпол", "as.neonbar": "Неоновый бар" },
     fr: { "amen.kuta": "Kuta", "amen.sem": "Seminyak", "a.hookah": "Chicha", "a.pay": "Espèces, carte &amp; QR",
           "ak.terrace": "Terrasse avec néons &amp; plantes tropicales", "ak.ps5": "PlayStation 5 pour les clients", "ak.art": "Salle d’art néon",
-          "as.terrace": "Terrasse avec fontaine", "as.projector": "Grand écran de projection", "as.dance": "Piste de danse", "as.neonbar": "Bar néon" },
+          "as.terrace": "Terrasse avec fontaine", "as.projector": "Grand écran : retransmissions sportives &amp; soirées cinéma — suivez nos annonces", "as.dance": "Piste de danse", "as.neonbar": "Bar néon" },
     zh: { "amen.kuta": "库塔", "amen.sem": "水明漾", "a.hookah": "水烟", "a.pay": "现金、刷卡、扫码支付",
           "ak.terrace": "霓虹灯与热带植物环绕的露台", "ak.ps5": "PlayStation 5 游戏机", "ak.art": "霓虹艺术大厅",
-          "as.terrace": "带喷泉的露台", "as.projector": "大型投影屏幕", "as.dance": "舞池", "as.neonbar": "霓虹吧台" },
+          "as.terrace": "带喷泉的露台", "as.projector": "大屏幕：体育赛事直播与电影之夜，敬请关注活动预告", "as.dance": "舞池", "as.neonbar": "霓虹吧台" },
     ja: { "amen.kuta": "クタ", "amen.sem": "スミニャック", "a.hookah": "シーシャ", "a.pay": "現金・カード・QR決済",
           "ak.terrace": "ネオンと南国の植物に囲まれたテラス", "ak.ps5": "PlayStation 5あり", "ak.art": "ネオンアートのホール",
-          "as.terrace": "噴水のあるテラス", "as.projector": "大型プロジェクタースクリーン", "as.dance": "ダンスフロア", "as.neonbar": "ネオンバー" },
+          "as.terrace": "噴水のあるテラス", "as.projector": "大型スクリーンでスポーツ中継や映画上映も。告知をお見逃しなく", "as.dance": "ダンスフロア", "as.neonbar": "ネオンバー" },
     ar: { "amen.kuta": "كوتا", "amen.sem": "سيمينياك", "a.hookah": "شيشة", "a.pay": "الدفع نقدًا أو بالبطاقة أو عبر QR",
           "ak.terrace": "شرفة بأضواء نيون ونباتات استوائية", "ak.ps5": "بلايستيشن 5 للضيوف", "ak.art": "قاعة فنية بأضواء النيون",
-          "as.terrace": "شرفة مع نافورة", "as.projector": "شاشة عرض كبيرة", "as.dance": "حلبة رقص", "as.neonbar": "بار نيون" }
+          "as.terrace": "شرفة مع نافورة", "as.projector": "شاشة كبيرة لبث المباريات الرياضية وليالي الأفلام، تابعوا إعلاناتنا", "as.dance": "حلبة رقص", "as.neonbar": "بار نيون" }
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
