@@ -359,7 +359,7 @@
   "bar:Iced Avocado Coffee": "东南亚人气饮品：熟牛油果与牛奶打匀，倒在冰上，顶部浇上咖啡。浓郁顺滑，很有饱腹感。",
   "bar:Iced Banana Coffee": "熟香蕉与牛奶打匀，倒在冰上，顶部浇上咖啡：天然香甜，口感绵密。",
   "bar:Matcha": "日本抹茶粉与牛奶搅打：顺滑、略带青草香，温和提神。",
-  "bar:Fresh farm milk 50 ml": "额外加50毫升鲜奶，用于咖啡或茶。",
+  "bar:Fresh farm milk 50 ml": "额外加30毫升鲜奶，用于咖啡或茶。",
   "bar:Premium syrup 10 ml": "10毫升风味糖浆，可加入咖啡、茶或其他饮品。",
   "bar:Nai Xiang Milk Oolong": "台湾风格乌龙茶，带天然奶香，入口顺滑，回味柔和。",
   "bar:Da Hong Pao Vintage Oolong": "大红袍，著名的武夷岩茶：焙火深沉，带温暖的木质与岩韵矿物气息。",
@@ -397,7 +397,8 @@
   "bar:Sex on the Beach": "伏特加和蜜桃力娇酒，加橙汁和蔓越莓汁：高杯里的果味日落。",
   "bar:Bali Coffee": "传统巴厘岛黑咖啡，热饮。岛上本地咖啡，浓郁香醇。",
   "bar:Iced Strawberry Coffee": "用天然草莓、牛奶和双份浓缩咖啡调制的冰咖啡，加冰饮用。",
-  "bar:Lemon Juice": "天然柠檬饮：真柠檬加柠檬糖浆，兑水调制。清爽微酸。"
+  "bar:Lemon Juice": "天然柠檬饮：真柠檬加柠檬糖浆，兑水调制。清爽微酸。",
+  "bar:Virgin Blue Lagoon": "无酒精版蓝色泻湖：蓝橙糖浆配新鲜柠檬汁，再加气泡。同样亮丽的蓝色，酸甜清爽。"
  },
  "ui_kuta": {
   "title": "菜单与价格 · HWS & Darkside Lounge Bar 库塔店",

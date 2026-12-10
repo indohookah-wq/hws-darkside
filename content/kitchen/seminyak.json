@@ -256,6 +256,13 @@
        "photo": "g-bar-neon-virgin-mojito.webp"
       },
       {
+       "key": "bar:Virgin Blue Lagoon",
+       "name": "Virgin Blue Lagoon",
+       "price": "60K",
+       "desc": "An alcohol-free Blue Lagoon: Blue Curaçao syrup and fresh lemon juice, topped with fizz. The same bright blue colour, sweet-sour and refreshing.",
+       "photo": "g-bar-blue-fire-blue-lagoon.webp"
+      },
+      {
        "key": "bar:Neon Berry Crush (1 L pitcher)",
        "name": "Neon Berry Crush (1 L pitcher)",
        "price": "120K",
@@ -446,9 +453,9 @@
      "items": [
       {
        "key": "bar:Fresh farm milk 50 ml",
-       "name": "Fresh farm milk 50 ml",
+       "name": "Fresh farm milk 30 ml",
        "price": "5K",
-       "desc": "Extra fresh milk, 50 ml, to add to your coffee or tea.",
+       "desc": "Extra fresh milk, 30 ml, to add to your coffee or tea.",
        "photo": "g-bar-fresh-farm-milk-50-ml.webp"
       },
       {
