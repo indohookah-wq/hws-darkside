@@ -36,7 +36,7 @@
        "name": "Every 6th hookah free",
        "price": "",
        "desc": "For regulars: every hookah gets a stamp on your loyalty card, and the sixth one is on us.",
-       "photo": "g-hk-classic.webp"
+       "photo": "g-offer-stamp-card.webp"
       }
      ]
     }
@@ -2596,6 +2596,7 @@
   }
  ],
  "photo_size": {
+  "g-offer-stamp-card.webp": [176, 176],
   "indo-chinese-starters-1.webp": [
    358,
    172
