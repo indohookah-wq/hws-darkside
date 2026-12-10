@@ -261,6 +261,13 @@
        "price": "60K",
        "desc": "An alcohol-free mojito with fresh mint, lime and soda over ice. Fresh and cooling on a hot evening.",
        "photo": "g-bar-neon-virgin-mojito.webp"
+      },
+      {
+       "key": "bar:Lemon Juice",
+       "name": "Lemon Juice",
+       "price": "50K",
+       "desc": "Natural lemon drink: real lemon and lemon syrup, topped up with water. Fresh and tangy.",
+       "photo": "g-bar-lemon-juice.webp"
       }
      ]
     }
@@ -375,6 +382,13 @@
        "photo": "g-bar-americano.webp"
       },
       {
+       "key": "bar:Bali Coffee",
+       "name": "Bali Coffee",
+       "price": "35K",
+       "desc": "Traditional Balinese black coffee, served hot. Local coffee from the island, strong and aromatic.",
+       "photo": "g-bar-bali-coffee.webp"
+      },
+      {
        "key": "bar:Latte 150 ml",
        "name": "Latte 150 ml",
        "price": "50K",
@@ -408,6 +422,13 @@
        "price": "50K",
        "desc": "Ripe banana blended with milk, poured over ice and topped with coffee: naturally sweet and creamy.",
        "photo": "g-bar-iced-banana-coffee.webp"
+      },
+      {
+       "key": "bar:Iced Strawberry Coffee",
+       "name": "Iced Strawberry Coffee",
+       "price": "50K",
+       "desc": "Iced coffee with natural strawberry, milk and a double espresso, served over ice.",
+       "photo": "g-bar-iced-strawberry-coffee.webp"
       },
       {
        "key": "bar:Matcha",
@@ -2596,7 +2617,10 @@
   }
  ],
  "photo_size": {
-  "g-offer-stamp-card.webp": [176, 176],
+  "g-offer-stamp-card.webp": [
+   176,
+   176
+  ],
   "indo-chinese-starters-1.webp": [
    358,
    172
@@ -3190,6 +3214,18 @@
    176
   ],
   "g-bar-sex-on-the-beach.webp": [
+   176,
+   176
+  ],
+  "g-bar-bali-coffee.webp": [
+   176,
+   176
+  ],
+  "g-bar-iced-strawberry-coffee.webp": [
+   176,
+   176
+  ],
+  "g-bar-lemon-juice.webp": [
    176,
    176
   ]

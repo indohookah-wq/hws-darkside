@@ -394,7 +394,10 @@
   "bar:Pina Colada": "La star des Caraïbes : rhum, crème de coco et ananas mixés avec de la glace. Onctueuse, sucrée et tropicale.",
   "bar:Whisky Sour": "Whisky frappé avec du jus de citron frais et une pointe de sucre, couronné d'une mousse soyeuse et d'une tranche d'orange séchée.",
   "bar:Tom Collins": "Gin, jus de citron frais et une touche de sucre, allongés d'eau gazeuse sur glace. Un grand classique vif et rafraîchissant.",
-  "bar:Sex on the Beach": "Vodka et liqueur de pêche, jus d'orange et de canneberge : un coucher de soleil fruité dans un grand verre."
+  "bar:Sex on the Beach": "Vodka et liqueur de pêche, jus d'orange et de canneberge : un coucher de soleil fruité dans un grand verre.",
+  "bar:Bali Coffee": "Café noir traditionnel balinais, servi chaud. Un café local de l’île, corsé et aromatique.",
+  "bar:Iced Strawberry Coffee": "Café glacé à la fraise naturelle, avec du lait et un double espresso, servi sur glace.",
+  "bar:Lemon Juice": "Boisson naturelle au citron : du vrai citron et du sirop de citron, allongés d’eau. Fraîche et acidulée."
  },
  "ui_kuta": {
   "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",
