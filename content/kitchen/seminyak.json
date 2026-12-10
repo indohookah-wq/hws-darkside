@@ -228,13 +228,6 @@
        "photo": "g-bar-flaming-sambuca.webp"
       },
       {
-       "key": "bar:Neon Berry Crush (1 L pitcher)",
-       "name": "Neon Berry Crush (1 L pitcher)",
-       "price": "120K",
-       "desc": "A 1-litre strawberry mojito pitcher with fresh mint and lime, made for sharing at the table.",
-       "photo": "g-bar-neon-berry-crush-1-l-pitcher.webp"
-      },
-      {
        "key": "bar:Tropical Squad Goals: 3+1 set",
        "name": "Tropical Squad Goals: 3+1 set",
        "price": "333K",
@@ -261,6 +254,13 @@
        "price": "60K",
        "desc": "An alcohol-free mojito with fresh mint, lime and soda over ice. Fresh and cooling on a hot evening.",
        "photo": "g-bar-neon-virgin-mojito.webp"
+      },
+      {
+       "key": "bar:Neon Berry Crush (1 L pitcher)",
+       "name": "Neon Berry Crush (1 L pitcher)",
+       "price": "120K",
+       "desc": "A 1-litre alcohol-free strawberry mojito pitcher with fresh mint and lime, made for sharing at the table.",
+       "photo": "g-bar-neon-berry-crush-1-l-pitcher.webp"
       },
       {
        "key": "bar:Lemon Juice",
@@ -334,7 +334,7 @@
       },
       {
        "key": "beer:König Ludwig Weissbier 0.33 L",
-       "name": "König Ludwig Weissbier 0.33 L",
+       "name": "König Ludwig Weissbier 330 ml",
        "price": "60K",
        "desc": "Bavarian wheat beer.",
        "photo": "g-beer-k-nig-ludwig-weissbier-0-33-l.webp"
@@ -642,28 +642,28 @@
       },
       {
        "key": "bar:Sprite",
-       "name": "Sprite",
+       "name": "Sprite 330 ml",
        "price": "25K",
        "desc": "",
        "photo": "g-bar-sprite.webp"
       },
       {
        "key": "bar:Fanta Orange",
-       "name": "Fanta Orange",
+       "name": "Fanta Orange 330 ml",
        "price": "25K",
        "desc": "",
        "photo": "g-bar-fanta-orange.webp"
       },
       {
        "key": "bar:Fanta Strawberry",
-       "name": "Fanta Strawberry",
+       "name": "Fanta Strawberry 330 ml",
        "price": "25K",
        "desc": "",
        "photo": "g-bar-fanta-strawberry.webp"
       },
       {
        "key": "bar:Schweppes Tonic & Lime",
-       "name": "Schweppes Tonic & Lime",
+       "name": "Schweppes Tonic & Lime 330 ml",
        "price": "30K",
        "desc": "Tonic water with lime.",
        "photo": "g-bar-schweppes-tonic-lime.webp"
@@ -691,21 +691,21 @@
      "items": [
       {
        "key": "bar:Salted Peanuts 150 g",
-       "name": "Salted Peanuts 150 g",
+       "name": "Salted Peanuts 60 g",
        "price": "50K",
        "desc": "Roasted peanuts with sea salt.",
        "photo": "g-bar-salted-peanuts-150-g.webp"
       },
       {
        "key": "bar:BBQ Roasted Peanuts 150 g",
-       "name": "BBQ Roasted Peanuts 150 g",
+       "name": "BBQ Roasted Peanuts 60 g",
        "price": "50K",
        "desc": "Peanuts with smoky barbecue seasoning.",
        "photo": "g-bar-bbq-roasted-peanuts-150-g.webp"
       },
       {
        "key": "bar:Premium Roasted Cashews 120 g",
-       "name": "Premium Roasted Cashews 120 g",
+       "name": "Premium Roasted Cashews 60 g",
        "price": "60K",
        "desc": "Whole roasted cashews, lightly salted.",
        "photo": "g-bar-premium-roasted-cashews-120-g.webp"
@@ -774,9 +774,9 @@
      "items": [
       {
        "key": "Hawaiian: Chicken / Seafood",
-       "name": "Hawaiian: Chicken / Seafood",
-       "price": "110K / 150K",
-       "desc": "Sweet and savoury: tomato sauce, mozzarella and pineapple with diced chicken or seafood, plus sweet corn or bell peppers. Choose chicken or seafood when you order.",
+       "name": "Hawaiian Chicken",
+       "price": "110K",
+       "desc": "Sweet and savoury: tomato sauce, mozzarella, pineapple and diced chicken, plus sweet corn or bell peppers.",
        "photo": "g-hawaiian-chicken-seafood.webp"
       },
       {
