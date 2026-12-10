@@ -927,3 +927,31 @@ ja: {
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* ---- Dec 2026: Tuesday bachata card in the Seminyak block (Alex, 10.12.2026) ---- */
+(() => {
+  const X = {
+    en: { "tue.when": "Every Tuesday · 21:00 – 01:00", "tue.title": "Bachata night in Seminyak",
+          "tue.p": "Latin music and dancing, beginners welcome. The kitchen and the bar stay open all night: hookah, cocktails, alcohol-free drinks and dishes from the menu.",
+          "tue.book": "Book a table ↗", "tue.more": "About the night →" },
+    id: { "tue.when": "Setiap Selasa · 21:00 – 01:00", "tue.title": "Malam bachata di Seminyak",
+          "tue.p": "Musik dan dansa Latin, pemula dipersilakan. Dapur dan bar buka sepanjang malam: shisha, koktail, minuman tanpa alkohol, dan hidangan dari menu.",
+          "tue.book": "Pesan meja ↗", "tue.more": "Tentang malamnya →" },
+    ru: { "tue.when": "Каждый вторник · 21:00 – 01:00", "tue.title": "Вечер бачаты в Семиньяке",
+          "tue.p": "Латиноамериканская музыка и танцы, новичкам рады. Кухня и бар работают всю ночь: кальяны, коктейли, безалкогольные напитки и блюда из меню.",
+          "tue.book": "Забронировать стол ↗", "tue.more": "Подробнее о вечере →" },
+    fr: { "tue.when": "Chaque mardi · 21:00 – 01:00", "tue.title": "Soirée bachata à Seminyak",
+          "tue.p": "Musique latine et danse, débutants bienvenus. La cuisine et le bar restent ouverts toute la soirée : chicha, cocktails, boissons sans alcool et plats de la carte.",
+          "tue.book": "Réserver une table ↗", "tue.more": "En savoir plus →" },
+    zh: { "tue.when": "每周二 · 21:00 – 01:00", "tue.title": "水明漾店巴恰塔之夜",
+          "tue.p": "拉丁音乐与舞蹈，新手也欢迎。厨房和吧台整晚营业：水烟、鸡尾酒、无酒精饮品和菜单上的菜品。",
+          "tue.book": "预订座位 ↗", "tue.more": "了解活动 →" },
+    ja: { "tue.when": "毎週火曜日 · 21:00〜翌1:00", "tue.title": "スミニャック店のバチャータナイト",
+          "tue.p": "ラテン音楽とダンス、初心者も大歓迎。キッチンとバーは夜通し営業：シーシャ、カクテル、ノンアルコールドリンク、メニューの料理をどうぞ。",
+          "tue.book": "テーブルを予約 ↗", "tue.more": "イベントについて →" },
+    ar: { "tue.when": "كل ثلاثاء · 21:00 – 01:00", "tue.title": "ليلة باتشاتا في سيمينياك",
+          "tue.p": "موسيقى ورقص لاتيني، والمبتدئون مرحّب بهم. المطبخ والبار مفتوحان طوال الليل: شيشة وكوكتيلات ومشروبات خالية من الكحول وأطباق من القائمة.",
+          "tue.book": "احجز طاولة ↗", "tue.more": "عن الأمسية ←" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();

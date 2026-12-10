@@ -58,7 +58,7 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 
 ## Facts you may use (besides the site)
 - Tobacco: Darkside. The shisha master asks how strong you like it.
-- Every Tuesday there is a bachata party at the Seminyak lounge (entry price and line-up: not known, do not state).
+- Every Tuesday there is a bachata party at the Seminyak lounge, 21:00–01:00 (Alex, 10.12.2026); the kitchen and the bar are open all night. Entry price and line-up: not known, do not state. A permanent card for it sits in the Seminyak block of the main page (`tue.*` texts in `i18n.js`, links to WhatsApp, the Seminyak menu and the journal article `bachata-tuesday-seminyak`).
 - Seminyak has its own kitchen. Its menu page is `/menu/seminyak/` (link to it if useful). Every dish on the menu is available now and may be named in articles, posts and announcements (Alex, 10.12.2026; this replaces the rule of 05.12.2026 to write just "kitchen"). Name only dishes that are on the menu, with menu prices. Never name the kitchen partners or their brand, phone or Instagram.
 - Live Google rating is on the site (use the tokens, never type the numbers).
 - Kuta: free parking, a PS5 for guests, a short walk from Kuta Beach. Seminyak: a big hall, guests can put on their own music.
