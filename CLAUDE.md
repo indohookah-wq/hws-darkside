@@ -62,6 +62,7 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 - Seminyak has its own kitchen. Its menu page is `/menu/seminyak/` (link to it if useful). In articles and posts write just "kitchen": never name cuisines, dishes or start dates, and do not write articles about the kitchen (Alex, 05.12.2026). Never name the kitchen partners or their brand, phone or Instagram.
 - Live Google rating is on the site (use the tokens, never type the numbers).
 - Kuta: free parking, a PS5 for guests, a short walk from Kuta Beach. Seminyak: a big hall, guests can put on their own music.
+- Amenities (Alex, 10.12.2026; shown per lounge in «Good to know» on the main page): both lounges have free Wi-Fi, food, cocktails and beer, hookah, table bookings, payment by cash, card or QR, wheelchair access and free parking. Kuta: terrace with neon lights and tropical plants, a PlayStation 5 for guests, a neon art hall. Seminyak: terrace with a fountain, a big projector screen, a dance floor, a neon bar. No delivery or takeaway is listed.
 - Big groups are welcome at both lounges: the team moves sofas and tables so the whole group sits together.
 - Every sixth hookah is free for regulars (stamp card).
 - Offers, the same in Kuta and Seminyak (Alex, 09.12.2026): any hookah + a signature cocktail for 100K instead of 125K; Electric Happy Hour, Tuesday to Friday, order 15:00–19:00: 250K (electronic hookah, one 50-minute session + one coffee, soft drink or water) and 450K (two 50-minute bowls + two such drinks); cocktail set 3+1 for 333K.

@@ -194,6 +194,7 @@ footer a{text-decoration:none}
 .amen-k{margin-top:48px}
 .amen{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .amen li{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
+.amen-v{margin-top:22px}.amen-v h4{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:600}.amen-v .amen{margin-top:10px}
 .quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-bottom:36px}
 .quotes figure{margin:0;padding:28px 0 0;border-top:1px solid var(--line);min-width:0}
 .quotes blockquote{margin:0 0 18px;font-family:var(--f-serif);font-style:italic;font-size:22px;line-height:1.4}
@@ -540,10 +541,14 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
         <article><h4 data-t="o4.t">Happy hours</h4><p data-t="o4.p">Drink specials during happy hours; ask the bar for today's times.</p></article>
       </div>
       <div class="kicker amen-k" data-t="amen.kicker">Good to know</div>
+      <div class="amen-v"><h4 data-t="amen.kuta">Kuta</h4>
       <ul class="amen">
-        <li data-t="a1">Free Wi-Fi</li><li data-t="a2">Terrace</li><li data-t="a3">Food, cocktails &amp; beer</li><li data-t="a8">Reservations</li>
-        <li data-t="a4">Card &amp; NFC payment</li><li data-t="a5">Free parking</li><li data-t="a6">Wheelchair accessible</li><li data-t="a7">Delivery &amp; takeaway</li>
-      </ul>
+        <li data-t="a1">Free Wi-Fi</li><li data-t="a3">Food, cocktails &amp; beer</li><li data-t="a.hookah">Hookah</li><li data-t="a8">Reservations</li><li data-t="a.pay">Cash, card &amp; QR payment</li><li data-t="a6">Wheelchair accessible</li><li data-t="ak.terrace">Terrace with neon lights &amp; tropical plants</li><li data-t="a5">Free parking</li><li data-t="ak.ps5">PlayStation 5 for guests</li><li data-t="ak.art">Neon art hall</li>
+      </ul></div>
+      <div class="amen-v"><h4 data-t="amen.sem">Seminyak</h4>
+      <ul class="amen">
+        <li data-t="a1">Free Wi-Fi</li><li data-t="a3">Food, cocktails &amp; beer</li><li data-t="a.hookah">Hookah</li><li data-t="a8">Reservations</li><li data-t="a.pay">Cash, card &amp; QR payment</li><li data-t="a6">Wheelchair accessible</li><li data-t="as.terrace">Terrace with a fountain</li><li data-t="a5">Free parking</li><li data-t="as.projector">Big projector screen</li><li data-t="as.dance">Dance floor</li><li data-t="as.neonbar">Neon bar</li>
+      </ul></div>
     </div>
   </section>
 
