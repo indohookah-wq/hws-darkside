@@ -81,6 +81,11 @@ a{color:inherit}
 .btn.hot{background:var(--ember);border-color:var(--ember);color:#1a0b03}
 .btn.hot:hover{background:var(--ember-soft);border-color:var(--ember-soft)}
 @media (max-width:760px){.nav a:not(.btn){display:none}}
+/* tablets and small laptops: keep the hero below the menu, fit the menu on one line (10.12.2026) */
+@media (min-width:761px){.hero{top:calc(50% + 34px)}.mark{font-size:clamp(46px,min(12vw,20vh),176px)}}
+@media (min-width:761px) and (max-width:1320px){.nav{gap:14px;font-size:12px;letter-spacing:.04em}.nav .btn{padding:10px 14px}}
+@media (min-width:761px) and (max-width:1180px){.nav a[data-mbk],.nav a[data-faq]{display:none}}
+@media (min-width:761px) and (max-width:1000px){.nav a[href="#visit"]:not(.btn){display:none}}
 
 /* Story */
 #story{position:relative;height:900vh}
