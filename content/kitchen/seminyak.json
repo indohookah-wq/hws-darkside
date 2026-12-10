@@ -670,7 +670,7 @@
       },
       {
        "key": "bar:Red Bull",
-       "name": "Red Bull",
+       "name": "Red Bull 330 ml",
        "price": "60K",
        "desc": "Energy drink, served chilled.",
        "photo": "g-bar-red-bull.webp"
@@ -691,28 +691,28 @@
      "items": [
       {
        "key": "bar:Salted Peanuts 150 g",
-       "name": "Salted Peanuts 60 g",
+       "name": "Salted Peanuts 70 g",
        "price": "50K",
        "desc": "Roasted peanuts with sea salt.",
        "photo": "g-bar-salted-peanuts-150-g.webp"
       },
       {
        "key": "bar:BBQ Roasted Peanuts 150 g",
-       "name": "BBQ Roasted Peanuts 60 g",
+       "name": "BBQ Roasted Peanuts 70 g",
        "price": "50K",
        "desc": "Peanuts with smoky barbecue seasoning.",
        "photo": "g-bar-bbq-roasted-peanuts-150-g.webp"
       },
       {
        "key": "bar:Premium Roasted Cashews 120 g",
-       "name": "Premium Roasted Cashews 60 g",
+       "name": "Premium Roasted Cashews 70 g",
        "price": "60K",
        "desc": "Whole roasted cashews, lightly salted.",
        "photo": "g-bar-premium-roasted-cashews-120-g.webp"
       },
       {
        "key": "bar:Original Salted Potato Chips",
-       "name": "Original Salted Potato Chips",
+       "name": "Original Salted Potato Chips 70 g",
        "price": "30K",
        "desc": "Thin-cut potato chips with sea salt.",
        "photo": "g-bar-original-salted-potato-chips.webp"
