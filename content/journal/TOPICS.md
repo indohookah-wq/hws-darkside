@@ -10,7 +10,7 @@ New Year 2027 lines (NY): the goal is early table bookings at both lounges. Seat
 2. new-year-eve-bali | NY: New Year's Eve 2026 in Bali at our two lounges. Both are open, seats are limited (Kuta especially), Seminyak plans a New Year party with details coming on Instagram @hws_seminyak. Book on WhatsApp early. Venue: both. For all tourists. → new-year-eve-bali (2026-12-05)
 3. bachata-tuesday-seminyak | Tuesday bachata party in Seminyak: what to expect, beginners welcome, book a table on WhatsApp. No prices or names. → bachata-tuesday-seminyak (2026-12-09)
 4. shisha-strength-guide | Light, medium or strong: how to choose a bowl and tell the shisha master. For first-timers. → shisha-strength-guide (2026-12-11)
-5. new-year-kuta | NY: New Year's Eve in Kuta, a short walk from Kuta Beach: a cosy lounge with few tables, so book now on WhatsApp; free parking, PS5. Venue: kuta. (not before 2026-12-11)
+5. new-year-kuta | NY: New Year's Eve in Kuta, a short walk from Kuta Beach: a cosy lounge with few tables, so book now on WhatsApp; free parking, PS5. Venue: kuta. (not before 2026-12-11) → new-year-kuta (2026-12-11)
 6. shisha-first-time | First shisha in Bali: etiquette, how long a bowl lasts, sharing, what to ask. For Chinese and Japanese guests.
 7. new-year-party-seminyak | NY: the New Year party in Seminyak: what is planned, how to get a table. Venue: seminyak. (on hold: Alex will give the party details)
 8. rainy-evening-kuta | Rainy season evenings in Kuta (roughly November–March): an indoor plan with shisha and food.
