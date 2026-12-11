@@ -319,6 +319,13 @@
        "photo": "g-beer-bintang-crystal-330-ml.webp"
       },
       {
+       "key": "beer:San Mig Light 330 ml",
+       "name": "San Mig Light 330 ml",
+       "price": "60K",
+       "desc": "Light lager from San Miguel: crisp and refreshing, served ice-cold.",
+       "photo": "g-beer-san-mig-light-330-ml.webp"
+      },
+      {
        "key": "beer:Heineken 330 ml",
        "name": "Heineken 330 ml",
        "price": "60K",
@@ -3233,6 +3240,10 @@
    176
   ],
   "g-bar-lemon-juice.webp": [
+   176,
+   176
+  ],
+  "g-beer-san-mig-light-330-ml.webp": [
    176,
    176
   ]
