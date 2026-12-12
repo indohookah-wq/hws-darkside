@@ -114,7 +114,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
             parts.append(f'<img class="km-poster" src="{pp}.webp" srcset="{pp}-m.webp 540w, {pp}.webp 1080w" sizes="(max-width:520px) 100vw, 420px" width="1080" height="1350" alt="{esc(T("notes", g["poster_alt"], g["poster_alt"]))}" loading="lazy" decoding="async">')
         if g.get("book"):
             b = g["book"]
-            msg = urllib.parse.quote(T("notes", b["msg"], b["msg"]))
+            msg = urllib.parse.quote(T("notes", b["msg"], b["msg"]) if lang == "id" else b["msg"])  # the team reads English and Indonesian
             parts.append(f'<p class="km-note">{esc(T("notes", b["text"], b["text"]))}</p>'
                          f'<div class="km-book"><a class="hot" href="https://wa.me/{b["wa"]}?text={msg}" target="_blank" rel="noopener">WhatsApp ↗</a>'
                          f'<a href="tel:{b["tel"]}">{esc(T("notes", b["call"], b["call"]))}</a></div>')

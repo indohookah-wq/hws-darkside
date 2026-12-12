@@ -740,7 +740,8 @@ form.addEventListener('submit',e=>{e.preventDefault();const n=document.getElemen
   const f=new FormData(form);const loc=f.get('loc')||'Kuta';const d=f.get('date')||'';const args=[f.get('guests'),f.get('time'),d||T('form.dateFallback'),f.get('name'),loc];
   let num=loc==='Seminyak'?'6282314750132':'6282314750131';
   if(d==='2026-12-31')num='6282274075007'; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
-  const url='https://wa.me/'+num+'?text='+encodeURIComponent(T('form.wa')(...args));const wa=document.getElementById('bk-wa');wa.href=url;wa.hidden=false;ok.hidden=false;ok.textContent=T('form.opened');
+  const W=(LANG==='id'?I18N.id:I18N.en)['form.wa']; /* the team reads English and Indonesian */
+  const url='https://wa.me/'+num+'?text='+encodeURIComponent(W(...args));const wa=document.getElementById('bk-wa');wa.href=url;ok.hidden=false;ok.textContent=T('form.opened');
   const w=window.open(url,'_blank');if(w){try{w.opener=null}catch(_){}}else location.href=url});
 
 /* journal pages */
@@ -804,7 +805,7 @@ function setLang(l){if(!I18N[l])l='en';LANG=l;const d=I18N[l];
   document.querySelectorAll('[data-kmenu]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/seminyak/');
   document.querySelectorAll('[data-kmk]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/kuta/');
   document.querySelectorAll('[data-nyeimg]').forEach(i=>{const b='/photos/nye-sets-'+l;i.src=b+'.webp';i.srcset=b+'-m.webp 540w, '+b+'.webp 1080w'});
-  document.querySelectorAll('[data-nyewa]').forEach(a=>a.href='https://wa.me/6282274075007?text='+encodeURIComponent(I18N[l]['nye.msg']||I18N.en['nye.msg']));
+  document.querySelectorAll('[data-nyewa]').forEach(a=>a.href='https://wa.me/6282274075007?text='+encodeURIComponent((l==='id'?I18N.id:I18N.en)['nye.msg']));
   document.querySelectorAll('[data-nyemenu]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/seminyak/#nye');
   document.querySelectorAll('[data-bach]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/journal/bachata-tuesday-seminyak/');
   document.querySelectorAll('[data-t]').forEach(el=>{const v=T(el.dataset.t);if(typeof v==='string')el.innerHTML=gfill(v)});
