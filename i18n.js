@@ -983,3 +983,24 @@ ja: {
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* Bottom bar booking (Alex, 12.12.2026): «Book Kuta» / «Book Seminyak» open a short form in the guest's language;
+   the WhatsApp message to the team is always English (Indonesian on the Indonesian page), one line per field. */
+(function(){
+  const fd = (d, loc) => { if (!d) return '-'; try { return new Date(d + 'T12:00:00Z').toLocaleDateString(loc, {weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); } catch (e) { return d; } };
+  const msg = (L, loc) => o => [L.hi(o.loc), L.date + ': ' + fd(o.date, loc), L.time + ': ' + (o.time || '-'), L.guests + ': ' + (o.guests || '-'),
+    o.name && L.name + ': ' + o.name, o.phone && L.phone + ': ' + o.phone].filter(Boolean).join('\n');
+  const X = {
+    en: {"dock.kuta": "Book Kuta", "dock.sem": "Book Seminyak", "form.nameOpt": "Name (optional)", "form.phoneOpt": "Phone (optional)", "form.close": "Close",
+         "form.opened": "WhatsApp opens with your booking request in English: just tap Send.",
+         "form.msg": msg({hi: l => `Hi! I'd like to book a table at HWS & Darkside ${l}.`, date: 'Date', time: 'Time', guests: 'Guests', name: 'Name', phone: 'Phone'}, 'en-GB')},
+    id: {"dock.kuta": "Pesan di Kuta", "dock.sem": "Pesan di Seminyak", "form.nameOpt": "Nama (opsional)", "form.phoneOpt": "Telepon (opsional)", "form.close": "Tutup",
+         "form.msg": msg({hi: l => `Halo! Saya mau pesan meja di HWS & Darkside ${l}.`, date: 'Tanggal', time: 'Jam', guests: 'Tamu', name: 'Nama', phone: 'Telepon'}, 'id-ID')},
+    ru: {"dock.kuta": "Бронь · Кута", "dock.sem": "Бронь · Семиньяк", "form.nameOpt": "Имя (по желанию)", "form.phoneOpt": "Телефон (по желанию)", "form.close": "Закрыть"},
+    fr: {"dock.kuta": "Réserver Kuta", "dock.sem": "Réserver Seminyak", "form.nameOpt": "Nom (facultatif)", "form.phoneOpt": "Téléphone (facultatif)", "form.close": "Fermer"},
+    zh: {"dock.kuta": "预订库塔店", "dock.sem": "预订水明漾店", "form.nameOpt": "姓名（选填）", "form.phoneOpt": "电话（选填）", "form.close": "关闭"},
+    ja: {"dock.kuta": "クタを予約", "dock.sem": "スミニャックを予約", "form.nameOpt": "お名前（任意）", "form.phoneOpt": "電話番号（任意）", "form.close": "閉じる"},
+    ar: {"dock.kuta": "احجز في كوتا", "dock.sem": "احجز في سيمينياك", "form.nameOpt": "الاسم (اختياري)", "form.phoneOpt": "الهاتف (اختياري)", "form.close": "إغلاق"}
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();
