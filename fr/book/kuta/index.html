@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Réserver une table · HWS &amp; Darkside Kuta</title>
+  <meta name="description" content="Choisissez votre table sur le plan du HWS &amp; Darkside Lounge Bar à Kuta et réservez-la sur WhatsApp en un geste. Salle et terrasse, tous les jours 15:00–03:00.">
+  <meta name="theme-color" content="#07090e">
+  <link rel="canonical" href="https://hws-darkside.com/fr/book/kuta/">
+  <link rel="alternate" hreflang="en" href="https://hws-darkside.com/book/kuta/">
+  <link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/book/kuta/">
+  <link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/book/kuta/">
+  <link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/book/kuta/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/book/kuta/">
+  <link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/book/kuta/">
+  <link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/book/kuta/">
+  <link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/book/kuta/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Réserver une table · HWS &amp; Darkside Kuta">
+  <meta property="og:description" content="Choisissez votre table sur le plan du HWS &amp; Darkside Lounge Bar à Kuta et réservez-la sur WhatsApp en un geste. Salle et terrasse, tous les jours 15:00–03:00.">
+  <meta property="og:url" content="https://hws-darkside.com/fr/book/kuta/">
+  <meta property="og:image" content="https://hws-darkside.com/photos/og.jpg">
+  <style>
+    :root {
+      --bg-page: #07090e;
+      --bg-card: #0e121b;
+      --bg-elevated: #141926;
+      --border-subtle: #1f2738;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --neon-cyan: #22d3ee;
+      --neon-purple: #c084fc;
+      --neon-pink: #f472b6;
+      --neon-blue: #3b82f6;
+      --neon-green: #22c55e;
+      --whatsapp: #25d366;
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.45;
+      overflow-x: hidden;
+    }
+    .app-shell {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 14px 12px 44px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: linear-gradient(135deg, #0d121d 0%, #131a29 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: #07090e;
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 14px rgba(34, 211, 238, 0.22);
+      flex-shrink: 0;
+      font-weight: 900;
+      font-size: 13px;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+    .hours-pill {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--neon-cyan);
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      padding: 5px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 5px;
+      margin-bottom: 12px;
+    }
+    .tab-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 8px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.16), rgba(192, 132, 252, 0.16));
+      border-color: rgba(34, 211, 238, 0.45);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+    .map-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 10px;
+      margin-bottom: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    .map-hint {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      padding: 2px 4px 8px;
+      flex-wrap: wrap;
+    }
+    .legend {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+    .svg-wrap {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #080b12;
+      border: 1px solid #1b2232;
+    }
+    svg.floor-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      user-select: none;
+    }
+    .hidden {
+      display: none !important;
+    }
+    .table-group {
+      cursor: pointer;
+    }
+    .table-group .tbl-frame {
+      transition: fill 0.18s ease, stroke 0.18s ease, stroke-width 0.18s ease;
+    }
+    .table-group:hover .tbl-frame {
+      stroke: #67e8f9;
+      stroke-width: 2.6;
+    }
+    .table-group.selected .tbl-frame {
+      fill: #132a3a;
+      stroke: #22d3ee;
+      stroke-width: 3.4;
+      filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.55));
+    }
+    .table-group.selected .sofa-pad {
+      fill: #1d4ed8;
+      stroke: #60a5fa;
+    }
+    .table-group.selected .pouf-pad {
+      fill: #0e7490;
+      stroke: #22d3ee;
+    }
+    .chips-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .chip {
+      appearance: none;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .chip.active {
+      background: rgba(34, 211, 238, 0.16);
+      border-color: var(--neon-cyan);
+      color: #ffffff;
+    }
+    .booking-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 15px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+    .selected-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 14px;
+    }
+    .sel-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--neon-cyan);
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+    .sel-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .sel-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .sel-cap {
+      flex-shrink: 0;
+      text-align: right;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 10px;
+      border-radius: 11px;
+    }
+    .sel-cap-num {
+      font-size: 14px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .sel-cap-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 480px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .field label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+    .field input,
+    .field select {
+      width: 100%;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      color: #ffffff;
+      font-size: 14px;
+      padding: 10px 11px;
+      outline: none;
+    }
+    .field input:focus,
+    .field select:focus {
+      border-color: var(--neon-cyan);
+    }
+    .field-full {
+      grid-column: 1 / -1;
+    }
+    .wa-btn {
+      width: 100%;
+      appearance: none;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
+      color: #041309;
+      font-size: 15px;
+      font-weight: 800;
+      padding: 14px 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.28);
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .wa-btn:active {
+      transform: scale(0.99);
+    }
+    .preview-box {
+      margin-top: 10px;
+      background: #090d16;
+      border: 1px dashed #243047;
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      white-space: pre-line;
+    }
+  
+    .topnav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+    .topnav .back{color:var(--text-muted);text-decoration:none;font-size:14px;font-weight:600;padding:8px 0}
+    .langs{display:flex;flex-wrap:wrap;gap:4px}
+    .langs a{color:var(--text-muted);text-decoration:none;font-size:12px;font-weight:700;padding:6px 8px;border:1px solid var(--border-subtle);border-radius:8px}
+    .langs a.on{color:#fff;border-color:var(--neon-cyan)}
+    .wa-note{margin:10px 2px 0;font-size:12.5px;line-height:1.5;color:var(--text-muted)}
+    .preview-label{margin:14px 2px 6px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted)}
+    .preview-box{white-space:pre-wrap;text-align:left}
+    .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 2px 8px}
+    .foot a{color:var(--neon-cyan);text-decoration:none;font-weight:700;font-size:14px}
+    .svg-wrap,.floor-svg{direction:ltr}
+    [dir=rtl] .preview-box{text-align:left}
+    .table-group{cursor:pointer}
+    .brand-left{min-width:0;flex:1}
+    .hours-pill{flex:none}
+    @media (max-width:560px){.brand-title{white-space:normal;font-size:16px;line-height:1.25}.hours-pill{display:none}.tab-btn{font-size:13px}}
+    .table-group:focus{outline:none}
+    .table-group:focus-visible .tbl-frame{stroke:#fff}
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="topnav"><a class="back" href="/fr/">← Accueil</a><div class="langs"><a href="/book/kuta/" hreflang="en" lang="en">EN</a><a href="/id/book/kuta/" hreflang="id" lang="id">ID</a><a href="/ru/book/kuta/" hreflang="ru" lang="ru">RU</a><a href="/fr/book/kuta/" class="on" hreflang="fr" lang="fr">FR</a><a href="/zh/book/kuta/" hreflang="zh-Hans" lang="zh">中文</a><a href="/ja/book/kuta/" hreflang="ja" lang="ja">日本語</a><a href="/ar/book/kuta/" hreflang="ar" lang="ar">عربي</a></div></nav>
+    <div class="header">
+      <div class="brand-left">
+        <div class="brand-badge">HWS</div>
+        <div>
+          <div class="brand-title">HWS &amp; Darkside Lounge Bar Kuta</div>
+          <div class="brand-sub">Jl. Pantai Kuta · choisissez votre table</div>
+        </div>
+      </div>
+      <div class="hours-pill" dir="ltr">15:00 – 03:00</div>
+    </div>
+    <div class="tabs">
+      <button type="button" class="tab-btn active" id="tab-indoor" onclick="switchZone('indoor')">🛋️ Salle (intérieur) · 8 tables</button>
+      <button type="button" class="tab-btn" id="tab-outdoor" onclick="switchZone('outdoor')">🌴 Terrasse (extérieur) · 6 tables</button>
+    </div>
+    <div class="map-card">
+      <div class="map-hint">
+        <span>Touchez une table sur le plan pour la choisir</span>
+        <div class="legend">
+          <span><i class="legend-dot" style="background:#1e293b;border:1px solid #475569;"></i>Table</span>
+          <span><i class="legend-dot" style="background:#132a3a;border:1px solid #22d3ee;"></i>Votre choix</span>
+        </div>
+      </div>
+<div class="svg-wrap">
+        <svg id="svg-indoor" class="floor-svg" viewBox="0 0 700 660" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="3.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <filter id="glowWhite" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="4.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <rect x="18" y="16" width="664" height="584" rx="16" fill="#0b0f19" stroke="#28354d" stroke-width="3" />
+          <rect x="32" y="28" width="184" height="62" rx="10" fill="#13182b" stroke="#6366f1" stroke-width="1.6" />
+          <rect x="44" y="34" width="160" height="6" rx="3" fill="#38bdf8" filter="url(#glowCyan)" />
+          <text x="124" y="59" text-anchor="middle" fill="#e0e7ff" font-size="12.5" font-weight="800" letter-spacing="0.5">PLAYSTATION 5</text>
+          <text x="124" y="76" text-anchor="middle" fill="#94a3b8" font-size="10.5">Écran 43&quot; · coin jeux</text>
+          <rect x="234" y="28" width="232" height="66" rx="11" fill="#171326" stroke="#c084fc" stroke-width="2" />
+          <rect x="250" y="35" width="200" height="22" rx="6" fill="#0d0b17" stroke="#4c1d95" stroke-width="1" />
+          <text x="350" y="50" text-anchor="middle" fill="#d8b4fe" font-size="10" font-weight="700" letter-spacing="1">ESPACE DU BAR</text>
+          <text x="350" y="78" text-anchor="middle" fill="#f3e8ff" font-size="13.5" font-weight="800" letter-spacing="0.8">COMPTOIR DU BAR</text>
+          <rect x="484" y="28" width="184" height="62" rx="10" fill="#111827" stroke="#334155" stroke-width="1.6" />
+          <text x="576" y="57" text-anchor="middle" fill="#e2e8f0" font-size="13.5" font-weight="800">← WC</text>
+          <text x="576" y="75" text-anchor="middle" fill="#94a3b8" font-size="10.5">Toilettes à gauche</text>
+          <g>
+            <rect x="234" y="276" width="34" height="56" rx="6" fill="#1e293b" stroke="#64748b" stroke-width="2" />
+            <line x1="238" y1="280" x2="264" y2="328" stroke="#475569" stroke-width="1.2" />
+            <line x1="264" y1="280" x2="238" y2="328" stroke="#475569" stroke-width="1.2" />
+            <text x="251" y="346" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700">COLONNE</text>
+            <rect x="432" y="276" width="34" height="56" rx="6" fill="#1e293b" stroke="#64748b" stroke-width="2" />
+            <line x1="436" y1="280" x2="462" y2="328" stroke="#475569" stroke-width="1.2" />
+            <line x1="462" y1="280" x2="436" y2="328" stroke="#475569" stroke-width="1.2" />
+            <text x="449" y="346" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700">COLONNE</text>
+          </g>
+          <g id="node-L4" class="table-group" onclick="selectTable('L4')">
+            <rect class="sofa-pad" x="58" y="98" width="132" height="14" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="sofa-pad" x="34" y="118" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="tbl-frame" x="54" y="116" width="140" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="124" y="148" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">L4</text>
+            <text x="124" y="166" text-anchor="middle" fill="#38bdf8" font-size="10.5" font-weight="700">Coin PS5 · 2 canapés</text>
+            <text x="124" y="181" text-anchor="middle" fill="#94a3b8" font-size="10">jusqu&#x27;à 6</text>
+          </g>
+          <g id="node-L3" class="table-group" onclick="selectTable('L3')">
+            <rect class="sofa-pad" x="34" y="218" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="sofa-pad" x="199" y="218" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="tbl-frame" x="54" y="216" width="140" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="124" y="249" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">L3</text>
+            <text x="124" y="267" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2 canapés (3 places)</text>
+            <text x="124" y="282" text-anchor="middle" fill="#94a3b8" font-size="10">jusqu&#x27;à 6</text>
+          </g>
+          <g id="node-L2" class="table-group" onclick="selectTable('L2')">
+            <rect class="sofa-pad" x="34" y="318" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="sofa-pad" x="199" y="318" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="tbl-frame" x="54" y="316" width="140" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="124" y="349" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">L2</text>
+            <text x="124" y="367" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2 canapés (3 places)</text>
+            <text x="124" y="382" text-anchor="middle" fill="#94a3b8" font-size="10">jusqu&#x27;à 6</text>
+          </g>
+          <g id="node-L1" class="table-group" onclick="selectTable('L1')">
+            <rect class="sofa-pad" x="34" y="418" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="sofa-pad" x="199" y="418" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="tbl-frame" x="54" y="416" width="140" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="124" y="449" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">L1</text>
+            <text x="124" y="467" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2 canapés (3 places)</text>
+            <text x="124" y="482" text-anchor="middle" fill="#94a3b8" font-size="10">jusqu&#x27;à 6</text>
+          </g>
+          <g id="node-C5" class="table-group" onclick="selectTable('C5')">
+            <rect class="sofa-pad" x="278" y="226" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="sofa-pad" x="407" y="226" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="tbl-frame" x="298" y="224" width="104" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="350" y="256" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">C5</text>
+            <text x="350" y="274" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="600">2 canapés</text>
+            <text x="350" y="289" text-anchor="middle" fill="#94a3b8" font-size="10">jusqu&#x27;à 6</text>
+          </g>
+          <g id="node-R8" class="table-group" onclick="selectTable('R8')">
+            <rect class="sofa-pad" x="486" y="136" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="sofa-pad" x="651" y="136" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="tbl-frame" x="506" y="132" width="140" height="96" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="576" y="173" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">R8</text>
+            <text x="576" y="191" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2 canapés (3 places)</text>
+            <text x="576" y="206" text-anchor="middle" fill="#94a3b8" font-size="10">jusqu&#x27;à 6</text>
+          </g>
+          <g id="node-R7" class="table-group" onclick="selectTable('R7')">
+            <rect class="sofa-pad" x="486" y="268" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="sofa-pad" x="651" y="268" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="tbl-frame" x="506" y="264" width="140" height="96" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="576" y="305" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">R7</text>
+            <text x="576" y="323" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2 canapés (3 places)</text>
+            <text x="576" y="338" text-anchor="middle" fill="#94a3b8" font-size="10">jusqu&#x27;à 6</text>
+          </g>
+          <g id="node-R6" class="table-group" onclick="selectTable('R6')">
+            <rect class="sofa-pad" x="486" y="400" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="sofa-pad" x="651" y="400" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
+            <rect class="tbl-frame" x="506" y="396" width="140" height="96" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="576" y="437" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">R6</text>
+            <text x="576" y="455" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2 canapés (3 places)</text>
+            <text x="576" y="470" text-anchor="middle" fill="#94a3b8" font-size="10">jusqu&#x27;à 6</text>
+          </g>
+          <rect x="34" y="542" width="210" height="36" rx="7" fill="#0d1726" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="139" y="564" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700">BAIE VITRÉE</text>
+          <rect x="456" y="542" width="210" height="36" rx="7" fill="#0d1726" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="561" y="564" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700">BAIE VITRÉE</text>
+          <rect x="266" y="534" width="168" height="48" rx="9" fill="#090d16" stroke="#ffffff" stroke-width="1.8" filter="url(#glowWhite)" />
+          <text x="350" y="559" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="900" letter-spacing="2" filter="url(#glowWhite)">HWS</text>
+          <text x="350" y="575" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700" letter-spacing="1">3PM–3AM</text>
+          <text x="350" y="622" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="800" letter-spacing="1">⬇ SORTIE VERS LA TERRASSE ⬇</text>
+        </svg>
+        <svg id="svg-outdoor" class="floor-svg hidden" viewBox="0 0 700 640" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="neonPinkGlow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <filter id="neonBlueGlow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <filter id="whiteNeonOut" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="4.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <rect x="16" y="16" width="668" height="572" rx="16" fill="#0d111a" stroke="#263147" stroke-width="2.5" />
+          <rect x="26" y="24" width="228" height="44" rx="8" fill="#0d1726" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="140" y="50" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700">BAIE VITRÉE</text>
+          <rect x="446" y="24" width="228" height="44" rx="8" fill="#0d1726" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="560" y="50" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700">BAIE VITRÉE</text>
+          <rect x="272" y="22" width="156" height="48" rx="9" fill="#090d16" stroke="#ffffff" stroke-width="1.8" filter="url(#whiteNeonOut)" />
+          <text x="350" y="47" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="900" letter-spacing="2" filter="url(#whiteNeonOut)">HWS</text>
+          <text x="350" y="63" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700" letter-spacing="1">3PM–3AM</text>
+          <rect x="34" y="80" width="220" height="78" rx="10" fill="#1b2232" stroke="#64748b" stroke-width="1.6" />
+          <text x="144" y="152" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700">ESTRADE</text>
+          <rect x="446" y="80" width="220" height="78" rx="10" fill="#1b2232" stroke="#64748b" stroke-width="1.6" />
+          <text x="556" y="152" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700">ESTRADE</text>
+          <rect x="308" y="76" width="84" height="492" rx="8" fill="#1f1829" />
+          <line x1="308" y1="76" x2="308" y2="568" stroke="#f472b6" stroke-width="3.5" filter="url(#neonPinkGlow)" />
+          <line x1="392" y1="76" x2="392" y2="568" stroke="#f472b6" stroke-width="3.5" filter="url(#neonPinkGlow)" />
+          <g stroke="#3b2d4d" stroke-width="1.5">
+            <line x1="312" y1="110" x2="388" y2="110" />
+            <line x1="312" y1="145" x2="388" y2="145" />
+            <line x1="312" y1="180" x2="388" y2="180" />
+            <line x1="312" y1="215" x2="388" y2="215" />
+            <line x1="312" y1="250" x2="388" y2="250" />
+            <line x1="312" y1="285" x2="388" y2="285" />
+            <line x1="312" y1="320" x2="388" y2="320" />
+            <line x1="312" y1="355" x2="388" y2="355" />
+            <line x1="312" y1="390" x2="388" y2="390" />
+            <line x1="312" y1="425" x2="388" y2="425" />
+            <line x1="312" y1="460" x2="388" y2="460" />
+            <line x1="312" y1="495" x2="388" y2="495" />
+            <line x1="312" y1="530" x2="388" y2="530" />
+          </g>
+          <text x="350" y="324" text-anchor="middle" fill="#f9a8d4" font-size="11.5" font-weight="800" letter-spacing="1.5" transform="rotate(-90 350 324)">ALLÉE NÉON</text>
+          <polyline points="24,166 24,554 294,554" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlueGlow)" />
+          <polyline points="676,80 676,554 406,554" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlueGlow)" />
+          <text x="38" y="340" text-anchor="middle" fill="#60a5fa" font-size="10" font-weight="800" letter-spacing="0.8" transform="rotate(-90 38 340)">LED</text>
+          <text x="160" y="544" text-anchor="middle" fill="#60a5fa" font-size="10" font-weight="800" letter-spacing="0.8">LED</text>
+          <text x="662" y="320" text-anchor="middle" fill="#60a5fa" font-size="10" font-weight="800" letter-spacing="0.8" transform="rotate(90 662 320)">LED</text>
+          <text x="540" y="544" text-anchor="middle" fill="#60a5fa" font-size="10" font-weight="800" letter-spacing="0.8">LED</text>
+          <g>
+            <circle cx="46" cy="528" r="24" fill="#14532d" fill-opacity="0.55" stroke="#22c55e" stroke-width="1.6" />
+            <circle cx="46" cy="528" r="8" fill="#166534" stroke="#4ade80" stroke-width="1.4" />
+            <text x="46" y="572" text-anchor="middle" fill="#86efac" font-size="9.5" font-weight="700">ARBRE</text>
+          </g>
+          <g>
+            <circle cx="282" cy="528" r="24" fill="#14532d" fill-opacity="0.55" stroke="#22c55e" stroke-width="1.6" />
+            <circle cx="282" cy="528" r="8" fill="#166534" stroke="#4ade80" stroke-width="1.4" />
+            <text x="282" y="572" text-anchor="middle" fill="#86efac" font-size="9.5" font-weight="700">ARBRE</text>
+          </g>
+          <g id="node-L9" class="table-group" onclick="selectTable('L9')">
+            <circle class="pouf-pad" cx="72" cy="118" r="16" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <circle class="pouf-pad" cx="216" cy="118" r="16" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <rect class="tbl-frame" x="96" y="96" width="96" height="44" rx="9" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="144" y="116" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">L9</text>
+            <text x="144" y="131" text-anchor="middle" fill="#cbd5e1" font-size="9.5">2 poufs · 2–4</text>
+          </g>
+          <g id="node-R10" class="table-group" onclick="selectTable('R10')">
+            <circle class="pouf-pad" cx="484" cy="118" r="16" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <circle class="pouf-pad" cx="628" cy="118" r="16" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <rect class="tbl-frame" x="508" y="96" width="96" height="44" rx="9" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="556" y="116" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">R10</text>
+            <text x="556" y="131" text-anchor="middle" fill="#cbd5e1" font-size="9.5">2 poufs · 2–4</text>
+          </g>
+          <rect x="444" y="196" width="208" height="222" rx="18" fill="#1e293b" fill-opacity="0.35" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6 4" />
+          <text x="548" y="215" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="800" letter-spacing="0.8">☂ SOUS LE PARASOL</text>
+          <g id="node-R11" class="table-group" onclick="selectTable('R11')">
+            <circle class="pouf-pad" cx="474" cy="262" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <circle class="pouf-pad" cx="622" cy="262" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <rect class="tbl-frame" x="500" y="234" width="96" height="56" rx="10" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="548" y="259" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">R11</text>
+            <text x="548" y="276" text-anchor="middle" fill="#cbd5e1" font-size="9.5">2 poufs · 2–4</text>
+          </g>
+          <line x1="456" y1="308" x2="640" y2="308" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" />
+          <g id="node-R12" class="table-group" onclick="selectTable('R12')">
+            <circle class="pouf-pad" cx="474" cy="354" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <circle class="pouf-pad" cx="622" cy="354" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <rect class="tbl-frame" x="500" y="326" width="96" height="56" rx="10" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="548" y="351" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">R12</text>
+            <text x="548" y="368" text-anchor="middle" fill="#cbd5e1" font-size="9.5">2 poufs · 2–4</text>
+          </g>
+          <g id="node-L13" class="table-group" onclick="selectTable('L13')">
+            <circle class="pouf-pad" cx="233" cy="224" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <circle class="pouf-pad" cx="233" cy="344" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <rect class="tbl-frame" x="194" y="248" width="78" height="72" rx="10" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="233" y="280" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">L13</text>
+            <text x="233" y="296" text-anchor="middle" fill="#cbd5e1" font-size="9.5">2 poufs</text>
+            <text x="233" y="309" text-anchor="middle" fill="#94a3b8" font-size="9">2–4 pers.</text>
+          </g>
+          <g id="node-L14" class="table-group" onclick="selectTable('L14')">
+            <circle class="pouf-pad" cx="132" cy="364" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <circle class="pouf-pad" cx="62" cy="424" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <circle class="pouf-pad" cx="132" cy="484" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.4" />
+            <rect class="tbl-frame" x="92" y="388" width="80" height="72" rx="10" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <text x="132" y="420" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">L14</text>
+            <text x="132" y="436" text-anchor="middle" fill="#cbd5e1" font-size="9.5">3 poufs</text>
+            <text x="132" y="449" text-anchor="middle" fill="#94a3b8" font-size="9">3–6 pers.</text>
+          </g>
+          <text x="350" y="618" text-anchor="middle" fill="#94a3b8" font-size="11.5" font-weight="700" letter-spacing="1">TROTTOIR · JL. PANTAI KUTA</text>
+        </svg>
+      </div>
+    </div>
+    <div class="chips-bar" id="chips-bar"></div>
+    <div class="booking-panel" id="book">
+      <div class="selected-header">
+        <div>
+          <span class="sel-badge" id="sel-zone-badge"></span>
+          <div class="sel-title" id="sel-title"></div>
+          <div class="sel-desc" id="sel-desc"></div>
+        </div>
+        <div class="sel-cap">
+          <div class="sel-cap-num" id="sel-cap-num"></div>
+          <div class="sel-cap-sub" id="sel-cap-sub"></div>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="guest-count">Personnes</label>
+          <select id="guest-count" onchange="updatePreview()"></select>
+        </div>
+        <div class="field">
+          <label for="book-time">Heure (ouvert 15:00–03:00)</label>
+          <select id="book-time" onchange="updatePreview()"><option value="15:00">15:00</option><option value="16:00">16:00</option><option value="17:00">17:00</option><option value="18:00">18:00</option><option value="19:00">19:00</option><option value="20:00">20:00</option><option value="21:00">21:00</option><option value="22:00">22:00</option><option value="23:00">23:00</option><option value="00:00">00:00</option><option value="01:00">01:00</option><option value="02:00">02:00</option></select>
+        </div>
+        <div class="field field-full">
+          <label for="book-date">Date</label>
+          <input type="date" id="book-date" onchange="updatePreview()" />
+        </div>
+        <div class="field">
+          <label for="guest-name">Nom (facultatif)</label>
+          <input type="text" id="guest-name" maxlength="60" autocomplete="name" placeholder="ex. Alex" oninput="updatePreview()" />
+        </div>
+        <div class="field">
+          <label for="guest-phone">Téléphone (facultatif)</label>
+          <input type="tel" id="guest-phone" maxlength="30" inputmode="tel" autocomplete="tel" placeholder="+62…" dir="ltr" oninput="updatePreview()" />
+        </div>
+        <div class="field field-full">
+          <label for="guest-note">Souhaits (chicha, boissons, occasion)</label>
+          <input type="text" id="guest-note" maxlength="140" placeholder="ex. 2 chichas, un anniversaire" oninput="updatePreview()" />
+        </div>
+      </div>
+      <button type="button" class="wa-btn" onclick="sendWhatsApp()">📲 Réserver cette table sur WhatsApp</button>
+      <p class="wa-note">WhatsApp s&#x27;ouvre avec votre demande en anglais, pour que l&#x27;équipe la lise tout de suite : appuyez sur Envoyer. L&#x27;équipe confirme votre table dans le chat.</p>
+      <div class="preview-label">Votre message à l&#x27;équipe (en anglais)</div>
+      <div class="preview-box" id="wa-preview" dir="ltr"></div>
+    </div>
+    <div class="foot"><a href="/fr/menu/kuta/">Menu de Kuta →</a><a href="/fr/">← Accueil</a></div>
+  </div>
+  <script>
+const D = {"tables": {"L1": {"zone": "indoor", "min": 1, "max": 6, "title": "Près de la baie vitrée", "desc": "Rangée gauche, près de la baie vitrée et de l'entrée principale. Deux canapés moelleux face à face.", "cap": "jusqu'à 6", "sub": "2 canapés", "team": "By the window"}, "L2": {"zone": "indoor", "min": 1, "max": 6, "title": "Rangée gauche, milieu", "desc": "Milieu de la rangée gauche. Deux canapés face à face, idéal en groupe.", "cap": "jusqu'à 6", "sub": "2 canapés", "team": "Left row, middle"}, "L3": {"zone": "indoor", "min": 1, "max": 6, "title": "Rangée gauche", "desc": "Rangée gauche, plus près du coin PS5. Deux canapés moelleux face à face.", "cap": "jusqu'à 6", "sub": "2 canapés", "team": "Left row"}, "L4": {"zone": "indoor", "min": 1, "max": 6, "title": "Coin PS5", "desc": "Coin PlayStation 5 avec deux canapés, sous l'écran et le long du mur gauche : jouer et se détendre.", "cap": "jusqu'à 6", "sub": "2 canapés", "team": "PS5 corner"}, "C5": {"zone": "indoor", "min": 1, "max": 6, "title": "Au centre, près du bar", "desc": "Table centrale entre les deux colonnes, juste devant le comptoir du bar.", "cap": "jusqu'à 6", "sub": "2 canapés", "team": "Centre, by the bar"}, "R6": {"zone": "indoor", "min": 1, "max": 6, "title": "À droite, près de la baie", "desc": "Rangée droite, près de la baie vitrée. Deux canapés moelleux face à face.", "cap": "jusqu'à 6", "sub": "2 canapés", "team": "Right, by the window"}, "R7": {"zone": "indoor", "min": 1, "max": 6, "title": "Rangée droite, milieu", "desc": "Milieu de la rangée droite, au niveau des colonnes. Deux canapés face à face.", "cap": "jusqu'à 6", "sub": "2 canapés", "team": "Right row, middle"}, "R8": {"zone": "indoor", "min": 1, "max": 6, "title": "Près du bar et des WC", "desc": "En haut de la rangée droite, près du bar et du passage vers les WC.", "cap": "jusqu'à 6", "sub": "2 canapés", "team": "By the bar and WC"}, "L9": {"zone": "outdoor", "min": 2, "max": 4, "title": "Estrade gauche", "desc": "Sur l'estrade blanche près de la fenêtre gauche, à côté de l'allée néon. Deux poufs : un par pouf, à deux c'est possible.", "cap": "2–4 pers.", "sub": "2 poufs", "team": "Podium, left"}, "R10": {"zone": "outdoor", "min": 2, "max": 4, "title": "Estrade droite", "desc": "Sur l'estrade blanche près de la fenêtre droite, près des LED bleues. Deux poufs : un par pouf, à deux c'est possible.", "cap": "2–4 pers.", "sub": "2 poufs", "team": "Podium, right"}, "R11": {"zone": "outdoor", "min": 2, "max": 4, "title": "Sous le parasol, haut", "desc": "Moitié haute de la table double sous le grand parasol, sur le gravier. Deux poufs : un par pouf, à deux c'est possible.", "cap": "2–4 pers.", "sub": "2 poufs", "team": "Under the umbrella, top"}, "R12": {"zone": "outdoor", "min": 2, "max": 4, "title": "Sous le parasol, bas", "desc": "Moitié basse de la table double sous le parasol. Deux poufs : un par pouf, à deux c'est possible.", "cap": "2–4 pers.", "sub": "2 poufs", "team": "Under the umbrella, bottom"}, "L13": {"zone": "outdoor", "min": 2, "max": 4, "title": "Près de l'allée néon", "desc": "Coin cosy sur le gravier, près de l'allée néon. Deux poufs : un par pouf, à deux c'est possible.", "cap": "2–4 pers.", "sub": "2 poufs", "team": "By the neon path"}, "L14": {"zone": "outdoor", "min": 3, "max": 6, "title": "Près de l'arbre, 3 poufs", "desc": "Coin spacieux près de l'arbre et des LED bleues. Trois poufs : un par pouf, à deux c'est possible.", "cap": "3–6 pers.", "sub": "3 poufs", "team": "By the tree, 3 poufs"}}, "s": {"zoneIn": "SALLE", "zoneOut": "TERRASSE", "tableWord": "Table"}, "m": {"hi": "Hi! I'd like to book a table at HWS & Darkside Kuta.", "table": "Table", "hall": "Hall", "terrace": "Terrace", "date": "Date", "time": "Time", "guests": "Guests", "name": "Name", "phone": "Phone", "note": "Wishes", "loc": "en-GB"}, "wa": "6282314750131", "nye": "6282274075007", "def": "C5"};
+const T = D.tables;
+let selected = null, zone = 'indoor';
+const $ = id => document.getElementById(id);
+const BALI_TODAY = (() => { try { return new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Makassar'}).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } })();
+function switchZone(z) {
+  zone = z === 'outdoor' ? 'outdoor' : 'indoor';
+  $('svg-indoor').classList.toggle('hidden', zone !== 'indoor');
+  $('svg-outdoor').classList.toggle('hidden', zone !== 'outdoor');
+  $('tab-indoor').classList.toggle('active', zone === 'indoor');
+  $('tab-outdoor').classList.toggle('active', zone === 'outdoor');
+  renderChips();
+  if (!selected || T[selected].zone !== zone) selectTable(Object.keys(T).find(k => T[k].zone === zone), true);
+}
+function renderChips() {
+  const bar = $('chips-bar'); bar.innerHTML = '';
+  Object.keys(T).filter(k => T[k].zone === zone).forEach(k => {
+    const b = document.createElement('button'); b.type = 'button';
+    b.className = 'chip' + (k === selected ? ' active' : '');
+    b.textContent = k + ' · ' + T[k].title; b.onclick = () => selectTable(k);
+    bar.appendChild(b);
+  });
+}
+function selectTable(id) {
+  if (!T[id]) return;
+  const t = T[id]; selected = id;
+  if (t.zone !== zone) { zone = t.zone; switchZone(zone); }
+  document.querySelectorAll('.table-group').forEach(el => el.classList.toggle('selected', el.id === 'node-' + id));
+  $('sel-zone-badge').textContent = t.zone === 'indoor' ? D.s.zoneIn : D.s.zoneOut;
+  $('sel-title').textContent = D.s.tableWord + ' ' + id + ' · ' + t.title;
+  $('sel-desc').textContent = t.desc;
+  $('sel-cap-num').textContent = t.cap; $('sel-cap-sub').textContent = t.sub;
+  const g = $('guest-count'), prev = parseInt(g.value, 10) || 2; g.innerHTML = '';
+  for (let i = t.min; i <= t.max; i++) { const o = document.createElement('option'); o.value = o.textContent = String(i); g.appendChild(o); }
+  g.value = String(Math.min(Math.max(prev, t.min), t.max));
+  renderChips(); updatePreview();
+}
+function fmtDate(d) { if (!d) return '-'; try { return new Date(d + 'T12:00:00Z').toLocaleDateString(D.m.loc, {weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); } catch (e) { return d; } }
+function buildMessage() {
+  const t = T[selected], m = D.m, v = id => $(id).value.trim().slice(0, 140);
+  const lines = [m.hi,
+    m.table + ': ' + selected + ' · ' + (t.zone === 'indoor' ? m.hall : m.terrace) + ' · ' + t.team,
+    m.date + ': ' + fmtDate($('book-date').value), m.time + ': ' + $('book-time').value, m.guests + ': ' + $('guest-count').value];
+  if (v('guest-name')) lines.push(m.name + ': ' + v('guest-name'));
+  if (v('guest-phone')) lines.push(m.phone + ': ' + v('guest-phone'));
+  if (v('guest-note')) lines.push(m.note + ': ' + v('guest-note'));
+  return lines.join('\n');
+}
+function updatePreview() { if (selected) $('wa-preview').textContent = buildMessage(); }
+function sendWhatsApp() {
+  let num = D.wa;
+  if ($('book-date').value === '2026-12-31') num = D.nye; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
+  const url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(buildMessage());
+  const w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
+}
+document.querySelectorAll('.table-group').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button');
+  g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectTable(g.id.replace('node-', '')); } }); });
+const di = $('book-date'); di.min = BALI_TODAY; di.value = BALI_TODAY;
+$('book-time').value = '20:00';
+const want = (location.hash || '').replace('#', '').toUpperCase();
+selected = null; switchZone(T[want] ? T[want].zone : 'indoor'); selectTable(T[want] ? want : D.def, true);
+</script>
+</body>
+</html>

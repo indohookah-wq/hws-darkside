@@ -970,6 +970,20 @@ ja: {
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
 
+/* Kuta table plan (/book/kuta/, 12.12.2026) */
+(function(){
+  const X = {
+    en: {"kuta.plan": "Choose your table on the plan →", "bk.plan": "Kuta: choose your table on the plan →"},
+    id: {"kuta.plan": "Pilih meja di denah →", "bk.plan": "Kuta: pilih meja di denah →"},
+    ru: {"kuta.plan": "Выбрать стол на схеме →", "bk.plan": "Кута: выбрать стол на схеме →"},
+    fr: {"kuta.plan": "Choisir sa table sur le plan →", "bk.plan": "Kuta : choisir sa table sur le plan →"},
+    zh: {"kuta.plan": "在平面图上选座 →", "bk.plan": "库塔：在平面图上选座 →"},
+    ja: {"kuta.plan": "見取り図で席を選ぶ →", "bk.plan": "クタ：見取り図で席を選ぶ →"},
+    ar: {"kuta.plan": "اختر طاولتك على المخطط ←", "bk.plan": "كوتا: اختر طاولتك على المخطط ←"}
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();
+
 /* New Year's Eve table sets (Alex, 12.12.2026; remove the block after 1 January) */
 (function(){
   const X = {

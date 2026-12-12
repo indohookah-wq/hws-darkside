@@ -1,0 +1,774 @@
+{
+ "venue": "Kuta",
+ "whatsapp": "6282314750131",
+ "nye_whatsapp": "6282274075007",
+ "default_table": "C5",
+ "strings": {
+  "s.screen": {
+   "en": "43\" screen · game zone",
+   "id": "Layar 43\" · zona game",
+   "ru": "Экран 43\" · игровая зона",
+   "fr": "Écran 43\" · coin jeux",
+   "zh": "43英寸屏幕 · 游戏区",
+   "ja": "43インチ画面 · ゲームエリア",
+   "ar": "شاشة 43 بوصة · منطقة الألعاب"
+  },
+  "s.barwork": {
+   "en": "BAR WORK AREA",
+   "id": "AREA KERJA BAR",
+   "ru": "РАБОЧАЯ ЗОНА БАРА",
+   "fr": "ESPACE DU BAR",
+   "zh": "吧台工作区",
+   "ja": "バー作業エリア",
+   "ar": "منطقة عمل البار"
+  },
+  "s.bar": {
+   "en": "BAR COUNTER",
+   "id": "MEJA BAR",
+   "ru": "БАРНАЯ СТОЙКА",
+   "fr": "COMPTOIR DU BAR",
+   "zh": "吧台",
+   "ja": "バーカウンター",
+   "ar": "البار"
+  },
+  "s.wc": {
+   "en": "Toilet entrance on the left",
+   "id": "Pintu toilet di kiri",
+   "ru": "Вход в туалет слева",
+   "fr": "Toilettes à gauche",
+   "zh": "洗手间入口在左侧",
+   "ja": "トイレ入口は左側",
+   "ar": "مدخل الحمّام على اليسار"
+  },
+  "s.col": {
+   "en": "COLUMN",
+   "id": "TIANG",
+   "ru": "КОЛОННА",
+   "fr": "COLONNE",
+   "zh": "立柱",
+   "ja": "柱",
+   "ar": "عمود"
+  },
+  "s.ps5sofas": {
+   "en": "PS5 zone · 2 sofas",
+   "id": "Zona PS5 · 2 sofa",
+   "ru": "Зона PS5 · 2 дивана",
+   "fr": "Coin PS5 · 2 canapés",
+   "zh": "PS5区 · 2张沙发",
+   "ja": "PS5エリア · ソファ2台",
+   "ar": "ركن PS5 · كنبتان"
+  },
+  "s.upto6": {
+   "en": "up to 6",
+   "id": "maks. 6 orang",
+   "ru": "до 6 чел.",
+   "fr": "jusqu'à 6",
+   "zh": "最多6人",
+   "ja": "最大6名",
+   "ar": "حتى 6 أشخاص"
+  },
+  "s.sofas33": {
+   "en": "2 sofas (3 each)",
+   "id": "2 sofa (3 orang/sofa)",
+   "ru": "2 дивана (по 3 чел.)",
+   "fr": "2 canapés (3 places)",
+   "zh": "2张沙发（每张3人）",
+   "ja": "ソファ2台（各3名）",
+   "ar": "كنبتان (3 لكل كنبة)"
+  },
+  "s.sofas2": {
+   "en": "2 sofas",
+   "id": "2 sofa",
+   "ru": "2 дивана",
+   "fr": "2 canapés",
+   "zh": "2张沙发",
+   "ja": "ソファ2台",
+   "ar": "كنبتان"
+  },
+  "s.window": {
+   "en": "PANORAMIC WINDOW",
+   "id": "JENDELA PANORAMA",
+   "ru": "ПАНОРАМНОЕ ОКНО",
+   "fr": "BAIE VITRÉE",
+   "zh": "全景窗",
+   "ja": "パノラマ窓",
+   "ar": "نافذة بانورامية"
+  },
+  "s.toterrace": {
+   "en": "⬇ WAY OUT TO THE TERRACE ⬇",
+   "id": "⬇ KELUAR KE TERAS ⬇",
+   "ru": "⬇ ВЫХОД НА ТЕРРАСУ ⬇",
+   "fr": "⬇ SORTIE VERS LA TERRASSE ⬇",
+   "zh": "⬇ 通往户外露台 ⬇",
+   "ja": "⬇ テラスへの出口 ⬇",
+   "ar": "⬇ الخروج إلى التراس ⬇"
+  },
+  "s.podium": {
+   "en": "PODIUM",
+   "id": "PANGGUNG",
+   "ru": "ПОДИУМ",
+   "fr": "ESTRADE",
+   "zh": "平台",
+   "ja": "ステージ",
+   "ar": "منصة"
+  },
+  "s.path": {
+   "en": "NEON PATH",
+   "id": "JALUR NEON",
+   "ru": "НЕОНОВАЯ ДОРОЖКА",
+   "fr": "ALLÉE NÉON",
+   "zh": "霓虹步道",
+   "ja": "ネオンの小道",
+   "ar": "ممر النيون"
+  },
+  "s.led": {
+   "en": "LED LIGHTS",
+   "id": "LAMPU LED",
+   "ru": "LED-ПОДСВЕТКА",
+   "fr": "LED",
+   "zh": "LED灯带",
+   "ja": "LEDライト",
+   "ar": "إضاءة LED"
+  },
+  "s.tree": {
+   "en": "TREE",
+   "id": "POHON",
+   "ru": "ДЕРЕВО",
+   "fr": "ARBRE",
+   "zh": "树",
+   "ja": "木",
+   "ar": "شجرة"
+  },
+  "s.p2g24": {
+   "en": "2 poufs · 2–4",
+   "id": "2 pouf · 2–4 orang",
+   "ru": "2 пуфа · 2–4 чел.",
+   "fr": "2 poufs · 2–4",
+   "zh": "2个坐墩 · 2–4人",
+   "ja": "プフ2脚 · 2〜4名",
+   "ar": "2 بوف · 2–4"
+  },
+  "s.umbrella": {
+   "en": "☂ UNDER THE UMBRELLA",
+   "id": "☂ DI BAWAH PAYUNG",
+   "ru": "☂ ПОД ЗОНТОМ",
+   "fr": "☂ SOUS LE PARASOL",
+   "zh": "☂ 遮阳伞下",
+   "ja": "☂ パラソルの下",
+   "ar": "☂ تحت المظلة"
+  },
+  "s.p2": {
+   "en": "2 poufs",
+   "id": "2 pouf",
+   "ru": "2 пуфа",
+   "fr": "2 poufs",
+   "zh": "2个坐墩",
+   "ja": "プフ2脚",
+   "ar": "2 بوف"
+  },
+  "s.g24": {
+   "en": "2–4 guests",
+   "id": "2–4 orang",
+   "ru": "2–4 чел.",
+   "fr": "2–4 pers.",
+   "zh": "2–4人",
+   "ja": "2〜4名",
+   "ar": "2–4 أشخاص"
+  },
+  "s.p3": {
+   "en": "3 poufs",
+   "id": "3 pouf",
+   "ru": "3 пуфа",
+   "fr": "3 poufs",
+   "zh": "3个坐墩",
+   "ja": "プフ3脚",
+   "ar": "3 بوف"
+  },
+  "s.g36": {
+   "en": "3–6 guests",
+   "id": "3–6 orang",
+   "ru": "3–6 чел.",
+   "fr": "3–6 pers.",
+   "zh": "3–6人",
+   "ja": "3〜6名",
+   "ar": "3–6 أشخاص"
+  },
+  "s.sidewalk": {
+   "en": "SIDEWALK · JL. PANTAI KUTA",
+   "id": "TROTOAR · JL. PANTAI KUTA",
+   "ru": "ТРОТУАР · JL. PANTAI KUTA",
+   "fr": "TROTTOIR · JL. PANTAI KUTA",
+   "zh": "人行道 · JL. PANTAI KUTA",
+   "ja": "歩道 · JL. PANTAI KUTA",
+   "ar": "الرصيف · JL. PANTAI KUTA"
+  },
+  "title": {
+   "en": "Book a table · HWS & Darkside Kuta",
+   "id": "Pesan meja · HWS & Darkside Kuta",
+   "ru": "Бронь стола · HWS & Darkside Кута",
+   "fr": "Réserver une table · HWS & Darkside Kuta",
+   "zh": "预订座位 · HWS & Darkside 库塔",
+   "ja": "テーブル予約 · HWS & Darkside クタ",
+   "ar": "احجز طاولة · HWS & Darkside كوتا"
+  },
+  "desc": {
+   "en": "Choose your table on the floor plan of HWS & Darkside Lounge Bar Kuta and book it on WhatsApp in one tap. Hall and terrace, open daily 15:00–03:00.",
+   "id": "Pilih mejamu di denah HWS & Darkside Lounge Bar Kuta dan pesan lewat WhatsApp sekali tekan. Ruangan dan teras, buka setiap hari 15:00–03:00.",
+   "ru": "Выберите стол на схеме HWS & Darkside Lounge Bar в Куте и забронируйте его в WhatsApp в одно касание. Зал и терраса, каждый день 15:00–03:00.",
+   "fr": "Choisissez votre table sur le plan du HWS & Darkside Lounge Bar à Kuta et réservez-la sur WhatsApp en un geste. Salle et terrasse, tous les jours 15:00–03:00.",
+   "zh": "在 HWS & Darkside Lounge Bar 库塔店的平面图上选择座位，一键通过 WhatsApp 预订。室内和露台，每天 15:00–03:00 营业。",
+   "ja": "HWS & Darkside Lounge Bar クタ店の見取り図でお席を選び、WhatsAppでワンタップ予約。店内とテラス、毎日15:00〜03:00営業。",
+   "ar": "اختر طاولتك على مخطط HWS & Darkside Lounge Bar في كوتا واحجزها عبر واتساب بلمسة واحدة. القاعة والتراس، يومياً 15:00–03:00."
+  },
+  "brandsub": {
+   "en": "Jl. Pantai Kuta · choose your table",
+   "id": "Jl. Pantai Kuta · pilih mejamu",
+   "ru": "Jl. Pantai Kuta · выберите стол",
+   "fr": "Jl. Pantai Kuta · choisissez votre table",
+   "zh": "Jl. Pantai Kuta · 选择座位",
+   "ja": "Jl. Pantai Kuta · お席を選ぶ",
+   "ar": "Jl. Pantai Kuta · اختر طاولتك"
+  },
+  "back": {
+   "en": "← Main page",
+   "id": "← Beranda",
+   "ru": "← На главную",
+   "fr": "← Accueil",
+   "zh": "← 返回首页",
+   "ja": "← トップへ",
+   "ar": "→ الصفحة الرئيسية"
+  },
+  "menu": {
+   "en": "Kuta menu →",
+   "id": "Menu Kuta →",
+   "ru": "Меню Куты →",
+   "fr": "Menu de Kuta →",
+   "zh": "库塔菜单 →",
+   "ja": "クタのメニュー →",
+   "ar": "قائمة كوتا ←"
+  },
+  "tabIn": {
+   "en": "🛋️ Hall (inside) · 8 tables",
+   "id": "🛋️ Ruangan (dalam) · 8 meja",
+   "ru": "🛋️ Зал (внутри) · 8 столов",
+   "fr": "🛋️ Salle (intérieur) · 8 tables",
+   "zh": "🛋️ 室内大厅 · 8张桌",
+   "ja": "🛋️ 店内 · 8卓",
+   "ar": "🛋️ القاعة (داخل) · 8 طاولات"
+  },
+  "tabOut": {
+   "en": "🌴 Terrace (outside) · 6 tables",
+   "id": "🌴 Teras (luar) · 6 meja",
+   "ru": "🌴 Терраса (улица) · 6 столов",
+   "fr": "🌴 Terrasse (extérieur) · 6 tables",
+   "zh": "🌴 户外露台 · 6张桌",
+   "ja": "🌴 テラス · 6卓",
+   "ar": "🌴 التراس (خارج) · 6 طاولات"
+  },
+  "hint": {
+   "en": "Tap a table on the plan to choose it",
+   "id": "Ketuk meja di denah untuk memilih",
+   "ru": "Нажмите на стол на схеме, чтобы выбрать",
+   "fr": "Touchez une table sur le plan pour la choisir",
+   "zh": "点击平面图上的桌子进行选择",
+   "ja": "見取り図のテーブルをタップして選択",
+   "ar": "اضغط على طاولة في المخطط لاختيارها"
+  },
+  "legTable": {
+   "en": "Table",
+   "id": "Meja",
+   "ru": "Стол",
+   "fr": "Table",
+   "zh": "桌位",
+   "ja": "テーブル",
+   "ar": "طاولة"
+  },
+  "legSel": {
+   "en": "Your choice",
+   "id": "Pilihanmu",
+   "ru": "Ваш выбор",
+   "fr": "Votre choix",
+   "zh": "已选",
+   "ja": "選択中",
+   "ar": "اختيارك"
+  },
+  "zoneIn": {
+   "en": "HALL",
+   "id": "RUANGAN",
+   "ru": "ЗАЛ",
+   "fr": "SALLE",
+   "zh": "室内",
+   "ja": "店内",
+   "ar": "القاعة"
+  },
+  "zoneOut": {
+   "en": "TERRACE",
+   "id": "TERAS",
+   "ru": "ТЕРРАСА",
+   "fr": "TERRASSE",
+   "zh": "露台",
+   "ja": "テラス",
+   "ar": "التراس"
+  },
+  "tableWord": {
+   "en": "Table",
+   "id": "Meja",
+   "ru": "Стол",
+   "fr": "Table",
+   "zh": "桌",
+   "ja": "テーブル",
+   "ar": "طاولة"
+  },
+  "fName": {
+   "en": "Your name (optional)",
+   "id": "Nama (opsional)",
+   "ru": "Имя (по желанию)",
+   "fr": "Nom (facultatif)",
+   "zh": "姓名（选填）",
+   "ja": "お名前（任意）",
+   "ar": "الاسم (اختياري)"
+  },
+  "phName": {
+   "en": "e.g. Alex",
+   "id": "mis. Alex",
+   "ru": "например, Алекс",
+   "fr": "ex. Alex",
+   "zh": "例如：Alex",
+   "ja": "例：Alex",
+   "ar": "مثلاً: Alex"
+  },
+  "fPhone": {
+   "en": "Phone (optional)",
+   "id": "Telepon (opsional)",
+   "ru": "Телефон (по желанию)",
+   "fr": "Téléphone (facultatif)",
+   "zh": "电话（选填）",
+   "ja": "電話番号（任意）",
+   "ar": "الهاتف (اختياري)"
+  },
+  "fGuests": {
+   "en": "Guests",
+   "id": "Tamu",
+   "ru": "Гостей",
+   "fr": "Personnes",
+   "zh": "人数",
+   "ja": "人数",
+   "ar": "عدد الضيوف"
+  },
+  "fDate": {
+   "en": "Date",
+   "id": "Tanggal",
+   "ru": "Дата",
+   "fr": "Date",
+   "zh": "日期",
+   "ja": "日付",
+   "ar": "التاريخ"
+  },
+  "fTime": {
+   "en": "Time (open 15:00–03:00)",
+   "id": "Jam (buka 15:00–03:00)",
+   "ru": "Время (работаем 15:00–03:00)",
+   "fr": "Heure (ouvert 15:00–03:00)",
+   "zh": "时间（营业 15:00–03:00）",
+   "ja": "時間（営業 15:00〜03:00）",
+   "ar": "الوقت (نفتح من 15:00 حتى 03:00)"
+  },
+  "fNote": {
+   "en": "Wishes (hookah, drinks, occasion)",
+   "id": "Permintaan (shisha, minuman, acara)",
+   "ru": "Пожелания (кальян, напитки, повод)",
+   "fr": "Souhaits (chicha, boissons, occasion)",
+   "zh": "备注（水烟、饮品、场合）",
+   "ja": "ご要望（シーシャ、ドリンク、記念日など）",
+   "ar": "طلبات (شيشة، مشروبات، مناسبة)"
+  },
+  "phNote": {
+   "en": "e.g. 2 hookahs, a birthday",
+   "id": "mis. 2 shisha, ulang tahun",
+   "ru": "например, 2 кальяна, день рождения",
+   "fr": "ex. 2 chichas, un anniversaire",
+   "zh": "例如：2个水烟，过生日",
+   "ja": "例：シーシャ2台、誕生日",
+   "ar": "مثلاً: شيشتان، عيد ميلاد"
+  },
+  "btn": {
+   "en": "📲 Book this table on WhatsApp",
+   "id": "📲 Pesan meja ini lewat WhatsApp",
+   "ru": "📲 Забронировать стол в WhatsApp",
+   "fr": "📲 Réserver cette table sur WhatsApp",
+   "zh": "📲 通过 WhatsApp 预订此桌",
+   "ja": "📲 WhatsAppでこの席を予約",
+   "ar": "📲 احجز هذه الطاولة عبر واتساب"
+  },
+  "prevT": {
+   "en": "Your message to the team",
+   "id": "Pesan untuk tim",
+   "ru": "Сообщение команде (на английском)",
+   "fr": "Votre message à l'équipe (en anglais)",
+   "zh": "发给团队的消息（英文）",
+   "ja": "スタッフへのメッセージ（英語）",
+   "ar": "رسالتك إلى الفريق (بالإنجليزية)"
+  },
+  "note": {
+   "en": "WhatsApp opens with your request: just tap Send. The team confirms your table in the chat.",
+   "id": "WhatsApp terbuka dengan permintaanmu, tinggal tekan Kirim. Tim akan mengonfirmasi mejamu di chat.",
+   "ru": "Откроется WhatsApp с готовой заявкой на английском, чтобы команда сразу её поняла: просто нажмите «Отправить». Команда подтвердит стол в чате.",
+   "fr": "WhatsApp s'ouvre avec votre demande en anglais, pour que l'équipe la lise tout de suite : appuyez sur Envoyer. L'équipe confirme votre table dans le chat.",
+   "zh": "将打开 WhatsApp，预订请求已用英文写好，方便团队快速处理，点击发送即可。团队会在聊天中确认您的桌位。",
+   "ja": "予約リクエストはスタッフがすぐ読めるよう英語でWhatsAppに表示されます。送信を押すだけ。スタッフがチャットでお席を確定します。",
+   "ar": "يُفتح واتساب مع طلبك باللغة الإنجليزية ليفهمه الفريق فوراً، فقط اضغط إرسال. يؤكد الفريق طاولتك في المحادثة."
+  }
+ },
+ "tables": {
+  "L1": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "By the window",
+    "id": "Dekat jendela",
+    "ru": "У окна",
+    "fr": "Près de la baie vitrée",
+    "zh": "靠窗",
+    "ja": "窓際",
+    "ar": "بجانب النافذة"
+   },
+   "desc": {
+    "en": "Left row by the panoramic window and the main entrance. Two soft sofas facing each other.",
+    "id": "Baris kiri dekat jendela panorama dan pintu masuk utama. Dua sofa empuk saling berhadapan.",
+    "ru": "Левый ряд у панорамного окна и главного входа. Два мягких дивана друг напротив друга.",
+    "fr": "Rangée gauche, près de la baie vitrée et de l'entrée principale. Deux canapés moelleux face à face.",
+    "zh": "左排，靠全景窗和正门。两张软沙发相对而放。",
+    "ja": "パノラマ窓と正面入口そばの左列。ふかふかのソファ2台が向かい合わせ。",
+    "ar": "الصف الأيسر بجانب النافذة البانورامية والمدخل الرئيسي. كنبتان مريحتان متقابلتان."
+   }
+  },
+  "L2": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "Left row, middle",
+    "id": "Baris kiri, tengah",
+    "ru": "Левый ряд, центр",
+    "fr": "Rangée gauche, milieu",
+    "zh": "左排中间",
+    "ja": "左列・中央",
+    "ar": "الصف الأيسر، الوسط"
+   },
+   "desc": {
+    "en": "Middle of the left row. Two sofas facing each other, good for a group.",
+    "id": "Tengah baris kiri. Dua sofa saling berhadapan, pas untuk rombongan.",
+    "ru": "Середина левого ряда. Два дивана друг напротив друга, удобно для компании.",
+    "fr": "Milieu de la rangée gauche. Deux canapés face à face, idéal en groupe.",
+    "zh": "左排中间。两张沙发相对，适合朋友聚会。",
+    "ja": "左列の中央。ソファ2台が向かい合わせで、グループにぴったり。",
+    "ar": "وسط الصف الأيسر. كنبتان متقابلتان، مناسبة للمجموعات."
+   }
+  },
+  "L3": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "Left row",
+    "id": "Baris kiri",
+    "ru": "Левый ряд",
+    "fr": "Rangée gauche",
+    "zh": "左排",
+    "ja": "左列",
+    "ar": "الصف الأيسر"
+   },
+   "desc": {
+    "en": "Left row, closer to the PS5 corner. Two soft sofas facing each other.",
+    "id": "Baris kiri, lebih dekat ke sudut PS5. Dua sofa empuk saling berhadapan.",
+    "ru": "Левый ряд, ближе к зоне PS5. Два мягких дивана друг напротив друга.",
+    "fr": "Rangée gauche, plus près du coin PS5. Deux canapés moelleux face à face.",
+    "zh": "左排，靠近PS5区。两张软沙发相对而放。",
+    "ja": "左列、PS5エリア寄り。ふかふかのソファ2台が向かい合わせ。",
+    "ar": "الصف الأيسر، أقرب إلى ركن PS5. كنبتان مريحتان متقابلتان."
+   }
+  },
+  "L4": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "PS5 corner",
+    "id": "Sudut PS5",
+    "ru": "Зона PS5",
+    "fr": "Coin PS5",
+    "zh": "PS5区",
+    "ja": "PS5エリア",
+    "ar": "ركن PS5"
+   },
+   "desc": {
+    "en": "PlayStation 5 corner with two sofas, under the screen and by the left wall: play and relax.",
+    "id": "Sudut PlayStation 5 dengan dua sofa, di bawah layar dan di dinding kiri: main dan santai.",
+    "ru": "Угловая зона PlayStation 5 с двумя диванами, у экрана и у левой стены: играть и отдыхать.",
+    "fr": "Coin PlayStation 5 avec deux canapés, sous l'écran et le long du mur gauche : jouer et se détendre.",
+    "zh": "PlayStation 5角落，两张沙发分别在屏幕下方和左墙边，可以游戏也可以放松。",
+    "ja": "PlayStation 5のコーナー。画面下と左の壁沿いにソファ2台。ゲームもくつろぎも。",
+    "ar": "ركن PlayStation 5 مع كنبتين، تحت الشاشة وبجانب الجدار الأيسر: للعب والاسترخاء."
+   }
+  },
+  "C5": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "Centre, by the bar",
+    "id": "Tengah, dekat bar",
+    "ru": "Центр у бара",
+    "fr": "Au centre, près du bar",
+    "zh": "中央，靠近吧台",
+    "ja": "中央・バー前",
+    "ar": "في الوسط قرب البار"
+   },
+   "desc": {
+    "en": "Central table between the two columns, right in front of the bar counter.",
+    "id": "Meja tengah di antara dua tiang, tepat di depan meja bar.",
+    "ru": "Центральный стол между двумя колоннами, прямо перед барной стойкой.",
+    "fr": "Table centrale entre les deux colonnes, juste devant le comptoir du bar.",
+    "zh": "两根立柱之间的中央桌，正对吧台。",
+    "ja": "2本の柱の間、バーカウンターの正面にある中央のテーブル。",
+    "ar": "طاولة في الوسط بين العمودين، أمام البار مباشرة."
+   }
+  },
+  "R6": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "Right, by the window",
+    "id": "Kanan, dekat jendela",
+    "ru": "Справа у окна",
+    "fr": "À droite, près de la baie",
+    "zh": "右侧靠窗",
+    "ja": "右側・窓際",
+    "ar": "يمين، بجانب النافذة"
+   },
+   "desc": {
+    "en": "Right row by the panoramic window. Two soft sofas facing each other.",
+    "id": "Baris kanan dekat jendela panorama. Dua sofa empuk saling berhadapan.",
+    "ru": "Правый ряд у панорамного окна. Два мягких дивана друг напротив друга.",
+    "fr": "Rangée droite, près de la baie vitrée. Deux canapés moelleux face à face.",
+    "zh": "右排，靠全景窗。两张软沙发相对而放。",
+    "ja": "パノラマ窓そばの右列。ふかふかのソファ2台が向かい合わせ。",
+    "ar": "الصف الأيمن بجانب النافذة البانورامية. كنبتان مريحتان متقابلتان."
+   }
+  },
+  "R7": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "Right row, middle",
+    "id": "Baris kanan, tengah",
+    "ru": "Правый ряд, центр",
+    "fr": "Rangée droite, milieu",
+    "zh": "右排中间",
+    "ja": "右列・中央",
+    "ar": "الصف الأيمن، الوسط"
+   },
+   "desc": {
+    "en": "Middle of the right row, level with the columns. Two sofas facing each other.",
+    "id": "Tengah baris kanan, sejajar dengan tiang. Dua sofa saling berhadapan.",
+    "ru": "Середина правого ряда, на уровне колонн. Два дивана друг напротив друга.",
+    "fr": "Milieu de la rangée droite, au niveau des colonnes. Deux canapés face à face.",
+    "zh": "右排中间，与立柱齐平。两张沙发相对。",
+    "ja": "右列の中央、柱と同じ並び。ソファ2台が向かい合わせ。",
+    "ar": "وسط الصف الأيمن، بمحاذاة العمودين. كنبتان متقابلتان."
+   }
+  },
+  "R8": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "By the bar and WC",
+    "id": "Dekat bar dan toilet",
+    "ru": "У бара и WC",
+    "fr": "Près du bar et des WC",
+    "zh": "靠近吧台和洗手间",
+    "ja": "バーとトイレの近く",
+    "ar": "قرب البار والحمّام"
+   },
+   "desc": {
+    "en": "Top of the right row, next to the bar counter and the way to the WC.",
+    "id": "Ujung atas baris kanan, dekat meja bar dan jalan ke toilet.",
+    "ru": "Верхний стол правого ряда, рядом с баром и проходом к WC.",
+    "fr": "En haut de la rangée droite, près du bar et du passage vers les WC.",
+    "zh": "右排最里面，靠近吧台和去洗手间的通道。",
+    "ja": "右列の奥、バーカウンターとトイレへの通路のそば。",
+    "ar": "أعلى الصف الأيمن، قرب البار والممر إلى الحمّام."
+   }
+  },
+  "L9": {
+   "zone": "outdoor",
+   "min": 2,
+   "max": 4,
+   "cap": "s.g24",
+   "sub": "s.p2",
+   "title": {
+    "en": "Podium, left",
+    "id": "Panggung kiri",
+    "ru": "Подиум слева",
+    "fr": "Estrade gauche",
+    "zh": "左侧平台",
+    "ja": "左のステージ",
+    "ar": "المنصة اليسرى"
+   },
+   "desc": {
+    "en": "On the white podium by the left window, next to the neon path. Two poufs: one guest each, two can share.",
+    "id": "Di panggung putih dekat jendela kiri, di samping jalur neon. Dua pouf: satu orang per pouf, bisa berdua.",
+    "ru": "На белом подиуме у левого окна, рядом с неоновой дорожкой. Два пуфа: по одному гостю, можно вдвоём.",
+    "fr": "Sur l'estrade blanche près de la fenêtre gauche, à côté de l'allée néon. Deux poufs : un par pouf, à deux c'est possible.",
+    "zh": "左窗边的白色平台上，挨着霓虹步道。 两个坐墩：每人一个，也可两人共坐。",
+    "ja": "左の窓そばの白いステージ上、ネオンの小道の隣。 プフ2脚：1人1脚、2人掛けも可。",
+    "ar": "على المنصة البيضاء بجانب النافذة اليسرى، قرب ممر النيون. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+   }
+  },
+  "R10": {
+   "zone": "outdoor",
+   "min": 2,
+   "max": 4,
+   "cap": "s.g24",
+   "sub": "s.p2",
+   "title": {
+    "en": "Podium, right",
+    "id": "Panggung kanan",
+    "ru": "Подиум справа",
+    "fr": "Estrade droite",
+    "zh": "右侧平台",
+    "ja": "右のステージ",
+    "ar": "المنصة اليمنى"
+   },
+   "desc": {
+    "en": "On the white podium by the right window, by the blue LED lights. Two poufs: one guest each, two can share.",
+    "id": "Di panggung putih dekat jendela kanan, dekat lampu LED biru. Dua pouf: satu orang per pouf, bisa berdua.",
+    "ru": "На белом подиуме у правого окна, у синей LED-подсветки. Два пуфа: по одному гостю, можно вдвоём.",
+    "fr": "Sur l'estrade blanche près de la fenêtre droite, près des LED bleues. Deux poufs : un par pouf, à deux c'est possible.",
+    "zh": "右窗边的白色平台上，靠近蓝色LED灯带。 两个坐墩：每人一个，也可两人共坐。",
+    "ja": "右の窓そばの白いステージ上、青いLEDライトのそば。 プフ2脚：1人1脚、2人掛けも可。",
+    "ar": "على المنصة البيضاء بجانب النافذة اليمنى، قرب إضاءة LED الزرقاء. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+   }
+  },
+  "R11": {
+   "zone": "outdoor",
+   "min": 2,
+   "max": 4,
+   "cap": "s.g24",
+   "sub": "s.p2",
+   "title": {
+    "en": "Under the umbrella, top",
+    "id": "Di bawah payung, atas",
+    "ru": "Под зонтом, верх",
+    "fr": "Sous le parasol, haut",
+    "zh": "遮阳伞下（上）",
+    "ja": "パラソルの下（上）",
+    "ar": "تحت المظلة، أعلى"
+   },
+   "desc": {
+    "en": "Top half of the double table under the big umbrella on the gravel. Two poufs: one guest each, two can share.",
+    "id": "Bagian atas meja ganda di bawah payung besar di area kerikil. Dua pouf: satu orang per pouf, bisa berdua.",
+    "ru": "Верхняя половина сдвоенного стола под большим зонтом на гравии. Два пуфа: по одному гостю, можно вдвоём.",
+    "fr": "Moitié haute de la table double sous le grand parasol, sur le gravier. Deux poufs : un par pouf, à deux c'est possible.",
+    "zh": "碎石地上大遮阳伞下连体桌的上半部分。 两个坐墩：每人一个，也可两人共坐。",
+    "ja": "砂利敷きの大きなパラソル下、連結テーブルの上側。 プフ2脚：1人1脚、2人掛けも可。",
+    "ar": "النصف العلوي من الطاولة المزدوجة تحت المظلة الكبيرة على الحصى. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+   }
+  },
+  "R12": {
+   "zone": "outdoor",
+   "min": 2,
+   "max": 4,
+   "cap": "s.g24",
+   "sub": "s.p2",
+   "title": {
+    "en": "Under the umbrella, bottom",
+    "id": "Di bawah payung, bawah",
+    "ru": "Под зонтом, низ",
+    "fr": "Sous le parasol, bas",
+    "zh": "遮阳伞下（下）",
+    "ja": "パラソルの下（下）",
+    "ar": "تحت المظلة، أسفل"
+   },
+   "desc": {
+    "en": "Bottom half of the double table under the umbrella. Two poufs: one guest each, two can share.",
+    "id": "Bagian bawah meja ganda di bawah payung. Dua pouf: satu orang per pouf, bisa berdua.",
+    "ru": "Нижняя половина сдвоенного стола под зонтом. Два пуфа: по одному гостю, можно вдвоём.",
+    "fr": "Moitié basse de la table double sous le parasol. Deux poufs : un par pouf, à deux c'est possible.",
+    "zh": "遮阳伞下连体桌的下半部分。 两个坐墩：每人一个，也可两人共坐。",
+    "ja": "パラソル下、連結テーブルの下側。 プフ2脚：1人1脚、2人掛けも可。",
+    "ar": "النصف السفلي من الطاولة المزدوجة تحت المظلة. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+   }
+  },
+  "L13": {
+   "zone": "outdoor",
+   "min": 2,
+   "max": 4,
+   "cap": "s.g24",
+   "sub": "s.p2",
+   "title": {
+    "en": "By the neon path",
+    "id": "Dekat jalur neon",
+    "ru": "У неоновой дорожки",
+    "fr": "Près de l'allée néon",
+    "zh": "霓虹步道旁",
+    "ja": "ネオンの小道沿い",
+    "ar": "بجانب ممر النيون"
+   },
+   "desc": {
+    "en": "Cosy spot on the gravel next to the neon path. Two poufs: one guest each, two can share.",
+    "id": "Tempat nyaman di area kerikil dekat jalur neon. Dua pouf: satu orang per pouf, bisa berdua.",
+    "ru": "Уютное место на гравии у неоновой дорожки. Два пуфа: по одному гостю, можно вдвоём.",
+    "fr": "Coin cosy sur le gravier, près de l'allée néon. Deux poufs : un par pouf, à deux c'est possible.",
+    "zh": "霓虹步道旁碎石地上的舒适角落。 两个坐墩：每人一个，也可两人共坐。",
+    "ja": "ネオンの小道沿い、砂利敷きの居心地よい席。 プフ2脚：1人1脚、2人掛けも可。",
+    "ar": "مكان مريح على الحصى بجانب ممر النيون. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+   }
+  },
+  "L14": {
+   "zone": "outdoor",
+   "min": 3,
+   "max": 6,
+   "cap": "s.g36",
+   "sub": "s.p3",
+   "title": {
+    "en": "By the tree, 3 poufs",
+    "id": "Dekat pohon, 3 pouf",
+    "ru": "У дерева, 3 пуфа",
+    "fr": "Près de l'arbre, 3 poufs",
+    "zh": "树旁，3个坐墩",
+    "ja": "木のそば・プフ3脚",
+    "ar": "بجانب الشجرة، 3 بوف"
+   },
+   "desc": {
+    "en": "Roomy corner by the tree and the blue LED lights. Three poufs: one guest each, two can share.",
+    "id": "Sudut luas dekat pohon dan lampu LED biru. Tiga pouf: satu orang per pouf, bisa berdua.",
+    "ru": "Просторный угол у дерева и синей LED-подсветки. Три пуфа: по одному гостю, можно вдвоём.",
+    "fr": "Coin spacieux près de l'arbre et des LED bleues. Trois poufs : un par pouf, à deux c'est possible.",
+    "zh": "树和蓝色LED灯带旁的宽敞角落。 三个坐墩：每人一个，也可两人共坐。",
+    "ja": "木と青いLEDライトのそばの広いコーナー。 プフ3脚：1人1脚、2人掛けも可。",
+    "ar": "ركن واسع بجانب الشجرة وإضاءة LED الزرقاء. ثلاثة مقاعد بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+   }
+  }
+ }
+}
