@@ -239,7 +239,7 @@ html:lang(zh) .quotes blockquote,html:lang(ja) .quotes blockquote,html:lang(ar) 
   .burger i{display:block;height:1.5px;background:var(--sand);transition:transform .25s}
   .burger[aria-expanded=true] i:first-of-type{transform:translateY(3.75px) rotate(45deg)}
   .burger[aria-expanded=true] i:last-of-type{transform:translateY(-3.75px) rotate(-45deg)}
-  .sheet:not([hidden]){pointer-events:auto;display:grid;gap:0;margin:0 var(--gut-r) 0 var(--gut-l);background:var(--ink-2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .sheet:not([hidden]){pointer-events:auto;display:grid;gap:0;margin:0 var(--gut-r) 0 var(--gut-l);background:var(--ink-2);border:1px solid var(--line);border-radius:14px;overflow-x:hidden;overflow-y:auto;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
   .sheet a{display:block;padding:15px 18px;font-family:var(--f-display);font-weight:700;font-size:20px;text-decoration:none;border-bottom:1px solid var(--line)}
   .sheet a:last-child{border-bottom:0}
   #story{height:720vh;height:720svh}
@@ -417,7 +417,8 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
     <a href="#journal" data-t="nav.journal">Journal</a>
     <a href="#visit" data-t="nav.visit">Visit</a>
     <a href="/faq/" data-faq data-t="nav.faq">FAQ</a>
-    <a href="https://www.instagram.com/hookahwelcomeshisha/" target="_blank" rel="noopener" dir="ltr">Instagram ↗</a>
+    <a href="https://www.instagram.com/hookahwelcomeshisha/" target="_blank" rel="noopener" dir="ltr">Instagram · Kuta ↗</a>
+    <a href="https://www.instagram.com/hws_seminyak/" target="_blank" rel="noopener" dir="ltr">Instagram · Seminyak ↗</a>
   </div>
 </header>
 <div class="dock" id="dock" aria-hidden="true">
