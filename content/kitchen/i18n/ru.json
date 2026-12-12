@@ -36,7 +36,8 @@
   "fresh": "Фреши и соки",
   "drinks": "Вода и газировка",
   "bar-snacks": "Снеки бара",
-  "offers": "Акции"
+  "offers": "Акции",
+  "nye": "Новогодняя ночь · 31.12"
  },
  "subs": {
   "Small bites": "Закуски",
@@ -85,7 +86,9 @@
   "Fresh juices & shakes": "Фреши и шейки",
   "Water & soft drinks": "Вода и газировка",
   "Bar snacks": "Снеки бара",
-  "In Kuta and Seminyak": "В Куте и Семиньяке"
+  "In Kuta and Seminyak": "В Куте и Семиньяке",
+  "Table sets": "Сеты на стол",
+  "Prefer the menu?": "Хотите по меню?"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Хрустящие закуски для начала вечера.",
@@ -102,7 +105,12 @@
   "Prices: egg / chicken / prawn.": "Цены: яйцо / курица / креветки.",
   "A full Indian meal on one platter.": "Полноценный индийский обед на одном подносе.",
   "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Чаши Darkside забиваем вручную. Скажи кальянщику, какую крепость любишь, и он подстроит забивку.",
-  "Served as a gongfu tea set at your table.": "Подаём как чайную церемонию гунфу прямо у стола."
+  "Served as a gongfu tea set at your table.": "Подаём как чайную церемонию гунфу прямо у стола.",
+  "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.": "Кальян, коктейли и блюда нашей кухни на всю компанию плюс десерт каждому гостю. Оплата заранее; сеты заказываются до 29 декабря. Безалкогольные и вегетарианские варианты по запросу.",
+  "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "Бронь на Новый год: WhatsApp или звонок +62 822-7407-5007 (английский, индонезийский).",
+  "Call": "Позвонить",
+  "Hi! I'd like to book a table for New Year's Eve, 31 December.": "Здравствуйте! Хочу забронировать стол на новогоднюю ночь, 31 декабря.",
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Новогодние сеты: кальян, пицца с креветками, мохито, картофель фри с сыром и панна-котта"
  },
  "items": {
   "Classic French Fries": "Золотистый картофель фри из рассыпчатого картофеля, обжаренный в растительном масле, с морской солью. Отлично с одним из наших соусов.",
@@ -399,7 +407,12 @@
   "bar:Iced Strawberry Coffee": "Холодный кофе с натуральной клубникой, молоком и двойным эспрессо, со льдом.",
   "bar:Lemon Juice": "Натуральный лимонный напиток: настоящий лимон и лимонный сироп, разбавленные водой. Свежий, с кислинкой.",
   "bar:Virgin Blue Lagoon": "Безалкогольный Blue Lagoon: сироп Blue Curaçao и свежий лимонный сок, долитые газировкой. Тот же ярко-синий цвет, кисло-сладкий и освежающий.",
-  "beer:San Mig Light 330 ml": "Лёгкий лагер San Miguel: свежий и бодрящий вкус, подаётся ледяным."
+  "beer:San Mig Light 330 ml": "Лёгкий лагер San Miguel: свежий и бодрящий вкус, подаётся ледяным.",
+  "nye:set2": "1 кальян, 4 коктейля, 3–4 блюда на двоих и 2 десерта.",
+  "nye:set4": "2 кальяна, 8 коктейлей, 5–6 блюд на компанию и 4 десерта.",
+  "nye:set8": "4 кальяна, 16 коктейлей, 9–11 блюд на компанию и 8 десертов. +575K за каждого гостя сверх восьми.",
+  "nye:deposit": "Внесите депозит и заказывайте по этому меню в новогоднюю ночь; всё сверх депозита оплачивается отдельно.",
+  "nye:own": "Выберите блюда из этого меню, пришлите заказ в WhatsApp и оплатите заранее: стол будет накрыт к вашему приходу."
  },
  "ui_kuta": {
   "title": "Меню с ценами · HWS & Darkside Lounge Bar Kuta",
@@ -411,6 +424,11 @@
   "offer:combo": "Кальян + фирменный коктейль",
   "offer:6th": "Каждый 6-й кальян бесплатно",
   "offer:ehh1": "Electric Happy Hour 1",
-  "offer:ehh2": "Electric Happy Hour 2"
+  "offer:ehh2": "Electric Happy Hour 2",
+  "nye:set2": "Сет на 2 гостей",
+  "nye:set4": "Сет на 4 гостей",
+  "nye:set8": "Сет на 8 гостей",
+  "nye:deposit": "Депозит",
+  "nye:own": "Свой стол"
  }
 }

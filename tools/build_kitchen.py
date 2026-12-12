@@ -10,7 +10,8 @@ Dish names stay in English in every language (that is how guests order them).
 Run from the repository root:  python3 tools/build_kitchen.py         (fails on any missing translation)
                                 python3 tools/build_kitchen.py --draft (English fallback for missing ones)
 """
-import json, re, sys
+import json
+import urllib.parse, re, sys
 from datetime import date
 from pathlib import Path
 
@@ -46,6 +47,10 @@ CSS = """
 .km-d{grid-column:1/-1;color:var(--muted);font-size:15px;line-height:1.5;margin-top:3px}
 .km-i.ph .km-d{grid-column:2/-1;align-self:start}
 .km-foot{color:var(--muted);font-size:14px;margin:22px 0 0}
+.km-poster{display:block;width:100%;max-width:420px;height:auto;border-radius:16px;margin:18px 0 6px}
+.km-book{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 4px}
+.km-book a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:700;font-size:15px}
+.km-book a.hot{background:#25d366;border-color:#25d366;color:#08210f}
 .km-switch{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:15px}
 """
 
@@ -104,6 +109,15 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
         gt = T("groups", g["id"], g["title"])
         chips.append(f'<a href="#{g["id"]}">{esc(gt)}</a>')
         parts = [f'<section class="km-g" id="{g["id"]}"><h2>{esc(gt)}</h2>']
+        if g.get("poster"):
+            pp = "/photos/" + g["poster"] + "-" + lang
+            parts.append(f'<img class="km-poster" src="{pp}.webp" srcset="{pp}-m.webp 540w, {pp}.webp 1080w" sizes="(max-width:520px) 100vw, 420px" width="1080" height="1350" alt="{esc(T("notes", g["poster_alt"], g["poster_alt"]))}" loading="lazy" decoding="async">')
+        if g.get("book"):
+            b = g["book"]
+            msg = urllib.parse.quote(T("notes", b["msg"], b["msg"]))
+            parts.append(f'<p class="km-note">{esc(T("notes", b["text"], b["text"]))}</p>'
+                         f'<div class="km-book"><a class="hot" href="https://wa.me/{b["wa"]}?text={msg}" target="_blank" rel="noopener">WhatsApp ↗</a>'
+                         f'<a href="tel:{b["tel"]}">{esc(T("notes", b["call"], b["call"]))}</a></div>')
         if g.get("strip"):
             parts.append('<div class="km-strip">' + "".join(img(p) for p in g["strip"]) + "</div>")
         for s in g["subs"]:
@@ -114,7 +128,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                 parts.append(f'<p class="km-note">{esc(T("notes", s["note"], s["note"]))}</p>')
             for it in s["items"]:
                 d = T("items", it["key"], it["desc"]) if it["desc"] else ""
-                nm = T("names", it["key"], it["name"]) if it["key"].startswith("offer:") else it["name"]
+                nm = T("names", it["key"], it["name"]) if it["key"].startswith(("offer:", "nye:")) else it["name"]
                 ph = it.get("photo")
                 cls = "km-i ph" if ph else "km-i"
                 alt_img = (f'<img src="{IMG}{ph}" width="88" height="88" alt="{esc(nm)}" loading="lazy" decoding="async">'
@@ -133,7 +147,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                                                "offers": {"@type": "Offer", "price": it["price"].split("/")[0].strip().replace("K", "000"),
                                                           "priceCurrency": "IDR"}}
                                               for s in g["subs"] for it in s["items"] if re.search(r"\d", it["price"])]}
-                             for g in data["groups"] if g["id"] != "offers"]}
+                             for g in data["groups"] if g["id"] not in ("offers", "nye")]}
     extra = f"<style>{CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra)
     page = (h + nav(lang, pv) +

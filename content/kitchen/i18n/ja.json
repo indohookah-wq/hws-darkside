@@ -36,7 +36,8 @@
   "fresh": "フレッシュジュース",
   "drinks": "水・ソフトドリンク",
   "bar-snacks": "バースナック",
-  "offers": "特典"
+  "offers": "特典",
+  "nye": "大晦日 · 12月31日"
  },
  "subs": {
   "Small bites": "スナック",
@@ -85,7 +86,9 @@
   "Fresh juices & shakes": "フレッシュジュース＆シェイク",
   "Water & soft drinks": "水・ソフトドリンク",
   "Bar snacks": "バースナック",
-  "In Kuta and Seminyak": "クタ店・スミニャック店共通"
+  "In Kuta and Seminyak": "クタ店・スミニャック店共通",
+  "Table sets": "テーブルセット",
+  "Prefer the menu?": "メニューから選びたい方へ"
  },
  "notes": {
   "Crispy bites to begin your meal.": "最初の一品にぴったりのカリッとしたスナック。",
@@ -102,7 +105,12 @@
   "Prices: egg / chicken / prawn.": "料金：卵 / チキン / 海老。",
   "A full Indian meal on one platter.": "インドの食事をひと皿で味わえるセット。",
   "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Darksideのボウルはすべて手詰め。好みの強さを伝えれば、詰め方を調整します。",
-  "Served as a gongfu tea set at your table.": "テーブルで工夫茶（ゴンフーチャ）スタイルでお出しします。"
+  "Served as a gongfu tea set at your table.": "テーブルで工夫茶（ゴンフーチャ）スタイルでお出しします。",
+  "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.": "シーシャ、カクテル、シェアできるキッチンの料理に、お一人様ずつデザート付き。料金は前払い、セットのご注文は12月29日まで。ノンアルコール・ベジタリアン対応可。",
+  "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "大晦日のご予約：WhatsAppまたはお電話 +62 822-7407-5007（英語・インドネシア語）。",
+  "Call": "電話する",
+  "Hi! I'd like to book a table for New Year's Eve, 31 December.": "こんにちは！12月31日の大晦日にテーブルを予約したいです。",
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "大晦日のテーブルセット：シーシャ、エビのピザ、モヒート、チーズフライ、パンナコッタ"
  },
  "items": {
   "Classic French Fries": "ラセット種のじゃがいもを植物油で揚げ、海塩で味付けした黄金色のフライドポテト。お好みのディップと一緒に。",
@@ -399,7 +407,12 @@
   "bar:Iced Strawberry Coffee": "天然いちご、ミルク、ダブルエスプレッソで作るアイスコーヒー。氷を入れてご提供します。",
   "bar:Lemon Juice": "本物のレモンとレモンシロップを水で割った、ナチュラルなレモンドリンク。爽やかな酸味が楽しめます。",
   "bar:Virgin Blue Lagoon": "ノンアルコールのブルーラグーン。ブルーキュラソーシロップとフレッシュレモンを合わせ、炭酸で仕上げます。同じ鮮やかなブルーで、甘酸っぱく爽快。",
-  "beer:San Mig Light 330 ml": "サンミゲルのライトラガー。すっきり爽やかで、よく冷やしてご提供します。"
+  "beer:San Mig Light 330 ml": "サンミゲルのライトラガー。すっきり爽やかで、よく冷やしてご提供します。",
+  "nye:set2": "シーシャ1台、カクテル4杯、シェア料理3〜4品、デザート2品。",
+  "nye:set4": "シーシャ2台、カクテル8杯、シェア料理5〜6品、デザート4品。",
+  "nye:set8": "シーシャ4台、カクテル16杯、シェア料理9〜11品、デザート8品。9名様以上は1名につき+575K。",
+  "nye:deposit": "デポジットをお支払いいただき、当夜はこのメニューからご注文ください。超過分は別会計です。",
+  "nye:own": "このメニューから料理を選び、WhatsAppで注文を送って前払い。ご来店時にはテーブルの準備が整っています。"
  },
  "ui_kuta": {
   "title": "メニューと料金 · HWS & Darkside Lounge Bar クタ",
@@ -411,6 +424,11 @@
   "offer:combo": "シーシャ＋シグネチャーカクテル",
   "offer:6th": "6本目のシーシャ無料",
   "offer:ehh1": "Electric Happy Hour 1",
-  "offer:ehh2": "Electric Happy Hour 2"
+  "offer:ehh2": "Electric Happy Hour 2",
+  "nye:set2": "2名様セット",
+  "nye:set4": "4名様セット",
+  "nye:set8": "8名様セット",
+  "nye:deposit": "デポジット",
+  "nye:own": "お好みメニューのテーブル"
  }
 }

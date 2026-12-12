@@ -197,7 +197,7 @@ footer a{text-decoration:none}
 .amen{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .amen li{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
 .amen-v{margin-top:22px}.amen-v h4{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:600}.amen-v .amen{margin-top:10px}
-.tue{margin:28px 0 8px;padding:22px 24px;border:1px solid rgba(255,90,170,.45);border-radius:18px;background:linear-gradient(135deg,rgba(255,90,170,.10),rgba(70,220,220,.06))}.tue .when{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}.tue h4{margin:8px 0 8px;font-size:clamp(20px,2.4vw,26px)}.tue p{margin:0 0 16px;opacity:.88;max-width:62ch}.tue .row{display:flex;flex-wrap:wrap;gap:10px}.tue.has-img{display:grid;grid-template-columns:minmax(0,46%) 1fr;gap:26px;align-items:center}.tue.has-img>img{width:100%;height:auto;border-radius:12px;display:block}@media (max-width:760px){.tue.has-img{grid-template-columns:1fr;gap:18px}}
+.tue{margin:28px 0 8px;padding:22px 24px;border:1px solid rgba(255,90,170,.45);border-radius:18px;background:linear-gradient(135deg,rgba(255,90,170,.10),rgba(70,220,220,.06))}.tue .when{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}.tue h4{margin:8px 0 8px;font-size:clamp(20px,2.4vw,26px)}.tue p{margin:0 0 16px;opacity:.88;max-width:62ch}.tue .row{display:flex;flex-wrap:wrap;gap:10px}.tue.has-img{display:grid;grid-template-columns:minmax(0,46%) 1fr;gap:26px;align-items:center}.tue.has-img>img{width:100%;height:auto;border-radius:12px;display:block}@media (max-width:760px){.tue.has-img{grid-template-columns:1fr;gap:18px}}.tue.nye{border-color:rgba(243,198,107,.6);background:linear-gradient(135deg,rgba(243,198,107,.10),rgba(255,90,170,.08))}.tue.nye .when{color:#f3c66b}
 .quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-bottom:36px}
 .quotes figure{margin:0;padding:28px 0 0;border-top:1px solid var(--line);min-width:0}
 .quotes blockquote{margin:0 0 18px;font-family:var(--f-serif);font-style:italic;font-size:22px;line-height:1.4}
@@ -482,6 +482,14 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
           <div class="place" id="place">Mount Agung</div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="band" id="nye">
+    <div class="wrap">
+      <div class="kicker" data-t="nye.kicker">New Year's Eve · 31.12</div>
+      <h3 class="title" data-t="nye.h">The last night of <em>2026</em></h3>
+      <div class="tue has-img nye"><img data-nyeimg src="/photos/nye-sets-en.webp" srcset="/photos/nye-sets-en-m.webp 540w, /photos/nye-sets-en.webp 1080w" sizes="(max-width:760px) 100vw, 520px" data-t-alt="nye.alt" alt="New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta" loading="lazy" width="1080" height="1350"><div><span class="when" data-t="nye.when">31 December · Kuta &amp; Seminyak</span><h4 data-t="nye.title">New Year's Eve table sets</h4><p data-t="nye.p">Hookah, cocktails, dishes from our kitchen and a dessert for every guest.</p><div class="row"><a class="btn hot" data-nyewa href="https://wa.me/6282274075007" target="_blank" rel="noopener" data-t="nye.wa">Book on WhatsApp ↗</a><a class="btn" href="tel:+6282274075007" data-t="nye.call">Call</a><a class="btn" data-nyemenu href="/menu/seminyak/#nye" data-t="nye.menu">Sets in the menu →</a></div></div></div>
     </div>
   </section>
 
@@ -792,6 +800,9 @@ function setLang(l){if(!I18N[l])l='en';LANG=l;const d=I18N[l];
   document.querySelectorAll('[data-mbny]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/mixbook/new-year/');
   document.querySelectorAll('[data-kmenu]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/seminyak/');
   document.querySelectorAll('[data-kmk]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/kuta/');
+  document.querySelectorAll('[data-nyeimg]').forEach(i=>{const b='/photos/nye-sets-'+l;i.src=b+'.webp';i.srcset=b+'-m.webp 540w, '+b+'.webp 1080w'});
+  document.querySelectorAll('[data-nyewa]').forEach(a=>a.href='https://wa.me/6282274075007?text='+encodeURIComponent(I18N[l]['nye.msg']||I18N.en['nye.msg']));
+  document.querySelectorAll('[data-nyemenu]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/seminyak/#nye');
   document.querySelectorAll('[data-bach]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/journal/bachata-tuesday-seminyak/');
   document.querySelectorAll('[data-t]').forEach(el=>{const v=T(el.dataset.t);if(typeof v==='string')el.innerHTML=gfill(v)});
   document.querySelectorAll('[data-t-ph]').forEach(el=>el.placeholder=T(el.dataset.tPh));

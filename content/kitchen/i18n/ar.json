@@ -36,7 +36,8 @@
   "fresh": "عصائر طازجة",
   "drinks": "المياه والمشروبات الغازية",
   "bar-snacks": "وجبات خفيفة من البار",
-  "offers": "العروض"
+  "offers": "العروض",
+  "nye": "ليلة رأس السنة · 31.12"
  },
  "subs": {
   "Small bites": "مقبلات خفيفة",
@@ -85,7 +86,9 @@
   "Fresh juices & shakes": "عصائر طازجة وميلك شيك",
   "Water & soft drinks": "المياه والمشروبات الغازية",
   "Bar snacks": "وجبات خفيفة من البار",
-  "In Kuta and Seminyak": "في كوتا وسيمينياك"
+  "In Kuta and Seminyak": "في كوتا وسيمينياك",
+  "Table sets": "باقات الطاولات",
+  "Prefer the menu?": "تفضّل الطلب من القائمة؟"
  },
  "notes": {
   "Crispy bites to begin your meal.": "لقيمات مقرمشة لبداية السهرة.",
@@ -102,7 +105,12 @@
   "Prices: egg / chicken / prawn.": "الأسعار: بيض / دجاج / روبيان.",
   "A full Indian meal on one platter.": "وجبة هندية كاملة في صينية واحدة.",
   "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "نحشو رؤوس Darkside يدويًا. أخبر معلم الشيشة بالقوة التي تفضلها وسيضبط الحشوة.",
-  "Served as a gongfu tea set at your table.": "يُقدَّم كطقم شاي غونغفو على طاولتك."
+  "Served as a gongfu tea set at your table.": "يُقدَّم كطقم شاي غونغفو على طاولتك.",
+  "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.": "شيشة وكوكتيلات وأطباق من مطبخنا للمشاركة، مع حلوى لكل ضيف. الدفع مسبقاً، وآخر موعد لطلب الباقات 29 ديسمبر. خيارات بدون كحول ونباتية عند الطلب.",
+  "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "حجوزات رأس السنة: واتساب أو اتصال على ‎+62 822-7407-5007 (الإنجليزية والإندونيسية).",
+  "Call": "اتصل",
+  "Hi! I'd like to book a table for New Year's Eve, 31 December.": "مرحباً! أود حجز طاولة لليلة رأس السنة، 31 ديسمبر.",
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "باقات ليلة رأس السنة: شيشة وبيتزا روبيان وموهيتو وبطاطس بالجبن وبانا كوتا"
  },
  "items": {
   "Classic French Fries": "بطاطس مقلية ذهبية من بطاطس الروست، مقلية بزيت نباتي ومتبّلة بملح البحر. رائعة مع إحدى صلصاتنا.",
@@ -399,7 +407,12 @@
   "bar:Iced Strawberry Coffee": "قهوة مثلجة بالفراولة الطبيعية مع الحليب وجرعة إسبريسو مزدوجة، تُقدَّم مع الثلج.",
   "bar:Lemon Juice": "مشروب ليمون طبيعي: ليمون حقيقي وشراب الليمون ممزوجان بالماء. منعش بحموضة خفيفة.",
   "bar:Virgin Blue Lagoon": "بلو لاغون خالٍ من الكحول: شراب بلو كوراساو وعصير ليمون طازج مع لمسة فوّارة. اللون الأزرق اللامع نفسه، حلو حامض ومنعش.",
-  "beer:San Mig Light 330 ml": "لاغر خفيفة من سان ميغيل، منعشة وتُقدَّم مثلّجة."
+  "beer:San Mig Light 330 ml": "لاغر خفيفة من سان ميغيل، منعشة وتُقدَّم مثلّجة.",
+  "nye:set2": "شيشة واحدة، 4 كوكتيلات، 3–4 أطباق للمشاركة وحلويان.",
+  "nye:set4": "شيشتان، 8 كوكتيلات، 5–6 أطباق للمشاركة و4 حلويات.",
+  "nye:set8": "4 شيشات، 16 كوكتيلاً، 9–11 طبقاً للمشاركة و8 حلويات. ‎+575K لكل ضيف بعد الثمانية.",
+  "nye:deposit": "ادفع عربوناً واطلب من هذه القائمة في تلك الليلة؛ وما يزيد عليه يُدفع على حدة.",
+  "nye:own": "اختر أطباقك من هذه القائمة وأرسل طلبك عبر واتساب وادفع مسبقاً؛ تكون طاولتك جاهزة عند وصولك."
  },
  "ui_kuta": {
   "title": "القائمة والأسعار · HWS & Darkside Lounge Bar كوتا",
@@ -411,6 +424,11 @@
   "offer:combo": "شيشة + كوكتيل مميز",
   "offer:6th": "الشيشة السادسة مجانًا",
   "offer:ehh1": "Electric Happy Hour 1",
-  "offer:ehh2": "Electric Happy Hour 2"
+  "offer:ehh2": "Electric Happy Hour 2",
+  "nye:set2": "باقة لشخصين",
+  "nye:set4": "باقة لأربعة أشخاص",
+  "nye:set8": "باقة لثمانية أشخاص",
+  "nye:deposit": "عربون",
+  "nye:own": "طاولتك الخاصة"
  }
 }

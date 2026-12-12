@@ -36,7 +36,8 @@
   "fresh": "鲜榨果汁",
   "drinks": "水与软饮",
   "bar-snacks": "酒吧小食",
-  "offers": "优惠"
+  "offers": "优惠",
+  "nye": "跨年夜 · 12月31日"
  },
  "subs": {
   "Small bites": "小食",
@@ -85,7 +86,9 @@
   "Fresh juices & shakes": "鲜榨果汁与奶昔",
   "Water & soft drinks": "水与软饮",
   "Bar snacks": "酒吧小食",
-  "In Kuta and Seminyak": "库塔店和水明漾店通用"
+  "In Kuta and Seminyak": "库塔店和水明漾店通用",
+  "Table sets": "桌台套餐",
+  "Prefer the menu?": "想自己点菜？"
  },
  "notes": {
   "Crispy bites to begin your meal.": "香脆小食，开启美好夜晚。",
@@ -102,7 +105,12 @@
   "Prices: egg / chicken / prawn.": "价格：鸡蛋 / 鸡肉 / 大虾。",
   "A full Indian meal on one platter.": "一盘尽享完整的印度餐。",
   "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Darkside 烟锅全部手工装填。告诉水烟师你喜欢的浓度，他会帮你调整。",
-  "Served as a gongfu tea set at your table.": "以功夫茶具在桌边冲泡。"
+  "Served as a gongfu tea set at your table.": "以功夫茶具在桌边冲泡。",
+  "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.": "水烟、鸡尾酒和厨房菜品供大家分享，每位客人另有一份甜品。需提前付款；套餐预订截至12月29日。可选无酒精及素食。",
+  "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "跨年预订：WhatsApp 或致电 +62 822-7407-5007（英语、印尼语）。",
+  "Call": "致电",
+  "Hi! I'd like to book a table for New Year's Eve, 31 December.": "您好！我想预订12月31日跨年夜的桌位。",
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "跨年夜桌台套餐：水烟、鲜虾披萨、莫吉托、芝士薯条和意式奶冻"
  },
  "items": {
   "Classic French Fries": "用赤褐马铃薯制作的金黄薯条，植物油炸制，撒海盐。配我们的任意一款蘸酱都很棒。",
@@ -399,7 +407,12 @@
   "bar:Iced Strawberry Coffee": "用天然草莓、牛奶和双份浓缩咖啡调制的冰咖啡，加冰饮用。",
   "bar:Lemon Juice": "天然柠檬饮：真柠檬加柠檬糖浆，兑水调制。清爽微酸。",
   "bar:Virgin Blue Lagoon": "无酒精版蓝色泻湖：蓝橙糖浆配新鲜柠檬汁，再加气泡。同样亮丽的蓝色，酸甜清爽。",
-  "beer:San Mig Light 330 ml": "San Miguel 清爽淡拉格，冰镇供应。"
+  "beer:San Mig Light 330 ml": "San Miguel 清爽淡拉格，冰镇供应。",
+  "nye:set2": "1个水烟、4杯鸡尾酒、3–4道分享菜品和2份甜品。",
+  "nye:set4": "2个水烟、8杯鸡尾酒、5–6道分享菜品和4份甜品。",
+  "nye:set8": "4个水烟、16杯鸡尾酒、9–11道分享菜品和8份甜品。超过8人每位加575K。",
+  "nye:deposit": "先付订金，当晚按本菜单点餐；超出部分另行结算。",
+  "nye:own": "从本菜单选菜，通过WhatsApp发送订单并提前付款；您到店时餐桌已备好。"
  },
  "ui_kuta": {
   "title": "菜单与价格 · HWS & Darkside Lounge Bar 库塔店",
@@ -411,6 +424,11 @@
   "offer:combo": "水烟 + 招牌鸡尾酒",
   "offer:6th": "第 6 份水烟免费",
   "offer:ehh1": "Electric Happy Hour 1",
-  "offer:ehh2": "Electric Happy Hour 2"
+  "offer:ehh2": "Electric Happy Hour 2",
+  "nye:set2": "2人套餐",
+  "nye:set4": "4人套餐",
+  "nye:set8": "8人套餐",
+  "nye:deposit": "预付订金",
+  "nye:own": "自选菜单桌"
  }
 }

@@ -2,6 +2,70 @@
  "updated": "2026-12-05",
  "groups": [
   {
+   "id": "nye",
+   "title": "New Year's Eve · 31.12",
+   "poster": "nye-sets",
+   "poster_alt": "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta",
+   "book": {
+    "wa": "6282274075007",
+    "tel": "+6282274075007",
+    "text": "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).",
+    "call": "Call",
+    "msg": "Hi! I'd like to book a table for New Year's Eve, 31 December."
+   },
+   "subs": [
+    {
+     "title": "Table sets",
+     "veg": false,
+     "note": "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.",
+     "items": [
+      {
+       "key": "nye:set2",
+       "name": "Set for 2",
+       "price": "1,250K",
+       "desc": "1 hookah, 4 cocktails, 3–4 dishes to share and 2 desserts.",
+       "photo": "nye-set-2.webp"
+      },
+      {
+       "key": "nye:set4",
+       "name": "Set for 4",
+       "price": "2,400K",
+       "desc": "2 hookahs, 8 cocktails, 5–6 dishes to share and 4 desserts.",
+       "photo": "nye-set-4.webp"
+      },
+      {
+       "key": "nye:set8",
+       "name": "Set for 8",
+       "price": "4,590K",
+       "desc": "4 hookahs, 16 cocktails, 9–11 dishes to share and 8 desserts. +575K for each guest above eight.",
+       "photo": "nye-set-8.webp"
+      }
+     ]
+    },
+    {
+     "title": "Prefer the menu?",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "nye:deposit",
+       "name": "Deposit",
+       "price": "",
+       "desc": "Pay a deposit and order from this menu on the night; anything above it is paid separately.",
+       "photo": "nye-deposit.webp"
+      },
+      {
+       "key": "nye:own",
+       "name": "Your own table",
+       "price": "",
+       "desc": "Pick dishes from this menu, send your order on WhatsApp and pay in advance; your table is ready when you arrive.",
+       "photo": "nye-own-table.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "offers",
    "title": "Offers",
    "subs": [
@@ -3244,6 +3308,26 @@
    176
   ],
   "g-beer-san-mig-light-330-ml.webp": [
+   176,
+   176
+  ],
+  "nye-set-2.webp": [
+   176,
+   176
+  ],
+  "nye-set-4.webp": [
+   176,
+   176
+  ],
+  "nye-set-8.webp": [
+   176,
+   176
+  ],
+  "nye-deposit.webp": [
+   176,
+   176
+  ],
+  "nye-own-table.webp": [
    176,
    176
   ]

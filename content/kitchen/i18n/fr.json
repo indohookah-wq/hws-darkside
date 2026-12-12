@@ -36,7 +36,8 @@
   "fresh": "Jus frais",
   "drinks": "Eaux et sodas",
   "bar-snacks": "Snacks du bar",
-  "offers": "Offres"
+  "offers": "Offres",
+  "nye": "Réveillon · 31.12"
  },
  "subs": {
   "Small bites": "Petites bouchées",
@@ -85,7 +86,9 @@
   "Fresh juices & shakes": "Jus frais et milk-shakes",
   "Water & soft drinks": "Eaux et sodas",
   "Bar snacks": "Snacks du bar",
-  "In Kuta and Seminyak": "À Kuta et à Seminyak"
+  "In Kuta and Seminyak": "À Kuta et à Seminyak",
+  "Table sets": "Formules à table",
+  "Prefer the menu?": "Vous préférez la carte ?"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Des bouchées croustillantes pour commencer.",
@@ -102,7 +105,12 @@
   "Prices: egg / chicken / prawn.": "Prix : œuf / poulet / crevettes.",
   "A full Indian meal on one platter.": "Un repas indien complet sur un seul plateau.",
   "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Des foyers Darkside garnis à la main. Dites à votre maître chicha quelle intensité vous aimez, il ajustera la préparation.",
-  "Served as a gongfu tea set at your table.": "Servi en service gongfu à votre table."
+  "Served as a gongfu tea set at your table.": "Servi en service gongfu à votre table.",
+  "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.": "Chicha, cocktails et plats de notre cuisine à partager, plus un dessert pour chaque convive. Paiement à l'avance ; commande des formules jusqu'au 29 décembre. Sans alcool et végétarien sur demande.",
+  "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "Réservations du réveillon : WhatsApp ou appel au +62 822-7407-5007 (anglais, indonésien).",
+  "Call": "Appeler",
+  "Hi! I'd like to book a table for New Year's Eve, 31 December.": "Bonjour ! Je voudrais réserver une table pour le réveillon du 31 décembre.",
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Formules du réveillon : chicha, pizza aux crevettes, mojito, frites au fromage et panna cotta"
  },
  "items": {
   "Classic French Fries": "Frites dorées de pommes de terre russet, cuites à l'huile végétale et salées au sel de mer. Parfaites avec l'une de nos sauces.",
@@ -399,7 +407,12 @@
   "bar:Iced Strawberry Coffee": "Café glacé à la fraise naturelle, avec du lait et un double espresso, servi sur glace.",
   "bar:Lemon Juice": "Boisson naturelle au citron : du vrai citron et du sirop de citron, allongés d’eau. Fraîche et acidulée.",
   "bar:Virgin Blue Lagoon": "Un Blue Lagoon sans alcool : sirop de Blue Curaçao et jus de citron frais, allongés de pétillant. Le même bleu éclatant, aigre-doux et rafraîchissant.",
-  "beer:San Mig Light 330 ml": "Lager légère de San Miguel : vive et rafraîchissante, servie bien fraîche."
+  "beer:San Mig Light 330 ml": "Lager légère de San Miguel : vive et rafraîchissante, servie bien fraîche.",
+  "nye:set2": "1 chicha, 4 cocktails, 3 à 4 plats à partager et 2 desserts.",
+  "nye:set4": "2 chichas, 8 cocktails, 5 à 6 plats à partager et 4 desserts.",
+  "nye:set8": "4 chichas, 16 cocktails, 9 à 11 plats à partager et 8 desserts. +575K par personne au-delà de huit.",
+  "nye:deposit": "Versez un acompte et commandez sur ce menu le soir même ; le reste se règle à part.",
+  "nye:own": "Choisissez vos plats sur ce menu, envoyez la commande sur WhatsApp et payez à l'avance : la table est prête à votre arrivée."
  },
  "ui_kuta": {
   "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",
@@ -411,6 +424,11 @@
   "offer:combo": "Chicha + cocktail signature",
   "offer:6th": "Chaque 6e chicha offerte",
   "offer:ehh1": "Electric Happy Hour 1",
-  "offer:ehh2": "Electric Happy Hour 2"
+  "offer:ehh2": "Electric Happy Hour 2",
+  "nye:set2": "Formule pour 2",
+  "nye:set4": "Formule pour 4",
+  "nye:set8": "Formule pour 8",
+  "nye:deposit": "Acompte",
+  "nye:own": "Votre propre table"
  }
 }
