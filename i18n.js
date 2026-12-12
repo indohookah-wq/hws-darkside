@@ -956,6 +956,20 @@ ja: {
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
 
+/* Booking form: one tap opens WhatsApp with the request (12.12.2026) */
+(function(){
+  const X = {
+    en: {"form.submit": "Book on WhatsApp ↗", "form.opened": "WhatsApp is opening with your booking message: just tap Send. If it didn't open, use the button below."},
+    id: {"form.submit": "Booking via WhatsApp ↗", "form.opened": "WhatsApp sedang dibuka dengan pesan booking kamu, tinggal tekan Kirim. Kalau tidak terbuka, pakai tombol di bawah."},
+    ru: {"form.submit": "Забронировать в WhatsApp ↗", "form.opened": "Открываем WhatsApp с готовым сообщением о брони, просто нажмите «Отправить». Если не открылся, нажмите кнопку ниже."},
+    fr: {"form.submit": "Réserver sur WhatsApp ↗", "form.opened": "WhatsApp s'ouvre avec votre message de réservation : il suffit d'appuyer sur Envoyer. S'il ne s'ouvre pas, utilisez le bouton ci-dessous."},
+    zh: {"form.submit": "通过 WhatsApp 预订 ↗", "form.opened": "正在打开 WhatsApp，预订信息已写好，点击发送即可。如果没有打开，请点击下方按钮。"},
+    ja: {"form.submit": "WhatsAppで予約 ↗", "form.opened": "予約メッセージ入りのWhatsAppを開いています。送信を押すだけです。開かない場合は下のボタンをご利用ください。"},
+    ar: {"form.submit": "احجز عبر واتساب ↗", "form.opened": "يتم فتح واتساب مع رسالة الحجز جاهزة، فقط اضغط إرسال. إذا لم يُفتح، استخدم الزر أدناه."}
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();
+
 /* New Year's Eve table sets (Alex, 12.12.2026; remove the block after 1 January) */
 (function(){
   const X = {

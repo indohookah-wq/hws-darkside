@@ -733,12 +733,16 @@ requestAnimationFrame(frame);
 /* strength dots */
 document.querySelectorAll('.dots').forEach(d=>{const n=+d.dataset.s;d.innerHTML=Array.from({length:10},(_,i)=>`<b class="${i<n?'on':''}"></b>`).join('')});
 
-/* booking (mockup) */
+/* booking: the button opens WhatsApp with the request written out (12.12.2026) */
 const form=document.getElementById('book'),ok=document.getElementById('bk-ok');
 try{document.getElementById('bk-date').valueAsDate=new Date()}catch(e){}
 form.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('bk-name');
   if(!n.value.trim()){ok.hidden=false;ok.textContent=T('form.err');n.focus();return}
-  const f=new FormData(form);ok.hidden=false;const loc=f.get('loc')||'Kuta';const args=[f.get('guests'),f.get('time'),f.get('date')||T('form.dateFallback'),f.get('name'),loc];ok.textContent=T('form.ok')(...args);const wa=document.getElementById('bk-wa');wa.href='https://wa.me/'+(loc==='Seminyak'?'6282314750132':'6282314750131')+'?text='+encodeURIComponent(T('form.wa')(...args));wa.hidden=false});
+  const f=new FormData(form);const loc=f.get('loc')||'Kuta';const d=f.get('date')||'';const args=[f.get('guests'),f.get('time'),d||T('form.dateFallback'),f.get('name'),loc];
+  let num=loc==='Seminyak'?'6282314750132':'6282314750131';
+  if(d==='2026-12-31')num='6282274075007'; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
+  const url='https://wa.me/'+num+'?text='+encodeURIComponent(T('form.wa')(...args));const wa=document.getElementById('bk-wa');wa.href=url;wa.hidden=false;ok.hidden=false;ok.textContent=T('form.opened');
+  const w=window.open(url,'_blank');if(w){try{w.opener=null}catch(_){}}else location.href=url});
 
 /* journal pages */
 let ART=I18N.en.art;
