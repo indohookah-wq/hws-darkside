@@ -169,7 +169,7 @@ form.book input:focus,form.book select:focus{outline:none;border-bottom-color:va
 form.book select option{background:var(--ink-2)}
 .ok{grid-column:1/-1;font-size:14px;color:var(--ember-soft);margin:0}
 @media (max-width:820px){.visit{grid-template-columns:1fr}}
-@media (max-width:420px){form.book{grid-template-columns:1fr}}
+@media (max-width:420px){form.book{grid-template-columns:1fr}} .bkc{background:var(--ink-2);border:1px solid var(--line);padding:28px;display:grid;gap:14px;align-content:start} .bkc .btn{width:100%;justify-content:center;min-height:54px;font-size:14px} @media (max-width:760px){.bkc{padding:20px}}
 /* booking sheet opened from the bottom bar and the Seminyak buttons (12.12.2026) */
 .bks{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center}
 .bks[hidden]{display:none}
@@ -402,7 +402,7 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
       <a href="#visit" data-t="nav.visit">Visit</a>
       <a href="/faq/" data-faq data-t="nav.faq">FAQ</a>
       <label class="lang" for="lang-select"><span class="sr" hidden>Language</span><select id="lang-select" aria-label="Language"><option value="en">EN</option><option value="id">ID</option><option value="fr">FR</option><option value="ru">RU</option><option value="zh">中文</option><option value="ar">عربي</option><option value="ja">日本語</option></select></label>
-      <a class="btn hot hide-m" href="#visit" data-t="nav.book">Book a table</a>
+      <a class="btn hot hide-m" href="/book/kuta/" data-kplan data-t="nav.book">Book a table</a>
       <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="sheet"><span class="sr-only" data-t="nav.menu">Menu</span><i></i><i></i></button>
     </nav>
   </div>
@@ -493,7 +493,7 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
           <h2 data-t="s5.h">Your table is <em>ready</em></h2>
           <p class="lede" data-t="s5.p">Darkside bowls packed by hand, slow music and a low table that is yours for the evening.</p>
           <div class="row">
-            <a class="btn hot" href="#visit" data-t="nav.book">Book a table</a>
+            <a class="btn hot" href="/book/kuta/" data-kplan data-t="nav.book">Book a table</a>
             <a class="btn" href="/mixbook/" data-mbk data-t="btn.mixbook">Open the Mixbook</a>
           </div>
         </div>
@@ -650,18 +650,11 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
           <div><dt data-t="dt.map">Map</dt><dd>Google Maps · <a href="https://maps.app.goo.gl/wMHHKimAWkpjFYsK8" target="_blank" rel="noopener">Kuta ↗</a> · <a href="https://maps.app.goo.gl/yQwFXuYr5A3mQApJ8" target="_blank" rel="noopener">Seminyak ↗</a></dd></div>
         </dl>
       </div>
-      <form class="book" id="book" novalidate>
-        <div class="full kicker" data-t="form.kicker">Reserve a table</div>
-        <label class="full" for="bk-loc"><span data-t="form.loc">Location</span><select id="bk-loc" name="loc"><option value="Kuta" selected>Kuta</option><option value="Seminyak">Seminyak</option></select></label>
-        <label class="full" for="bk-name"><span data-t="form.nameOpt">Name (optional)</span><input id="bk-name" name="name" autocomplete="name" maxlength="60" placeholder="Your name" data-t-ph="form.namePh"></label>
-        <label for="bk-date"><span data-t="form.date">Date</span><input id="bk-date" name="date" type="date" data-today></label>
-        <label for="bk-time"><span data-t="form.time">Time</span><select id="bk-time" name="time"><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option><option selected>21:00</option><option>22:00</option><option>23:00</option><option>00:00</option><option>01:00</option><option>02:00</option></select></label>
-        <label for="bk-guests"><span data-t="form.guests">Guests</span><select id="bk-guests" name="guests"><option>1</option><option selected>2</option><option>3–4</option><option>5–8</option><option>9+</option></select></label>
-        <label for="bk-phone"><span data-t="form.phoneOpt">Phone (optional)</span><input id="bk-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="+62…"></label>
-        <button class="btn hot full" type="submit" data-t="form.submit">Request the table</button>
-        <a class="btn full" href="/book/kuta/" data-kplan data-t="bk.plan">Kuta: choose your table on the plan →</a>
-        <p class="ok" id="bk-ok" hidden></p>
-      </form>
+      <div class="book bkc" id="book">
+        <div class="kicker" data-t="form.kicker">Reserve a table</div>
+        <a class="btn hot" href="/book/kuta/" data-kplan data-t="dock.kuta">Book Kuta</a>
+        <button class="btn" type="button" data-bk="Seminyak" data-t="dock.sem">Book Seminyak</button>
+      </div>
     </div>
   </section>
 </main>
@@ -772,8 +765,6 @@ function bookUrl(o){let num=o.loc==='Seminyak'?'6282314750132':'6282314750131';
 function sendBooking(f,loc){const g=k=>String(f.get(k)||'').trim().slice(0,60);
   const url=bookUrl({loc:loc==='Seminyak'?'Seminyak':'Kuta',date:g('date'),time:g('time'),guests:g('guests'),name:g('name'),phone:g('phone')});
   const w=window.open(url,'_blank');if(w){try{w.opener=null}catch(_){}}else location.href=url}
-const form=document.getElementById('book'),ok=document.getElementById('bk-ok');
-form.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(form);sendBooking(f,f.get('loc'));ok.hidden=false;ok.textContent=T('form.opened')});
 const bks=document.getElementById('bks'),bksForm=document.getElementById('bks-form');let bksLoc='Kuta',bksFrom=null;
 function openBk(loc){if(loc!=='Seminyak'){location.href=(LANG==='en'?'':'/'+LANG)+'/book/kuta/';return} /* Kuta: table plan page (12.12.2026) */
   bksLoc=loc==='Seminyak'?'Seminyak':'Kuta';document.getElementById('bks-h').textContent=T(bksLoc==='Seminyak'?'amen.sem':'amen.kuta');
@@ -797,10 +788,10 @@ function block(b,i){const[k,v,x,y]=b;
   if(k==='tip')return`<div class="a-tip">${v}</div>`;
   if(k==='list')return`<ul class="a-list">${v.map(t=>`<li>${t}</li>`).join('')}</ul>`;
   if(k==='faq')return`<section class="a-faq"><div class="kicker">${T('article.faq')}</div>${v.map(([q,a],j)=>`<details${j?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>`;
-  if(k==='cta')return`<aside class="a-cta"><h3>${v}</h3><p>${x}</p><div class="row"><a class="btn hot" href="#visit">${T('nav.book')}</a><a class="btn" href="https://wa.me/6282314750131" target="_blank" rel="noopener">${T('wa.link')}</a><a class="btn" href="https://www.instagram.com/hookahwelcomeshisha/" target="_blank" rel="noopener">Instagram ↗</a></div></aside>`;
+  if(k==='cta')return`<aside class="a-cta"><h3>${v}</h3><p>${x}</p><div class="row"><a class="btn hot" href="${(LANG==='en'?'':'/'+LANG)+'/book/kuta/'}">${T('nav.book')}</a><a class="btn" href="https://wa.me/6282314750131" target="_blank" rel="noopener">${T('wa.link')}</a><a class="btn" href="https://www.instagram.com/hookahwelcomeshisha/" target="_blank" rel="noopener">Instagram ↗</a></div></aside>`;
   return''}
 let tocLinks=[];
-function route(){let id=location.hash.slice(1);if(LANGS.includes(id)){setLang(id);id=''}const a=ART[id];
+function route(){let id=location.hash.slice(1);if(id==='book-seminyak'){id='seminyak';history.replaceState(null,'',location.pathname+location.search+'#seminyak');setTimeout(()=>openBk('Seminyak'),0)}if(LANGS.includes(id)){setLang(id);id=''}const a=ART[id];
   if(a){home.hidden=true;art.hidden=false;
     const cv=document.getElementById('a-cover');cv.style.setProperty('--c',`url('${IMG}${a.img}.webp')`);cv.style.setProperty('--cm',`url('${IMG}${a.card}.webp')`);
     document.getElementById('a-meta').textContent=a.meta;document.getElementById('a-title').textContent=a.title;document.getElementById('a-lead').textContent=a.lead;

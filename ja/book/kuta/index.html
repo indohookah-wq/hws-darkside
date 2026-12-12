@@ -124,10 +124,11 @@
       margin-bottom: 12px;
     }
     .tab-btn {
+      --acc: 34, 211, 238;
       appearance: none;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--text-muted);
+      border: 1.5px solid rgba(var(--acc), 0.55);
+      background: rgba(var(--acc), 0.07);
+      color: #e2e8f0;
       font-size: 13.5px;
       font-weight: 700;
       padding: 10px 8px;
@@ -139,11 +140,52 @@
       justify-content: center;
       gap: 6px;
     }
+    #tab-outdoor { --acc: 244, 114, 182; }
+    .tab-btn:not(.active) {
+      animation: tabCall 2.2s ease-in-out infinite;
+    }
     .tab-btn.active {
-      background: linear-gradient(135deg, rgba(34, 211, 238, 0.16), rgba(192, 132, 252, 0.16));
-      border-color: rgba(34, 211, 238, 0.45);
+      background: linear-gradient(135deg, rgba(var(--acc), 0.34), rgba(var(--acc), 0.12));
+      border-color: rgb(var(--acc));
       color: #ffffff;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 0 18px rgba(var(--acc), 0.45), inset 0 0 12px rgba(var(--acc), 0.18);
+    }
+    @keyframes tabCall {
+      0%, 100% { box-shadow: 0 0 0 rgba(var(--acc), 0); }
+      50% { box-shadow: 0 0 16px rgba(var(--acc), 0.55); border-color: rgb(var(--acc)); }
+    }
+    .zone-link { cursor: pointer; }
+    .zone-link .zl-glow { animation: zlPulse 2.2s ease-in-out infinite; }
+    @keyframes zlPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    .zone-link:focus { outline: none; }
+    .zone-link:focus-visible .zl-pill { stroke: #ffffff; }
+    @media (prefers-reduced-motion: reduce) {
+      .tab-btn:not(.active), .zone-link .zl-glow { animation: none; }
+    }
+    .venue-link {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(37, 211, 102, 0.55);
+      padding: 7px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .field-hint {
+      margin: 6px 2px 0;
+      font-size: 12px;
+      line-height: 1.45;
+      color: #a5b4c8;
+    }
+    .field-hint b { color: #ffffff; font-weight: 700; }
+    .more-hint {
+      margin: 6px 2px 0;
+      font-size: 12px;
+      line-height: 1.4;
+      color: #f9a8d4;
     }
     .map-card {
       background: var(--bg-card);
@@ -204,14 +246,14 @@
       stroke-width: 2.6;
     }
     .table-group.selected .tbl-frame {
-      fill: #132a3a;
+      fill: #12364a;
       stroke: #22d3ee;
       stroke-width: 3.4;
       filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.55));
     }
     .table-group.selected .sofa-pad {
-      fill: #1d4ed8;
-      stroke: #60a5fa;
+      fill: #2563eb;
+      stroke: #93c5fd;
     }
     .table-group.selected .pouf-pad {
       fill: #0e7490;
@@ -386,7 +428,7 @@
 </head>
 <body>
   <div class="app-shell">
-    <nav class="topnav"><a class="back" href="/ja/">← トップへ</a><div class="langs"><a href="/book/kuta/" hreflang="en" lang="en">EN</a><a href="/id/book/kuta/" hreflang="id" lang="id">ID</a><a href="/ru/book/kuta/" hreflang="ru" lang="ru">RU</a><a href="/fr/book/kuta/" hreflang="fr" lang="fr">FR</a><a href="/zh/book/kuta/" hreflang="zh-Hans" lang="zh">中文</a><a href="/ja/book/kuta/" class="on" hreflang="ja" lang="ja">日本語</a><a href="/ar/book/kuta/" hreflang="ar" lang="ar">عربي</a></div></nav>
+    <nav class="topnav"><a class="back" href="/ja/">← トップへ</a><a class="venue-link" href="/ja/#book-seminyak">スミニャックを予約 →</a><div class="langs"><a href="/book/kuta/" hreflang="en" lang="en">EN</a><a href="/id/book/kuta/" hreflang="id" lang="id">ID</a><a href="/ru/book/kuta/" hreflang="ru" lang="ru">RU</a><a href="/fr/book/kuta/" hreflang="fr" lang="fr">FR</a><a href="/zh/book/kuta/" hreflang="zh-Hans" lang="zh">中文</a><a href="/ja/book/kuta/" class="on" hreflang="ja" lang="ja">日本語</a><a href="/ar/book/kuta/" hreflang="ar" lang="ar">عربي</a></div></nav>
     <div class="header">
       <div class="brand-left">
         <div class="brand-badge">HWS</div>
@@ -405,12 +447,12 @@
       <div class="map-hint">
         <span>見取り図のテーブルをタップして選択</span>
         <div class="legend">
-          <span><i class="legend-dot" style="background:#1e293b;border:1px solid #475569;"></i>テーブル</span>
-          <span><i class="legend-dot" style="background:#132a3a;border:1px solid #22d3ee;"></i>選択中</span>
+          <span><i class="legend-dot" style="background:#1b2742;border:1px solid #6b82ab;"></i>テーブル</span>
+          <span><i class="legend-dot" style="background:#12364a;border:1px solid #22d3ee;"></i>選択中</span>
         </div>
       </div>
 <div class="svg-wrap">
-        <svg id="svg-indoor" class="floor-svg" viewBox="0 0 700 660" xmlns="http://www.w3.org/2000/svg">
+        <svg id="svg-indoor" class="floor-svg" viewBox="0 0 700 662" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
               <feGaussianBlur stdDeviation="3.5" result="blur" />
@@ -418,6 +460,16 @@
                 <feMergeNode in="blur" />
                 <feMergeNode in="SourceGraphic" />
               </feMerge>
+            </filter>
+            <filter id="glowPink" filterUnits="userSpaceOnUse" x="0" y="0" width="700" height="660">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <filter id="glowSoft" filterUnits="userSpaceOnUse" x="0" y="0" width="700" height="660">
+              <feGaussianBlur stdDeviation="6" />
             </filter>
             <filter id="glowWhite" x="-40%" y="-40%" width="180%" height="180%">
               <feGaussianBlur stdDeviation="4.5" result="blur" />
@@ -427,11 +479,13 @@
               </feMerge>
             </filter>
           </defs>
-          <rect x="18" y="16" width="664" height="584" rx="16" fill="#0b0f19" stroke="#28354d" stroke-width="3" />
-          <rect x="32" y="28" width="184" height="62" rx="10" fill="#13182b" stroke="#6366f1" stroke-width="1.6" />
-          <rect x="44" y="34" width="160" height="6" rx="3" fill="#38bdf8" filter="url(#glowCyan)" />
-          <text x="124" y="59" text-anchor="middle" fill="#e0e7ff" font-size="12.5" font-weight="800" letter-spacing="0.5">PLAYSTATION 5</text>
-          <text x="124" y="76" text-anchor="middle" fill="#94a3b8" font-size="10.5">43インチ画面 · ゲームエリア</text>
+          <rect x="18" y="16" width="664" height="584" rx="16" fill="#111a2c" stroke="#28354d" stroke-width="3" />
+          <rect x="22" y="20" width="656" height="576" rx="14" fill="none" stroke="#818cf8" stroke-opacity="0.75" stroke-width="3" filter="url(#glowSoft)" />
+          <rect x="22" y="20" width="656" height="576" rx="14" fill="none" stroke="#a5b4fc" stroke-opacity="0.8" stroke-width="1.4" />
+          <rect x="32" y="28" width="184" height="62" rx="10" fill="#26102f" stroke="#e879f9" stroke-width="2" />
+          <rect x="44" y="34" width="160" height="6" rx="3" fill="#f0abfc" filter="url(#glowPink)" />
+          <text x="124" y="59" text-anchor="middle" fill="#fdf4ff" font-size="12.5" font-weight="800" letter-spacing="0.5">PLAYSTATION 5</text>
+          <text x="124" y="76" text-anchor="middle" fill="#f5d0fe" font-size="10.5">43インチ画面 · ゲームエリア</text>
           <rect x="234" y="28" width="232" height="66" rx="11" fill="#171326" stroke="#c084fc" stroke-width="2" />
           <rect x="250" y="35" width="200" height="22" rx="6" fill="#0d0b17" stroke="#4c1d95" stroke-width="1" />
           <text x="350" y="50" text-anchor="middle" fill="#d8b4fe" font-size="10" font-weight="700" letter-spacing="1">バー作業エリア</text>
@@ -450,68 +504,68 @@
             <text x="449" y="346" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700">柱</text>
           </g>
           <g id="node-L4" class="table-group" onclick="selectTable('L4')">
-            <rect class="sofa-pad" x="58" y="98" width="132" height="14" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="sofa-pad" x="34" y="118" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="tbl-frame" x="54" y="116" width="140" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="sofa-pad" x="58" y="98" width="132" height="14" rx="5" fill="#5b1d6b" stroke="#f0abfc" stroke-width="1.6" />
+            <rect class="sofa-pad" x="34" y="118" width="15" height="72" rx="5" fill="#5b1d6b" stroke="#f0abfc" stroke-width="1.6" />
+            <rect class="tbl-frame" x="54" y="116" width="140" height="76" rx="11" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="124" y="148" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">L4</text>
-            <text x="124" y="166" text-anchor="middle" fill="#38bdf8" font-size="10.5" font-weight="700">PS5エリア · ソファ2台</text>
-            <text x="124" y="181" text-anchor="middle" fill="#94a3b8" font-size="10">最大6名</text>
+            <text x="124" y="166" text-anchor="middle" fill="#f0abfc" font-size="10.5" font-weight="700">PS5エリア · ソファ2台</text>
+            <text x="124" y="181" text-anchor="middle" fill="#b4c0d3" font-size="10">最大6名</text>
           </g>
           <g id="node-L3" class="table-group" onclick="selectTable('L3')">
-            <rect class="sofa-pad" x="34" y="218" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="sofa-pad" x="199" y="218" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="tbl-frame" x="54" y="216" width="140" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="sofa-pad" x="34" y="218" width="15" height="72" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="sofa-pad" x="199" y="218" width="15" height="72" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="tbl-frame" x="54" y="216" width="140" height="76" rx="11" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="124" y="249" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">L3</text>
             <text x="124" y="267" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">ソファ2台（各3名）</text>
-            <text x="124" y="282" text-anchor="middle" fill="#94a3b8" font-size="10">最大6名</text>
+            <text x="124" y="282" text-anchor="middle" fill="#b4c0d3" font-size="10">最大6名</text>
           </g>
           <g id="node-L2" class="table-group" onclick="selectTable('L2')">
-            <rect class="sofa-pad" x="34" y="318" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="sofa-pad" x="199" y="318" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="tbl-frame" x="54" y="316" width="140" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="sofa-pad" x="34" y="318" width="15" height="72" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="sofa-pad" x="199" y="318" width="15" height="72" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="tbl-frame" x="54" y="316" width="140" height="76" rx="11" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="124" y="349" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">L2</text>
             <text x="124" y="367" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">ソファ2台（各3名）</text>
-            <text x="124" y="382" text-anchor="middle" fill="#94a3b8" font-size="10">最大6名</text>
+            <text x="124" y="382" text-anchor="middle" fill="#b4c0d3" font-size="10">最大6名</text>
           </g>
           <g id="node-L1" class="table-group" onclick="selectTable('L1')">
-            <rect class="sofa-pad" x="34" y="418" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="sofa-pad" x="199" y="418" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="tbl-frame" x="54" y="416" width="140" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="sofa-pad" x="34" y="418" width="15" height="72" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="sofa-pad" x="199" y="418" width="15" height="72" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="tbl-frame" x="54" y="416" width="140" height="76" rx="11" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="124" y="449" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">L1</text>
             <text x="124" y="467" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">ソファ2台（各3名）</text>
-            <text x="124" y="482" text-anchor="middle" fill="#94a3b8" font-size="10">最大6名</text>
+            <text x="124" y="482" text-anchor="middle" fill="#b4c0d3" font-size="10">最大6名</text>
           </g>
           <g id="node-C5" class="table-group" onclick="selectTable('C5')">
-            <rect class="sofa-pad" x="278" y="226" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="sofa-pad" x="407" y="226" width="15" height="72" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="tbl-frame" x="298" y="224" width="104" height="76" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="sofa-pad" x="278" y="226" width="15" height="72" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="sofa-pad" x="407" y="226" width="15" height="72" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="tbl-frame" x="298" y="224" width="104" height="76" rx="11" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="350" y="256" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">C5</text>
             <text x="350" y="274" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="600">ソファ2台</text>
-            <text x="350" y="289" text-anchor="middle" fill="#94a3b8" font-size="10">最大6名</text>
+            <text x="350" y="289" text-anchor="middle" fill="#b4c0d3" font-size="10">最大6名</text>
           </g>
           <g id="node-R8" class="table-group" onclick="selectTable('R8')">
-            <rect class="sofa-pad" x="486" y="136" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="sofa-pad" x="651" y="136" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="tbl-frame" x="506" y="132" width="140" height="96" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="sofa-pad" x="486" y="136" width="15" height="88" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="sofa-pad" x="651" y="136" width="15" height="88" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="tbl-frame" x="506" y="132" width="140" height="96" rx="11" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="576" y="173" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">R8</text>
             <text x="576" y="191" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">ソファ2台（各3名）</text>
-            <text x="576" y="206" text-anchor="middle" fill="#94a3b8" font-size="10">最大6名</text>
+            <text x="576" y="206" text-anchor="middle" fill="#b4c0d3" font-size="10">最大6名</text>
           </g>
           <g id="node-R7" class="table-group" onclick="selectTable('R7')">
-            <rect class="sofa-pad" x="486" y="268" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="sofa-pad" x="651" y="268" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="tbl-frame" x="506" y="264" width="140" height="96" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="sofa-pad" x="486" y="268" width="15" height="88" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="sofa-pad" x="651" y="268" width="15" height="88" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="tbl-frame" x="506" y="264" width="140" height="96" rx="11" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="576" y="305" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">R7</text>
             <text x="576" y="323" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">ソファ2台（各3名）</text>
-            <text x="576" y="338" text-anchor="middle" fill="#94a3b8" font-size="10">最大6名</text>
+            <text x="576" y="338" text-anchor="middle" fill="#b4c0d3" font-size="10">最大6名</text>
           </g>
           <g id="node-R6" class="table-group" onclick="selectTable('R6')">
-            <rect class="sofa-pad" x="486" y="400" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="sofa-pad" x="651" y="400" width="15" height="88" rx="5" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3" />
-            <rect class="tbl-frame" x="506" y="396" width="140" height="96" rx="11" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="sofa-pad" x="486" y="400" width="15" height="88" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="sofa-pad" x="651" y="400" width="15" height="88" rx="5" fill="#1e4b8f" stroke="#7cb6ff" stroke-width="1.6" />
+            <rect class="tbl-frame" x="506" y="396" width="140" height="96" rx="11" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="576" y="437" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">R6</text>
             <text x="576" y="455" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">ソファ2台（各3名）</text>
-            <text x="576" y="470" text-anchor="middle" fill="#94a3b8" font-size="10">最大6名</text>
+            <text x="576" y="470" text-anchor="middle" fill="#b4c0d3" font-size="10">最大6名</text>
           </g>
           <rect x="34" y="542" width="210" height="36" rx="7" fill="#0d1726" stroke="#38bdf8" stroke-width="1.5" />
           <text x="139" y="564" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700">パノラマ窓</text>
@@ -520,7 +574,12 @@
           <rect x="266" y="534" width="168" height="48" rx="9" fill="#090d16" stroke="#ffffff" stroke-width="1.8" filter="url(#glowWhite)" />
           <text x="350" y="559" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="900" letter-spacing="2" filter="url(#glowWhite)">HWS</text>
           <text x="350" y="575" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700" letter-spacing="1">3PM–3AM</text>
-          <text x="350" y="622" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="800" letter-spacing="1">⬇ テラスへの出口 ⬇</text>
+          <g class="zone-link" id="go-terrace" onclick="goZone('outdoor')" role="button" tabindex="0">
+            <line x1="350" y1="583" x2="350" y2="606" stroke="#f472b6" stroke-width="3" filter="url(#glowPink)" />
+            <rect class="zl-glow" x="186" y="606" width="328" height="44" rx="22" fill="none" stroke="#f472b6" stroke-width="6" filter="url(#glowSoft)" />
+            <rect class="zl-pill" x="186" y="606" width="328" height="44" rx="22" fill="#3a1434" stroke="#f9a8d4" stroke-width="2.2" />
+            <text x="350" y="633" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800" letter-spacing="0.8">⬇ テラスへの出口 ⬇</text>
+          </g>
         </svg>
         <svg id="svg-outdoor" class="floor-svg hidden" viewBox="0 0 700 640" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -576,7 +635,12 @@
             <line x1="312" y1="495" x2="388" y2="495" />
             <line x1="312" y1="530" x2="388" y2="530" />
           </g>
-          <text x="350" y="324" text-anchor="middle" fill="#f9a8d4" font-size="11.5" font-weight="800" letter-spacing="1.5" transform="rotate(-90 350 324)">ネオンの小道</text>
+          <text x="350" y="340" text-anchor="middle" fill="#f9a8d4" font-size="11.5" font-weight="800" letter-spacing="1.5" transform="rotate(-90 350 340)">ネオンの小道</text>
+          <g class="zone-link" id="go-hall" onclick="goZone('indoor')" role="button" tabindex="0">
+            <rect class="zl-glow" x="300" y="84" width="100" height="32" rx="16" fill="none" stroke="#f472b6" stroke-width="5" filter="url(#neonPinkGlow)" />
+            <rect class="zl-pill" x="300" y="84" width="100" height="32" rx="16" fill="#3a1434" stroke="#f9a8d4" stroke-width="2" />
+            <text x="350" y="105" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" letter-spacing="0.6">⬆ 店内へ</text>
+          </g>
           <polyline points="24,166 24,554 294,554" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlueGlow)" />
           <polyline points="676,80 676,554 406,554" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlueGlow)" />
           <text x="38" y="340" text-anchor="middle" fill="#60a5fa" font-size="10" font-weight="800" letter-spacing="0.8" transform="rotate(-90 38 340)">LEDライト</text>
@@ -596,14 +660,14 @@
           <g id="node-L9" class="table-group" onclick="selectTable('L9')">
             <circle class="pouf-pad" cx="72" cy="118" r="16" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
             <circle class="pouf-pad" cx="216" cy="118" r="16" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
-            <rect class="tbl-frame" x="96" y="96" width="96" height="44" rx="9" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="tbl-frame" x="96" y="96" width="96" height="44" rx="9" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="144" y="116" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">L9</text>
             <text x="144" y="131" text-anchor="middle" fill="#cbd5e1" font-size="9.5">プフ2脚 · 2〜4名</text>
           </g>
           <g id="node-R10" class="table-group" onclick="selectTable('R10')">
             <circle class="pouf-pad" cx="484" cy="118" r="16" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
             <circle class="pouf-pad" cx="628" cy="118" r="16" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
-            <rect class="tbl-frame" x="508" y="96" width="96" height="44" rx="9" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="tbl-frame" x="508" y="96" width="96" height="44" rx="9" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="556" y="116" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">R10</text>
             <text x="556" y="131" text-anchor="middle" fill="#cbd5e1" font-size="9.5">プフ2脚 · 2〜4名</text>
           </g>
@@ -612,7 +676,7 @@
           <g id="node-R11" class="table-group" onclick="selectTable('R11')">
             <circle class="pouf-pad" cx="474" cy="262" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
             <circle class="pouf-pad" cx="622" cy="262" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
-            <rect class="tbl-frame" x="500" y="234" width="96" height="56" rx="10" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="tbl-frame" x="500" y="234" width="96" height="56" rx="10" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="548" y="259" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">R11</text>
             <text x="548" y="276" text-anchor="middle" fill="#cbd5e1" font-size="9.5">プフ2脚 · 2〜4名</text>
           </g>
@@ -620,14 +684,14 @@
           <g id="node-R12" class="table-group" onclick="selectTable('R12')">
             <circle class="pouf-pad" cx="474" cy="354" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
             <circle class="pouf-pad" cx="622" cy="354" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
-            <rect class="tbl-frame" x="500" y="326" width="96" height="56" rx="10" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="tbl-frame" x="500" y="326" width="96" height="56" rx="10" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="548" y="351" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">R12</text>
             <text x="548" y="368" text-anchor="middle" fill="#cbd5e1" font-size="9.5">プフ2脚 · 2〜4名</text>
           </g>
           <g id="node-L13" class="table-group" onclick="selectTable('L13')">
             <circle class="pouf-pad" cx="233" cy="224" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
             <circle class="pouf-pad" cx="233" cy="344" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
-            <rect class="tbl-frame" x="194" y="248" width="78" height="72" rx="10" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="tbl-frame" x="194" y="248" width="78" height="72" rx="10" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="233" y="280" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">L13</text>
             <text x="233" y="296" text-anchor="middle" fill="#cbd5e1" font-size="9.5">プフ2脚</text>
             <text x="233" y="309" text-anchor="middle" fill="#94a3b8" font-size="9">2〜4名</text>
@@ -636,7 +700,7 @@
             <circle class="pouf-pad" cx="132" cy="364" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
             <circle class="pouf-pad" cx="62" cy="424" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
             <circle class="pouf-pad" cx="132" cy="484" r="17" fill="#164e63" stroke="#38bdf8" stroke-width="1.8" />
-            <rect class="tbl-frame" x="92" y="388" width="80" height="72" rx="10" fill="#131b2b" stroke="#3b4c6b" stroke-width="2" />
+            <rect class="tbl-frame" x="92" y="388" width="80" height="72" rx="10" fill="#1b2742" stroke="#6b82ab" stroke-width="2" />
             <text x="132" y="420" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">L14</text>
             <text x="132" y="436" text-anchor="middle" fill="#cbd5e1" font-size="9.5">プフ3脚</text>
             <text x="132" y="449" text-anchor="middle" fill="#94a3b8" font-size="9">3〜6名</text>
@@ -662,6 +726,7 @@
         <div class="field">
           <label for="guest-count">人数</label>
           <select id="guest-count" onchange="updatePreview()"></select>
+          <p class="more-hint" id="guest-more" hidden></p>
         </div>
         <div class="field">
           <label for="book-time">時間（営業 15:00〜03:00）</label>
@@ -680,8 +745,9 @@
           <input type="tel" id="guest-phone" maxlength="30" inputmode="tel" autocomplete="tel" placeholder="+62…" dir="ltr" oninput="updatePreview()" />
         </div>
         <div class="field field-full">
-          <label for="guest-note">ご要望（シーシャ、ドリンク、記念日など）</label>
+          <label for="guest-note">ご要望（シーシャ、ドリンク、記念日、テーブルの連結など）</label>
           <input type="text" id="guest-note" maxlength="140" placeholder="例：シーシャ2台、誕生日" oninput="updatePreview()" />
+          <p class="field-hint">大人数ですか？スタッフがソファとテーブルを寄せて、皆さんが一緒に座れるようにします。どのテーブルを何名で使うか書いてください。例：「L2とL3を連結、10名」</p>
         </div>
       </div>
       <button type="button" class="wa-btn" onclick="sendWhatsApp()">📲 WhatsAppでこの席を予約</button>
@@ -692,7 +758,7 @@
     <div class="foot"><a href="/ja/menu/kuta/">クタのメニュー →</a><a href="/ja/">← トップへ</a></div>
   </div>
   <script>
-const D = {"tables": {"L1": {"zone": "indoor", "min": 1, "max": 6, "title": "窓際", "desc": "パノラマ窓と正面入口そばの左列。ふかふかのソファ2台が向かい合わせ。", "cap": "最大6名", "sub": "ソファ2台", "team": "By the window"}, "L2": {"zone": "indoor", "min": 1, "max": 6, "title": "左列・中央", "desc": "左列の中央。ソファ2台が向かい合わせで、グループにぴったり。", "cap": "最大6名", "sub": "ソファ2台", "team": "Left row, middle"}, "L3": {"zone": "indoor", "min": 1, "max": 6, "title": "左列", "desc": "左列、PS5エリア寄り。ふかふかのソファ2台が向かい合わせ。", "cap": "最大6名", "sub": "ソファ2台", "team": "Left row"}, "L4": {"zone": "indoor", "min": 1, "max": 6, "title": "PS5エリア", "desc": "PlayStation 5のコーナー。画面下と左の壁沿いにソファ2台。ゲームもくつろぎも。", "cap": "最大6名", "sub": "ソファ2台", "team": "PS5 corner"}, "C5": {"zone": "indoor", "min": 1, "max": 6, "title": "中央・バー前", "desc": "2本の柱の間、バーカウンターの正面にある中央のテーブル。", "cap": "最大6名", "sub": "ソファ2台", "team": "Centre, by the bar"}, "R6": {"zone": "indoor", "min": 1, "max": 6, "title": "右側・窓際", "desc": "パノラマ窓そばの右列。ふかふかのソファ2台が向かい合わせ。", "cap": "最大6名", "sub": "ソファ2台", "team": "Right, by the window"}, "R7": {"zone": "indoor", "min": 1, "max": 6, "title": "右列・中央", "desc": "右列の中央、柱と同じ並び。ソファ2台が向かい合わせ。", "cap": "最大6名", "sub": "ソファ2台", "team": "Right row, middle"}, "R8": {"zone": "indoor", "min": 1, "max": 6, "title": "バーとトイレの近く", "desc": "右列の奥、バーカウンターとトイレへの通路のそば。", "cap": "最大6名", "sub": "ソファ2台", "team": "By the bar and WC"}, "L9": {"zone": "outdoor", "min": 2, "max": 4, "title": "左のステージ", "desc": "左の窓そばの白いステージ上、ネオンの小道の隣。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "Podium, left"}, "R10": {"zone": "outdoor", "min": 2, "max": 4, "title": "右のステージ", "desc": "右の窓そばの白いステージ上、青いLEDライトのそば。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "Podium, right"}, "R11": {"zone": "outdoor", "min": 2, "max": 4, "title": "パラソルの下（上）", "desc": "砂利敷きの大きなパラソル下、連結テーブルの上側。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "Under the umbrella, top"}, "R12": {"zone": "outdoor", "min": 2, "max": 4, "title": "パラソルの下（下）", "desc": "パラソル下、連結テーブルの下側。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "Under the umbrella, bottom"}, "L13": {"zone": "outdoor", "min": 2, "max": 4, "title": "ネオンの小道沿い", "desc": "ネオンの小道沿い、砂利敷きの居心地よい席。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "By the neon path"}, "L14": {"zone": "outdoor", "min": 3, "max": 6, "title": "木のそば・プフ3脚", "desc": "木と青いLEDライトのそばの広いコーナー。 プフ3脚：1人1脚、2人掛けも可。", "cap": "3〜6名", "sub": "プフ3脚", "team": "By the tree, 3 poufs"}}, "s": {"zoneIn": "店内", "zoneOut": "テラス", "tableWord": "テーブル"}, "m": {"hi": "Hi! I'd like to book a table at HWS & Darkside Kuta.", "table": "Table", "hall": "Hall", "terrace": "Terrace", "date": "Date", "time": "Time", "guests": "Guests", "name": "Name", "phone": "Phone", "note": "Wishes", "loc": "en-GB"}, "wa": "6282314750131", "nye": "6282274075007", "def": "C5"};
+const D = {"tables": {"L1": {"zone": "indoor", "min": 1, "max": 6, "title": "窓際", "desc": "パノラマ窓と正面入口そばの左列。ふかふかのソファ2台が向かい合わせ。", "cap": "最大6名", "sub": "ソファ2台", "team": "By the window"}, "L2": {"zone": "indoor", "min": 1, "max": 6, "title": "左列・中央", "desc": "左列の中央。ソファ2台が向かい合わせで、グループにぴったり。", "cap": "最大6名", "sub": "ソファ2台", "team": "Left row, middle"}, "L3": {"zone": "indoor", "min": 1, "max": 6, "title": "左列", "desc": "左列、PS5エリア寄り。ふかふかのソファ2台が向かい合わせ。", "cap": "最大6名", "sub": "ソファ2台", "team": "Left row"}, "L4": {"zone": "indoor", "min": 1, "max": 6, "title": "PS5エリア", "desc": "PlayStation 5のコーナー。画面下と左の壁沿いにソファ2台。ゲームもくつろぎも。", "cap": "最大6名", "sub": "ソファ2台", "team": "PS5 corner"}, "C5": {"zone": "indoor", "min": 1, "max": 6, "title": "中央・バー前", "desc": "2本の柱の間、バーカウンターの正面にある中央のテーブル。", "cap": "最大6名", "sub": "ソファ2台", "team": "Centre, by the bar"}, "R6": {"zone": "indoor", "min": 1, "max": 6, "title": "右側・窓際", "desc": "パノラマ窓そばの右列。ふかふかのソファ2台が向かい合わせ。", "cap": "最大6名", "sub": "ソファ2台", "team": "Right, by the window"}, "R7": {"zone": "indoor", "min": 1, "max": 6, "title": "右列・中央", "desc": "右列の中央、柱と同じ並び。ソファ2台が向かい合わせ。", "cap": "最大6名", "sub": "ソファ2台", "team": "Right row, middle"}, "R8": {"zone": "indoor", "min": 1, "max": 6, "title": "バーとトイレの近く", "desc": "右列の奥、バーカウンターとトイレへの通路のそば。", "cap": "最大6名", "sub": "ソファ2台", "team": "By the bar and WC"}, "L9": {"zone": "outdoor", "min": 2, "max": 4, "title": "左のステージ", "desc": "左の窓そばの白いステージ上、ネオンの小道の隣。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "Podium, left"}, "R10": {"zone": "outdoor", "min": 2, "max": 4, "title": "右のステージ", "desc": "右の窓そばの白いステージ上、青いLEDライトのそば。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "Podium, right"}, "R11": {"zone": "outdoor", "min": 2, "max": 4, "title": "パラソルの下（上）", "desc": "砂利敷きの大きなパラソル下、連結テーブルの上側。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "Under the umbrella, top"}, "R12": {"zone": "outdoor", "min": 2, "max": 4, "title": "パラソルの下（下）", "desc": "パラソル下、連結テーブルの下側。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "Under the umbrella, bottom"}, "L13": {"zone": "outdoor", "min": 2, "max": 4, "title": "ネオンの小道沿い", "desc": "ネオンの小道沿い、砂利敷きの居心地よい席。 プフ2脚：1人1脚、2人掛けも可。", "cap": "2〜4名", "sub": "プフ2脚", "team": "By the neon path"}, "L14": {"zone": "outdoor", "min": 3, "max": 6, "title": "木のそば・プフ3脚", "desc": "木と青いLEDライトのそばの広いコーナー。 プフ3脚：1人1脚、2人掛けも可。", "cap": "3〜6名", "sub": "プフ3脚", "team": "By the tree, 3 poufs"}}, "s": {"zoneIn": "店内", "zoneOut": "テラス", "tableWord": "テーブル", "more": "このテーブルは最大{n}名です。それ以上の場合はテーブルを連結します。ご要望欄にどのテーブルか書いてください。"}, "m": {"hi": "Hi! I'd like to book a table at HWS & Darkside Kuta.", "table": "Table", "hall": "Hall", "terrace": "Terrace", "date": "Date", "time": "Time", "guests": "Guests", "name": "Name", "phone": "Phone", "note": "Wishes", "loc": "en-GB", "join": "more than this table seats: please join tables"}, "wa": "6282314750131", "nye": "6282274075007", "def": "C5", "maxg": 30};
 const T = D.tables;
 let selected = null, zone = 'indoor';
 const $ = id => document.getElementById(id);
@@ -705,6 +771,11 @@ function switchZone(z) {
   $('tab-outdoor').classList.toggle('active', zone === 'outdoor');
   renderChips();
   if (!selected || T[selected].zone !== zone) selectTable(Object.keys(T).find(k => T[k].zone === zone), true);
+}
+function goZone(z) {
+  switchZone(z);
+  const tabs = document.querySelector('.tabs');
+  if (tabs && tabs.getBoundingClientRect().top < 0) tabs.scrollIntoView({behavior: 'smooth', block: 'start'});
 }
 function renderChips() {
   const bar = $('chips-bar'); bar.innerHTML = '';
@@ -725,8 +796,8 @@ function selectTable(id) {
   $('sel-desc').textContent = t.desc;
   $('sel-cap-num').textContent = t.cap; $('sel-cap-sub').textContent = t.sub;
   const g = $('guest-count'), prev = parseInt(g.value, 10) || 2; g.innerHTML = '';
-  for (let i = t.min; i <= t.max; i++) { const o = document.createElement('option'); o.value = o.textContent = String(i); g.appendChild(o); }
-  g.value = String(Math.min(Math.max(prev, t.min), t.max));
+  for (let i = t.min; i <= D.maxg; i++) { const o = document.createElement('option'); o.value = o.textContent = String(i); g.appendChild(o); }
+  g.value = String(Math.min(Math.max(prev, t.min), D.maxg));
   renderChips(); updatePreview();
 }
 function fmtDate(d) { if (!d) return '-'; try { return new Date(d + 'T12:00:00Z').toLocaleDateString(D.m.loc, {weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); } catch (e) { return d; } }
@@ -734,19 +805,28 @@ function buildMessage() {
   const t = T[selected], m = D.m, v = id => $(id).value.trim().slice(0, 140);
   const lines = [m.hi,
     m.table + ': ' + selected + ' · ' + (t.zone === 'indoor' ? m.hall : m.terrace) + ' · ' + t.team,
-    m.date + ': ' + fmtDate($('book-date').value), m.time + ': ' + $('book-time').value, m.guests + ': ' + $('guest-count').value];
+    m.date + ': ' + fmtDate($('book-date').value), m.time + ': ' + $('book-time').value,
+    m.guests + ': ' + $('guest-count').value + (tooMany() ? ' (' + m.join + ')' : '')];
   if (v('guest-name')) lines.push(m.name + ': ' + v('guest-name'));
   if (v('guest-phone')) lines.push(m.phone + ': ' + v('guest-phone'));
   if (v('guest-note')) lines.push(m.note + ': ' + v('guest-note'));
   return lines.join('\n');
 }
-function updatePreview() { if (selected) $('wa-preview').textContent = buildMessage(); }
+function tooMany() { return selected && (parseInt($('guest-count').value, 10) || 0) > T[selected].max; }
+function updatePreview() {
+  if (!selected) return;
+  const h = $('guest-more'), over = tooMany();
+  h.hidden = !over; if (over) h.textContent = D.s.more.replace('{n}', T[selected].max);
+  $('wa-preview').textContent = buildMessage();
+}
 function sendWhatsApp() {
   let num = D.wa;
   if ($('book-date').value === '2026-12-31') num = D.nye; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
   const url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(buildMessage());
   const w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
 }
+document.querySelectorAll('.zone-link').forEach(g => g.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goZone(g.id === 'go-hall' ? 'indoor' : 'outdoor'); } }));
 document.querySelectorAll('.table-group').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button');
   g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectTable(g.id.replace('node-', '')); } }); });
 const di = $('book-date'); di.min = BALI_TODAY; di.value = BALI_TODAY;

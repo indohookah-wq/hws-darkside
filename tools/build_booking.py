@@ -13,14 +13,17 @@ LANGS = ["en", "id", "ru", "fr", "zh", "ja", "ar"]
 LANG_LABEL = {"en": "EN", "id": "ID", "ru": "RU", "fr": "FR", "zh": "中文", "ja": "日本語", "ar": "عربي"}
 HREFLANG = {"zh": "zh-Hans"}
 SITE = "https://hws-darkside.com"
+MAX_GUESTS = 30  # big groups: the team moves sofas and tables together (CLAUDE.md)
 TIMES = ["15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00", "23:00", "00:00", "01:00", "02:00"]
 
 # English / Indonesian words for the message to the team
 MSG = {
     "en": {"hi": "Hi! I'd like to book a table at HWS & Darkside Kuta.", "table": "Table", "hall": "Hall", "terrace": "Terrace",
-           "date": "Date", "time": "Time", "guests": "Guests", "name": "Name", "phone": "Phone", "note": "Wishes", "loc": "en-GB"},
+           "date": "Date", "time": "Time", "guests": "Guests", "name": "Name", "phone": "Phone", "note": "Wishes", "loc": "en-GB",
+           "join": "more than this table seats: please join tables"},
     "id": {"hi": "Halo! Saya mau pesan meja di HWS & Darkside Kuta.", "table": "Meja", "hall": "Ruangan", "terrace": "Teras",
-           "date": "Tanggal", "time": "Jam", "guests": "Tamu", "name": "Nama", "phone": "Telepon", "note": "Permintaan", "loc": "id-ID"},
+           "date": "Tanggal", "time": "Jam", "guests": "Tamu", "name": "Nama", "phone": "Telepon", "note": "Permintaan", "loc": "id-ID",
+           "join": "lebih dari kapasitas meja ini: mohon gabungkan meja"},
 }
 
 SCRIPT = r"""
@@ -37,6 +40,11 @@ function switchZone(z) {
   $('tab-outdoor').classList.toggle('active', zone === 'outdoor');
   renderChips();
   if (!selected || T[selected].zone !== zone) selectTable(Object.keys(T).find(k => T[k].zone === zone), true);
+}
+function goZone(z) {
+  switchZone(z);
+  const tabs = document.querySelector('.tabs');
+  if (tabs && tabs.getBoundingClientRect().top < 0) tabs.scrollIntoView({behavior: 'smooth', block: 'start'});
 }
 function renderChips() {
   const bar = $('chips-bar'); bar.innerHTML = '';
@@ -57,8 +65,8 @@ function selectTable(id) {
   $('sel-desc').textContent = t.desc;
   $('sel-cap-num').textContent = t.cap; $('sel-cap-sub').textContent = t.sub;
   const g = $('guest-count'), prev = parseInt(g.value, 10) || 2; g.innerHTML = '';
-  for (let i = t.min; i <= t.max; i++) { const o = document.createElement('option'); o.value = o.textContent = String(i); g.appendChild(o); }
-  g.value = String(Math.min(Math.max(prev, t.min), t.max));
+  for (let i = t.min; i <= D.maxg; i++) { const o = document.createElement('option'); o.value = o.textContent = String(i); g.appendChild(o); }
+  g.value = String(Math.min(Math.max(prev, t.min), D.maxg));
   renderChips(); updatePreview();
 }
 function fmtDate(d) { if (!d) return '-'; try { return new Date(d + 'T12:00:00Z').toLocaleDateString(D.m.loc, {weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); } catch (e) { return d; } }
@@ -66,19 +74,28 @@ function buildMessage() {
   const t = T[selected], m = D.m, v = id => $(id).value.trim().slice(0, 140);
   const lines = [m.hi,
     m.table + ': ' + selected + ' · ' + (t.zone === 'indoor' ? m.hall : m.terrace) + ' · ' + t.team,
-    m.date + ': ' + fmtDate($('book-date').value), m.time + ': ' + $('book-time').value, m.guests + ': ' + $('guest-count').value];
+    m.date + ': ' + fmtDate($('book-date').value), m.time + ': ' + $('book-time').value,
+    m.guests + ': ' + $('guest-count').value + (tooMany() ? ' (' + m.join + ')' : '')];
   if (v('guest-name')) lines.push(m.name + ': ' + v('guest-name'));
   if (v('guest-phone')) lines.push(m.phone + ': ' + v('guest-phone'));
   if (v('guest-note')) lines.push(m.note + ': ' + v('guest-note'));
   return lines.join('\n');
 }
-function updatePreview() { if (selected) $('wa-preview').textContent = buildMessage(); }
+function tooMany() { return selected && (parseInt($('guest-count').value, 10) || 0) > T[selected].max; }
+function updatePreview() {
+  if (!selected) return;
+  const h = $('guest-more'), over = tooMany();
+  h.hidden = !over; if (over) h.textContent = D.s.more.replace('{n}', T[selected].max);
+  $('wa-preview').textContent = buildMessage();
+}
 function sendWhatsApp() {
   let num = D.wa;
   if ($('book-date').value === '2026-12-31') num = D.nye; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
   const url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(buildMessage());
   const w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
 }
+document.querySelectorAll('.zone-link').forEach(g => g.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goZone(g.id === 'go-hall' ? 'indoor' : 'outdoor'); } }));
 document.querySelectorAll('.table-group').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button');
   g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectTable(g.id.replace('node-', '')); } }); });
 const di = $('book-date'); di.min = BALI_TODAY; di.value = BALI_TODAY;
@@ -104,8 +121,8 @@ def main():
         for tid, t in data["tables"].items():
             tables[tid] = {"zone": t["zone"], "min": t["min"], "max": t["max"], "title": t["title"][lang], "desc": t["desc"][lang],
                            "cap": S[t["cap"]][lang], "sub": S[t["sub"]][lang], "team": t["title"][team]}
-        js_data = {"tables": tables, "s": {k: s[k] for k in ("zoneIn", "zoneOut", "tableWord")}, "m": MSG[team],
-                   "wa": data["whatsapp"], "nye": data["nye_whatsapp"], "def": data["default_table"]}
+        js_data = {"tables": tables, "s": {k: s[k] for k in ("zoneIn", "zoneOut", "tableWord", "more")}, "m": MSG[team],
+                   "wa": data["whatsapp"], "nye": data["nye_whatsapp"], "def": data["default_table"], "maxg": MAX_GUESTS}
         script = SCRIPT.replace("__DATA__", json.dumps(js_data, ensure_ascii=False).replace("</", "<\\/"))
         langs = "".join(f'<a href="{url(l, path)}"{" class=\"on\"" if l == lang else ""} hreflang="{HREFLANG.get(l, l)}" lang="{l}">{LANG_LABEL[l]}</a>' for l in LANGS)
         hreflang = "\n".join(f'  <link rel="alternate" hreflang="{HREFLANG.get(l, l)}" href="{SITE}{url(l, path)}">' for l in LANGS)

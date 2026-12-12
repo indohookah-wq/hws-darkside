@@ -374,13 +374,13 @@
    "ar": "الوقت (نفتح من 15:00 حتى 03:00)"
   },
   "fNote": {
-   "en": "Wishes (hookah, drinks, occasion)",
-   "id": "Permintaan (shisha, minuman, acara)",
-   "ru": "Пожелания (кальян, напитки, повод)",
-   "fr": "Souhaits (chicha, boissons, occasion)",
-   "zh": "备注（水烟、饮品、场合）",
-   "ja": "ご要望（シーシャ、ドリンク、記念日など）",
-   "ar": "طلبات (شيشة، مشروبات، مناسبة)"
+   "en": "Wishes (hookah, drinks, occasion, joining tables)",
+   "id": "Permintaan (shisha, minuman, acara, gabung meja)",
+   "ru": "Пожелания (кальян, напитки, повод, сдвинуть столы)",
+   "fr": "Souhaits (chicha, boissons, occasion, tables à réunir)",
+   "zh": "备注（水烟、饮品、场合、拼桌）",
+   "ja": "ご要望（シーシャ、ドリンク、記念日、テーブルの連結など）",
+   "ar": "طلبات (شيشة، مشروبات، مناسبة، ضمّ الطاولات)"
   },
   "phNote": {
    "en": "e.g. 2 hookahs, a birthday",
@@ -417,6 +417,42 @@
    "zh": "将打开 WhatsApp，预订请求已用英文写好，方便团队快速处理，点击发送即可。团队会在聊天中确认您的桌位。",
    "ja": "予約リクエストはスタッフがすぐ読めるよう英語でWhatsAppに表示されます。送信を押すだけ。スタッフがチャットでお席を確定します。",
    "ar": "يُفتح واتساب مع طلبك باللغة الإنجليزية ليفهمه الفريق فوراً، فقط اضغط إرسال. يؤكد الفريق طاولتك في المحادثة."
+  },
+  "s.tohall": {
+   "en": "⬆ HALL",
+   "id": "⬆ RUANGAN",
+   "ru": "⬆ В ЗАЛ",
+   "fr": "⬆ SALLE",
+   "zh": "⬆ 回室内",
+   "ja": "⬆ 店内へ",
+   "ar": "⬆ القاعة"
+  },
+  "vSem": {
+   "en": "Book Seminyak →",
+   "id": "Pesan di Seminyak →",
+   "ru": "Бронь в Семиньяке →",
+   "fr": "Réserver Seminyak →",
+   "zh": "预订水明漾店 →",
+   "ja": "スミニャックを予約 →",
+   "ar": "احجز في سيمينياك ←"
+  },
+  "noteHint": {
+   "en": "Big group? The team moves sofas and tables together so everyone sits as one group. Write which tables and how many of you, e.g. “join L2 and L3, we are 10”.",
+   "id": "Rombongan besar? Tim akan menggabungkan sofa dan meja supaya semua bisa duduk bersama. Tulis meja mana dan berapa orang, misalnya: “gabung L2 dan L3, kami 10 orang”.",
+   "ru": "Большая компания? Команда сдвинет диваны и столы, чтобы все сидели вместе. Напишите, какие столы и сколько вас, например: «сдвинуть L2 и L3, нас 10».",
+   "fr": "Un grand groupe ? L'équipe rapproche canapés et tables pour que tout le monde soit ensemble. Indiquez quelles tables et combien vous êtes, par ex. « réunir L2 et L3, nous sommes 10 ».",
+   "zh": "人多？团队会把沙发和桌子拼在一起，让大家坐在一起。请写明拼哪几张桌、共几人，例如：“拼L2和L3，共10人”。",
+   "ja": "大人数ですか？スタッフがソファとテーブルを寄せて、皆さんが一緒に座れるようにします。どのテーブルを何名で使うか書いてください。例：「L2とL3を連結、10名」",
+   "ar": "مجموعة كبيرة؟ يضمّ الفريق الكنبات والطاولات ليجلس الجميع معاً. اكتب أي الطاولات وكم عددكم، مثلاً: «ضمّ L2 وL3، نحن 10»."
+  },
+  "more": {
+   "en": "This table seats up to {n}. For a bigger group we join tables: write which ones in your wishes.",
+   "id": "Meja ini muat sampai {n} orang. Untuk rombongan lebih besar kami gabungkan meja: tulis meja mana di permintaan.",
+   "ru": "Этот стол до {n} чел. Для большей компании сдвинем столы: напишите в пожеланиях, какие.",
+   "fr": "Cette table accueille jusqu'à {n} personnes. Pour un groupe plus grand, nous réunissons des tables : indiquez lesquelles dans vos souhaits.",
+   "zh": "这张桌最多坐{n}人。人数更多时我们会拼桌，请在备注中写明拼哪几张。",
+   "ja": "このテーブルは最大{n}名です。それ以上の場合はテーブルを連結します。ご要望欄にどのテーブルか書いてください。",
+   "ar": "تتسع هذه الطاولة حتى {n} أشخاص. للمجموعات الأكبر نضمّ الطاولات: اكتب أيها في الطلبات."
   }
  },
  "tables": {
