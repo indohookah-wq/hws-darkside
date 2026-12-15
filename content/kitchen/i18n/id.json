@@ -454,6 +454,8 @@
   "clear": "Hapus pesanan",
   "needTable": "Pilih nomor mejamu dulu.",
   "sent": "WhatsApp terbuka dengan pesananmu, tinggal tekan Kirim. Tim akan mengonfirmasi di chat. Bayar di meja seperti biasa.",
-  "close": "Tutup"
+  "close": "Tutup",
+  "pick": "Pilih mejamu di denah →",
+  "where": "Kamu duduk di mana? Ketuk mejamu"
  }
 }

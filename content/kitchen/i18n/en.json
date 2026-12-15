@@ -39,6 +39,8 @@
   "clear": "Clear order",
   "needTable": "Please choose your table number.",
   "sent": "WhatsApp opens with your order: just tap Send. The team confirms it in the chat. You pay at your table as usual.",
-  "close": "Close"
+  "close": "Close",
+  "pick": "Choose your table on the plan →",
+  "where": "Where are you sitting? Tap your table"
  }
 }

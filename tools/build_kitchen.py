@@ -83,6 +83,23 @@ CSS = """
 .km-sec button{flex:1;padding:12px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--text);font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
 .km-ok{color:#8fdcb2;font-size:14px;line-height:1.5;margin:12px 0 0}
 body.km-has-cart{padding-bottom:84px}
+.km-tsel{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #22d3ee;background:#0b1622;color:#e6fbff;font-family:inherit;font-weight:700;font-size:16px;text-align:start;cursor:pointer;box-shadow:0 0 12px rgba(34,211,238,.25)}
+.km-tabs{display:flex;gap:8px;margin:0 0 10px}
+.km-tabs button{flex:1;padding:10px 8px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--muted);font-family:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.km-tabs button.on{border-color:#22d3ee;color:#fff;background:#0b1622;box-shadow:0 0 12px rgba(34,211,238,.3)}
+#km-pick .km-box{max-width:760px}
+.km-plan .svg-wrap{width:100%;border-radius:12px;overflow:hidden;background:#080b12;border:1px solid #1b2232;direction:ltr}
+.km-plan svg.floor-svg{display:block;width:100%;height:auto;user-select:none;direction:ltr}
+.km-plan .hidden{display:none!important}
+.km-plan .table-group,.km-plan .zone-link{cursor:pointer}
+.km-plan .zone-link .zl-glow{animation:zlPulse 2.2s ease-in-out infinite}
+.km-plan .table-group .tbl-frame{transition:fill .18s ease,stroke .18s ease,stroke-width .18s ease}
+.km-plan .table-group:hover .tbl-frame{stroke:#67e8f9;stroke-width:2.6}
+.km-plan .table-group.selected .tbl-frame{fill:#12364a;stroke:#22d3ee;stroke-width:3.4;filter:drop-shadow(0 0 8px rgba(34,211,238,.55))}
+.km-plan .table-group.selected .sofa-pad{fill:#2563eb;stroke:#93c5fd}
+.km-plan .table-group.selected .pouf-pad{fill:#0e7490;stroke:#22d3ee}
+@keyframes zlPulse{0%,100%{opacity:.35}50%{opacity:.9}}
+@media (prefers-reduced-motion:reduce){.km-plan .zone-link .zl-glow{animation:none}}
 .km-switch{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:15px}
 """
 
@@ -269,8 +286,20 @@ function renderSheet(){
     q.append(m,b,pl);const s=document.createElement('div');s.className='s';s.dir='ltr';s.textContent=fmt(l.q*l.price);r.append(t,q,s);box.appendChild(r);});
   $('km-total').textContent=fmt(total());$('km-go').disabled=!ls.length;
 }
+const zoneOf=id=>{const t=(V.tables||[]).find(x=>x[0]===id);return t?t[1]:null;};
+function tlabel(){const b=$('km-tbtn');if(!b)return;const t=st.table;b.textContent=t&&t!=='?'&&zoneOf(t)?'✓ '+t+' · '+(zoneOf(t)==='indoor'?U.hall:U.terrace)+'  ✎':(t==='?'?'✓ '+U.other+'  ✎':U.pick);$('km-other').hidden=t!=='?';}
+function pzone(z){const p=$('km-pick');if(!p)return;$('kp-indoor').classList.toggle('hidden',z!=='indoor');$('kp-outdoor').classList.toggle('hidden',z!=='outdoor');
+  p.querySelectorAll('.km-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.zone===z));}
+function openPick(){const p=$('km-pick');if(!p)return;p.hidden=false;pzone(zoneOf(st.table)||'indoor');
+  p.querySelectorAll('.table-group').forEach(g=>g.classList.toggle('selected',g.dataset.tbl===st.table));}
+function pickT(id){st.table=id;$('km-table').value=id;save();tlabel();$('km-err').hidden=true;$('km-pick').hidden=true;}
+if($('km-pick')){$('km-tbtn').onclick=openPick;$('km-px').onclick=()=>{$('km-pick').hidden=true;};
+  $('km-pother').onclick=()=>{pickT('?');setTimeout(()=>$('km-other').focus(),50);};
+  $('km-pick').addEventListener('click',e=>{if(e.target.id==='km-pick'){$('km-pick').hidden=true;return;}
+    const g=e.target.closest('[data-tbl]');if(g){pickT(g.dataset.tbl);return;}const z=e.target.closest('[data-zone]');if(z)pzone(z.dataset.zone);});
+  $('km-pick').addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('[data-tbl],[data-zone]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();g.click();}});}
 function open_(){$('km-sheet').hidden=false;$('km-err').hidden=true;$('km-ok').hidden=true;
-  const tb=$('km-table');tb.value=st.table||'';if(V.tables&&!tb.value)tb.value='';$('km-other').value=st.other||'';$('km-other').hidden=!(V.tables&&st.table==='?');
+  const tb=$('km-table');tb.value=st.table||'';$('km-other').value=st.other||'';$('km-other').hidden=!(V.tables&&st.table==='?');tlabel();
   $('km-name').value=st.name||'';$('km-note').value=st.note||'';renderSheet();document.body.style.overflow='hidden';}
 function close_(){$('km-sheet').hidden=true;document.body.style.overflow='';}
 function msg(){const m=V.team,ls=lines(),tb=st.table==='?'?st.other:st.table;
@@ -283,11 +312,28 @@ $('km-clear').onclick=()=>{st.items={};save();render();renderSheet();};
 $('km-table').addEventListener('change',e=>{st.table=e.target.value.trim();$('km-other').hidden=!(V.tables&&st.table==='?');save();});
 $('km-table').addEventListener('input',e=>{st.table=e.target.value.trim().slice(0,40);save();});
 ['other','name','note'].forEach(f=>$('km-'+f).addEventListener('input',e=>{st[f]=e.target.value.trim().slice(0,f==='note'?160:60);save();}));
-$('km-go').onclick=()=>{const tb=st.table==='?'?st.other:st.table;if(!tb){$('km-err').hidden=false;$('km-table').focus();return;}
+$('km-go').onclick=()=>{const tb=st.table==='?'?st.other:st.table;if(!tb){$('km-err').hidden=false;if($('km-pick')&&st.table!=='?')openPick();else $(st.table==='?'?'km-other':'km-table').focus();return;}
   $('km-err').hidden=true;const url='https://wa.me/'+V.wa+'?text='+encodeURIComponent(msg());
   const w=window.open(url,'_blank');if(w){try{w.opener=null;}catch(_){}}else location.href=url;$('km-ok').hidden=false;};
 render();
 })();"""
+
+
+def kuta_plan(lang):
+    """The Kuta floor plan (same SVG as /book/kuta/), labels in the page language, clicks handled by the order script."""
+    tpl = (ROOT / "tools" / "booking" / "kuta.tpl.html").read_text(encoding="utf-8")
+    a = tpl.index('<div class="svg-wrap">')
+    b = tpl.index("</svg>", tpl.index('id="svg-outdoor"')) + len("</svg>")
+    svg = tpl[a:b] + "</div>"
+    S = json.loads((ROOT / "content" / "booking" / "kuta.json").read_text(encoding="utf-8"))["strings"]
+    for k, v in S.items():
+        svg = svg.replace("{{" + k + "}}", esc(v[lang]))
+    svg = re.sub(r"onclick=.selectTable\('([A-Z0-9]+)'\).", r'data-tbl="\1" role="button" tabindex="0"', svg)
+    svg = re.sub(r"onclick=.goZone\('(\w+)'\).", r'data-zone="\1"', svg)
+    svg = svg.replace('id="svg-indoor"', 'id="kp-indoor"').replace('id="svg-outdoor"', 'id="kp-outdoor"')
+    if "{{" in svg or "onclick" in svg:
+        sys.exit(f"{lang}: kuta plan for the menu has unfilled labels or handlers")
+    return svg, S["tabIn"][lang], S["tabOut"][lang]
 
 
 def order_ui(lang, venue, order, oui):
@@ -298,16 +344,21 @@ def order_ui(lang, venue, order, oui):
     if venue == "kuta":
         b = json.loads((ROOT / "content" / "booking" / "kuta.json").read_text(encoding="utf-8"))
         tables = [[k, t["zone"]] for k, t in b["tables"].items()]
+    picker = ""
     if tables:
-        opts = f'<option value="">{esc(oui["choose"])}</option>' + "".join(
-            f'<option value="{k}">{k} · {esc(oui["hall"] if z == "indoor" else oui["terrace"])}</option>' for k, z in tables
-        ) + f'<option value="?">{esc(oui["other"])}</option>'
-        table_field = f'<select id="km-table">{opts}</select><input id="km-other" maxlength="40" placeholder="{esc(oui["otherPh"])}" hidden>'
+        table_field = (f'<input type="hidden" id="km-table"><button type="button" class="km-tsel" id="km-tbtn">{esc(oui["pick"])}</button>'
+                       f'<input id="km-other" maxlength="40" placeholder="{esc(oui["otherPh"])}" hidden>')
+        svg, tab_in, tab_out = kuta_plan(lang)
+        picker = (f'<div class="km-sheet" id="km-pick" hidden role="dialog" aria-modal="true" aria-labelledby="km-ph"><div class="km-box">'
+                  f'<h2 id="km-ph">{esc(oui["where"])}<button type="button" id="km-px" aria-label="{esc(oui["close"])}">×</button></h2>'
+                  f'<div class="km-tabs"><button type="button" data-zone="indoor" class="on">{esc(tab_in)}</button><button type="button" data-zone="outdoor">{esc(tab_out)}</button></div>'
+                  f'<div class="km-plan">{svg}</div>'
+                  f'<div class="km-sec"><button type="button" id="km-pother">{esc(oui["other"])}</button></div></div></div>')
     else:
         table_field = f'<input id="km-table" maxlength="40" placeholder="{esc(oui["tablePh"])}" autocomplete="off"><input id="km-other" hidden>'
     v = {"id": venue, "wa": WA[venue], "tables": tables, "team": team}
     js = (ORDER_JS.replace("__O__", json.dumps(order, ensure_ascii=False))
-          .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "add", "less")}, ensure_ascii=False))
+          .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "add", "less", "hall", "terrace", "other", "pick")}, ensure_ascii=False))
           .replace("__V__", json.dumps(v, ensure_ascii=False))).replace("</", "<\\/")
     return (f'<button type="button" class="km-cart" id="km-cart" hidden><span class="c" dir="ltr"></span><span>{esc(oui["view"])}</span></button>'
             f'<div class="km-sheet" id="km-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="km-h"><div class="km-box">'
@@ -320,7 +371,7 @@ def order_ui(lang, venue, order, oui):
             f'<button type="button" class="km-go" id="km-go">{esc(oui["send"])}</button>'
             f'<p class="km-ok" id="km-ok" hidden>{esc(oui["sent"])}</p>'
             f'<div class="km-sec"><button type="button" id="km-more">{esc(oui["more"])}</button><button type="button" id="km-clear">{esc(oui["clear"])}</button></div>'
-            f'</div></div><script>{js}</script>')
+            f'</div></div>{picker}<script>{js}</script>')
 
 
 def check(html, lang):
