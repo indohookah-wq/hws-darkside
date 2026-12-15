@@ -430,5 +430,30 @@
   "nye:set8": "Formule pour 8",
   "nye:deposit": "Acompte",
   "nye:own": "Votre propre table"
+ },
+ "order": {
+  "hint": "Touchez + pour ajouter plats et boissons, puis envoyez votre commande à l'équipe sur WhatsApp.",
+  "add": "Ajouter",
+  "less": "Retirer un",
+  "view": "Votre commande →",
+  "title": "Votre commande",
+  "empty": "Votre commande est vide. Touchez + à côté d'un plat ou d'une boisson.",
+  "table": "Numéro de table",
+  "choose": "Choisissez votre table",
+  "other": "Autre / je ne sais pas",
+  "tablePh": "ex. 5",
+  "otherPh": "Où êtes-vous assis ?",
+  "hall": "Salle",
+  "terrace": "Terrasse",
+  "name": "Nom (facultatif)",
+  "note": "Commentaire (facultatif)",
+  "notePh": "ex. sans glaçons, moyennement épicé",
+  "total": "Total",
+  "send": "📲 Envoyer la commande sur WhatsApp",
+  "more": "Ajouter autre chose",
+  "clear": "Vider la commande",
+  "needTable": "Indiquez votre numéro de table.",
+  "sent": "WhatsApp s'ouvre avec votre commande en anglais, pour que l'équipe la lise tout de suite : appuyez sur Envoyer. L'équipe la confirme dans le chat, et vous réglez à table comme d'habitude.",
+  "close": "Fermer"
  }
 }

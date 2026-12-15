@@ -18,7 +18,7 @@
     if (c === 'en') break;
     if (langs.indexOf(c) > -1) { path = '/' + c + '/menu/kuta/'; break; }
   }
-  location.replace(path);
+  location.replace(path + location.search + location.hash); /* keeps ?t=<table> for table QR codes */
 })();
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=/menu/kuta/"></noscript>

@@ -51,6 +51,38 @@ CSS = """
 .km-book{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 4px}
 .km-book a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:700;font-size:15px}
 .km-book a.hot{background:#25d366;border-color:#25d366;color:#08210f}
+.km-hint{color:var(--muted);font-size:15px;margin:6px 0 2px}
+.km-p{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.km-q{display:inline-flex;align-items:center;gap:6px}
+.km-q button{min-width:36px;height:36px;padding:0 10px;border-radius:999px;border:1px solid var(--violet);background:transparent;color:var(--text);font-family:inherit;font-weight:700;font-size:18px;line-height:1;cursor:pointer}
+.km-q button.p{background:var(--violet);color:#fff;border-color:var(--violet)}
+.km-q b{min-width:18px;text-align:center;font-size:16px}
+.km-q:not(.on) .m,.km-q:not(.on) b{display:none}
+.km-opts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.km-i.ph .km-opts{grid-column:2/-1}
+.km-opts .km-q button.p{font-size:14px}
+.km-cart{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;
+ max-width:640px;margin:0 auto;padding:12px 18px;border:0;border-radius:999px;background:#25d366;color:#06210f;font-family:inherit;font-weight:800;font-size:16px;line-height:1.2;box-shadow:0 8px 30px rgba(0,0,0,.45);cursor:pointer}
+.km-cart[hidden]{display:none}
+.km-sheet{position:fixed;inset:0;z-index:30;background:rgba(5,3,10,.72);display:flex;align-items:flex-end;justify-content:center}
+.km-sheet[hidden]{display:none}
+.km-box{width:100%;max-width:640px;max-height:92vh;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;background:var(--panel);border:1px solid var(--line);border-radius:20px 20px 0 0;padding:18px 18px max(18px,env(safe-area-inset-bottom))}
+.km-box h2{display:flex;justify-content:space-between;align-items:center;margin:0 0 10px;font-size:20px}
+.km-box h2 button{background:none;border:0;color:var(--muted);font-size:26px;line-height:1;cursor:pointer;padding:4px 8px}
+.km-line{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.km-line .t{font-weight:700;line-height:1.3}
+.km-line .t small{display:block;color:var(--muted);font-weight:400}
+.km-line .s{font-weight:700;white-space:nowrap}
+.km-tot{display:flex;justify-content:space-between;font-size:18px;font-weight:800;margin:14px 0 4px}
+.km-f{display:grid;gap:6px;margin:12px 0 0}
+.km-f label{font-size:13px;color:var(--muted)}
+.km-f input,.km-f select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0c0912;color:var(--text);font-family:inherit;font-size:16px}
+.km-err{color:#ff7a9c;font-size:14px;margin:6px 0 0}
+.km-go{width:100%;margin-top:16px;padding:15px;border:0;border-radius:14px;background:linear-gradient(135deg,#25d366,#16a34a);color:#041309;font-family:inherit;font-weight:800;font-size:16px;cursor:pointer}
+.km-sec{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.km-sec button{flex:1;padding:12px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--text);font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.km-ok{color:#8fdcb2;font-size:14px;line-height:1.5;margin:12px 0 0}
+body.km-has-cart{padding-bottom:84px}
 .km-switch{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:15px}
 """
 
@@ -89,12 +121,41 @@ def make_t(lang, tr, missing):
     return get
 
 
+NO_ORDER = ("offers", "nye")  # offers are applied by the team; New Year sets are booked separately
+WA = {"kuta": "6282314750131", "seminyak": "6282314750132"}
+
+
+def prices_of(price):
+    """'125K' -> [125]; '70K / 80K / 90K' -> [70, 80, 90] (thousands of rupiah); [] when not orderable."""
+    parts = [p.strip() for p in price.split("/")] if price else []
+    out = []
+    for p in parts:
+        m = re.fullmatch(r"([\d.,]+)K", p)
+        if not m:
+            return []
+        out.append(int(m.group(1).replace(",", "").replace(".", "")))
+    return out
+
+
+def option_labels(name, n):
+    """Labels for multi-price dishes: '(half / full)' or 'A / B' in the name; None means 'show the price'."""
+    m = re.search(r"\(([^)]*/[^)]*)\)", name)
+    if m and len(m.group(1).split("/")) == n:
+        base = name[:m.start()].strip()
+        return [f"{base} ({x.strip()})" for x in m.group(1).split("/")], [x.strip() for x in m.group(1).split("/")]
+    if "(" not in name and len(name.split(" / ")) == n:
+        xs = [x.strip() for x in name.split(" / ")]
+        return xs, xs
+    return None, None
+
+
 def build_page(lang, data, tr, missing, venue="seminyak"):
     T = make_t(lang, tr, missing)
     ui = {k: T("ui", k, tr["en"]["ui"][k]) for k in UI_KEYS + ["to_kuta", "to_sem"]}
     if venue != "seminyak":
         for k in UI_VENUE_KEYS:
             ui[k] = tr[lang].get(f"ui_{venue}", {}).get(k) or tr["en"][f"ui_{venue}"][k]
+    oui = {k: T("order", k, tr["en"]["order"][k]) for k in tr["en"]["order"]}
     pv = lambda l: path(l, venue)
     other = "kuta" if venue == "seminyak" else "seminyak"
     switch = f'<p><a class="km-switch" href="{path(lang, other)}">{esc(ui["to_kuta" if other == "kuta" else "to_sem"])}</a></p>'
@@ -105,6 +166,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
         return f'<img src="{IMG}{name}" width="{w}" height="{h}" alt="" loading="lazy" decoding="async"{cls}>'
 
     chips, body = [], []
+    order = {}  # id -> {"n": English name per option, "p": prices}
     for g in data["groups"]:
         gt = T("groups", g["id"], g["title"])
         chips.append(f'<a href="#{g["id"]}">{esc(gt)}</a>')
@@ -133,9 +195,22 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                 cls = "km-i ph" if ph else "km-i"
                 alt_img = (f'<img src="{IMG}{ph}" width="88" height="88" alt="{esc(nm)}" loading="lazy" decoding="async">'
                            if ph else "")
+                ps = prices_of(it["price"]) if g["id"] not in NO_ORDER else []
+                ctl, opts = "", ""
+                if ps:
+                    oid = f"i{len(order)}"
+                    full, short = option_labels(it["name"], len(ps)) if len(ps) > 1 else (None, None)
+                    order[oid] = {"n": full or ([it["name"]] if len(ps) == 1 else [f'{it["name"]} ({p}K)' for p in ps]), "p": ps}
+                    q = lambda k, label: (f'<span class="km-q" data-q="{oid}:{k}"><button type="button" class="m" aria-label="{esc(oui["less"])}">−</button>'
+                                          f'<b>0</b><button type="button" class="p" aria-label="{esc(oui["add"])}">{label}</button></span>')
+                    if len(ps) == 1:
+                        ctl = q(0, "+")
+                    else:
+                        opts = '<div class="km-opts" dir="ltr">' + "".join(
+                            q(k, "+ " + esc((short[k] + " · ") if short else "") + f"{p}K") for k, p in enumerate(ps)) + "</div>"
                 parts.append(f'<div class="{cls}">{alt_img}<div class="km-n"><bdi>{esc(nm)}</bdi></div>'
-                             f'<div class="km-p" dir="ltr">{esc(it["price"])}</div>'
-                             + (f'<div class="km-d">{esc(d)}</div>' if d else "") + "</div>")
+                             f'<div class="km-p" dir="ltr"><span>{esc(it["price"])}</span>{ctl}</div>'
+                             + (f'<div class="km-d">{esc(d)}</div>' if d else "") + opts + "</div>")
             parts.append("</div>")
         parts.append("</section>")
         body.append("".join(parts))
@@ -152,11 +227,100 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
     h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra)
     page = (h + nav(lang, pv) +
             f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
+            f'<p class="km-hint">{esc(oui["hint"])}</p>' +
             f'<nav class="km-nav" aria-label="{esc(ui["sections"])}">{"".join(chips)}</nav>'
             + "".join(body) +
             f'<p class="km-foot">{esc(ui["photos_note"])}</p>'
-            + cta_html(lang, venue) + footer(lang))
+            + cta_html(lang, venue) + order_ui(lang, venue, order, oui) + footer(lang))
     return page
+
+
+TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian page
+    "en": {"hi": "Hi! New order from the menu, HWS & Darkside {v}.", "table": "Table", "total": "Total", "name": "Name", "note": "Comment"},
+    "id": {"hi": "Halo! Pesanan baru dari menu, HWS & Darkside {v}.", "table": "Meja", "total": "Total", "name": "Nama", "note": "Catatan"},
+}
+
+ORDER_JS = r"""(function(){
+const O=__O__,U=__U__,V=__V__,$=id=>document.getElementById(id),KEY='hws-order-'+V.id;
+let st={items:{},table:'',other:'',name:'',note:'',t:Date.now()};
+try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x);}catch(e){}
+const qt=(new URLSearchParams(location.search).get('t')||(location.hash.match(/[#&]t=([\w-]+)/)||[])[1]||'').trim();
+if(qt){st.table=V.tables&&!V.tables.some(t=>t[0]===qt.toUpperCase())?'?':(V.tables?qt.toUpperCase():qt);if(st.table==='?')st.other=qt;}
+function save(){st.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+const fmt=k=>(k>=1000?Math.floor(k/1000)+','+String(k%1000).padStart(3,'0'):String(k))+'K';
+function lines(){return Object.keys(st.items).map(k=>{const q=st.items[k],a=k.split(':'),it=O[a[0]];if(!it||!q)return null;const o=+a[1]||0;return {k,q,name:it.n[o]||it.n[0],price:it.p[o]};}).filter(Boolean);}
+const total=()=>lines().reduce((a,l)=>a+l.q*l.price,0),count=()=>lines().reduce((a,l)=>a+l.q,0);
+function setQ(k,d){const q=Math.max(0,(st.items[k]||0)+d);if(q)st.items[k]=q;else delete st.items[k];save();render();}
+function render(){
+  document.querySelectorAll('.km-q').forEach(el=>{const q=st.items[el.dataset.q]||0;el.classList.toggle('on',q>0);el.querySelector('b').textContent=q;});
+  const n=count(),bar=$('km-cart');bar.hidden=!n;document.body.classList.toggle('km-has-cart',!!n);
+  bar.querySelector('.c').textContent='🛒 '+n+' · '+fmt(total());
+  if(!$('km-sheet').hidden)renderSheet();
+}
+function renderSheet(){
+  const box=$('km-lines'),ls=lines();box.innerHTML='';
+  if(!ls.length){const p=document.createElement('p');p.className='km-note';p.textContent=U.empty;box.appendChild(p);}
+  ls.forEach(l=>{const r=document.createElement('div');r.className='km-line';
+    const t=document.createElement('div');t.className='t';t.dir='ltr';t.textContent=l.name;const sm=document.createElement('small');sm.textContent=fmt(l.price);t.appendChild(sm);
+    const q=document.createElement('span');q.className='km-q on';q.dir='ltr';
+    const m=document.createElement('button');m.type='button';m.className='m';m.textContent='−';m.setAttribute('aria-label',U.less);m.onclick=()=>setQ(l.k,-1);
+    const b=document.createElement('b');b.textContent=l.q;
+    const pl=document.createElement('button');pl.type='button';pl.className='p';pl.textContent='+';pl.setAttribute('aria-label',U.add);pl.onclick=()=>setQ(l.k,1);
+    q.append(m,b,pl);const s=document.createElement('div');s.className='s';s.dir='ltr';s.textContent=fmt(l.q*l.price);r.append(t,q,s);box.appendChild(r);});
+  $('km-total').textContent=fmt(total());$('km-go').disabled=!ls.length;
+}
+function open_(){$('km-sheet').hidden=false;$('km-err').hidden=true;$('km-ok').hidden=true;
+  const tb=$('km-table');tb.value=st.table||'';if(V.tables&&!tb.value)tb.value='';$('km-other').value=st.other||'';$('km-other').hidden=!(V.tables&&st.table==='?');
+  $('km-name').value=st.name||'';$('km-note').value=st.note||'';renderSheet();document.body.style.overflow='hidden';}
+function close_(){$('km-sheet').hidden=true;document.body.style.overflow='';}
+function msg(){const m=V.team,ls=lines(),tb=st.table==='?'?st.other:st.table;
+  const out=[m.hi,m.table+': '+tb,''];ls.forEach(l=>out.push(l.q+' × '+l.name+' — '+fmt(l.q*l.price)));
+  out.push('',m.total+': '+fmt(total()));if(st.name)out.push(m.name+': '+st.name);if(st.note)out.push(m.note+': '+st.note);return out.join('\n');}
+document.addEventListener('click',e=>{const b=e.target.closest('.km-q button');if(!b||b.closest('#km-lines'))return;const k=b.parentElement.dataset.q;setQ(k,b.classList.contains('p')?1:-1);});
+$('km-cart').onclick=open_;$('km-x').onclick=close_;$('km-more').onclick=close_;
+$('km-sheet').addEventListener('click',e=>{if(e.target.id==='km-sheet')close_();});
+$('km-clear').onclick=()=>{st.items={};save();render();renderSheet();};
+$('km-table').addEventListener('change',e=>{st.table=e.target.value.trim();$('km-other').hidden=!(V.tables&&st.table==='?');save();});
+$('km-table').addEventListener('input',e=>{st.table=e.target.value.trim().slice(0,40);save();});
+['other','name','note'].forEach(f=>$('km-'+f).addEventListener('input',e=>{st[f]=e.target.value.trim().slice(0,f==='note'?160:60);save();}));
+$('km-go').onclick=()=>{const tb=st.table==='?'?st.other:st.table;if(!tb){$('km-err').hidden=false;$('km-table').focus();return;}
+  $('km-err').hidden=true;const url='https://wa.me/'+V.wa+'?text='+encodeURIComponent(msg());
+  const w=window.open(url,'_blank');if(w){try{w.opener=null;}catch(_){}}else location.href=url;$('km-ok').hidden=false;};
+render();
+})();"""
+
+
+def order_ui(lang, venue, order, oui):
+    """Order basket: + buttons on the dishes, a bar at the bottom, a sheet with the order; sends it to the lounge's WhatsApp."""
+    team = dict(TEAM["id" if lang == "id" else "en"])
+    team["hi"] = team["hi"].format(v=venue.capitalize())
+    tables = None
+    if venue == "kuta":
+        b = json.loads((ROOT / "content" / "booking" / "kuta.json").read_text(encoding="utf-8"))
+        tables = [[k, t["zone"]] for k, t in b["tables"].items()]
+    if tables:
+        opts = f'<option value="">{esc(oui["choose"])}</option>' + "".join(
+            f'<option value="{k}">{k} · {esc(oui["hall"] if z == "indoor" else oui["terrace"])}</option>' for k, z in tables
+        ) + f'<option value="?">{esc(oui["other"])}</option>'
+        table_field = f'<select id="km-table">{opts}</select><input id="km-other" maxlength="40" placeholder="{esc(oui["otherPh"])}" hidden>'
+    else:
+        table_field = f'<input id="km-table" maxlength="40" placeholder="{esc(oui["tablePh"])}" autocomplete="off"><input id="km-other" hidden>'
+    v = {"id": venue, "wa": WA[venue], "tables": tables, "team": team}
+    js = (ORDER_JS.replace("__O__", json.dumps(order, ensure_ascii=False))
+          .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "add", "less")}, ensure_ascii=False))
+          .replace("__V__", json.dumps(v, ensure_ascii=False))).replace("</", "<\\/")
+    return (f'<button type="button" class="km-cart" id="km-cart" hidden><span class="c" dir="ltr"></span><span>{esc(oui["view"])}</span></button>'
+            f'<div class="km-sheet" id="km-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="km-h"><div class="km-box">'
+            f'<h2 id="km-h">{esc(oui["title"])}<button type="button" id="km-x" aria-label="{esc(oui["close"])}">×</button></h2>'
+            f'<div id="km-lines"></div><div class="km-tot"><span>{esc(oui["total"])}</span><span id="km-total" dir="ltr"></span></div>'
+            f'<div class="km-f"><label for="km-table">{esc(oui["table"])}</label>{table_field}</div>'
+            f'<p class="km-err" id="km-err" hidden>{esc(oui["needTable"])}</p>'
+            f'<div class="km-f"><label for="km-name">{esc(oui["name"])}</label><input id="km-name" maxlength="60" autocomplete="name"></div>'
+            f'<div class="km-f"><label for="km-note">{esc(oui["note"])}</label><input id="km-note" maxlength="160" placeholder="{esc(oui["notePh"])}"></div>'
+            f'<button type="button" class="km-go" id="km-go">{esc(oui["send"])}</button>'
+            f'<p class="km-ok" id="km-ok" hidden>{esc(oui["sent"])}</p>'
+            f'<div class="km-sec"><button type="button" id="km-more">{esc(oui["more"])}</button><button type="button" id="km-clear">{esc(oui["clear"])}</button></div>'
+            f'</div></div><script>{js}</script>')
 
 
 def check(html, lang):

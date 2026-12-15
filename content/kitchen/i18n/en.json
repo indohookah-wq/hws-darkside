@@ -15,5 +15,30 @@
   "h1": "Menu · Kuta",
   "lead": "Hookahs, drinks, food and desserts at our lounge on Jl. Pantai Kuta, with prices. Order from your waiter, or book a table on WhatsApp.",
   "desc": "Menu of HWS & Darkside Lounge Bar Kuta with prices: Darkside hookahs, cocktails, coffee, tea, fresh juices, pizza, burgers, pasta, curries and desserts."
+ },
+ "order": {
+  "hint": "Tap + to add dishes and drinks, then send your order to the team on WhatsApp.",
+  "add": "Add",
+  "less": "Remove one",
+  "view": "Your order →",
+  "title": "Your order",
+  "empty": "Your order is empty. Tap + next to a dish or drink.",
+  "table": "Table number",
+  "choose": "Choose your table",
+  "other": "Other / not sure",
+  "tablePh": "e.g. 5",
+  "otherPh": "Where are you sitting?",
+  "hall": "Hall",
+  "terrace": "Terrace",
+  "name": "Name (optional)",
+  "note": "Comment (optional)",
+  "notePh": "e.g. no ice, medium spicy",
+  "total": "Total",
+  "send": "📲 Send order on WhatsApp",
+  "more": "Add more",
+  "clear": "Clear order",
+  "needTable": "Please choose your table number.",
+  "sent": "WhatsApp opens with your order: just tap Send. The team confirms it in the chat. You pay at your table as usual.",
+  "close": "Close"
  }
 }
