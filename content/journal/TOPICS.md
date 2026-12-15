@@ -15,7 +15,7 @@ New Year 2027 lines (NY): the goal is early table bookings at both lounges. Seat
 7. new-year-party-seminyak | NY: the New Year party in Seminyak: what is planned, how to get a table. Venue: seminyak. (on hold: Alex will give the party details)
 8. rainy-evening-kuta | Rainy season evenings in Kuta (roughly November–March): an indoor plan with shisha and food. → rainy-evening-kuta (2026-12-13)
 9. new-year-with-friends | NY: New Year's Eve with your group: one big table for everyone (the team moves sofas and tables), tell us the number of guests on WhatsApp early. Venue: both. (not before 2026-12-17)
-10. sunset-to-shisha-seminyak | From sunset on the Seminyak beach to a late shisha: an easy evening route by Grab or Gojek.
+10. sunset-to-shisha-seminyak | From sunset on the Seminyak beach to a late shisha: an easy evening route by Grab or Gojek. → sunset-to-shisha-seminyak (2026-12-15)
 11. new-year-last-tables | NY: the last week before New Year's Eve: tables are going, message the lounge you want on WhatsApp today. Short and direct. Venue: both. (not before 2026-12-23)
 12. groups-big-table | Coming with friends: booking a big table for 4+ on Friday and Saturday, group offers from the site.
 13. indian-kitchen-seminyak | Indian food with shisha in Seminyak: the kitchen, pairing spice and mixes. Only dishes listed on the site. (on hold: Alex will confirm the kitchen setup)
