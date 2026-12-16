@@ -88,7 +88,8 @@
   "Bar snacks": "Camilan bar",
   "In Kuta and Seminyak": "Di Kuta dan Seminyak",
   "Table sets": "Paket meja",
-  "Prefer the menu?": "Lebih suka pilih menu?"
+  "Prefer the menu?": "Lebih suka pilih menu?",
+  "Smoothies": "Smoothie"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Camilan renyah untuk memulai.",
@@ -412,7 +413,9 @@
   "nye:set4": "2 shisha, 8 cocktail, 5–6 hidangan untuk bersama dan 4 dessert.",
   "nye:set8": "4 shisha, 16 cocktail, 9–11 hidangan untuk bersama dan 8 dessert. +575K untuk setiap tamu di atas delapan.",
   "nye:deposit": "Bayar deposit lalu pesan dari menu ini di malam itu; selebihnya dibayar terpisah.",
-  "nye:own": "Pilih hidangan dari menu ini, kirim pesanan lewat WhatsApp dan bayar di muka; meja sudah siap saat kamu datang."
+  "nye:own": "Pilih hidangan dari menu ini, kirim pesanan lewat WhatsApp dan bayar di muka; meja sudah siap saat kamu datang.",
+  "bar:Strawberry Smoothie": "Stroberi segar yang diblender halus dengan rasa beri manis dan menyegarkan, tanpa susu atau krim berat.",
+  "bar:Strawberry Banana Smoothie": "Pisang matang dan stroberi segar yang diblender jadi smoothie kental, manis, dan kaya rasa buah tanpa susu."
  },
  "ui_kuta": {
   "title": "Menu dengan harga · HWS & Darkside Lounge Bar Kuta",

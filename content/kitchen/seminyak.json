@@ -677,6 +677,27 @@
        "photo": "g-bar-tropical-pineapple-juice-bowl.webp"
       }
      ]
+    },
+    {
+     "title": "Smoothies",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "bar:Strawberry Smoothie",
+       "name": "Strawberry Smoothie",
+       "price": "70K",
+       "desc": "Fresh strawberries blended smooth for a bright, sweet, refreshing berry taste, without milk or heavy cream.",
+       "photo": "g-bar-strawberry-smoothie.webp"
+      },
+      {
+       "key": "bar:Strawberry Banana Smoothie",
+       "name": "Strawberry Banana Smoothie",
+       "price": "70K",
+       "desc": "Ripe banana and fresh strawberries blended into a thick, sweet, fruit-forward smoothie without milk.",
+       "photo": "g-bar-strawberry-banana-smoothie.webp"
+      }
+     ]
     }
    ]
   },
@@ -3328,6 +3349,14 @@
    176
   ],
   "nye-own-table.webp": [
+   176,
+   176
+  ],
+  "g-bar-strawberry-smoothie.webp": [
+   176,
+   176
+  ],
+  "g-bar-strawberry-banana-smoothie.webp": [
    176,
    176
   ]

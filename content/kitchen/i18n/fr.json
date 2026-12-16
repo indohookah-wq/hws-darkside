@@ -88,7 +88,8 @@
   "Bar snacks": "Snacks du bar",
   "In Kuta and Seminyak": "À Kuta et à Seminyak",
   "Table sets": "Formules à table",
-  "Prefer the menu?": "Vous préférez la carte ?"
+  "Prefer the menu?": "Vous préférez la carte ?",
+  "Smoothies": "Smoothies"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Des bouchées croustillantes pour commencer.",
@@ -412,7 +413,9 @@
   "nye:set4": "2 chichas, 8 cocktails, 5 à 6 plats à partager et 4 desserts.",
   "nye:set8": "4 chichas, 16 cocktails, 9 à 11 plats à partager et 8 desserts. +575K par personne au-delà de huit.",
   "nye:deposit": "Versez un acompte et commandez sur ce menu le soir même ; le reste se règle à part.",
-  "nye:own": "Choisissez vos plats sur ce menu, envoyez la commande sur WhatsApp et payez à l'avance : la table est prête à votre arrivée."
+  "nye:own": "Choisissez vos plats sur ce menu, envoyez la commande sur WhatsApp et payez à l'avance : la table est prête à votre arrivée.",
+  "bar:Strawberry Smoothie": "Fraises fraîches mixées en un smoothie onctueux au goût de baie vif, sucré et rafraîchissant, sans lait ni crème.",
+  "bar:Strawberry Banana Smoothie": "Banane mûre et fraises fraîches mixées en un smoothie épais, sucré et très fruité, sans lait."
  },
  "ui_kuta": {
   "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",
