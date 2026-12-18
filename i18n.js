@@ -998,6 +998,20 @@ ja: {
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
 
+/* ---- Dec 2026: Darkside New Year Mix Book 2027 (/mixbook/darkside-2027/) ---- */
+(() => {
+  const X = {
+    en: { "mixes.ds": "Darkside Mix Book 2027 →" },
+    id: { "mixes.ds": "Darkside Mix Book 2027 →" },
+    ru: { "mixes.ds": "Микс-бук Darkside 2027 →" },
+    fr: { "mixes.ds": "Darkside Mix Book 2027 →" },
+    zh: { "mixes.ds": "Darkside 2027 新年口味册 →" },
+    ja: { "mixes.ds": "Darkside Mix Book 2027 →" },
+    ar: { "mixes.ds": "كتاب خلطات Darkside 2027 ←" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();
+
 /* New Year's Eve table sets (Alex, 12.12.2026; remove the block after 1 January) */
 (function(){
   const X = {

@@ -4,8 +4,9 @@
 Page images live in mixbook/p/NN.webp (1000 px wide) and NN-z.webp (1654 px, for zoom).
 PAGES below sets the order. "cover" / "back" entries draw an HTML placeholder page instead of an image.
 
-Two books: the main Mixbook (/mixbook/, images in mixbook/p/) and the New Year Mixbook
-(/mixbook/new-year/, images in mixbook/ny/, mixes listed in NY_MIXES).
+Three books: the main Mixbook (/mixbook/, images in mixbook/p/), the New Year Mixbook
+(/mixbook/new-year/, images in mixbook/ny/, mixes listed in NY_MIXES) and Darkside's own
+New Year Mix Book 2027 (/mixbook/darkside-2027/, images in mixbook/ds27/, mixes in DS_MIXES).
 
 Run from the repository root:  python3 tools/build_mixbook.py
 """
@@ -56,6 +57,58 @@ NY = {
     "ar": dict(title="Mixbook رأس السنة: خلطات شيشة لعيد الميلاد ورأس السنة في HWS & Darkside، بالي",
                desc="عشر خلطات شيشة احتفالية لعيد الميلاد ورأس السنة: خبز الزنجبيل، التوت البري، الشوكولاتة الساخنة، فطيرة التفاح، الفواكه الاستوائية وغيرها. اطلبها برقمها في كوتا وسيمينياك.",
                h1="Mixbook رأس السنة", to_ny="Mixbook رأس السنة: 10 خلطات احتفالية ←", to_main="Mixbook الرئيسي ←", mixes="الخلطات في هذا الكتاب"),
+}
+
+# Darkside New Year Mix Book 2027 (official book by Darkside Indonesia, 8 pages, sent by Alex 18.12.2026)
+DS_PAGES = [f"{n:02d}" for n in range(1, 9)]
+DS_URL = "https://darkside.id"
+DS_MIXES = [  # number, name, tobacco (Darkside unless named), page
+    (1, "The Evergreen Tree", "Nordberry 40% · Needls 20% · Barvy Orange 40%", 2),
+    (2, "Mulled Wine by the Fire", "Red Tea 35% · Blackcurrant 30% · Code Cherry 15% · Barvy Orange 20%", 2),
+    (3, "Gingerbread House", "Honey Dust 40% · Darkside Kretek 20% · Belgian Waffle 40% (Starline)", 2),
+    (4, "Snowball Truffle", "Bounty Hunter 40% · Supernova 20% · Coconut Milk 40% (Starline)", 3),
+    (5, "Santa's Strawberry Cake", "Strawberry Millefeuille 50% (Starline) · Generis Raspberry 20% · Butter Cream 30% (Starline)", 3),
+    (6, "Frosted Pine Forest", "Mountain Shake 50% (Shake) · Supermint 20% · Forest Shake 30% (Shake)", 3),
+    (7, "Candy Cane", "Cherry Rocks 50% · Cream Soda 20% · Supermint 30%", 4),
+    (8, "Sugar Plum Fairy", "Grape Core 40% · Banana Marshmallow 30% (Starline) · Cosmo Flower 30%", 4),
+    (9, "Midnight Champagne", "Ice Granny 35% · Pear 30% · Lemon 2.0 15% (Starline) · Crystal Grape 20%", 4),
+    (10, "First Sunrise Bellini", "Virgin Peach 2.0 50% · Lemon 2.0 20% (Starline) · Crystal Grape 30%", 5),
+    (11, "Golden Mimosa", "Orangina 50% · Lemon 2.0 25% · Papaya 25% (all Starline)", 5),
+    (12, "Basil Mojito Toast", "Lemonblast 40% · Basil Blast 25% · Supermint 35%", 5),
+    (13, "Watermelon Sparkler", "Red Alert 50% · Supernova 20% · Melon 30% (Starline)", 6),
+    (14, "Tropical Countdown", "Pineapple 40% · Mango 25% · Coconut Milk 35% (all Starline)", 6),
+    (15, "New Dawn Lassi", "Mango Lassi 2.0 50% · Papaya 20% (Starline) · Passion Fruit 30% (Starline)", 7),
+    (16, "Strawberry Daiquiri", "Wild Strawberry 40% (Starline) · Lemonblast 20% · Berry Sorbet 40% (Starline)", 7),
+]
+DS = {
+    "en": dict(title="Darkside New Year Mix Book 2027 at HWS & Darkside, Bali",
+               desc="The official New Year 2027 mix book by Darkside Indonesia: 16 festive mixes on Darkside, Shake and Starline tobacco. Flip through it and order your mix by number in Kuta and Seminyak.",
+               h1="Darkside New Year Mix Book 2027", to_ds="Darkside New Year Mix Book 2027: 16 mixes →",
+               mixes="Mixes in this book", note="Tobacco is Darkside unless another brand is named.", credit="Mix book by Darkside Indonesia"),
+    "id": dict(title="Darkside New Year Mix Book 2027 di HWS & Darkside, Bali",
+               desc="Buku mix resmi Tahun Baru 2027 dari Darkside Indonesia: 16 mix spesial dengan tembakau Darkside, Shake dan Starline. Buka bukunya dan pesan mix berdasarkan nomor di Kuta dan Seminyak.",
+               h1="Darkside New Year Mix Book 2027", to_ds="Darkside New Year Mix Book 2027: 16 mix →",
+               mixes="Mix di buku ini", note="Tembakaunya Darkside, kecuali disebut merek lain.", credit="Buku mix oleh Darkside Indonesia"),
+    "ru": dict(title="Новогодний микс-бук Darkside 2027 в HWS & Darkside на Бали",
+               desc="Официальный новогодний микс-бук 2027 от Darkside Indonesia: 16 праздничных миксов на табаке Darkside, Shake и Starline. Листайте и заказывайте микс по номеру в Куте и Семиньяке.",
+               h1="Darkside New Year Mix Book 2027", to_ds="Новогодний микс-бук Darkside 2027: 16 миксов →",
+               mixes="Миксы в этой книге", note="Табак Darkside, если не указан другой бренд.", credit="Микс-бук от Darkside Indonesia"),
+    "fr": dict(title="Darkside New Year Mix Book 2027 chez HWS & Darkside, Bali",
+               desc="Le carnet officiel du Nouvel An 2027 de Darkside Indonesia : 16 mélanges festifs aux tabacs Darkside, Shake et Starline. Feuilletez-le et commandez votre mélange par numéro à Kuta et à Seminyak.",
+               h1="Darkside New Year Mix Book 2027", to_ds="Darkside New Year Mix Book 2027 : 16 mélanges →",
+               mixes="Les mélanges de ce livre", note="Tabac Darkside, sauf si une autre marque est indiquée.", credit="Carnet de mélanges par Darkside Indonesia"),
+    "zh": dict(title="Darkside 2027 新年口味册｜HWS & Darkside 巴厘岛",
+               desc="Darkside Indonesia 官方 2027 新年口味册：16 款节日水烟口味，使用 Darkside、Shake 和 Starline 烟草。翻阅后在库塔和水明漾按编号点单。",
+               h1="Darkside New Year Mix Book 2027", to_ds="Darkside 2027 新年口味册：16 款口味 →",
+               mixes="本册口味", note="未注明品牌的均为 Darkside 烟草。", credit="口味册来自 Darkside Indonesia"),
+    "ja": dict(title="Darkside New Year Mix Book 2027｜HWS & Darkside（バリ）",
+               desc="Darkside Indonesia公式の2027年ニューイヤー・ミックスブック。Darkside、Shake、Starlineの葉を使った16種類のホリデーミックスです。ページをめくって、クタ店・スミニャック店で番号を伝えて注文できます。",
+               h1="Darkside New Year Mix Book 2027", to_ds="Darkside New Year Mix Book 2027：16種のミックス →",
+               mixes="この本のミックス", note="ブランド名のないものはDarkside葉です。", credit="ミックスブック：Darkside Indonesia"),
+    "ar": dict(title="كتاب خلطات Darkside لرأس السنة 2027 في HWS & Darkside، بالي",
+               desc="كتاب الخلطات الرسمي لرأس السنة 2027 من Darkside Indonesia: ‏16 خلطة احتفالية على تبغ Darkside وShake وStarline. تصفّحه واطلب خلطتك برقمها في كوتا وسيمينياك.",
+               h1="Darkside New Year Mix Book 2027", to_ds="كتاب خلطات Darkside لرأس السنة 2027: ‏16 خلطة ←",
+               mixes="الخلطات في هذا الكتاب", note="التبغ من Darkside ما لم تُذكر علامة أخرى.", credit="كتاب الخلطات من Darkside Indonesia"),
 }
 
 MB = {
@@ -202,6 +255,10 @@ def ny_path(lang):
     return mixbook_path(lang) + "new-year/"
 
 
+def ds_path(lang):
+    return mixbook_path(lang) + "darkside-2027/"
+
+
 def cover_html(kind, lang):
     if kind == "cover":
         return ('<div class="pg pg-cover" role="img" aria-label="Mixbook — Special Edition 2026 — HWS × Darkside Indonesia">'
@@ -219,9 +276,13 @@ def build_page(lang, book="main"):
     import json
     m = dict(MB[lang])
     ny = NY[lang]
+    ds = DS[lang]
     if book == "ny":
         m.update(title=ny["title"], desc=ny["desc"])
         page_list, img_dir, path_fn, h1, og = NY_PAGES, "/mixbook/ny", ny_path, ny["h1"], "/mixbook/ny/03-z.webp"
+    elif book == "ds":
+        m.update(title=ds["title"], desc=ds["desc"])
+        page_list, img_dir, path_fn, h1, og = DS_PAGES, "/mixbook/ds27", ds_path, ds["h1"], "/mixbook/ds27/01-z.webp"
     else:
         page_list, img_dir, path_fn, h1, og = PAGES, "/mixbook/p", mixbook_path, "Mixbook", "/mixbook/p/02-z.webp"
     pages = []
@@ -229,7 +290,7 @@ def build_page(lang, book="main"):
         if p in ("cover", "back"):
             pages.append(cover_html(p, lang))
         else:
-            alt = f'{h1} HWS x Darkside — {m["page"]} {idx}'
+            alt = f'{h1} — {m["page"]} {idx}' if book == "ds" else f'{h1} HWS x Darkside — {m["page"]} {idx}'
             pages.append(f'<img class="pg" data-src="{img_dir}/{p}.webp" data-zoom="{img_dir}/{p}-z.webp" '
                          f'alt="{esc(alt)}" width="1000" height="1414" decoding="async" draggable="false">')
     ld = {"@context": "https://schema.org", "@type": "WebPage", "inLanguage": HREFLANG[lang],
@@ -238,10 +299,9 @@ def build_page(lang, book="main"):
     extra = (f"<style>{CSS}</style>" +
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
     h = head(lang, m["title"], m["desc"], path_fn(lang), path_fn, "website", og, extra)
-    if book == "ny":
-        switch = f'<a class="mb-switch" href="{mixbook_path(lang)}">{esc(ny["to_main"])}</a>'
-    else:
-        switch = f'<a class="mb-switch" href="{ny_path(lang)}">{esc(ny["to_ny"])}</a>'
+    links = {"main": (mixbook_path(lang), ny["to_main"]), "ny": (ny_path(lang), ny["to_ny"]), "ds": (ds_path(lang), ds["to_ds"])}
+    switch = " ".join(f'<a class="mb-switch" href="{href}">{esc(label)}</a>'
+                      for k, (href, label) in links.items() if k != book)
     body = (nav(lang, path_fn) +
             f'<div class="txt"><h1>{esc(h1)}</h1><p class="lead">{esc(m["desc"])}</p><p>{switch}</p></div>'
             f'<div class="mb" dir="ltr"><div class="mb-stage" id="mbStage" tabindex="0" aria-label="{esc(h1)}">'
@@ -254,12 +314,19 @@ def build_page(lang, book="main"):
             f'<div class="mb-zoom" id="mbZoom" hidden><button class="mb-close" id="mbClose" type="button" aria-label="{esc(m["close"])}">×</button><img id="mbZimg" alt=""></div>'
             f'<div class="txt"><p>{esc(m["order"])}</p>' + extra_list(lang, book) +
             (f'<p class="credit">{esc(m["credit"])} · <a href="{DARKSIDE_URL}" rel="noopener">darkside.id</a></p>' if book == "main" else "")
+            + (f'<p class="credit">{esc(ds["credit"])} · <a href="{DS_URL}" rel="noopener">darkside.id</a></p>' if book == "ds" else "")
             + f"<p>{switch}</p>" + cta_html(lang, "both") + "</div>" +
             f"<script>{JS}</script>" + footer(lang))
     return h + body
 
 
 def extra_list(lang, book):
+    if book == "ds":
+        items = "".join(
+            f'<li><a href="#p={pg}"><span class="n">{n}</span>{esc(name)}</a>'
+            f'<small dir="ltr">{esc(tob)}</small></li>' for n, name, tob, pg in DS_MIXES)
+        return (f'<h2>{esc(DS[lang]["mixes"])}</h2><p class="credit">{esc(DS[lang]["note"])}</p>'
+                f'<ul class="mixes">{items}</ul>')
     if book != "ny":
         return ""
     items = "".join(
@@ -277,6 +344,7 @@ def sitemap_update():
     today = date.today().isoformat()
     add = [sitemap_block(mixbook_path(l), today, mixbook_path) for l in LANGS]
     add += [sitemap_block(ny_path(l), today, ny_path) for l in LANGS]
+    add += [sitemap_block(ds_path(l), today, ds_path) for l in LANGS]
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -293,13 +361,17 @@ def main():
         for suf in ("", "-z"):
             if not (ROOT / "mixbook" / "ny" / f"{p}{suf}.webp").exists():
                 sys.exit(f"missing mixbook/ny/{p}{suf}.webp")
+    for p in DS_PAGES:
+        for suf in ("", "-z"):
+            if not (ROOT / "mixbook" / "ds27" / f"{p}{suf}.webp").exists():
+                sys.exit(f"missing mixbook/ds27/{p}{suf}.webp")
     for lang in LANGS:
-        for book, fn in (("main", mixbook_path), ("ny", ny_path)):
+        for book, fn in (("main", mixbook_path), ("ny", ny_path), ("ds", ds_path)):
             out = ROOT / fn(lang).strip("/") / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(build_page(lang, book), encoding="utf-8")
     sitemap_update()
-    print(f"OK: 2 books x {len(LANGS)} languages ({len(PAGES)} + {len(NY_PAGES)} pages), sitemap updated")
+    print(f"OK: 3 books x {len(LANGS)} languages ({len(PAGES)} + {len(NY_PAGES)} + {len(DS_PAGES)} pages), sitemap updated")
 
 
 if __name__ == "__main__":
