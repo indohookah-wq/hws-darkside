@@ -1,0 +1,766 @@
+{
+ "slug": "after-the-surf-kuta-seminyak",
+ "date": "2026-12-19",
+ "venue": "both",
+ "image": "surf-hero",
+ "card": "surf-hero-m",
+ "minutes": 4,
+ "i18n": {
+  "en": {
+   "title": "After the surf: shisha near Kuta Beach and in Seminyak",
+   "description": "Our shisha bar in Kuta is about 3.5 minutes on foot from Kuta Beach, Seminyak about 7 from the sand. Open every day 15:00–03:00 with food, juices and hookahs.",
+   "lead": "The board is back on the rack, the sun is going down and you can still taste the salt. That is exactly the moment our two lounges were made for. HWS & Darkside Kuta is about three and a half minutes on foot from Kuta Beach, and our Seminyak lounge is around seven minutes from the sand. Both open at 15:00 and stay open until 03:00, every day.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Kuta",
+       "About 3.5 min walk from Kuta Beach · Jl. Pantai Kuta"
+      ],
+      [
+       "Seminyak",
+       "About 7 min walk from Seminyak beach · Jl. Camplung Tanduk"
+      ],
+      [
+       "Hours",
+       "Every day, 15:00 – 03:00"
+      ],
+      [
+       "Groups",
+       "Sofas and tables are moved together for your crew"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "From the last wave to the first bowl"
+    ],
+    [
+     "p",
+     "Kuta Beach is where a lot of people catch their first wave, and the evening sessions end right as the light turns orange. From the sand it is a short walk along Jl. Pantai Kuta to our door, so there is no scooter ride and no taxi between the session and the sofa. If you are looking for a bar near Kuta Beach for the hour after the surf, this is it."
+    ],
+    [
+     "p",
+     "Inside, the neon art hall with grey sofas cools you down. Outside, the terrace with neon lights and tropical plants catches the evening air. There is free parking for your scooter, free Wi-Fi to send the session clips home, and a PS5 if the crew wants a rematch on screen."
+    ],
+    [
+     "img",
+     "kuta-hall-long",
+     "The hall in Kuta, a few minutes from the beach."
+    ],
+    [
+     "h",
+     "Seminyak: seven minutes from the sand"
+    ],
+    [
+     "p",
+     "Our shisha lounge in Seminyak, on Jl. Camplung Tanduk, is about a seven-minute walk from Seminyak beach. It is the bigger of the two: a large hall with sofas, a terrace with a fountain, a round neon bar and a big screen for sports broadcasts and movie nights. Guests can put on their own music, so the post-surf playlist is yours. Every Tuesday there is a bachata party from 21:00 to 01:00."
+    ],
+    [
+     "img",
+     "sem-courtyard",
+     "Seminyak at night."
+    ],
+    [
+     "h",
+     "What to order after a long session"
+    ],
+    [
+     "list",
+     [
+      "<b>Fresh juices and smoothies.</b> Pineapple Fresh and Mango Shake at 50K, Strawberry Smoothie at 70K: cold, sweet and just right after a day in salt water.",
+      "<b>Coffee.</b> Bali Coffee at 35K, if there is a sunrise session tomorrow.",
+      "<b>Food from the kitchen.</b> Crispy Chicken Burger or Margherita at 95K, Fish Finger & Chips at 99K, Classic French Fries at 50K to share.",
+      "<b>A hookah for the crew.</b> Darkside tobacco, packed to your strength. Two hookahs of the same kind cost 100K less, which suits a crew of three or four."
+     ]
+    ],
+    [
+     "p",
+     "The full menu with photos is on our <a href=\"/menu/kuta/\">menu page</a>, and you can order from it right at your table."
+    ],
+    [
+     "h",
+     "Tips for surf crews"
+    ],
+    [
+     "p",
+     "Coming as a big group? The team moves sofas and tables together so everyone sits as one. On weekday afternoons, Tuesday to Friday, Electric Happy Hour runs for orders between 15:00 and 19:00: an electronic hookah session with a coffee, soft drink or water for 250K, or two bowls and two drinks for 450K. That is the post-surf slot most people are in anyway."
+    ],
+    [
+     "p",
+     "Guests rate our two lounges {tr} on Google across {tn} reviews."
+    ],
+    [
+     "tip",
+     "Book your table in Kuta on the hall plan before you paddle out: pick the terrace for the evening air, or the hall to cool down."
+    ],
+    [
+     "faq",
+     [
+      [
+       "How far is the Kuta lounge from Kuta Beach?",
+       "About three and a half minutes on foot. The lounge is on Jl. Pantai Kuta."
+      ],
+      [
+       "And the Seminyak lounge?",
+       "About seven minutes on foot from Seminyak beach, on Jl. Camplung Tanduk."
+      ],
+      [
+       "When are you open?",
+       "Every day from 15:00 to 03:00, so you can come right after a sunset session and stay as long as you like."
+      ]
+     ]
+    ]
+   ]
+  },
+  "id": {
+   "title": "Setelah surfing: shisha dekat Pantai Kuta dan di Seminyak",
+   "description": "Tempat shisha di Kuta sekitar 3,5 menit jalan kaki dari Pantai Kuta, Seminyak sekitar 7 menit dari pantai. Buka setiap hari 15.00–03.00, ada makanan dan jus.",
+   "lead": "Papan sudah kembali ke rak, matahari mulai turun, dan rasa asin laut masih terasa. Untuk momen inilah dua lounge kami dibuat. HWS & Darkside Kuta sekitar tiga setengah menit jalan kaki dari Pantai Kuta, dan lounge kami di Seminyak sekitar tujuh menit dari pantai. Keduanya buka setiap hari pukul 15.00 sampai 03.00.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Kuta",
+       "Sekitar 3,5 menit jalan kaki dari Pantai Kuta · Jl. Pantai Kuta"
+      ],
+      [
+       "Seminyak",
+       "Sekitar 7 menit jalan kaki dari pantai Seminyak · Jl. Camplung Tanduk"
+      ],
+      [
+       "Jam buka",
+       "Setiap hari, 15.00 – 03.00"
+      ],
+      [
+       "Rombongan",
+       "Sofa dan meja digeser untuk seluruh grup"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Dari ombak terakhir ke bowl pertama"
+    ],
+    [
+     "p",
+     "Pantai Kuta adalah tempat banyak orang menangkap ombak pertama mereka, dan sesi sore berakhir tepat saat langit berubah oranye. Dari pasir ke pintu kami hanya jalan kaki sebentar di Jl. Pantai Kuta, jadi tidak perlu motor atau taksi antara sesi dan sofa. Kalau kamu mencari tempat shisha di Kuta untuk satu jam setelah surfing, inilah tempatnya."
+    ],
+    [
+     "p",
+     "Di dalam, aula seni neon dengan sofa abu-abu membuat badan kembali sejuk. Di luar, teras dengan lampu neon dan tanaman tropis menangkap udara malam. Ada parkir gratis untuk motor, Wi-Fi gratis untuk mengirim video sesi, dan PS5 kalau grupmu mau tanding ulang di layar."
+    ],
+    [
+     "img",
+     "kuta-hall-long",
+     "Aula di Kuta, beberapa menit dari pantai."
+    ],
+    [
+     "h",
+     "Seminyak: tujuh menit dari pantai"
+    ],
+    [
+     "p",
+     "Lounge kami di Jl. Camplung Tanduk, salah satu bar di Seminyak yang paling dekat dengan pantai, sekitar tujuh menit jalan kaki dari pantai Seminyak. Ini yang lebih besar dari keduanya: aula luas dengan sofa, teras dengan air mancur, bar neon bundar, dan layar besar untuk siaran olahraga dan malam film. Tamu boleh memutar musik sendiri, jadi playlist setelah surfing milikmu. Setiap Selasa ada pesta bachata pukul 21.00–01.00."
+    ],
+    [
+     "img",
+     "sem-courtyard",
+     "Seminyak di malam hari."
+    ],
+    [
+     "h",
+     "Apa yang dipesan setelah sesi panjang"
+    ],
+    [
+     "list",
+     [
+      "<b>Jus segar dan smoothie.</b> Pineapple Fresh dan Mango Shake 50K, Strawberry Smoothie 70K: dingin, manis, dan pas setelah seharian di air asin.",
+      "<b>Kopi.</b> Bali Coffee 35K, kalau besok ada sesi matahari terbit.",
+      "<b>Makanan dari dapur.</b> Crispy Chicken Burger atau Margherita 95K, Fish Finger & Chips 99K, Classic French Fries 50K untuk berbagi.",
+      "<b>Shisha untuk grup.</b> Tembakau Darkside sesuai kekuatan yang kamu suka. Dua shisha yang sama lebih murah 100K, cocok untuk grup bertiga atau berempat."
+     ]
+    ],
+    [
+     "p",
+     "Menu lengkap dengan foto ada di <a href=\"/id/menu/kuta/\">halaman menu</a> kami, dan kamu bisa memesan langsung dari meja."
+    ],
+    [
+     "h",
+     "Tips untuk grup surfing"
+    ],
+    [
+     "p",
+     "Datang rombongan besar? Tim kami menggeser sofa dan meja supaya semua duduk bersama. Di hari kerja, Selasa sampai Jumat, untuk pesanan pukul 15.00–19.00 berlaku Electric Happy Hour: satu sesi shisha elektrik plus kopi, soft drink, atau air mineral 250K, atau dua bowl dan dua minuman 450K. Pas dengan jam kebanyakan orang selesai surfing."
+    ],
+    [
+     "p",
+     "Tamu memberi nilai {tr} di Google untuk dua lounge kami, dari {tn} ulasan."
+    ],
+    [
+     "tip",
+     "Pesan meja di Kuta lewat denah ruangan sebelum kamu turun ke air: pilih teras untuk udara malam, atau aula untuk mendinginkan badan."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Seberapa jauh lounge Kuta dari Pantai Kuta?",
+       "Sekitar tiga setengah menit jalan kaki. Lounge ada di Jl. Pantai Kuta."
+      ],
+      [
+       "Bagaimana dengan lounge Seminyak?",
+       "Sekitar tujuh menit jalan kaki dari pantai Seminyak, di Jl. Camplung Tanduk."
+      ],
+      [
+       "Jam berapa buka?",
+       "Setiap hari pukul 15.00–03.00, jadi kamu bisa datang langsung setelah sesi sunset dan tinggal selama yang kamu mau."
+      ]
+     ]
+    ]
+   ]
+  },
+  "ru": {
+   "title": "После серфа: кальянная рядом с пляжем Кута и в Семиньяке",
+   "description": "Наша кальянная в Куте — примерно в 3,5 минуты пешком от пляжа Кута, в Семиньяке — около 7 минут от песка. Каждый день 15:00–03:00: еда, соки, кальяны.",
+   "lead": "Доска уже на стойке, солнце садится, а на губах ещё соль. Именно для этого момента и созданы наши два лаунжа. HWS & Darkside в Куте — примерно в трёх с половиной минутах пешком от пляжа Кута, а лаунж в Семиньяке — минутах в семи от песка. Оба открыты каждый день с 15:00 до 03:00.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Кута",
+       "Около 3,5 мин пешком от пляжа Кута · Jl. Pantai Kuta"
+      ],
+      [
+       "Семиньяк",
+       "Около 7 мин пешком от пляжа Семиньяк · Jl. Camplung Tanduk"
+      ],
+      [
+       "Часы",
+       "Каждый день, 15:00 – 03:00"
+      ],
+      [
+       "Компании",
+       "Сдвигаем диваны и столы для всей команды"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "От последней волны до первой чаши"
+    ],
+    [
+     "p",
+     "На пляже Кута многие ловят свою первую волну, а вечерние сессии заканчиваются как раз тогда, когда небо становится оранжевым. От песка до нашей двери — короткая прогулка по Jl. Pantai Kuta: ни байка, ни такси между сессией и диваном. Если ищете кальянную в Куте на тот самый час после серфа — она здесь."
+    ],
+    [
+     "p",
+     "Внутри неоновый арт-зал с серыми диванами, где можно остыть. Снаружи терраса с неоном и тропическими растениями ловит вечерний воздух. Есть бесплатная парковка для байка, бесплатный Wi-Fi, чтобы отправить видео с сессии, и PS5, если команда хочет реванш уже на экране."
+    ],
+    [
+     "img",
+     "kuta-hall-long",
+     "Зал в Куте, в паре минут от пляжа."
+    ],
+    [
+     "h",
+     "Семиньяк: семь минут от песка"
+    ],
+    [
+     "p",
+     "Наша кальянная в Семиньяке на Jl. Camplung Tanduk — примерно в семи минутах пешком от пляжа Семиньяк. Это самый большой из двух лаунжей: просторный зал с диванами, терраса с фонтаном, круглый неоновый бар и большой экран для спортивных трансляций и кино-вечеров. Гости могут поставить свою музыку, так что плейлист после серфа — ваш. Каждый вторник с 21:00 до 01:00 здесь вечеринка бачаты."
+    ],
+    [
+     "img",
+     "sem-courtyard",
+     "Семиньяк вечером."
+    ],
+    [
+     "h",
+     "Что заказать после долгой сессии"
+    ],
+    [
+     "list",
+     [
+      "<b>Фреши и смузи.</b> Pineapple Fresh и Mango Shake за 50K, Strawberry Smoothie за 70K: холодно, сладко и как раз после целого дня в солёной воде.",
+      "<b>Кофе.</b> Bali Coffee за 35K, если завтра рассветная сессия.",
+      "<b>Еда с кухни.</b> Crispy Chicken Burger или Margherita за 95K, Fish Finger & Chips за 99K, Classic French Fries за 50K на компанию.",
+      "<b>Кальян на команду.</b> Табак Darkside нужной вам крепости. Два одинаковых кальяна — на 100K дешевле, как раз для компании из трёх-четырёх."
+     ]
+    ],
+    [
+     "p",
+     "Всё меню с фото — на нашей <a href=\"/ru/menu/kuta/\">странице меню</a>, заказать можно прямо за столом."
+    ],
+    [
+     "h",
+     "Советы для серф-компаний"
+    ],
+    [
+     "p",
+     "Идёте большой компанией? Команда сдвинет диваны и столы, чтобы все сидели вместе. В будни, со вторника по пятницу, при заказе с 15:00 до 19:00 действует Electric Happy Hour: сессия на электронном кальяне с кофе, безалкогольным напитком или водой за 250K, или две чаши и два напитка за 450K. Как раз то время, когда большинство возвращается с воды."
+    ],
+    [
+     "p",
+     "Гости оценивают наши два лаунжа на {tr} в Google, отзывов: {tn}."
+    ],
+    [
+     "tip",
+     "Забронируйте стол в Куте на схеме зала ещё до того, как зайдёте в воду: терраса — для вечернего воздуха, зал — чтобы остыть."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Далеко ли лаунж в Куте от пляжа Кута?",
+       "Примерно три с половиной минуты пешком. Лаунж на Jl. Pantai Kuta."
+      ],
+      [
+       "А лаунж в Семиньяке?",
+       "Около семи минут пешком от пляжа Семиньяк, на Jl. Camplung Tanduk."
+      ],
+      [
+       "Когда вы открыты?",
+       "Каждый день с 15:00 до 03:00, так что можно прийти сразу после закатной сессии и сидеть сколько хочется."
+      ]
+     ]
+    ]
+   ]
+  },
+  "fr": {
+   "title": "Après le surf : chicha près de Kuta Beach et à Seminyak",
+   "description": "Notre bar à chicha à Kuta est à 3,5 minutes à pied de Kuta Beach, Seminyak à environ 7 minutes de la plage. Ouvert tous les jours de 15 h à 3 h, cuisine et jus.",
+   "lead": "La planche est rangée, le soleil descend et le sel est encore sur les lèvres. C'est exactement pour ce moment que nos deux lounges existent. HWS & Darkside Kuta est à environ trois minutes et demie à pied de Kuta Beach, et notre lounge de Seminyak à quelque sept minutes du sable. Les deux ouvrent à 15 h et ferment à 3 h, tous les jours.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Kuta",
+       "Environ 3,5 min à pied de Kuta Beach · Jl. Pantai Kuta"
+      ],
+      [
+       "Seminyak",
+       "Environ 7 min à pied de la plage de Seminyak · Jl. Camplung Tanduk"
+      ],
+      [
+       "Horaires",
+       "Tous les jours, 15 h – 3 h"
+      ],
+      [
+       "Groupes",
+       "Canapés et tables rapprochés pour toute la bande"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "De la dernière vague au premier foyer"
+    ],
+    [
+     "p",
+     "Kuta Beach, c'est là que beaucoup attrapent leur toute première vague, et les sessions du soir s'arrêtent pile quand le ciel vire à l'orange. Du sable à notre porte, il suffit d'une courte marche sur la Jl. Pantai Kuta : ni scooter ni taxi entre la session et le canapé. Si vous cherchez un bar à chicha à Kuta pour l'heure qui suit le surf, c'est ici."
+    ],
+    [
+     "p",
+     "À l'intérieur, la salle d'art aux néons et ses canapés gris vous rafraîchissent. Dehors, la terrasse aux néons et aux plantes tropicales attrape l'air du soir. Parking gratuit pour le scooter, Wi-Fi gratuit pour envoyer les vidéos de la session, et une PS5 si la bande veut une revanche à l'écran."
+    ],
+    [
+     "img",
+     "kuta-hall-long",
+     "La salle de Kuta, à quelques minutes de la plage."
+    ],
+    [
+     "h",
+     "Seminyak : sept minutes du sable"
+    ],
+    [
+     "p",
+     "Notre bar à chicha à Seminyak, sur la Jl. Camplung Tanduk, est à environ sept minutes à pied de la plage de Seminyak. C'est le plus grand des deux : une vaste salle avec canapés, une terrasse avec fontaine, un bar rond aux néons et un grand écran pour le sport et les soirées cinéma. On peut y passer sa propre musique, la playlist d'après-surf est donc la vôtre. Chaque mardi, soirée bachata de 21 h à 1 h."
+    ],
+    [
+     "img",
+     "sem-courtyard",
+     "Seminyak, le soir."
+    ],
+    [
+     "h",
+     "Que commander après une longue session"
+    ],
+    [
+     "list",
+     [
+      "<b>Jus frais et smoothies.</b> Pineapple Fresh et Mango Shake à 50K, Strawberry Smoothie à 70K : frais, sucré, parfait après une journée dans l'eau salée.",
+      "<b>Café.</b> Bali Coffee à 35K, s'il y a une session au lever du soleil demain.",
+      "<b>La cuisine.</b> Crispy Chicken Burger ou Margherita à 95K, Fish Finger & Chips à 99K, Classic French Fries à 50K à partager.",
+      "<b>Une chicha pour la bande.</b> Tabac Darkside, à la force que vous aimez. Deux chichas du même type coûtent 100K de moins, idéal pour trois ou quatre."
+     ]
+    ],
+    [
+     "p",
+     "Toute la carte avec photos est sur notre <a href=\"/fr/menu/kuta/\">page menu</a>, et vous pouvez commander directement depuis votre table."
+    ],
+    [
+     "h",
+     "Conseils pour les bandes de surfeurs"
+    ],
+    [
+     "p",
+     "Vous venez en grand groupe ? L'équipe rapproche canapés et tables pour que tout le monde soit ensemble. En semaine, du mardi au vendredi, pour les commandes entre 15 h et 19 h, c'est l'Electric Happy Hour : une séance de chicha électronique avec un café, un soda ou une eau pour 250K, ou deux foyers et deux boissons pour 450K. Le créneau où la plupart sortent de l'eau."
+    ],
+    [
+     "p",
+     "Nos clients notent nos deux lounges {tr} sur Google, sur {tn} avis."
+    ],
+    [
+     "tip",
+     "Réservez votre table à Kuta sur le plan de la salle avant d'aller à l'eau : la terrasse pour l'air du soir, la salle pour vous rafraîchir."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Le lounge de Kuta est-il loin de Kuta Beach ?",
+       "Environ trois minutes et demie à pied. Le lounge est sur la Jl. Pantai Kuta."
+      ],
+      [
+       "Et celui de Seminyak ?",
+       "Environ sept minutes à pied de la plage de Seminyak, sur la Jl. Camplung Tanduk."
+      ],
+      [
+       "Quels sont vos horaires ?",
+       "Tous les jours de 15 h à 3 h : venez juste après une session au coucher du soleil et restez autant que vous voulez."
+      ]
+     ]
+    ]
+   ]
+  },
+  "zh": {
+   "title": "冲浪之后：库塔海滩旁与水明漾的水烟吧",
+   "description": "我们库塔的水烟酒吧离库塔海滩步行约3.5分钟，水明漾店离海滩约7分钟。每天15:00–03:00营业，有餐食、果汁和水烟。",
+   "lead": "冲浪板已经放回架子，太阳正在落下，嘴边还带着海水的咸味。我们的两家店正是为这一刻而生。库塔的 HWS & Darkside 离库塔海滩步行约三分半钟，水明漾店离沙滩约七分钟。两家店每天15:00营业到凌晨03:00。",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "库塔",
+       "距库塔海滩步行约3.5分钟 · Jl. Pantai Kuta"
+      ],
+      [
+       "水明漾",
+       "距水明漾海滩步行约7分钟 · Jl. Camplung Tanduk"
+      ],
+      [
+       "营业时间",
+       "每天 15:00 – 03:00"
+      ],
+      [
+       "团体",
+       "沙发和桌子可以拼在一起，整队人坐一起"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "从最后一道浪到第一碗水烟"
+    ],
+    [
+     "p",
+     "很多人在库塔海滩抓到人生第一道浪，傍晚的冲浪正好在天空变成橙色时结束。从沙滩沿着 Jl. Pantai Kuta 走几步就到我们门口，冲完浪到坐上沙发，不用骑车也不用打车。想找一家库塔的水烟酒吧度过冲浪后的那一小时，就是这里。"
+    ],
+    [
+     "p",
+     "室内是摆着灰色沙发的霓虹艺术大厅，让你慢慢降温；室外露台有霓虹灯和热带植物，迎着晚风。摩托车可免费停放，有免费Wi-Fi把冲浪视频发回家，还有PS5，伙伴们可以在屏幕上再比一场。"
+    ],
+    [
+     "img",
+     "kuta-hall-long",
+     "库塔店的大厅，离海滩只有几分钟。"
+    ],
+    [
+     "h",
+     "水明漾：离沙滩七分钟"
+    ],
+    [
+     "p",
+     "我们在 Jl. Camplung Tanduk 的水明漾店，离水明漾海滩步行约七分钟，是两家店中更大的一家：宽敞的大厅和沙发，带喷泉的露台，圆形霓虹吧台，还有可以看体育直播和电影的大屏幕。客人可以放自己的音乐，冲浪后的歌单由你决定。每周二21:00至01:00有bachata舞会。"
+    ],
+    [
+     "img",
+     "sem-courtyard",
+     "夜晚的水明漾店。"
+    ],
+    [
+     "h",
+     "长时间冲浪后点什么"
+    ],
+    [
+     "list",
+     [
+      "<b>鲜榨果汁和奶昔。</b> Pineapple Fresh 和 Mango Shake 50K，Strawberry Smoothie 70K：冰凉香甜，泡了一天海水后正合适。",
+      "<b>咖啡。</b> Bali Coffee 35K，明天还要赶日出浪的话来一杯。",
+      "<b>厨房的餐食。</b> Crispy Chicken Burger 或 Margherita 95K，Fish Finger & Chips 99K，Classic French Fries 50K，适合大家分着吃。",
+      "<b>给整队人的水烟。</b> Darkside 烟草，按你喜欢的浓度装碗。两支同款水烟立省100K，正适合三四个人的冲浪小队。"
+     ]
+    ],
+    [
+     "p",
+     "带图片的完整菜单在我们的<a href=\"/zh/menu/kuta/\">菜单页面</a>，坐在桌边就能直接点单。"
+    ],
+    [
+     "h",
+     "给冲浪小队的建议"
+    ],
+    [
+     "p",
+     "人多一起来？团队会把沙发和桌子拼在一起，让大家坐在一起。周二至周五，15:00到19:00之间下单可享 Electric Happy Hour：一次电子水烟加一杯咖啡、软饮或矿泉水250K，或两碗加两杯饮品450K。正是大多数人冲完浪上岸的时间。"
+    ],
+    [
+     "p",
+     "我们两家店在Google上的评分为{tr}，共{tn}条评价。"
+    ],
+    [
+     "tip",
+     "下水前先在大厅平面图上订好库塔的桌子：想吹晚风选露台，想降温选大厅。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "库塔店离库塔海滩有多远？",
+       "步行约三分半钟，店在 Jl. Pantai Kuta。"
+      ],
+      [
+       "水明漾店呢？",
+       "离水明漾海滩步行约七分钟，在 Jl. Camplung Tanduk。"
+      ],
+      [
+       "营业时间是？",
+       "每天15:00至凌晨03:00，日落冲浪后可以直接过来，想待多久都行。"
+      ]
+     ]
+    ]
+   ]
+  },
+  "ja": {
+   "title": "サーフィンのあとに：クタビーチ近くとスミニャックのシーシャ",
+   "description": "クタのシーシャバーはクタビーチから徒歩約3分半、スミニャック店はビーチから約7分。毎日15:00〜翌3:00営業、フードやジュースもあります。",
+   "lead": "ボードはラックに戻し、夕日が沈みかけ、唇にはまだ潮の味。私たちの2つのラウンジは、まさにこの瞬間のための場所です。クタのHWS & Darksideはクタビーチから歩いて約3分半、スミニャック店はビーチから約7分。どちらも毎日15:00から翌3:00まで営業しています。",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "クタ",
+       "クタビーチから徒歩約3.5分 · Jl. Pantai Kuta"
+      ],
+      [
+       "スミニャック",
+       "スミニャックビーチから徒歩約7分 · Jl. Camplung Tanduk"
+      ],
+      [
+       "営業時間",
+       "毎日 15:00 – 03:00"
+      ],
+      [
+       "グループ",
+       "ソファとテーブルをつなげて全員一緒に"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "最後の波から、最初の一服へ"
+    ],
+    [
+     "p",
+     "クタビーチは、多くの人が初めての波に乗る場所。夕方のセッションは、空がオレンジ色に変わるころに終わります。砂浜からJl. Pantai Kutaを少し歩けば私たちの入口。セッションからソファまで、バイクもタクシーもいりません。サーフィン後の1時間を過ごすクタのシーシャバーを探しているなら、ここです。"
+    ],
+    [
+     "p",
+     "店内はグレーのソファが並ぶネオンのアートホールで、体をクールダウン。外のテラスはネオンと南国の植物に囲まれ、夜風が心地いい。バイクは無料で駐車でき、無料Wi-Fiでセッションの動画もすぐ送れます。仲間と画面で再戦したいならPS5もあります。"
+    ],
+    [
+     "img",
+     "kuta-hall-long",
+     "ビーチから数分、クタ店のホール。"
+    ],
+    [
+     "h",
+     "スミニャック：砂浜から7分"
+    ],
+    [
+     "p",
+     "Jl. Camplung Tandukにあるスミニャックのシーシャラウンジは、スミニャックビーチから歩いて約7分。2店のうち大きいほうで、ソファのある広いホール、噴水のあるテラス、丸いネオンバー、スポーツ中継や映画の夜に使う大きなスクリーンがあります。好きな音楽をかけられるので、サーフ後のプレイリストはあなた次第。毎週火曜の21:00〜01:00はバチャータ・パーティーです。"
+    ],
+    [
+     "img",
+     "sem-courtyard",
+     "夜のスミニャック店。"
+    ],
+    [
+     "h",
+     "長いセッションのあとに頼みたいもの"
+    ],
+    [
+     "list",
+     [
+      "<b>フレッシュジュースとスムージー。</b>Pineapple FreshとMango Shakeは50K、Strawberry Smoothieは70K。冷たくて甘く、一日海にいた体にぴったり。",
+      "<b>コーヒー。</b>明日も朝日のセッションがあるならBali Coffee（35K）を。",
+      "<b>キッチンの料理。</b>Crispy Chicken BurgerかMargherita（各95K）、Fish Finger & Chips（99K）、みんなでつまむClassic French Fries（50K）。",
+      "<b>仲間とシーシャ。</b>Darksideの葉を好みの強さで。同じ種類のシーシャ2台で100K安くなるので、3〜4人のクルーにちょうどいい。"
+     ]
+    ],
+    [
+     "p",
+     "写真付きの全メニューは<a href=\"/ja/menu/kuta/\">メニューページ</a>で見られ、テーブルからそのまま注文できます。"
+    ],
+    [
+     "h",
+     "サーフクルーへのヒント"
+    ],
+    [
+     "p",
+     "大人数で来るなら、スタッフがソファとテーブルをつなげて全員一緒に座れるようにします。平日の火曜〜金曜、15:00〜19:00の注文はElectric Happy Hour：電子シーシャ1セッションとコーヒー・ソフトドリンク・水のいずれかで250K、2ボウルとドリンク2杯で450K。ちょうど海から上がる時間帯です。"
+    ],
+    [
+     "p",
+     "2店のGoogle評価は{tr}、口コミは{tn}件です。"
+    ],
+    [
+     "tip",
+     "海に入る前に、クタのテーブルを見取り図から予約しておきましょう。夜風ならテラス、クールダウンならホールがおすすめです。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "クタ店はクタビーチからどのくらいですか？",
+       "徒歩約3分半。お店はJl. Pantai Kutaにあります。"
+      ],
+      [
+       "スミニャック店は？",
+       "スミニャックビーチから徒歩約7分、Jl. Camplung Tandukにあります。"
+      ],
+      [
+       "営業時間は？",
+       "毎日15:00〜翌3:00。サンセットのセッション後にそのまま来て、好きなだけゆっくりできます。"
+      ]
+     ]
+    ]
+   ]
+  },
+  "ar": {
+   "title": "بعد ركوب الأمواج: شيشة قرب شاطئ كوتا وفي سيمينياك",
+   "description": "صالة الشيشة في كوتا على بُعد نحو 3.5 دقائق سيرًا من شاطئ كوتا، وسيمينياك نحو 7 دقائق من الشاطئ. مفتوحة يوميًا 15:00–03:00 مع طعام وعصائر وشيشة.",
+   "lead": "اللوح عاد إلى مكانه، والشمس تغيب، وطعم الملح ما زال على الشفاه. لهذه اللحظة بالذات صُنعت صالتانا. تقع HWS & Darkside في كوتا على بُعد ثلاث دقائق ونصف تقريبًا سيرًا من شاطئ كوتا، وصالتنا في سيمينياك على بُعد نحو سبع دقائق من الرمل. كلتاهما مفتوحة يوميًا من 15:00 حتى 03:00.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "كوتا",
+       "نحو 3.5 دقائق سيرًا من شاطئ كوتا · Jl. Pantai Kuta"
+      ],
+      [
+       "سيمينياك",
+       "نحو 7 دقائق سيرًا من شاطئ سيمينياك · Jl. Camplung Tanduk"
+      ],
+      [
+       "المواعيد",
+       "يوميًا 15:00 – 03:00"
+      ],
+      [
+       "المجموعات",
+       "نقرّب الكنبات والطاولات ليجلس الفريق كله معًا"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "من آخر موجة إلى أول رأس شيشة"
+    ],
+    [
+     "p",
+     "على شاطئ كوتا يلتقط كثيرون موجتهم الأولى، وتنتهي جلسات المساء حين تتحول السماء إلى البرتقالي. من الرمل إلى بابنا مشوار قصير على شارع Jl. Pantai Kuta، فلا حاجة لدراجة أو تاكسي بين الجلسة والكنبة. إن كنت تبحث عن شيشة في كوتا للساعة التي تلي ركوب الأمواج، فهذا هو المكان."
+    ],
+    [
+     "p",
+     "في الداخل قاعة فنية بأضواء النيون وكنبات رمادية تعيد إليك الانتعاش. وفي الخارج تراس بالنيون والنباتات الاستوائية يلتقط نسيم المساء. يوجد موقف مجاني للدراجات، وواي فاي مجاني لإرسال مقاطع الجلسة، وجهاز PS5 إن أراد الفريق جولة إعادة على الشاشة."
+    ],
+    [
+     "img",
+     "kuta-hall-long",
+     "قاعة كوتا، على بُعد دقائق من الشاطئ."
+    ],
+    [
+     "h",
+     "سيمينياك: سبع دقائق من الرمل"
+    ],
+    [
+     "p",
+     "صالتنا في سيمينياك على شارع Jl. Camplung Tanduk تبعد نحو سبع دقائق سيرًا عن شاطئ سيمينياك، وهي الأكبر بين الاثنتين: قاعة واسعة بكنبات، وتراس بنافورة، وبار دائري بالنيون، وشاشة كبيرة للمباريات وليالي الأفلام. يمكن للضيوف تشغيل موسيقاهم، فقائمة أغاني ما بعد الأمواج لك. وكل ثلاثاء حفلة باتشاتا من 21:00 حتى 01:00."
+    ],
+    [
+     "img",
+     "sem-courtyard",
+     "سيمينياك ليلًا."
+    ],
+    [
+     "h",
+     "ماذا تطلب بعد جلسة طويلة"
+    ],
+    [
+     "list",
+     [
+      "<b>عصائر طازجة وسموذي.</b> Pineapple Fresh وMango Shake بسعر 50K، وStrawberry Smoothie بسعر 70K: باردة وحلوة ومناسبة تمامًا بعد يوم في الماء المالح.",
+      "<b>قهوة.</b> Bali Coffee بسعر 35K إن كانت لديك جلسة شروق غدًا.",
+      "<b>طعام من المطبخ.</b> Crispy Chicken Burger أو Margherita بسعر 95K، وFish Finger & Chips بسعر 99K، وClassic French Fries بسعر 50K للمشاركة.",
+      "<b>شيشة للفريق.</b> تبغ Darkside بالقوة التي تفضّلها. شيشتان من النوع نفسه أرخص بـ100K، وهذا يناسب فريقًا من ثلاثة أو أربعة."
+     ]
+    ],
+    [
+     "p",
+     "القائمة كاملة بالصور في <a href=\"/ar/menu/kuta/\">صفحة القائمة</a>، ويمكنك الطلب منها مباشرة من طاولتك."
+    ],
+    [
+     "h",
+     "نصائح لفرق ركوب الأمواج"
+    ],
+    [
+     "p",
+     "قادمون كمجموعة كبيرة؟ يقرّب الفريق الكنبات والطاولات ليجلس الجميع معًا. في أيام الأسبوع، من الثلاثاء إلى الجمعة، للطلبات بين 15:00 و19:00 يسري Electric Happy Hour: جلسة شيشة إلكترونية مع قهوة أو مشروب غازي أو ماء بسعر 250K، أو رأسان ومشروبان بسعر 450K. وهو بالضبط وقت خروج معظم الناس من الماء."
+    ],
+    [
+     "p",
+     "يقيّم الضيوف صالتينا بـ {tr} على Google من خلال {tn} مراجعة."
+    ],
+    [
+     "tip",
+     "احجز طاولتك في كوتا على مخطط القاعة قبل أن تنزل إلى الماء: التراس لنسيم المساء، والقاعة لتبرد قليلًا."
+    ],
+    [
+     "faq",
+     [
+      [
+       "كم تبعد صالة كوتا عن شاطئ كوتا؟",
+       "نحو ثلاث دقائق ونصف سيرًا. الصالة على شارع Jl. Pantai Kuta."
+      ],
+      [
+       "وصالة سيمينياك؟",
+       "نحو سبع دقائق سيرًا من شاطئ سيمينياك، على شارع Jl. Camplung Tanduk."
+      ],
+      [
+       "متى تفتحون؟",
+       "يوميًا من 15:00 حتى 03:00، فيمكنك المجيء مباشرة بعد جلسة الغروب والبقاء كما تشاء."
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}
