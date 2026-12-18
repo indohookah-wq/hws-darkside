@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wish wall · HWS &amp; Darkside Lounge Bar</title>
+<meta name="robots" content="noindex">
+<script>
+/* Short link for the wish wall (QR codes, Instagram bio): opens the Tally form in the guest's phone language.
+   ?l=ru forces a language; ?src=qr-kuta marks where the guest came from (default "wish"). Alex 19.12.2026 */
+(function () {
+  var F = { en: 'aOxkA9', id: 'QorjOA', ru: 'LDGVaG', fr: '9N1xo1', zh: 'e5AyYE', ja: 'WJoQjP', ar: 'aOxkaE' };
+  var alias = { 'in': 'id', 'ms': 'id' }, q = new URLSearchParams(location.search);
+  var l = (q.get('l') || '').toLowerCase();
+  if (!F[l]) {
+    l = 'en';
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0; i < list.length; i++) {
+      var c = String(list[i] || '').toLowerCase().slice(0, 2);
+      c = alias[c] || c;
+      if (F[c]) { l = c; break; }
+    }
+  }
+  var src = (q.get('src') || 'wish').replace(/[^a-z0-9_-]/gi, '').slice(0, 30) || 'wish';
+  location.replace('https://tally.so/r/' + F[l] + '?src=' + encodeURIComponent(src));
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://tally.so/r/aOxkA9?src=wish"></noscript>
+</head>
+<body style="background:#0c0912;color:#eee;font-family:system-ui,sans-serif;text-align:center;padding:40px">
+<p><a href="https://tally.so/r/aOxkA9?src=wish" style="color:#d8b36a">Leave a wish</a></p>
+</body>
+</html>

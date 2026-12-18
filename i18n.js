@@ -1046,3 +1046,17 @@ ja: {
   };
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
+
+/* ---- Dec 2026: Wish wall (guest wishes via Tally forms, one form per language; Alex 19.12.2026) ---- */
+(() => {
+  const X = {
+    en: { "wish.when": "Kuta & Seminyak · 2 minutes", "wish.title": "Wish wall: what should we change?", "wish.p": "Tell us what you love, what you miss and what you would like to see in our lounges, and vote for what we launch next. The team reads every message.", "wish.btn": "Leave a wish →", "wish.alt": "The lit entrance of the Kuta lounge and the neon bar in Seminyak" },
+    id: { "wish.when": "Kuta & Seminyak · 2 menit", "wish.title": "Dinding saran: apa yang perlu kami ubah?", "wish.p": "Ceritakan apa yang Anda suka, apa yang masih kurang, dan apa yang ingin Anda lihat di lounge kami, lalu pilih apa yang sebaiknya kami adakan berikutnya. Tim kami membaca setiap pesan.", "wish.btn": "Tulis saran →", "wish.alt": "Pintu masuk lounge Kuta yang terang dan bar neon di Seminyak" },
+    ru: { "wish.when": "Кута и Семиньяк · 2 минуты", "wish.title": "Стена пожеланий: что нам изменить?", "wish.p": "Расскажите, что вам нравится, чего не хватает и что вы хотели бы видеть в наших лаунжах, и проголосуйте, что нам запустить следующим. Команда читает каждое сообщение.", "wish.btn": "Оставить пожелание →", "wish.alt": "Вход в лаунж в Куте и неоновый бар в Семиньяке" },
+    fr: { "wish.when": "Kuta & Seminyak · 2 minutes", "wish.title": "Le mur des envies : que devons-nous changer ?", "wish.p": "Dites-nous ce que vous aimez, ce qui vous manque et ce que vous aimeriez voir dans nos lounges, puis votez pour ce que nous lancerons ensuite. L’équipe lit chaque message.", "wish.btn": "Laisser une envie →", "wish.alt": "L’entrée illuminée du lounge de Kuta et le bar néon de Seminyak" },
+    zh: { "wish.when": "库塔 & 水明漾 · 2 分钟", "wish.title": "心愿墙：我们该改变什么？", "wish.p": "告诉我们您喜欢什么、还缺什么，以及希望在我们的酒廊看到什么，也可以投票决定我们接下来推出什么。每条留言团队都会认真阅读。", "wish.btn": "写下心愿 →", "wish.alt": "库塔酒廊亮灯的入口与水明漾的霓虹吧台" },
+    ja: { "wish.when": "クタ & スミニャック · 2分", "wish.title": "ご要望ボード：何を変えてほしいですか？", "wish.p": "ラウンジで気に入っていること、足りないもの、あったらいいなと思うことを教えてください。次に始めてほしいことへの投票もできます。メッセージはすべてチームが読んでいます。", "wish.btn": "要望を書く →", "wish.alt": "ライトアップされたクタのラウンジ入口とスミニャックのネオンバー" },
+    ar: { "wish.when": "كوتا وسيمينياك · دقيقتان", "wish.title": "جدار الاقتراحات: ماذا نغيّر؟", "wish.p": "أخبرونا بما تحبونه وبما ينقصنا وبما تودّون رؤيته في صالتينا، وصوّتوا لما نطلقه في المرة القادمة. يقرأ الفريق كل رسالة.", "wish.btn": "اتركوا اقتراحكم ←", "wish.alt": "المدخل المضاء لصالة كوتا والبار المضاء بالنيون في سيمينياك" }
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();
