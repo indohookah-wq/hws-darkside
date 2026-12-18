@@ -329,7 +329,7 @@ def extra_list(lang, book):
     if book == "ds":
         u = PC.UI[lang]
         items = "".join(
-            f'<li><a href="#p={pg}"><span class="n">{n}</span>{esc(name)}</a>'
+            f'<li><a href="#pred={n}" data-pred="{n}"><span class="n">{n}</span>{esc(name)}</a>'
             f'<small dir="ltr">{esc(tob)}</small>'
             f'<button type="button" class="pred-btn" data-pred="{n}">{esc(u["btn"])}</button></li>' for n, name, tob, pg in DS_MIXES)
         return (f'<h2>{esc(DS[lang]["mixes"])}</h2><p class="pred-intro" id="pred">{esc(u["intro"])}</p>'
