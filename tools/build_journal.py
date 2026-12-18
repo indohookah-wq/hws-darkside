@@ -120,6 +120,8 @@ ul{margin:0 0 16px;padding-inline-start:22px}
 li{margin:0 0 6px}
 figure{margin:24px 0}
 figure img{width:100%;height:auto;border-radius:14px;display:block;background:var(--panel)}
+figure.poster img{max-width:420px;margin:0 auto}
+figure.poster figcaption{text-align:center}
 figcaption{color:var(--muted);font-size:14px;margin-top:8px}
 blockquote{margin:24px 0;padding:16px 20px;border-inline-start:3px solid var(--pink);background:var(--panel);border-radius:12px}
 blockquote p{margin:0 0 6px;font-style:italic}
@@ -244,7 +246,8 @@ def render_body(lang, art, has_rating):
         elif kind == "img":
             cap = f"<figcaption>{esc(b[2])}</figcaption>" if len(b) > 2 and b[2] else ""
             alt = esc(b[2]) if len(b) > 2 else ""
-            out.append(f'<figure><img src="/photos/{esc(b[1])}.webp" alt="{alt}" loading="lazy" decoding="async">{cap}</figure>')
+            cls = ' class="poster"' if len(b) > 3 and b[3] == "poster" else ""
+            out.append(f'<figure{cls}><img src="/photos/{esc(b[1])}.webp" alt="{alt}" loading="lazy" decoding="async">{cap}</figure>')
         elif kind == "faq":
             items = "".join(f"<details><summary>{esc(q)}</summary><p>{a}</p></details>" for q, a in b[1])
             out.append(f'<h2>{esc(u["faq"])}</h2>{items}')

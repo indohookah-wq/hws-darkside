@@ -1,0 +1,871 @@
+{
+ "slug": "two-hookahs-save-100k",
+ "date": "2026-12-18",
+ "venue": "both",
+ "image": "kuta-hookah-bar",
+ "card": "kuta-hookah-bar-m",
+ "minutes": 4,
+ "i18n": {
+  "en": {
+   "title": "Two hookahs, save 100K: a group deal in Kuta and Seminyak",
+   "description": "Coming as three or four? Order two hookahs of the same kind at our Kuta and Seminyak lounges and save 100K, every day from 15:00 to 03:00.",
+   "lead": "One hookah for four people means a lot of waiting for your turn. That is why our shisha bar in Kuta and our shisha lounge in Seminyak now have a permanent group deal: order two hookahs of the same kind and you pay 100K less. Every day, all evening, in both lounges.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Deal",
+       "Two hookahs of the same kind, 100K off"
+      ],
+      [
+       "When",
+       "Every day, 15:00 – 03:00"
+      ],
+      [
+       "Where",
+       "Kuta and Seminyak"
+      ],
+      [
+       "Not included",
+       "Express Hookah"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Why two hookahs work better for a group"
+    ],
+    [
+     "p",
+     "We see it every night. A group of three or four sits down, orders one hookah and passes the hose around the table. Someone is always waiting, the bowl works harder with four people on it, and the conversation keeps pausing for the hand-over. With two hookahs on the table everyone gets a turn without waiting, and each bowl lasts the way it should."
+    ],
+    [
+     "p",
+     "Big groups are welcome in both lounges. The team moves sofas and tables together so everyone sits as one, and on a long table two hookahs simply make more sense than one."
+    ],
+    [
+     "h",
+     "The prices, the same in Kuta and Seminyak"
+    ],
+    [
+     "list",
+     [
+      "<b>Classic: 400K instead of 500K.</b> Our everyday hookah, 60–80 minutes on a blend of Al Fakher and Adalya, smooth from the first puff to the last.",
+      "<b>Signature or Premium: 500K instead of 600K.</b> Signature is a curated Darkside blend from our Mixbook; Premium is a mix built with you on elite Darkside tobacco, from light to extra strong.",
+      "<b>Fruit: 600K instead of 700K.</b> The bowl is carved from a fresh fruit such as pineapple, dragon fruit or orange, which softens the smoke and adds a natural aroma.",
+      "<b>Electronic: 500K instead of 600K.</b> Darkside tobacco on electric heating instead of coals: no coal smell and an even flavour through the whole session."
+     ]
+    ],
+    [
+     "p",
+     "The full hookah menu with photos is on our <a href=\"/menu/kuta/\">menu page</a>, where the deal sits at the very top under Offers."
+    ],
+    [
+     "img",
+     "promo-2hookahs",
+     "The deal poster: the same prices in both lounges.",
+     "poster"
+    ],
+    [
+     "h",
+     "How to order"
+    ],
+    [
+     "list",
+     [
+      "<b>Ask for the two-hookah deal</b> when you order. No code, no coupon and no booking needed.",
+      "<b>Pick the kind:</b> two Classic, two Signature or Premium, two Fruit or two Electronic.",
+      "<b>Say how strong you like it.</b> The shisha master asks anyway, so mention it if half of the table wants it light.",
+      "<b>Food and drinks are ordered as usual</b>, at the table or with the + buttons on our online menu."
+     ]
+    ],
+    [
+     "h",
+     "Kuta or Seminyak: where to bring the group"
+    ],
+    [
+     "p",
+     "Our lounge on Jl. Pantai Kuta is a short walk from Kuta Beach: a neon art hall with grey sofas, a terrace with neon lights and tropical plants, free parking and a PS5 for guests. It is the cosier of the two, so for a group on a busy night it is worth booking a table on the plan."
+    ],
+    [
+     "p",
+     "Our hookah place in Seminyak, on Jl. Camplung Tanduk, is made for a bigger crowd: a large hall with sofas, a terrace with a fountain and a round neon bar. Guests can put on their own music, and every Tuesday there is a bachata party from 21:00 to 01:00."
+    ],
+    [
+     "img",
+     "sem-bar-rack",
+     "Hookahs on the neon bar in Seminyak."
+    ],
+    [
+     "p",
+     "Guests rate our two lounges {tr} on Google across {tn} reviews."
+    ],
+    [
+     "tip",
+     "Coming on a weekday afternoon for electronic hookahs? Check Electric Happy Hour first: Tuesday to Friday, ordered between 15:00 and 19:00, two 50-minute electronic bowls plus two coffees, soft drinks or waters cost 450K."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Is the deal on every day?",
+       "Yes. It runs every day from 15:00 to 03:00 in both lounges, New Year's Eve included."
+      ],
+      [
+       "Is the Express Hookah part of it?",
+       "No. Express is our short session of about half an hour for a quick visit, and it is not part of the deal. Classic, Signature, Premium, Fruit and Electronic are."
+      ],
+      [
+       "Do we need to book a table?",
+       "Not for the deal itself. For a group of four or more it is worth booking, so the team can set the sofas and tables before you arrive. Use the booking buttons below."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Bring your group tonight",
+     "Book a table in Kuta or Seminyak, or just come by: the deal works every day from 15:00 to 03:00."
+    ]
+   ]
+  },
+  "id": {
+   "title": "Dua shisha, hemat 100K: promo grup di Kuta dan Seminyak",
+   "description": "Datang bertiga atau berempat? Pesan dua shisha yang sama di lounge kami di Kuta dan Seminyak, hemat 100K. Setiap hari pukul 15.00–03.00.",
+   "lead": "Satu shisha untuk berempat artinya lama menunggu giliran. Karena itu tempat shisha di Kuta dan lounge kami di Seminyak sekarang punya promo grup permanen: pesan dua shisha yang sama dan bayar 100K lebih murah. Setiap hari, sepanjang malam, di kedua lounge.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Promo",
+       "Dua shisha yang sama, hemat 100K"
+      ],
+      [
+       "Kapan",
+       "Setiap hari, 15.00 – 03.00"
+      ],
+      [
+       "Di mana",
+       "Kuta dan Seminyak"
+      ],
+      [
+       "Tidak termasuk",
+       "Express Hookah"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Kenapa dua shisha lebih pas untuk grup"
+    ],
+    [
+     "p",
+     "Kami melihatnya setiap malam. Grup bertiga atau berempat duduk, memesan satu shisha, lalu selangnya berputar keliling meja. Selalu ada yang menunggu, bowl bekerja terlalu keras untuk empat orang, dan obrolan terus terpotong. Dengan dua shisha di meja, semua kebagian tanpa menunggu, dan setiap bowl tahan sebagaimana mestinya."
+    ],
+    [
+     "p",
+     "Grup besar selalu diterima di kedua lounge. Tim kami menggeser sofa dan meja supaya semua duduk bersama, dan untuk meja panjang dua shisha jelas lebih masuk akal daripada satu."
+    ],
+    [
+     "h",
+     "Harga, sama di Kuta dan Seminyak"
+    ],
+    [
+     "list",
+     [
+      "<b>Classic: 400K, bukan 500K.</b> Shisha andalan kami, 60–80 menit dengan campuran Al Fakher dan Adalya, halus dari isapan pertama sampai terakhir.",
+      "<b>Signature atau Premium: 500K, bukan 600K.</b> Signature adalah racikan Darkside pilihan dari Mixbook kami; Premium adalah mix yang dibuat bersama Anda dengan tembakau Darkside elite, dari ringan sampai sangat kuat.",
+      "<b>Fruit: 600K, bukan 700K.</b> Bowl dari buah segar seperti nanas, buah naga atau jeruk, asapnya lebih lembut dengan aroma alami.",
+      "<b>Electronic: 500K, bukan 600K.</b> Tembakau Darkside dengan pemanas listrik, bukan arang: tanpa bau arang, rasa stabil sepanjang sesi."
+     ]
+    ],
+    [
+     "p",
+     "Menu shisha lengkap dengan foto ada di <a href=\"/id/menu/kuta/\">halaman menu</a>, promo ini ada paling atas di bagian Promo."
+    ],
+    [
+     "img",
+     "promo-2hookahs",
+     "Poster promo: harga sama di kedua lounge.",
+     "poster"
+    ],
+    [
+     "h",
+     "Cara memesan"
+    ],
+    [
+     "list",
+     [
+      "<b>Sebutkan promo dua shisha</b> saat memesan. Tanpa kode, tanpa kupon, tanpa reservasi.",
+      "<b>Pilih jenisnya:</b> dua Classic, dua Signature atau Premium, dua Fruit atau dua Electronic.",
+      "<b>Sebutkan tingkat kekuatan yang Anda suka.</b> Shisha master pasti bertanya, jadi bilang saja kalau separuh meja mau yang ringan.",
+      "<b>Makanan dan minuman dipesan seperti biasa</b>, di meja atau lewat tombol + di menu online kami."
+     ]
+    ],
+    [
+     "h",
+     "Kuta atau Seminyak: ke mana bawa grup Anda"
+    ],
+    [
+     "p",
+     "Lounge kami di Jl. Pantai Kuta hanya beberapa menit jalan kaki dari Pantai Kuta: aula seni neon dengan sofa abu-abu, teras dengan lampu neon dan tanaman tropis, parkir gratis dan PS5 untuk tamu. Ini yang paling nyaman di antara keduanya, jadi untuk grup di malam ramai sebaiknya pesan meja lewat denah."
+    ],
+    [
+     "p",
+     "Lounge kami di Jl. Camplung Tanduk adalah bar di Seminyak untuk rombongan besar: aula luas dengan sofa, teras dengan air mancur dan bar neon bundar. Tamu boleh memutar musik sendiri, dan setiap Selasa ada pesta bachata pukul 21.00–01.00."
+    ],
+    [
+     "img",
+     "sem-bar-rack",
+     "Shisha di bar neon Seminyak."
+    ],
+    [
+     "p",
+     "Tamu memberi nilai {tr} di Google untuk dua lounge kami, dari {tn} ulasan."
+    ],
+    [
+     "tip",
+     "Datang sore hari kerja dan ingin shisha elektrik? Cek Electric Happy Hour dulu: Selasa sampai Jumat, pesan antara 15.00 dan 19.00, dua bowl elektrik 50 menit plus dua kopi, soft drink atau air mineral hanya 450K."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Apakah promo berlaku setiap hari?",
+       "Ya. Setiap hari pukul 15.00–03.00 di kedua lounge, termasuk malam Tahun Baru."
+      ],
+      [
+       "Apakah Express Hookah termasuk?",
+       "Tidak. Express adalah sesi singkat sekitar setengah jam untuk kunjungan cepat dan tidak termasuk promo. Yang termasuk: Classic, Signature, Premium, Fruit dan Electronic."
+      ],
+      [
+       "Perlu reservasi meja?",
+       "Untuk promonya tidak. Tapi untuk grup empat orang atau lebih sebaiknya reservasi, supaya tim bisa menyiapkan sofa dan meja sebelum Anda datang. Gunakan tombol reservasi di bawah."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Ajak grup Anda malam ini",
+     "Reservasi meja di Kuta atau Seminyak, atau langsung datang saja: promo berlaku setiap hari pukul 15.00–03.00."
+    ]
+   ]
+  },
+  "ru": {
+   "title": "Два кальяна — минус 100K: акция для компаний в Куте и Семиньяке",
+   "description": "Вас трое или четверо? Закажите два одинаковых кальяна в наших лаунжах в Куте и Семиньяке и сэкономьте 100K. Каждый день с 15:00 до 03:00.",
+   "lead": "Один кальян на четверых — это вечное ожидание своей очереди. Поэтому в нашей кальянной в Куте и в кальянной в Семиньяке теперь постоянная акция для компаний: закажите два одинаковых кальяна и заплатите на 100K меньше. Каждый день, весь вечер, в обоих лаунжах.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Акция",
+       "Два одинаковых кальяна, минус 100K"
+      ],
+      [
+       "Когда",
+       "Каждый день, 15:00 – 03:00"
+      ],
+      [
+       "Где",
+       "Кута и Семиньяк"
+      ],
+      [
+       "Не входит",
+       "Express Hookah"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Почему компании лучше взять два кальяна"
+    ],
+    [
+     "p",
+     "Мы видим это каждый вечер. Компания из трёх-четырёх человек садится, заказывает один кальян и передаёт трубку по кругу. Кто-то всё время ждёт, чаша работает на износ, а разговор то и дело прерывается. Когда на столе два кальяна, никто не ждёт своей очереди, и каждая чаша курится так, как должна."
+    ],
+    [
+     "p",
+     "Большим компаниям рады в обоих лаунжах: команда сдвигает диваны и столы, чтобы все сидели вместе, а на длинный стол два кальяна просто логичнее одного."
+    ],
+    [
+     "h",
+     "Цены, одинаковые в Куте и Семиньяке"
+    ],
+    [
+     "list",
+     [
+      "<b>Classic: 400K вместо 500K.</b> Наш кальян на каждый день, 60–80 минут на смеси Al Fakher и Adalya, ровный от первой до последней затяжки.",
+      "<b>Signature или Premium: 500K вместо 600K.</b> Signature — авторские миксы Darkside из нашего Mixbook; Premium — микс, который собирают вместе с вами на элитном табаке Darkside, от лёгкого до очень крепкого.",
+      "<b>Fruit: 600K вместо 700K.</b> Чаша из свежего фрукта, например ананаса, питахайи или апельсина: дым мягче, а аромат натуральный.",
+      "<b>Electronic: 500K вместо 600K.</b> Табак Darkside на электронагреве вместо углей: без запаха угля, вкус ровный всю сессию."
+     ]
+    ],
+    [
+     "p",
+     "Всё кальянное меню с фото есть на <a href=\"/ru/menu/kuta/\">странице меню</a>, акция стоит в самом верху, в разделе «Акции»."
+    ],
+    [
+     "img",
+     "promo-2hookahs",
+     "Постер акции: цены одинаковые в обоих лаунжах.",
+     "poster"
+    ],
+    [
+     "h",
+     "Как заказать"
+    ],
+    [
+     "list",
+     [
+      "<b>Скажите, что берёте акцию «два кальяна»</b>, когда делаете заказ. Ни кода, ни купона, ни брони не нужно.",
+      "<b>Выберите вид:</b> два Classic, два Signature или Premium, два Fruit или два Electronic.",
+      "<b>Скажите, какую крепость любите.</b> Кальянный мастер всё равно спросит, так что предупредите, если половина стола хочет полегче.",
+      "<b>Еду и напитки заказывайте как обычно</b>: за столом или кнопками «+» в нашем онлайн-меню."
+     ]
+    ],
+    [
+     "h",
+     "Кута или Семиньяк: куда вести компанию"
+    ],
+    [
+     "p",
+     "Наш лаунж на Jl. Pantai Kuta — в паре минут пешком от пляжа Кута: неоновый арт-зал с серыми диванами, терраса с неоном и тропическими растениями, бесплатная парковка и PS5 для гостей. Это самый уютный из двух, поэтому компании в загруженный вечер лучше забронировать стол на схеме."
+    ],
+    [
+     "p",
+     "Наша кальянная в Семиньяке, на Jl. Camplung Tanduk, создана для больших компаний: просторный зал с диванами, терраса с фонтаном и круглый неоновый бар. Гости могут поставить свою музыку, а каждый вторник с 21:00 до 01:00 здесь вечеринка бачаты. Хотите кальян на Бали в большой компании — это сюда."
+    ],
+    [
+     "img",
+     "sem-bar-rack",
+     "Кальяны на неоновом баре в Семиньяке."
+    ],
+    [
+     "p",
+     "Гости оценивают наши два лаунжа на {tr} в Google, отзывов: {tn}."
+    ],
+    [
+     "tip",
+     "Идёте днём в будни и хотите электронные кальяны? Сначала посмотрите Electric Happy Hour: со вторника по пятницу, при заказе с 15:00 до 19:00, две электронные чаши по 50 минут плюс два кофе, безалкогольных напитка или воды стоят 450K."
+    ],
+    [
+     "faq",
+     [
+      [
+       "Акция действует каждый день?",
+       "Да. Каждый день с 15:00 до 03:00 в обоих лаунжах, включая новогоднюю ночь."
+      ],
+      [
+       "Express Hookah входит в акцию?",
+       "Нет. Express — наша короткая сессия примерно на полчаса для быстрого визита, в акцию она не входит. Входят Classic, Signature, Premium, Fruit и Electronic."
+      ],
+      [
+       "Нужно ли бронировать стол?",
+       "Для акции — нет. Но если вас четверо и больше, лучше забронировать, чтобы команда заранее подготовила диваны и столы. Кнопки брони ниже."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Приходите компанией уже сегодня",
+     "Забронируйте стол в Куте или Семиньяке или просто приходите: акция действует каждый день с 15:00 до 03:00."
+    ]
+   ]
+  },
+  "fr": {
+   "title": "Deux chichas, 100K d'économie : l'offre groupe à Kuta et Seminyak",
+   "description": "Vous venez à trois ou quatre ? Prenez deux chichas du même type dans nos lounges de Kuta et Seminyak et économisez 100K, tous les jours de 15 h à 3 h.",
+   "lead": "Une seule chicha pour quatre, c'est beaucoup d'attente avant son tour. C'est pourquoi notre bar à chicha à Kuta et notre lounge de Seminyak ont désormais une offre groupe permanente : commandez deux chichas du même type et payez 100K de moins. Tous les jours, toute la soirée, dans les deux lounges.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "Offre",
+       "Deux chichas du même type, 100K de moins"
+      ],
+      [
+       "Quand",
+       "Tous les jours, 15 h – 3 h"
+      ],
+      [
+       "Où",
+       "Kuta et Seminyak"
+      ],
+      [
+       "Non inclus",
+       "Express Hookah"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Pourquoi deux chichas, c'est mieux pour un groupe"
+    ],
+    [
+     "p",
+     "On le voit tous les soirs. Un groupe de trois ou quatre s'installe, commande une chicha et fait tourner le tuyau autour de la table. Il y a toujours quelqu'un qui attend, le foyer chauffe trop avec quatre personnes dessus, et la conversation s'interrompt à chaque passage. Avec deux chichas sur la table, chacun fume sans attendre et chaque foyer dure comme il faut."
+    ],
+    [
+     "p",
+     "Les grands groupes sont les bienvenus dans les deux lounges. L'équipe rapproche canapés et tables pour que tout le monde soit ensemble, et sur une longue table, deux chichas ont tout simplement plus de sens qu'une seule."
+    ],
+    [
+     "h",
+     "Les prix, identiques à Kuta et à Seminyak"
+    ],
+    [
+     "list",
+     [
+      "<b>Classic : 400K au lieu de 500K.</b> Notre chicha de tous les jours, 60 à 80 minutes sur un mélange Al Fakher et Adalya, douce de la première à la dernière bouffée.",
+      "<b>Signature ou Premium : 500K au lieu de 600K.</b> Signature, ce sont des mélanges Darkside choisis dans notre Mixbook ; Premium, un mix composé avec vous sur du tabac Darkside d'exception, du plus léger au très fort.",
+      "<b>Fruit : 600K au lieu de 700K.</b> Le foyer est taillé dans un fruit frais, ananas, fruit du dragon ou orange : une fumée plus douce et un arôme naturel.",
+      "<b>Electronic : 500K au lieu de 600K.</b> Du tabac Darkside chauffé à l'électricité plutôt qu'au charbon : pas d'odeur de charbon et un goût régulier toute la séance."
+     ]
+    ],
+    [
+     "p",
+     "Toute la carte des chichas, avec photos, est sur notre <a href=\"/fr/menu/kuta/\">page menu</a> ; l'offre est tout en haut, dans les Offres."
+    ],
+    [
+     "img",
+     "promo-2hookahs",
+     "L'affiche de l'offre : les mêmes prix dans les deux lounges.",
+     "poster"
+    ],
+    [
+     "h",
+     "Comment commander"
+    ],
+    [
+     "list",
+     [
+      "<b>Demandez l'offre deux chichas</b> en commandant. Pas de code, pas de coupon, pas de réservation.",
+      "<b>Choisissez le type :</b> deux Classic, deux Signature ou Premium, deux Fruit ou deux Electronic.",
+      "<b>Dites quelle force vous aimez.</b> Le maître chicha vous posera la question de toute façon ; prévenez-le si la moitié de la table la veut légère.",
+      "<b>Plats et boissons se commandent comme d'habitude</b>, à table ou avec les boutons + de notre menu en ligne."
+     ]
+    ],
+    [
+     "h",
+     "Kuta ou Seminyak : où emmener le groupe"
+    ],
+    [
+     "p",
+     "Notre lounge de la Jl. Pantai Kuta est à quelques minutes à pied de la plage de Kuta : une salle d'art aux néons avec des canapés gris, une terrasse aux néons et aux plantes tropicales, un parking gratuit et une PS5 pour les clients. C'est le plus intimiste des deux ; pour un groupe un soir d'affluence, mieux vaut réserver une table sur le plan."
+    ],
+    [
+     "p",
+     "Notre bar à chicha à Seminyak, sur la Jl. Camplung Tanduk, est fait pour les grandes tablées : une vaste salle avec canapés, une terrasse avec fontaine et un bar rond aux néons. On peut y passer sa propre musique, et chaque mardi, une soirée bachata a lieu de 21 h à 1 h."
+    ],
+    [
+     "img",
+     "sem-bar-rack",
+     "Des chichas sur le bar aux néons de Seminyak."
+    ],
+    [
+     "p",
+     "Nos clients notent nos deux lounges {tr} sur Google, sur {tn} avis."
+    ],
+    [
+     "tip",
+     "Vous venez en semaine l'après-midi pour des chichas électroniques ? Regardez d'abord l'Electric Happy Hour : du mardi au vendredi, commande entre 15 h et 19 h, deux foyers électroniques de 50 minutes et deux cafés, sodas ou eaux pour 450K."
+    ],
+    [
+     "faq",
+     [
+      [
+       "L'offre est-elle valable tous les jours ?",
+       "Oui. Tous les jours de 15 h à 3 h, dans les deux lounges, soir du Nouvel An compris."
+      ],
+      [
+       "L'Express Hookah en fait-il partie ?",
+       "Non. L'Express est notre séance courte d'environ une demi-heure pour un passage rapide ; il n'est pas inclus. Classic, Signature, Premium, Fruit et Electronic le sont."
+      ],
+      [
+       "Faut-il réserver une table ?",
+       "Pas pour l'offre elle-même. Mais à partir de quatre personnes, mieux vaut réserver pour que l'équipe prépare canapés et tables avant votre arrivée. Utilisez les boutons de réservation ci-dessous."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "Venez en groupe dès ce soir",
+     "Réservez une table à Kuta ou à Seminyak, ou passez simplement : l'offre est valable tous les jours de 15 h à 3 h."
+    ]
+   ]
+  },
+  "zh": {
+   "title": "两支水烟立省100K：库塔与水明漾的多人优惠",
+   "description": "三四个人一起来？在我们库塔和水明漾的水烟吧点两支同款水烟，立省100K。每天15:00至03:00，两家店同享，无需优惠码。",
+   "lead": "四个人分一支水烟，总要排队等着轮到自己。所以我们库塔的水烟酒吧和水明漾的水烟吧推出了长期多人优惠：点两支同款水烟，直接少付100K。每天全晚有效，两家店都可以享受。",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "优惠",
+       "两支同款水烟，立减100K"
+      ],
+      [
+       "时间",
+       "每天 15:00 – 03:00"
+      ],
+      [
+       "地点",
+       "库塔与水明漾"
+      ],
+      [
+       "不参加",
+       "Express Hookah"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "为什么多人更适合点两支"
+    ],
+    [
+     "p",
+     "这样的场景我们每晚都能看到：三四个朋友坐下，点一支水烟，烟管在桌上传来传去。总有人在等，四个人同时抽，烟碗负担太重，聊天也总被打断。桌上有两支水烟，大家不用排队，每一碗都能抽出应有的味道和时长。"
+    ],
+    [
+     "p",
+     "两家店都欢迎大团体。团队会把沙发和桌子拼在一起，让大家坐在一起；长桌上放两支水烟，比一支自然得多。"
+    ],
+    [
+     "h",
+     "价格：库塔与水明漾相同"
+    ],
+    [
+     "list",
+     [
+      "<b>Classic：400K（原价500K）。</b>我们的日常款，Al Fakher与Adalya混合烟草，60–80分钟，从第一口到最后一口都很顺滑。",
+      "<b>Signature或Premium：500K（原价600K）。</b>Signature是我们从Mixbook里精选的Darkside口味；Premium由我们和您一起用高端Darkside烟草调配，从清淡到浓烈任选。",
+      "<b>Fruit：600K（原价700K）。</b>烟碗用新鲜水果雕成，比如菠萝、火龙果或橙子，烟更柔和，带天然果香。",
+      "<b>Electronic：500K（原价600K）。</b>Darkside烟草，电加热代替炭火：没有炭味，整场口味稳定。"
+     ]
+    ],
+    [
+     "p",
+     "完整的水烟菜单和照片请看我们的<a href=\"/zh/menu/kuta/\">菜单页面</a>，这个优惠就在最上面的“优惠”栏里。"
+    ],
+    [
+     "img",
+     "promo-2hookahs",
+     "优惠海报：两家店价格相同。",
+     "poster"
+    ],
+    [
+     "h",
+     "怎么点"
+    ],
+    [
+     "list",
+     [
+      "<b>点单时说要“两支水烟优惠”</b>即可。不需要优惠码、优惠券，也不需要预约。",
+      "<b>选择种类：</b>两支Classic、两支Signature或Premium、两支Fruit，或两支Electronic。",
+      "<b>告诉我们您喜欢的浓度。</b>水烟师傅也会主动问；如果半桌人想要淡一点，记得说一声。",
+      "<b>餐食和饮品照常点</b>，在桌上点，或用我们线上菜单里的 + 按钮。"
+     ]
+    ],
+    [
+     "h",
+     "库塔还是水明漾：带朋友去哪家"
+    ],
+    [
+     "p",
+     "我们在Jl. Pantai Kuta的店，步行几分钟就到库塔海滩：霓虹艺术大厅配灰色沙发，霓虹灯和热带植物环绕的露台，免费停车，还有给客人玩的PS5。这家更温馨，热门的晚上多人来，最好先在座位图上订桌。"
+    ],
+    [
+     "p",
+     "我们在Jl. Camplung Tanduk的水明漾店适合更大的团体：宽敞的大厅和沙发，带喷泉的露台，还有圆形霓虹吧台。客人可以放自己的音乐，每周二21:00至01:00还有bachata舞会。想在巴厘岛酒吧和朋友热闹一晚，来这里就对了。"
+    ],
+    [
+     "img",
+     "sem-bar-rack",
+     "水明漾霓虹吧台上的水烟。"
+    ],
+    [
+     "p",
+     "我们两家店在Google上的评分为{tr}，共{tn}条评价。"
+    ],
+    [
+     "tip",
+     "工作日下午想抽电子水烟？先看看Electric Happy Hour：周二至周五，15:00到19:00之间下单，两碗各50分钟的电子水烟，加两杯咖啡、软饮或矿泉水，只要450K。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "优惠每天都有吗？",
+       "是的。两家店每天15:00至03:00都有，跨年夜也一样。"
+      ],
+      [
+       "Express Hookah参加吗？",
+       "不参加。Express是大约半小时的短时水烟，适合匆匆来一趟，不在优惠范围内。Classic、Signature、Premium、Fruit和Electronic都参加。"
+      ],
+      [
+       "需要订桌吗？",
+       "享受优惠不需要。但四人以上建议订桌，团队可以在您到达前把沙发和桌子准备好。请用下面的预订按钮。"
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "今晚就带朋友来",
+     "在库塔或水明漾订桌，或者直接过来：优惠每天15:00至03:00有效。"
+    ]
+   ]
+  },
+  "ja": {
+   "title": "シーシャ2台で100Kおトク：クタとスミニャックのグループ特典",
+   "description": "3〜4人で来店なら、クタとスミニャックのラウンジで同じ種類のシーシャを2台注文すると100Kおトク。毎日15:00〜03:00、両店で利用できます。",
+   "lead": "4人で1台のシーシャだと、自分の番を待つ時間が長くなりがち。そこでクタのシーシャバーとスミニャックのシーシャラウンジでは、グループ向けの常設特典を始めました。同じ種類のシーシャを2台頼むと、お会計が100K安くなります。毎日、夜通し、両店で。",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "特典",
+       "同じ種類のシーシャ2台で100K引き"
+      ],
+      [
+       "日時",
+       "毎日 15:00 – 03:00"
+      ],
+      [
+       "店舗",
+       "クタ・スミニャック"
+      ],
+      [
+       "対象外",
+       "Express Hookah"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "グループなら2台がいい理由"
+    ],
+    [
+     "p",
+     "毎晩のように見かける光景です。3〜4人のグループが席に着き、シーシャを1台頼んで、ホースをテーブルで回していく。誰かが必ず待っていて、4人で吸うとボウルにも負担がかかり、会話も受け渡しのたびに途切れてしまいます。テーブルに2台あれば待ち時間はなくなり、ボウルも本来の時間しっかり楽しめます。"
+    ],
+    [
+     "p",
+     "両店とも大人数のグループを歓迎しています。スタッフがソファとテーブルをつなげて全員が一緒に座れるようにしますし、長いテーブルなら1台より2台のほうが自然です。"
+    ],
+    [
+     "h",
+     "料金（クタ・スミニャック共通）"
+    ],
+    [
+     "list",
+     [
+      "<b>Classic：500K→400K。</b>定番のシーシャ。Al FakherとAdalyaのブレンドで60〜80分、最初から最後までなめらかです。",
+      "<b>SignatureまたはPremium：600K→500K。</b>SignatureはMixbookから選んだDarksideのおすすめミックス。Premiumはお客様と一緒に上質なDarkside葉で組み立てるミックスで、軽めからかなり強めまで対応します。",
+      "<b>Fruit：700K→600K。</b>パイナップル、ドラゴンフルーツ、オレンジなど新鮮なフルーツをくり抜いたボウルで、煙がやわらかく自然な香りが加わります。",
+      "<b>Electronic：600K→500K。</b>炭の代わりに電気で加熱するDarkside葉。炭の匂いがなく、最後まで味が安定しています。"
+     ]
+    ],
+    [
+     "p",
+     "写真付きのシーシャメニューは<a href=\"/ja/menu/kuta/\">メニューページ</a>で見られます。この特典は一番上の「オファー」に載っています。"
+    ],
+    [
+     "img",
+     "promo-2hookahs",
+     "特典のポスター：両店とも同じ料金です。",
+     "poster"
+    ],
+    [
+     "h",
+     "注文のしかた"
+    ],
+    [
+     "list",
+     [
+      "<b>注文時に「シーシャ2台の特典」と伝えるだけ。</b>コードもクーポンも予約も不要です。",
+      "<b>種類を選びます：</b>Classic 2台、SignatureかPremium 2台、Fruit 2台、またはElectronic 2台。",
+      "<b>好みの強さを伝えてください。</b>シーシャマスターからも聞かれますが、半分の人が軽めを希望ならひと言どうぞ。",
+      "<b>料理やドリンクはいつも通り</b>テーブルで、またはオンラインメニューの + ボタンから注文できます。"
+     ]
+    ],
+    [
+     "h",
+     "クタとスミニャック、グループで行くなら"
+    ],
+    [
+     "p",
+     "Jl. Pantai Kutaの店はクタビーチから歩いてすぐ。グレーのソファが並ぶネオンのアートホール、ネオンと南国の植物に囲まれたテラス、無料駐車場、ゲスト用のPS5があります。2店のうちこちらはこぢんまりとした雰囲気なので、混み合う夜のグループはフロアマップからテーブルを予約するのがおすすめです。"
+    ],
+    [
+     "p",
+     "Jl. Camplung Tanduk沿いのスミニャックのシーシャラウンジは大人数向き。ソファのある広いホール、噴水のあるテラス、丸いネオンバーがあります。自分の好きな音楽をかけることもでき、毎週火曜の21:00〜01:00はバチャータ・パーティーです。"
+    ],
+    [
+     "img",
+     "sem-bar-rack",
+     "スミニャックのネオンバーに並ぶシーシャ。"
+    ],
+    [
+     "p",
+     "2店のGoogle評価は{tr}、口コミは{tn}件です。"
+    ],
+    [
+     "tip",
+     "平日の午後に電子シーシャを楽しむなら、まずElectric Happy Hourをチェック。火曜〜金曜、15:00〜19:00の注文で、50分の電子ボウル2つとコーヒー・ソフトドリンク・水のいずれか2杯が450Kです。"
+    ],
+    [
+     "faq",
+     [
+      [
+       "特典は毎日使えますか？",
+       "はい。両店とも毎日15:00〜03:00、大晦日の夜も対象です。"
+      ],
+      [
+       "Express Hookahも対象ですか？",
+       "いいえ。Expressはさっと立ち寄る方向けの約30分の短いセッションで、特典の対象外です。Classic、Signature、Premium、Fruit、Electronicが対象です。"
+      ],
+      [
+       "テーブルの予約は必要ですか？",
+       "特典を使うだけなら不要です。ただ4人以上なら、到着前にスタッフがソファとテーブルを準備できるよう予約がおすすめです。下の予約ボタンからどうぞ。"
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "今夜、仲間と一緒に",
+     "クタかスミニャックでテーブルを予約するか、そのままお越しください。特典は毎日15:00〜03:00有効です。"
+    ]
+   ]
+  },
+  "ar": {
+   "title": "شيشتان ووفّر 100K: عرض المجموعات في كوتا وسيمينياك",
+   "description": "قادمون ثلاثة أو أربعة؟ اطلبوا شيشتين من النوع نفسه في صالتينا في كوتا وسيمينياك ووفّروا 100K، كل يوم من الساعة 15:00 حتى 03:00.",
+   "lead": "شيشة واحدة لأربعة أشخاص تعني انتظاراً طويلاً حتى يأتي دورك. لذلك أطلقنا في صالة الشيشة في كوتا وفي صالتنا في سيمينياك عرضاً دائماً للمجموعات: اطلبوا شيشتين من النوع نفسه وادفعوا 100K أقل. كل يوم، طوال السهرة، في الصالتين.",
+   "body": [
+    [
+     "facts",
+     [
+      [
+       "العرض",
+       "شيشتان من النوع نفسه بخصم 100K"
+      ],
+      [
+       "المواعيد",
+       "كل يوم، 15:00 – 03:00"
+      ],
+      [
+       "المكان",
+       "كوتا وسيمينياك"
+      ],
+      [
+       "غير مشمول",
+       "Express Hookah"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "لماذا تناسب الشيشتان المجموعة أكثر"
+    ],
+    [
+     "p",
+     "نرى ذلك كل ليلة: مجموعة من ثلاثة أو أربعة يجلسون، يطلبون شيشة واحدة، ويتناقلون اللي حول الطاولة. هناك دائماً من ينتظر، والرأس يُرهق مع أربعة أشخاص، والحديث يتوقف مع كل تسليم. مع شيشتين على الطاولة يأخذ الجميع دورهم بلا انتظار، ويدوم كل رأس كما ينبغي."
+    ],
+    [
+     "p",
+     "نرحّب بالمجموعات الكبيرة في الصالتين. يقرّب الفريق الكنبات والطاولات ليجلس الجميع معاً، وعلى طاولة طويلة تبدو شيشتان أنسب بكثير من واحدة."
+    ],
+    [
+     "h",
+     "الأسعار، نفسها في كوتا وسيمينياك"
+    ],
+    [
+     "list",
+     [
+      "<b>Classic: ‏400K بدلاً من 500K.</b> شيشتنا اليومية، من 60 إلى 80 دقيقة على خلطة من الفاخر وأدليا، ناعمة من أول نفس إلى آخره.",
+      "<b>Signature أو Premium: ‏500K بدلاً من 600K.</b> ‏Signature خلطات Darkside مختارة من كتاب الخلطات Mixbook، و‏Premium خلطة نركّبها معك على تبغ Darkside الفاخر، من الخفيف إلى القوي جداً.",
+      "<b>Fruit: ‏600K بدلاً من 700K.</b> رأس منحوت من فاكهة طازجة مثل الأناناس أو فاكهة التنين أو البرتقال، فيصبح الدخان أنعم برائحة طبيعية.",
+      "<b>Electronic: ‏500K بدلاً من 600K.</b> تبغ Darkside بتسخين كهربائي بدل الفحم: بلا رائحة فحم ونكهة ثابتة طوال الجلسة."
+     ]
+    ],
+    [
+     "p",
+     "قائمة الشيشة كاملة بالصور موجودة في <a href=\"/ar/menu/kuta/\">صفحة القائمة</a>، والعرض في أعلاها ضمن قسم العروض."
+    ],
+    [
+     "img",
+     "promo-2hookahs",
+     "ملصق العرض: الأسعار نفسها في الصالتين.",
+     "poster"
+    ],
+    [
+     "h",
+     "كيف تطلب"
+    ],
+    [
+     "list",
+     [
+      "<b>اطلب عرض الشيشتين</b> عند الطلب. لا كود ولا قسيمة ولا حجز.",
+      "<b>اختر النوع:</b> اثنتان Classic، أو اثنتان Signature أو Premium، أو اثنتان Fruit، أو اثنتان Electronic.",
+      "<b>أخبرنا بالقوة التي تفضّلها.</b> سيسألك معلّم الشيشة على أي حال، فأخبره إن كان نصف الطاولة يريدها خفيفة.",
+      "<b>الطعام والمشروبات تُطلب كالمعتاد</b>، على الطاولة أو بأزرار + في قائمتنا على الإنترنت."
+     ]
+    ],
+    [
+     "h",
+     "كوتا أم سيمينياك: إلى أين تأخذ المجموعة"
+    ],
+    [
+     "p",
+     "صالتنا في شارع Jl. Pantai Kuta على بُعد دقائق سيراً من شاطئ كوتا، وهي المكان المناسب لمن يبحث عن شيشة في كوتا: قاعة فنية بأضواء النيون وكنبات رمادية، وتراس بالنيون والنباتات الاستوائية، وموقف سيارات مجاني، وجهاز PS5 للضيوف. إنها الأكثر دفئاً بين الاثنتين، لذا يُفضَّل للمجموعات في الليالي المزدحمة حجز طاولة من المخطط."
+    ],
+    [
+     "p",
+     "صالتنا في سيمينياك على شارع Jl. Camplung Tanduk مناسبة للمجموعات الكبيرة: قاعة واسعة بكنبات، وتراس بنافورة، وبار دائري بأضواء النيون. يمكن للضيوف تشغيل موسيقاهم، وكل ثلاثاء هناك حفلة باتشاتا من 21:00 حتى 01:00. إن كنت تبحث عن مقهى شيشة في بالي يتسع للجميع، فهذا هو المكان."
+    ],
+    [
+     "img",
+     "sem-bar-rack",
+     "شيشات على بار النيون في سيمينياك."
+    ],
+    [
+     "p",
+     "يقيّم الضيوف صالتينا بـ {tr} على Google من خلال {tn} مراجعة."
+    ],
+    [
+     "tip",
+     "قادمون بعد الظهر في أيام الأسبوع وتريدون شيشة إلكترونية؟ اطّلعوا أولاً على Electric Happy Hour: من الثلاثاء إلى الجمعة، عند الطلب بين 15:00 و19:00، رأسان إلكترونيان لمدة 50 دقيقة مع قهوتين أو مشروبين غازيين أو ماء بسعر 450K."
+    ],
+    [
+     "faq",
+     [
+      [
+       "هل العرض متاح كل يوم؟",
+       "نعم. كل يوم من 15:00 حتى 03:00 في الصالتين، بما في ذلك ليلة رأس السنة."
+      ],
+      [
+       "هل تشمل الصفقة Express Hookah؟",
+       "لا. ‏Express جلسة قصيرة نحو نصف ساعة لزيارة سريعة، وهي غير مشمولة. المشمول: Classic وSignature وPremium وFruit وElectronic."
+      ],
+      [
+       "هل نحتاج إلى حجز طاولة؟",
+       "ليس من أجل العرض نفسه. لكن لأربعة أشخاص أو أكثر يُستحسن الحجز ليجهّز الفريق الكنبات والطاولات قبل وصولكم. استخدموا أزرار الحجز في الأسفل."
+      ]
+     ]
+    ],
+    [
+     "cta",
+     "تعالوا مع مجموعتكم الليلة",
+     "احجزوا طاولة في كوتا أو سيمينياك، أو تعالوا مباشرة: العرض متاح كل يوم من 15:00 حتى 03:00."
+    ]
+   ]
+  }
+ }
+}
