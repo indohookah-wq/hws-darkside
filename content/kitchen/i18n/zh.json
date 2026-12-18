@@ -415,7 +415,8 @@
   "nye:deposit": "先付订金，当晚按本菜单点餐；超出部分另行结算。",
   "nye:own": "从本菜单选菜，通过WhatsApp发送订单并提前付款；您到店时餐桌已备好。",
   "bar:Strawberry Smoothie": "新鲜草莓打成顺滑的思慕雪，莓果味明亮、香甜、清爽，不加牛奶和奶油。",
-  "bar:Strawberry Banana Smoothie": "熟香蕉和新鲜草莓打成浓稠香甜、果味十足的思慕雪，不加牛奶。"
+  "bar:Strawberry Banana Smoothie": "熟香蕉和新鲜草莓打成浓稠香甜、果味十足的思慕雪，不加牛奶。",
+  "offer:two": "整桌点两支同款水烟：Classic 400K（原价500K），Signature或Premium 500K（原价600K），Fruit 600K（原价700K），Electronic 500K（原价600K）。适合三四人同行。"
  },
  "ui_kuta": {
   "title": "菜单与价格 · HWS & Darkside Lounge Bar 库塔店",
@@ -432,7 +433,8 @@
   "nye:set4": "4人套餐",
   "nye:set8": "8人套餐",
   "nye:deposit": "预付订金",
-  "nye:own": "自选菜单桌"
+  "nye:own": "自选菜单桌",
+  "offer:two": "两支水烟立省100K"
  },
  "order": {
   "hint": "点击 + 添加菜品和饮品，然后通过 WhatsApp 把订单发给团队。",

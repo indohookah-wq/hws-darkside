@@ -984,6 +984,20 @@ ja: {
   for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
 })();
 
+/* Two hookahs, save 100K (Alex, 18.12.2026) */
+(function(){
+  const X = {
+    en: {"p2.when": "Every day · Kuta & Seminyak", "p2.title": "Two hookahs, save 100K", "p2.p": "Coming as three or four? One hookah is not enough for the whole table. Take two of the same kind and save 100K: Classic <b>400K</b>, Signature or Premium <b>500K</b>, Fruit <b>600K</b>, Electronic <b>500K</b>.", "p2.btn": "Hookah menu ↓", "p2.alt": "Hookah special promo: save 100K on two hookahs"},
+    id: {"p2.when": "Setiap hari · Kuta & Seminyak", "p2.title": "Dua shisha, hemat 100K", "p2.p": "Datang bertiga atau berempat? Satu shisha tidak cukup untuk satu meja. Ambil dua yang sama dan hemat 100K: Classic <b>400K</b>, Signature atau Premium <b>500K</b>, Fruit <b>600K</b>, Electronic <b>500K</b>.", "p2.btn": "Menu shisha ↓", "p2.alt": "Promo shisha: hemat 100K untuk dua shisha"},
+    ru: {"p2.when": "Каждый день · Кута и Семиньяк", "p2.title": "Два кальяна — экономия 100K", "p2.p": "Вас трое или четверо? Одного кальяна на весь стол мало. Возьмите два одинаковых и сэкономьте 100K: Classic <b>400K</b>, Signature или Premium <b>500K</b>, Fruit <b>600K</b>, Electronic <b>500K</b>.", "p2.btn": "Меню кальянов ↓", "p2.alt": "Акция: экономия 100K на двух кальянах"},
+    fr: {"p2.when": "Tous les jours · Kuta & Seminyak", "p2.title": "Deux chichas, 100K d'économie", "p2.p": "Vous êtes trois ou quatre ? Une seule chicha ne suffit pas pour toute la table. Prenez-en deux identiques et économisez 100K : Classic <b>400K</b>, Signature ou Premium <b>500K</b>, Fruit <b>600K</b>, Electronic <b>500K</b>.", "p2.btn": "Carte des chichas ↓", "p2.alt": "Promo chicha : 100K d'économie sur deux chichas"},
+    zh: {"p2.when": "每天 · 库塔 & 水明漾", "p2.title": "两支水烟，立省100K", "p2.p": "三四个人一起来？一支水烟不够整桌人抽。点两支同款立省100K：Classic <b>400K</b>，Signature或Premium <b>500K</b>，Fruit <b>600K</b>，Electronic <b>500K</b>。", "p2.btn": "水烟菜单 ↓", "p2.alt": "水烟特惠：两支水烟立省100K"},
+    ja: {"p2.when": "毎日 · クタ & スミニャック", "p2.title": "シーシャ2台で100Kお得", "p2.p": "3〜4人でお越しなら、シーシャ1台ではテーブル全員に足りません。同じシーシャを2台で100Kお得：Classic <b>400K</b>、SignatureまたはPremium <b>500K</b>、Fruit <b>600K</b>、Electronic <b>500K</b>。", "p2.btn": "シーシャメニュー ↓", "p2.alt": "シーシャ特別プロモ：2台で100Kお得"},
+    ar: {"p2.when": "يومياً · كوتا وسيمينياك", "p2.title": "شيشتان ووفّر 100K", "p2.p": "أنتم ثلاثة أو أربعة؟ شيشة واحدة لا تكفي الطاولة كلها. اطلبوا شيشتين من النوع نفسه ووفّروا 100K: Classic بـ <b>400K</b>، Signature أو Premium بـ <b>500K</b>، Fruit بـ <b>600K</b>، Electronic بـ <b>500K</b>.", "p2.btn": "قائمة الشيشة ↓", "p2.alt": "عرض الشيشة: وفّر 100K على شيشتين"}
+  };
+  for (const l in X) if (window.I18N[l]) Object.assign(window.I18N[l], X[l]);
+})();
+
 /* New Year's Eve table sets (Alex, 12.12.2026; remove the block after 1 January) */
 (function(){
   const X = {

@@ -415,7 +415,8 @@
   "nye:deposit": "デポジットをお支払いいただき、当夜はこのメニューからご注文ください。超過分は別会計です。",
   "nye:own": "このメニューから料理を選び、WhatsAppで注文を送って前払い。ご来店時にはテーブルの準備が整っています。",
   "bar:Strawberry Smoothie": "新鮮ないちごをなめらかに仕上げたスムージー。甘くて爽やかなベリーの味わい、牛乳・生クリーム不使用。",
-  "bar:Strawberry Banana Smoothie": "完熟バナナと新鮮ないちごの濃厚で甘い、フルーツたっぷりのスムージー。牛乳不使用。"
+  "bar:Strawberry Banana Smoothie": "完熟バナナと新鮮ないちごの濃厚で甘い、フルーツたっぷりのスムージー。牛乳不使用。",
+  "offer:two": "同じシーシャ2台をテーブルに：Classic 400K（通常500K）、SignatureまたはPremium 500K（通常600K）、Fruit 600K（通常700K）、Electronic 500K（通常600K）。3〜4人のグループに。"
  },
  "ui_kuta": {
   "title": "メニューと料金 · HWS & Darkside Lounge Bar クタ",
@@ -432,7 +433,8 @@
   "nye:set4": "4名様セット",
   "nye:set8": "8名様セット",
   "nye:deposit": "デポジット",
-  "nye:own": "お好みメニューのテーブル"
+  "nye:own": "お好みメニューのテーブル",
+  "offer:two": "シーシャ2台で100Kお得"
  },
  "order": {
   "hint": "＋をタップして料理とドリンクを追加し、WhatsAppでスタッフに注文を送ってください。",

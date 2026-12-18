@@ -415,7 +415,8 @@
   "nye:deposit": "Versez un acompte et commandez sur ce menu le soir même ; le reste se règle à part.",
   "nye:own": "Choisissez vos plats sur ce menu, envoyez la commande sur WhatsApp et payez à l'avance : la table est prête à votre arrivée.",
   "bar:Strawberry Smoothie": "Fraises fraîches mixées en un smoothie onctueux au goût de baie vif, sucré et rafraîchissant, sans lait ni crème.",
-  "bar:Strawberry Banana Smoothie": "Banane mûre et fraises fraîches mixées en un smoothie épais, sucré et très fruité, sans lait."
+  "bar:Strawberry Banana Smoothie": "Banane mûre et fraises fraîches mixées en un smoothie épais, sucré et très fruité, sans lait.",
+  "offer:two": "Deux chichas identiques pour votre table : Classic 400K au lieu de 500K, Signature ou Premium 500K au lieu de 600K, Fruit 600K au lieu de 700K, Electronic 500K au lieu de 600K. Idéal à trois ou quatre."
  },
  "ui_kuta": {
   "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",
@@ -432,7 +433,8 @@
   "nye:set4": "Formule pour 4",
   "nye:set8": "Formule pour 8",
   "nye:deposit": "Acompte",
-  "nye:own": "Votre propre table"
+  "nye:own": "Votre propre table",
+  "offer:two": "2 chichas : 100K d'économie"
  },
  "order": {
   "hint": "Touchez + pour ajouter plats et boissons, puis envoyez votre commande à l'équipe sur WhatsApp.",

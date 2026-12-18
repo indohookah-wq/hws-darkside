@@ -415,7 +415,8 @@
   "nye:deposit": "Bayar deposit lalu pesan dari menu ini di malam itu; selebihnya dibayar terpisah.",
   "nye:own": "Pilih hidangan dari menu ini, kirim pesanan lewat WhatsApp dan bayar di muka; meja sudah siap saat kamu datang.",
   "bar:Strawberry Smoothie": "Stroberi segar yang diblender halus dengan rasa beri manis dan menyegarkan, tanpa susu atau krim berat.",
-  "bar:Strawberry Banana Smoothie": "Pisang matang dan stroberi segar yang diblender jadi smoothie kental, manis, dan kaya rasa buah tanpa susu."
+  "bar:Strawberry Banana Smoothie": "Pisang matang dan stroberi segar yang diblender jadi smoothie kental, manis, dan kaya rasa buah tanpa susu.",
+  "offer:two": "Dua shisha yang sama untuk mejamu: Classic 400K (bukan 500K), Signature atau Premium 500K (bukan 600K), Fruit 600K (bukan 700K), Electronic 500K (bukan 600K). Pas untuk bertiga atau berempat."
  },
  "ui_kuta": {
   "title": "Menu dengan harga · HWS & Darkside Lounge Bar Kuta",
@@ -432,7 +433,8 @@
   "nye:set4": "Paket 4 orang",
   "nye:set8": "Paket 8 orang",
   "nye:deposit": "Deposit",
-  "nye:own": "Meja pilihanmu"
+  "nye:own": "Meja pilihanmu",
+  "offer:two": "2 shisha: hemat 100K"
  },
  "order": {
   "hint": "Ketuk + untuk menambah makanan dan minuman, lalu kirim pesananmu ke tim lewat WhatsApp.",

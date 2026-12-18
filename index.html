@@ -209,7 +209,7 @@ footer a{text-decoration:none}
 .amen{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .amen li{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
 .amen-v{margin-top:22px}.amen-v h4{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:600}.amen-v .amen{margin-top:10px}
-.tue{margin:28px 0 8px;padding:22px 24px;border:1px solid rgba(255,90,170,.45);border-radius:18px;background:linear-gradient(135deg,rgba(255,90,170,.10),rgba(70,220,220,.06))}.tue .when{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}.tue h4{margin:8px 0 8px;font-size:clamp(20px,2.4vw,26px)}.tue p{margin:0 0 16px;opacity:.88;max-width:62ch}.tue .row{display:flex;flex-wrap:wrap;gap:10px}.tue.has-img{display:grid;grid-template-columns:minmax(0,46%) 1fr;gap:26px;align-items:center}.tue.has-img>img{width:100%;height:auto;border-radius:12px;display:block}@media (max-width:760px){.tue.has-img{grid-template-columns:1fr;gap:18px}}.tue.nye{border-color:rgba(243,198,107,.6);background:linear-gradient(135deg,rgba(243,198,107,.10),rgba(255,90,170,.08))}.tue.nye .when{color:#f3c66b}
+.tue{margin:28px 0 8px;padding:22px 24px;border:1px solid rgba(255,90,170,.45);border-radius:18px;background:linear-gradient(135deg,rgba(255,90,170,.10),rgba(70,220,220,.06))}.tue .when{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}.tue h4{margin:8px 0 8px;font-size:clamp(20px,2.4vw,26px)}.tue p{margin:0 0 16px;opacity:.88;max-width:62ch}.tue .row{display:flex;flex-wrap:wrap;gap:10px}.tue.has-img{display:grid;grid-template-columns:minmax(0,46%) 1fr;gap:26px;align-items:center}.tue.has-img>img{width:100%;height:auto;border-radius:12px;display:block}@media (max-width:760px){.tue.has-img{grid-template-columns:1fr;gap:18px}}.tue.promo2{margin:0 0 28px;border-color:rgba(217,70,239,.55);background:linear-gradient(135deg,rgba(34,211,238,.08),rgba(217,70,239,.10))}.tue.promo2 .when{color:#67e8f9}.tue.promo2.has-img{grid-template-columns:minmax(0,34%) 1fr}@media (max-width:760px){.tue.promo2.has-img{grid-template-columns:1fr}.tue.promo2 img{max-width:420px;margin:0 auto}}.tue.nye{border-color:rgba(243,198,107,.6);background:linear-gradient(135deg,rgba(243,198,107,.10),rgba(255,90,170,.08))}.tue.nye .when{color:#f3c66b}
 .quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-bottom:36px}
 .quotes figure{margin:0;padding:28px 0 0;border-top:1px solid var(--line);min-width:0}
 .quotes blockquote{margin:0 0 18px;font-family:var(--f-serif);font-style:italic;font-size:22px;line-height:1.4}
@@ -573,6 +573,7 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
       <div class="kicker" data-t="offers.kicker">Offers</div>
       <h3 class="title" data-t="offers.title">Shisha &amp; cocktail <em>offers</em></h3>
       <p class="intro" data-t="offers.intro">Stamps for regulars and cocktail sets for the squad.</p>
+        <div class="tue has-img promo2"><img src="/photos/promo-2hookahs.webp" srcset="/photos/promo-2hookahs-m.webp 405w, /photos/promo-2hookahs.webp 720w" sizes="(max-width:760px) 100vw, 400px" data-t-alt="p2.alt" alt="Hookah special promo: save 100K on two hookahs" loading="lazy" width="720" height="1280"><div><span class="when" data-t="p2.when">Every day · Kuta &amp; Seminyak</span><h4 data-t="p2.title">Two hookahs, save 100K</h4><p data-t="p2.p">Coming as three or four? Take two hookahs of the same kind and save 100K.</p><div class="row"><a class="btn hot" href="#mixes" data-t="p2.btn">Hookah menu ↓</a></div></div></div>
       <div class="offers">
         <article><h4 data-t="o1.t">Shots · IDR 40,000</h4><p>Tequila Sunrise · Tri-Color · Boyarsky · Kamikaze</p></article>
         <article><h4 data-t="o2.t">6th shisha free</h4><p data-t="o2.p">Collect stamps on the loyalty card; the sixth bowl is on us.</p></article>
@@ -691,7 +692,7 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
   </div>
 </footer>
 
-<script src="/i18n.js?v=20261212c"></script>
+<script src="/i18n.js?v=20261218a"></script>
 <script src="/articles.js"></script>
 <script>
 (()=>{

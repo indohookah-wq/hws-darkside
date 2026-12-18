@@ -75,6 +75,13 @@
      "note": "",
      "items": [
       {
+       "key": "offer:two",
+       "name": "2 hookahs: save 100K",
+       "price": "−100K",
+       "desc": "Two hookahs of the same kind for your table: Classic 400K instead of 500K, Signature or Premium 500K instead of 600K, Fruit 600K instead of 700K, Electronic 500K instead of 600K. Made for groups of three or four.",
+       "photo": "g-offer-two-hookahs.webp"
+      },
+      {
        "key": "offer:combo",
        "name": "Hookah + signature cocktail",
        "price": "100K",
@@ -3357,6 +3364,10 @@
    176
   ],
   "g-bar-strawberry-banana-smoothie.webp": [
+   176,
+   176
+  ],
+  "g-offer-two-hookahs.webp": [
    176,
    176
   ]
