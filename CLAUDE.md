@@ -44,7 +44,7 @@ Pick photos of the venue the article is about. `-m` is the smaller version for `
 }
 ```
 All 7 languages are required. Title up to ~60 characters, description 120–160 characters.
-Body blocks: `["h", text]`, `["p", html]`, `["list", [html, ...]]`, `["tip", html]`, `["quote", text, who]`, `["facts", [[label, value], ...]]`, `["img", photo, caption, "wide"]`, `["faq", [[q, a], ...]]`, `["cta", title, text]`. Allowed inline HTML: `<b> <i> <a href>`.
+Body blocks: `["h", text]`, `["p", html]`, `["list", [html, ...]]`, `["tip", html]`, `["quote", text, who]`, `["facts", [[label, value], ...]]`, `["img", photo, caption, "wide"]` (use `"poster"` instead of `"wide"` for a tall poster: shown at most 420 px wide), `["faq", [[q, a], ...]]`, `["cta", title, text]`. Allowed inline HTML: `<b> <i> <a href>`.
 Rating tokens work in text: `{kr} {kn}` Kuta, `{sr} {sn}` Seminyak, `{tr} {tn}` both (filled live from the Google rating sheet).
 A booking box with WhatsApp and Google Maps buttons is added automatically at the end (or where a `cta` block stands).
 
