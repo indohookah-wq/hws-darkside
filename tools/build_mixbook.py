@@ -17,6 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_journal import (ROOT, SITE, LANGS, HREFLANG, UI, esc, head, nav, footer,  # noqa: E402
                            cta_html, home_path)
+import ds27_pred as PC  # noqa: E402  2027 prediction cards for the Darkside book
 
 PAGES = [f"{n:02d}" for n in range(1, 17)]  # our printed version (set.pdf, 02.12.2026) with HWS covers
 DARKSIDE_URL = "https://darkside.id/mixes/book"
@@ -298,6 +299,10 @@ def build_page(lang, book="main"):
           "about": {"@type": "BarOrPub", "name": "HWS & Darkside Lounge Bar", "url": SITE + "/"}}
     extra = (f"<style>{CSS}</style>" +
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
+    if book == "ds":
+        extra += ('<script>window.__pcHash=location.hash</script>'
+                  '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Lora:ital,wght@1,500&family=Montserrat:wght@600;700;800&display=swap">'
+                  f"<style>{PC.CARD_CSS}{PC.MODAL_CSS}</style>")
     h = head(lang, m["title"], m["desc"], path_fn(lang), path_fn, "website", og, extra)
     links = {"main": (mixbook_path(lang), ny["to_main"]), "ny": (ny_path(lang), ny["to_ny"]), "ds": (ds_path(lang), ds["to_ds"])}
     switch = " ".join(f'<a class="mb-switch" href="{href}">{esc(label)}</a>'
@@ -316,23 +321,78 @@ def build_page(lang, book="main"):
             (f'<p class="credit">{esc(m["credit"])} · <a href="{DARKSIDE_URL}" rel="noopener">darkside.id</a></p>' if book == "main" else "")
             + (f'<p class="credit">{esc(ds["credit"])} · <a href="{DS_URL}" rel="noopener">darkside.id</a></p>' if book == "ds" else "")
             + f"<p>{switch}</p>" + cta_html(lang, "both") + "</div>" +
-            f"<script>{JS}</script>" + footer(lang))
+            f"<script>{JS}</script>" + (pred_modal(lang) if book == "ds" else "") + footer(lang))
     return h + body
 
 
 def extra_list(lang, book):
     if book == "ds":
+        u = PC.UI[lang]
         items = "".join(
             f'<li><a href="#p={pg}"><span class="n">{n}</span>{esc(name)}</a>'
-            f'<small dir="ltr">{esc(tob)}</small></li>' for n, name, tob, pg in DS_MIXES)
-        return (f'<h2>{esc(DS[lang]["mixes"])}</h2><p class="credit">{esc(DS[lang]["note"])}</p>'
-                f'<ul class="mixes">{items}</ul>')
+            f'<small dir="ltr">{esc(tob)}</small>'
+            f'<button type="button" class="pred-btn" data-pred="{n}">{esc(u["btn"])}</button></li>' for n, name, tob, pg in DS_MIXES)
+        return (f'<h2>{esc(DS[lang]["mixes"])}</h2><p class="pred-intro" id="pred">{esc(u["intro"])}</p>'
+                f'<p class="credit">{esc(DS[lang]["note"])}</p><ul class="mixes">{items}</ul>')
     if book != "ny":
         return ""
     items = "".join(
         f'<li><a href="#p={pg}"><span class="n">{n}</span>{esc(name)}</a>'
         f'<small dir="ltr">{esc(ed)} · {esc(fl)}</small></li>' for n, name, ed, fl, pg in NY_MIXES)
     return f'<h2>{esc(NY[lang]["mixes"])}</h2><ul class="mixes">{items}</ul>'
+
+
+def pred_path(lang, n):
+    return ds_path(lang) + f"{n}/"
+
+
+def pred_share_text(lang, n):
+    u = PC.UI[lang]
+    return u["share"].format(n=n, name=PC.NAMES[n - 1], pred=PC.PRED[lang][n - 1])
+
+
+def pred_modal(lang):
+    import json
+    u = PC.UI[lang]
+    data = [{"t": pred_share_text(lang, n), "u": SITE + pred_path(lang, n)} for n in range(1, 17)]
+    tpl = "".join(f'<template id="pcb{n}">{PC.back_html(lang, n)}</template>' for n in range(1, 17))
+    return (f'<div class="pc-ov" id="pcOv" hidden role="dialog" aria-modal="true" aria-label="{esc(u["lbl"])}">'
+            f'<div class="pc-wrap"><div class="pc-in"><div class="pc-f"><img src="/mixbook/ds27/card-front.webp" width="630" height="880" alt="Happy New Year 2027 · Prediction card"></div>'
+            f'<div class="pc-b"></div></div></div><p class="pc-tap">{esc(u["tap"])}</p>'
+            f'<div class="pc-act"><a class="wa" href="#" target="_blank" rel="noopener">{esc(u["send"])}</a>'
+            f'<button type="button" class="pc-x">{esc(u["close"])}</button></div><p class="pc-hint">{esc(u["hint"])}</p></div>'
+            f'{tpl}<script type="application/json" id="pcData">{json.dumps(data, ensure_ascii=False)}</script>'
+            f'<script>{PC.MODAL_JS}</script>')
+
+
+SHARE_CSS = """
+.wrap{max-width:760px}
+.pc-img{display:block;width:100%;height:auto;border-radius:16px;margin:14px 0}
+.pc-txt{font-size:20px;line-height:1.5;font-style:italic;margin:6px 0 14px}
+.pc-links{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 18px}
+.pc-links a{border:1px solid var(--violet);border-radius:999px;padding:10px 16px;text-decoration:none;color:var(--text);font-weight:600}
+.pc-links a.hot{background:#d8b36a;border-color:#d8b36a;color:#120d05}
+"""
+
+
+def build_share(lang, n):
+    u = PC.UI[lang]
+    name, pred = PC.NAMES[n - 1], PC.PRED[lang][n - 1]
+    title = u["share_t"].format(name=name)
+    img = f"/mixbook/ds27/pred/{lang}-{n}.jpg"
+    extra = (f"<style>{SHARE_CSS}</style>"
+             '<meta name="robots" content="noindex,follow">'
+             '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+             '<meta name="twitter:card" content="summary_large_image">')
+    h = head(lang, title, pred, pred_path(lang, n), lambda l: pred_path(l, n), "website", img, extra)
+    body = (nav(lang, lambda l: pred_path(l, n)) +
+            f'<h1>{esc(title)}</h1>'
+            f'<img class="pc-img" src="{img}" width="1200" height="630" alt="{esc(u["lbl"])} · {esc(name)}">'
+            f'<p class="credit" dir="ltr">{esc(u["mix"])} {n} · {esc(name)}</p><p class="pc-txt">{esc(pred)}</p>'
+            f'<div class="pc-links"><a class="hot" href="{ds_path(lang)}#pred">{esc(u["own"])}</a>'
+            f'<a href="{ds_path(lang)}">{esc(u["book"])}</a></div>'
+            + cta_html(lang, "both") + footer(lang))
+    return h + body
 
 
 def sitemap_update():
@@ -370,6 +430,13 @@ def main():
             out = ROOT / fn(lang).strip("/") / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(build_page(lang, book), encoding="utf-8")
+    for lang in LANGS:
+        for n in range(1, 17):
+            if not (ROOT / "mixbook" / "ds27" / "pred" / f"{lang}-{n}.jpg").exists():
+                sys.exit(f"missing mixbook/ds27/pred/{lang}-{n}.jpg (run tools/render_ds27_pred.py)")
+            out = ROOT / pred_path(lang, n).strip("/") / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(build_share(lang, n), encoding="utf-8")
     sitemap_update()
     print(f"OK: 3 books x {len(LANGS)} languages ({len(PAGES)} + {len(NY_PAGES)} + {len(DS_PAGES)} pages), sitemap updated")
 
