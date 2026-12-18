@@ -37,7 +37,8 @@
   "drinks": "Вода и газировка",
   "bar-snacks": "Снеки бара",
   "offers": "Акции",
-  "nye": "Новогодняя ночь · 31.12"
+  "nye": "Новогодняя ночь · 31.12",
+  "two": "Два кальяна — минус 100K"
  },
  "subs": {
   "Small bites": "Закуски",
@@ -89,7 +90,8 @@
   "In Kuta and Seminyak": "В Куте и Семиньяке",
   "Table sets": "Сеты на стол",
   "Prefer the menu?": "Хотите по меню?",
-  "Smoothies": "Смузи"
+  "Smoothies": "Смузи",
+  "Choose your pair": "Выберите пару"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Хрустящие закуски для начала вечера.",
@@ -111,7 +113,8 @@
   "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "Бронь на Новый год: WhatsApp или звонок +62 822-7407-5007 (английский, индонезийский).",
   "Call": "Позвонить",
   "Hi! I'd like to book a table for New Year's Eve, 31 December.": "Здравствуйте! Хочу забронировать стол на новогоднюю ночь, 31 декабря.",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Новогодние сеты: кальян, пицца с креветками, мохито, картофель фри с сыром и панна-котта"
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Новогодние сеты: кальян, пицца с креветками, мохито, картофель фри с сыром и панна-котта",
+  "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "Два одинаковых кальяна на стол, каждый день в Куте и Семиньяке. Express в акцию не входит."
  },
  "items": {
   "Classic French Fries": "Золотистый картофель фри из рассыпчатого картофеля, обжаренный в растительном масле, с морской солью. Отлично с одним из наших соусов.",
@@ -416,7 +419,11 @@
   "nye:own": "Выберите блюда из этого меню, пришлите заказ в WhatsApp и оплатите заранее: стол будет накрыт к вашему приходу.",
   "bar:Strawberry Smoothie": "Свежая клубника, взбитая в нежный смузи с ярким сладким ягодным вкусом, без молока и тяжёлых сливок.",
   "bar:Strawberry Banana Smoothie": "Спелый банан и свежая клубника в густом, сладком фруктовом смузи, без молока.",
-  "offer:two": "Два одинаковых кальяна на стол: Classic 400K вместо 500K, Signature или Premium 500K вместо 600K, Fruit 600K вместо 700K, Electronic 500K вместо 600K. Для компании из трёх-четырёх человек."
+  "two:classic": "Два кальяна Classic на смеси Al Fakher и Adalya, по 60–80 минут.",
+  "two:signature": "Два кальяна с авторскими миксами Darkside из нашего Mixbook.",
+  "two:premium": "Два микса, которые собирают вместе с вами на элитном табаке Darkside, от лёгкого до очень крепкого.",
+  "two:fruit": "Две чаши из свежих фруктов, например ананаса и питахайи.",
+  "two:electronic": "Два электронных кальяна на табаке Darkside: без углей и без запаха угля."
  },
  "ui_kuta": {
   "title": "Меню с ценами · HWS & Darkside Lounge Bar Kuta",
@@ -433,8 +440,7 @@
   "nye:set4": "Сет на 4 гостей",
   "nye:set8": "Сет на 8 гостей",
   "nye:deposit": "Депозит",
-  "nye:own": "Свой стол",
-  "offer:two": "2 кальяна: экономия 100K"
+  "nye:own": "Свой стол"
  },
  "order": {
   "hint": "Нажимайте +, чтобы добавить блюда и напитки, затем отправьте заказ команде в WhatsApp.",

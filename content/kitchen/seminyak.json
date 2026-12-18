@@ -66,6 +66,64 @@
    ]
   },
   {
+   "id": "two",
+   "title": "Two hookahs, save 100K",
+   "subs": [
+    {
+     "title": "Choose your pair",
+     "veg": false,
+     "note": "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.",
+     "items": [
+      {
+       "key": "two:classic",
+       "name": "2 × Classic",
+       "oname": "PROMO: 2 Classic hookahs",
+       "price": "400K",
+       "old": "500K",
+       "desc": "Two Classic hookahs on a blend of Al Fakher and Adalya, 60–80 minutes each.",
+       "photo": "g-two-classic.webp"
+      },
+      {
+       "key": "two:signature",
+       "name": "2 × Signature Mix",
+       "oname": "PROMO: 2 Signature Mix hookahs",
+       "price": "500K",
+       "old": "600K",
+       "desc": "Two hookahs with curated Darkside blends from our Mixbook.",
+       "photo": "g-two-signature.webp"
+      },
+      {
+       "key": "two:premium",
+       "name": "2 × Premium",
+       "oname": "PROMO: 2 Premium hookahs",
+       "price": "500K",
+       "old": "600K",
+       "desc": "Two mixes built with you on elite Darkside tobacco, from light to extra strong.",
+       "photo": "g-two-classic.webp"
+      },
+      {
+       "key": "two:fruit",
+       "name": "2 × Fruit",
+       "oname": "PROMO: 2 Fruit hookahs",
+       "price": "600K",
+       "old": "700K",
+       "desc": "Two bowls carved from fresh fruit, such as pineapple and dragon fruit.",
+       "photo": "g-two-fruit.webp"
+      },
+      {
+       "key": "two:electronic",
+       "name": "2 × Electronic",
+       "oname": "PROMO: 2 Electronic hookahs",
+       "price": "500K",
+       "old": "600K",
+       "desc": "Two electronic hookahs on Darkside tobacco: no coals, no coal smell.",
+       "photo": "g-two-electronic.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "offers",
    "title": "Offers",
    "subs": [
@@ -74,13 +132,6 @@
      "veg": false,
      "note": "",
      "items": [
-      {
-       "key": "offer:two",
-       "name": "2 hookahs: save 100K",
-       "price": "−100K",
-       "desc": "Two hookahs of the same kind for your table: Classic 400K instead of 500K, Signature or Premium 500K instead of 600K, Fruit 600K instead of 700K, Electronic 500K instead of 600K. Made for groups of three or four.",
-       "photo": "g-offer-two-hookahs.webp"
-      },
       {
        "key": "offer:combo",
        "name": "Hookah + signature cocktail",
@@ -3368,6 +3419,22 @@
    176
   ],
   "g-offer-two-hookahs.webp": [
+   176,
+   176
+  ],
+  "g-two-signature.webp": [
+   176,
+   176
+  ],
+  "g-two-classic.webp": [
+   176,
+   176
+  ],
+  "g-two-fruit.webp": [
+   176,
+   176
+  ],
+  "g-two-electronic.webp": [
    176,
    176
   ]

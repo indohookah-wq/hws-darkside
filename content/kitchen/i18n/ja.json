@@ -37,7 +37,8 @@
   "drinks": "水・ソフトドリンク",
   "bar-snacks": "バースナック",
   "offers": "特典",
-  "nye": "大晦日 · 12月31日"
+  "nye": "大晦日 · 12月31日",
+  "two": "シーシャ2台で100Kおトク"
  },
  "subs": {
   "Small bites": "スナック",
@@ -89,7 +90,8 @@
   "In Kuta and Seminyak": "クタ店・スミニャック店共通",
   "Table sets": "テーブルセット",
   "Prefer the menu?": "メニューから選びたい方へ",
-  "Smoothies": "スムージー"
+  "Smoothies": "スムージー",
+  "Choose your pair": "ペアを選ぶ"
  },
  "notes": {
   "Crispy bites to begin your meal.": "最初の一品にぴったりのカリッとしたスナック。",
@@ -111,7 +113,8 @@
   "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "大晦日のご予約：WhatsAppまたはお電話 +62 822-7407-5007（英語・インドネシア語）。",
   "Call": "電話する",
   "Hi! I'd like to book a table for New Year's Eve, 31 December.": "こんにちは！12月31日の大晦日にテーブルを予約したいです。",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "大晦日のテーブルセット：シーシャ、エビのピザ、モヒート、チーズフライ、パンナコッタ"
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "大晦日のテーブルセット：シーシャ、エビのピザ、モヒート、チーズフライ、パンナコッタ",
+  "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "同じ種類のシーシャを2台、クタとスミニャックで毎日。Expressは対象外です。"
  },
  "items": {
   "Classic French Fries": "ラセット種のじゃがいもを植物油で揚げ、海塩で味付けした黄金色のフライドポテト。お好みのディップと一緒に。",
@@ -416,7 +419,11 @@
   "nye:own": "このメニューから料理を選び、WhatsAppで注文を送って前払い。ご来店時にはテーブルの準備が整っています。",
   "bar:Strawberry Smoothie": "新鮮ないちごをなめらかに仕上げたスムージー。甘くて爽やかなベリーの味わい、牛乳・生クリーム不使用。",
   "bar:Strawberry Banana Smoothie": "完熟バナナと新鮮ないちごの濃厚で甘い、フルーツたっぷりのスムージー。牛乳不使用。",
-  "offer:two": "同じシーシャ2台をテーブルに：Classic 400K（通常500K）、SignatureまたはPremium 500K（通常600K）、Fruit 600K（通常700K）、Electronic 500K（通常600K）。3〜4人のグループに。"
+  "two:classic": "Al FakherとAdalyaブレンドのClassicを2台、各60〜80分。",
+  "two:signature": "MixbookからセレクトしたDarksideのミックスで2台。",
+  "two:premium": "上質なDarkside葉でお客様と一緒に組み立てるミックスを2台。軽めからかなり強めまで。",
+  "two:fruit": "パイナップルやドラゴンフルーツなど、新鮮なフルーツのボウルを2台。",
+  "two:electronic": "Darkside葉の電子シーシャを2台。炭を使わず、炭の匂いもありません。"
  },
  "ui_kuta": {
   "title": "メニューと料金 · HWS & Darkside Lounge Bar クタ",
@@ -433,8 +440,7 @@
   "nye:set4": "4名様セット",
   "nye:set8": "8名様セット",
   "nye:deposit": "デポジット",
-  "nye:own": "お好みメニューのテーブル",
-  "offer:two": "シーシャ2台で100Kお得"
+  "nye:own": "お好みメニューのテーブル"
  },
  "order": {
   "hint": "＋をタップして料理とドリンクを追加し、WhatsAppでスタッフに注文を送ってください。",

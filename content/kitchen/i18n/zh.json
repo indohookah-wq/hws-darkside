@@ -37,7 +37,8 @@
   "drinks": "水与软饮",
   "bar-snacks": "酒吧小食",
   "offers": "优惠",
-  "nye": "跨年夜 · 12月31日"
+  "nye": "跨年夜 · 12月31日",
+  "two": "两支水烟，立省100K"
  },
  "subs": {
   "Small bites": "小食",
@@ -89,7 +90,8 @@
   "In Kuta and Seminyak": "库塔店和水明漾店通用",
   "Table sets": "桌台套餐",
   "Prefer the menu?": "想自己点菜？",
-  "Smoothies": "思慕雪"
+  "Smoothies": "思慕雪",
+  "Choose your pair": "选择您的一对"
  },
  "notes": {
   "Crispy bites to begin your meal.": "香脆小食，开启美好夜晚。",
@@ -111,7 +113,8 @@
   "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "跨年预订：WhatsApp 或致电 +62 822-7407-5007（英语、印尼语）。",
   "Call": "致电",
   "Hi! I'd like to book a table for New Year's Eve, 31 December.": "您好！我想预订12月31日跨年夜的桌位。",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "跨年夜桌台套餐：水烟、鲜虾披萨、莫吉托、芝士薯条和意式奶冻"
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "跨年夜桌台套餐：水烟、鲜虾披萨、莫吉托、芝士薯条和意式奶冻",
+  "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "整桌两支同款水烟，库塔和水明漾每天都有。Express不参加此优惠。"
  },
  "items": {
   "Classic French Fries": "用赤褐马铃薯制作的金黄薯条，植物油炸制，撒海盐。配我们的任意一款蘸酱都很棒。",
@@ -416,7 +419,11 @@
   "nye:own": "从本菜单选菜，通过WhatsApp发送订单并提前付款；您到店时餐桌已备好。",
   "bar:Strawberry Smoothie": "新鲜草莓打成顺滑的思慕雪，莓果味明亮、香甜、清爽，不加牛奶和奶油。",
   "bar:Strawberry Banana Smoothie": "熟香蕉和新鲜草莓打成浓稠香甜、果味十足的思慕雪，不加牛奶。",
-  "offer:two": "整桌点两支同款水烟：Classic 400K（原价500K），Signature或Premium 500K（原价600K），Fruit 600K（原价700K），Electronic 500K（原价600K）。适合三四人同行。"
+  "two:classic": "两支Classic水烟，Al Fakher与Adalya混合烟草，每支60–80分钟。",
+  "two:signature": "两支水烟，用我们Mixbook里精选的Darkside口味。",
+  "two:premium": "两款和您一起用高端Darkside烟草调配的口味，从清淡到浓烈。",
+  "two:fruit": "两个用新鲜水果雕成的烟碗，比如菠萝和火龙果。",
+  "two:electronic": "两支Darkside烟草的电子水烟：不用炭，没有炭味。"
  },
  "ui_kuta": {
   "title": "菜单与价格 · HWS & Darkside Lounge Bar 库塔店",
@@ -433,8 +440,7 @@
   "nye:set4": "4人套餐",
   "nye:set8": "8人套餐",
   "nye:deposit": "预付订金",
-  "nye:own": "自选菜单桌",
-  "offer:two": "两支水烟立省100K"
+  "nye:own": "自选菜单桌"
  },
  "order": {
   "hint": "点击 + 添加菜品和饮品，然后通过 WhatsApp 把订单发给团队。",

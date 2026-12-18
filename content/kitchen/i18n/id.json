@@ -37,7 +37,8 @@
   "drinks": "Air & minuman ringan",
   "bar-snacks": "Camilan bar",
   "offers": "Promo",
-  "nye": "Malam Tahun Baru · 31.12"
+  "nye": "Malam Tahun Baru · 31.12",
+  "two": "Dua shisha, hemat 100K"
  },
  "subs": {
   "Small bites": "Camilan",
@@ -89,7 +90,8 @@
   "In Kuta and Seminyak": "Di Kuta dan Seminyak",
   "Table sets": "Paket meja",
   "Prefer the menu?": "Lebih suka pilih menu?",
-  "Smoothies": "Smoothie"
+  "Smoothies": "Smoothie",
+  "Choose your pair": "Pilih pasangan Anda"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Camilan renyah untuk memulai.",
@@ -111,7 +113,8 @@
   "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "Booking Tahun Baru: WhatsApp atau telepon +62 822-7407-5007 (English, Bahasa Indonesia).",
   "Call": "Telepon",
   "Hi! I'd like to book a table for New Year's Eve, 31 December.": "Halo! Saya mau booking meja untuk malam Tahun Baru, 31 Desember.",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Paket meja Malam Tahun Baru: shisha, pizza udang, mojito, kentang keju dan panna cotta"
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Paket meja Malam Tahun Baru: shisha, pizza udang, mojito, kentang keju dan panna cotta",
+  "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "Dua shisha yang sama untuk meja Anda, setiap hari di Kuta dan Seminyak. Express hookah tidak termasuk promo."
  },
  "items": {
   "Classic French Fries": "Kentang goreng keemasan dari kentang russet, digoreng dengan minyak nabati dan diberi garam laut. Paling enak dengan salah satu saus cocolan kami.",
@@ -416,7 +419,11 @@
   "nye:own": "Pilih hidangan dari menu ini, kirim pesanan lewat WhatsApp dan bayar di muka; meja sudah siap saat kamu datang.",
   "bar:Strawberry Smoothie": "Stroberi segar yang diblender halus dengan rasa beri manis dan menyegarkan, tanpa susu atau krim berat.",
   "bar:Strawberry Banana Smoothie": "Pisang matang dan stroberi segar yang diblender jadi smoothie kental, manis, dan kaya rasa buah tanpa susu.",
-  "offer:two": "Dua shisha yang sama untuk mejamu: Classic 400K (bukan 500K), Signature atau Premium 500K (bukan 600K), Fruit 600K (bukan 700K), Electronic 500K (bukan 600K). Pas untuk bertiga atau berempat."
+  "two:classic": "Dua shisha Classic dengan campuran Al Fakher dan Adalya, masing-masing 60–80 menit.",
+  "two:signature": "Dua shisha dengan racikan Darkside pilihan dari Mixbook kami.",
+  "two:premium": "Dua mix yang dibuat bersama Anda dengan tembakau Darkside elite, dari ringan sampai sangat kuat.",
+  "two:fruit": "Dua bowl dari buah segar, misalnya nanas dan buah naga.",
+  "two:electronic": "Dua shisha elektrik dengan tembakau Darkside: tanpa arang, tanpa bau arang."
  },
  "ui_kuta": {
   "title": "Menu dengan harga · HWS & Darkside Lounge Bar Kuta",
@@ -433,8 +440,7 @@
   "nye:set4": "Paket 4 orang",
   "nye:set8": "Paket 8 orang",
   "nye:deposit": "Deposit",
-  "nye:own": "Meja pilihanmu",
-  "offer:two": "2 shisha: hemat 100K"
+  "nye:own": "Meja pilihanmu"
  },
  "order": {
   "hint": "Ketuk + untuk menambah makanan dan minuman, lalu kirim pesananmu ke tim lewat WhatsApp.",

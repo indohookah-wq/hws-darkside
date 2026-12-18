@@ -44,6 +44,7 @@ CSS = """
 .km-i img{grid-row:1/3;width:88px;height:88px;object-fit:cover;border-radius:12px;background:var(--panel)}
 .km-n{font-weight:700;line-height:1.35}
 .km-p{font-weight:700;white-space:nowrap;text-align:end;line-height:1.35}
+.km-old{color:var(--muted);font-weight:400;font-size:.9em}
 .km-d{grid-column:1/-1;color:var(--muted);font-size:15px;line-height:1.5;margin-top:3px}
 .km-i.ph .km-d{grid-column:2/-1;align-self:start}
 .km-foot{color:var(--muted);font-size:14px;margin:22px 0 0}
@@ -213,11 +214,12 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                 alt_img = (f'<img src="{IMG}{ph}" width="88" height="88" alt="{esc(nm)}" loading="lazy" decoding="async">'
                            if ph else "")
                 ps = prices_of(it["price"]) if g["id"] not in NO_ORDER else []
+                old = f'<s class="km-old">{esc(it["old"])}</s> ' if it.get("old") else ""
                 ctl, opts = "", ""
                 if ps:
                     oid = f"i{len(order)}"
                     full, short = option_labels(it["name"], len(ps)) if len(ps) > 1 else (None, None)
-                    order[oid] = {"n": full or ([it["name"]] if len(ps) == 1 else [f'{it["name"]} ({p}K)' for p in ps]), "p": ps}
+                    order[oid] = {"n": full or ([it.get("oname", it["name"])] if len(ps) == 1 else [f'{it["name"]} ({p}K)' for p in ps]), "p": ps}
                     q = lambda k, label: (f'<span class="km-q" data-q="{oid}:{k}"><button type="button" class="m" aria-label="{esc(oui["less"])}">−</button>'
                                           f'<b>0</b><button type="button" class="p" aria-label="{esc(oui["add"])}">{label}</button></span>')
                     if len(ps) == 1:
@@ -226,7 +228,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                         opts = '<div class="km-opts" dir="ltr">' + "".join(
                             q(k, "+ " + esc((short[k] + " · ") if short else "") + f"{p}K") for k, p in enumerate(ps)) + "</div>"
                 parts.append(f'<div class="{cls}">{alt_img}<div class="km-n"><bdi>{esc(nm)}</bdi></div>'
-                             f'<div class="km-p" dir="ltr"><span>{esc(it["price"])}</span>{ctl}</div>'
+                             f'<div class="km-p" dir="ltr"><span>{old}{esc(it["price"])}</span>{ctl}</div>'
                              + (f'<div class="km-d">{esc(d)}</div>' if d else "") + opts + "</div>")
             parts.append("</div>")
         parts.append("</section>")

@@ -37,7 +37,8 @@
   "drinks": "المياه والمشروبات الغازية",
   "bar-snacks": "وجبات خفيفة من البار",
   "offers": "العروض",
-  "nye": "ليلة رأس السنة · 31.12"
+  "nye": "ليلة رأس السنة · 31.12",
+  "two": "شيشتان ووفّر 100K"
  },
  "subs": {
   "Small bites": "مقبلات خفيفة",
@@ -89,7 +90,8 @@
   "In Kuta and Seminyak": "في كوتا وسيمينياك",
   "Table sets": "باقات الطاولات",
   "Prefer the menu?": "تفضّل الطلب من القائمة؟",
-  "Smoothies": "سموذي"
+  "Smoothies": "سموذي",
+  "Choose your pair": "اختر الزوج"
  },
  "notes": {
   "Crispy bites to begin your meal.": "لقيمات مقرمشة لبداية السهرة.",
@@ -111,7 +113,8 @@
   "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "حجوزات رأس السنة: واتساب أو اتصال على ‎+62 822-7407-5007 (الإنجليزية والإندونيسية).",
   "Call": "اتصل",
   "Hi! I'd like to book a table for New Year's Eve, 31 December.": "مرحباً! أود حجز طاولة لليلة رأس السنة، 31 ديسمبر.",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "باقات ليلة رأس السنة: شيشة وبيتزا روبيان وموهيتو وبطاطس بالجبن وبانا كوتا"
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "باقات ليلة رأس السنة: شيشة وبيتزا روبيان وموهيتو وبطاطس بالجبن وبانا كوتا",
+  "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "شيشتان من النوع نفسه لطاولتك، كل يوم في كوتا وسيمينياك. شيشة Express غير مشمولة في العرض."
  },
  "items": {
   "Classic French Fries": "بطاطس مقلية ذهبية من بطاطس الروست، مقلية بزيت نباتي ومتبّلة بملح البحر. رائعة مع إحدى صلصاتنا.",
@@ -416,7 +419,11 @@
   "nye:own": "اختر أطباقك من هذه القائمة وأرسل طلبك عبر واتساب وادفع مسبقاً؛ تكون طاولتك جاهزة عند وصولك.",
   "bar:Strawberry Smoothie": "فراولة طازجة مخفوقة بنعومة بطعم توت مشرق وحلو ومنعش، بدون حليب أو كريمة.",
   "bar:Strawberry Banana Smoothie": "موز ناضج وفراولة طازجة مخفوقان في سموذي كثيف وحلو غني بطعم الفاكهة، بدون حليب.",
-  "offer:two": "شيشتان من النوع نفسه لطاولتك: Classic بـ 400K بدل 500K، Signature أو Premium بـ 500K بدل 600K، Fruit بـ 600K بدل 700K، Electronic بـ 500K بدل 600K. مثالية لثلاثة أو أربعة أشخاص."
+  "two:classic": "شيشتان Classic على خلطة من الفاخر وأدليا، من 60 إلى 80 دقيقة لكل منهما.",
+  "two:signature": "شيشتان بخلطات Darkside مختارة من كتاب الخلطات Mixbook.",
+  "two:premium": "خلطتان نركّبهما معك على تبغ Darkside الفاخر، من الخفيف إلى القوي جداً.",
+  "two:fruit": "رأسان من الفاكهة الطازجة، مثل الأناناس وفاكهة التنين.",
+  "two:electronic": "شيشتان إلكترونيتان على تبغ Darkside: بلا فحم ولا رائحة فحم."
  },
  "ui_kuta": {
   "title": "القائمة والأسعار · HWS & Darkside Lounge Bar كوتا",
@@ -433,8 +440,7 @@
   "nye:set4": "باقة لأربعة أشخاص",
   "nye:set8": "باقة لثمانية أشخاص",
   "nye:deposit": "عربون",
-  "nye:own": "طاولتك الخاصة",
-  "offer:two": "شيشتان: وفّر 100K"
+  "nye:own": "طاولتك الخاصة"
  },
  "order": {
   "hint": "اضغط + لإضافة الأطباق والمشروبات، ثم أرسل طلبك إلى الفريق عبر واتساب.",

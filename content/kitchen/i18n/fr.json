@@ -37,7 +37,8 @@
   "drinks": "Eaux et sodas",
   "bar-snacks": "Snacks du bar",
   "offers": "Offres",
-  "nye": "Réveillon · 31.12"
+  "nye": "Réveillon · 31.12",
+  "two": "Deux chichas, 100K d'économie"
  },
  "subs": {
   "Small bites": "Petites bouchées",
@@ -89,7 +90,8 @@
   "In Kuta and Seminyak": "À Kuta et à Seminyak",
   "Table sets": "Formules à table",
   "Prefer the menu?": "Vous préférez la carte ?",
-  "Smoothies": "Smoothies"
+  "Smoothies": "Smoothies",
+  "Choose your pair": "Choisissez votre paire"
  },
  "notes": {
   "Crispy bites to begin your meal.": "Des bouchées croustillantes pour commencer.",
@@ -111,7 +113,8 @@
   "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "Réservations du réveillon : WhatsApp ou appel au +62 822-7407-5007 (anglais, indonésien).",
   "Call": "Appeler",
   "Hi! I'd like to book a table for New Year's Eve, 31 December.": "Bonjour ! Je voudrais réserver une table pour le réveillon du 31 décembre.",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Formules du réveillon : chicha, pizza aux crevettes, mojito, frites au fromage et panna cotta"
+  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Formules du réveillon : chicha, pizza aux crevettes, mojito, frites au fromage et panna cotta",
+  "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "Deux chichas du même type pour votre table, tous les jours à Kuta et à Seminyak. La chicha Express n'est pas incluse."
  },
  "items": {
   "Classic French Fries": "Frites dorées de pommes de terre russet, cuites à l'huile végétale et salées au sel de mer. Parfaites avec l'une de nos sauces.",
@@ -416,7 +419,11 @@
   "nye:own": "Choisissez vos plats sur ce menu, envoyez la commande sur WhatsApp et payez à l'avance : la table est prête à votre arrivée.",
   "bar:Strawberry Smoothie": "Fraises fraîches mixées en un smoothie onctueux au goût de baie vif, sucré et rafraîchissant, sans lait ni crème.",
   "bar:Strawberry Banana Smoothie": "Banane mûre et fraises fraîches mixées en un smoothie épais, sucré et très fruité, sans lait.",
-  "offer:two": "Deux chichas identiques pour votre table : Classic 400K au lieu de 500K, Signature ou Premium 500K au lieu de 600K, Fruit 600K au lieu de 700K, Electronic 500K au lieu de 600K. Idéal à trois ou quatre."
+  "two:classic": "Deux chichas Classic sur un mélange Al Fakher et Adalya, 60 à 80 minutes chacune.",
+  "two:signature": "Deux chichas aux mélanges Darkside choisis dans notre Mixbook.",
+  "two:premium": "Deux mix composés avec vous sur du tabac Darkside d'exception, du léger au très fort.",
+  "two:fruit": "Deux foyers taillés dans des fruits frais, par exemple ananas et fruit du dragon.",
+  "two:electronic": "Deux chichas électroniques au tabac Darkside : sans charbon, sans odeur de charbon."
  },
  "ui_kuta": {
   "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",
@@ -433,8 +440,7 @@
   "nye:set4": "Formule pour 4",
   "nye:set8": "Formule pour 8",
   "nye:deposit": "Acompte",
-  "nye:own": "Votre propre table",
-  "offer:two": "2 chichas : 100K d'économie"
+  "nye:own": "Votre propre table"
  },
  "order": {
   "hint": "Touchez + pour ajouter plats et boissons, puis envoyez votre commande à l'équipe sur WhatsApp.",
