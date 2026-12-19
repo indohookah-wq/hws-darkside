@@ -10,6 +10,7 @@ New Year Mix Book 2027 (/mixbook/darkside-2027/, images in mixbook/ds27/, mixes 
 
 Run from the repository root:  python3 tools/build_mixbook.py
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -81,6 +82,124 @@ DS_MIXES = [  # number, name, tobacco (Darkside unless named), page
     (15, "New Dawn Lassi", "Mango Lassi 2.0 50% · Papaya 20% (Starline) · Passion Fruit 30% (Starline)", 7),
     (16, "Strawberry Daiquiri", "Wild Strawberry 40% (Starline) · Lemonblast 20% · Berry Sorbet 40% (Starline)", 7),
 ]
+MB_MIXES = [  # code, name, country, tobacco (Darkside unless named), page with the card; read from the printed book 19.12.2026
+    ("1-A", "Java Clove", "Indonesia", "Darkside Kretek 30% · Mango Lassi 35% · Supernova 10% · Asian Shake 25% (Shake)", 3),
+    ("1-B", "Sumatra Kopi", "Indonesia", "Raf in the Jungle 40% · Bananapapa 35% · Killer Milk 25%", 3),
+    ("1-C", "Teh Botol", "Indonesia", "Dark Supra 40% · Glitch Ice Tea 30% · Lemon 30% (Starline)", 3),
+    ("1-D", "Es Teler", "Indonesia", "Exotic Fruits 30% · Mango 25% · Coconut Milk 20% · Pineapple 15% (all Starline) · Killer Milk 10%", 3),
+    ("1-E", "Es Markisa", "Indonesia", "Dark Passion 35% · Passion Fruit 25% · Mango 25% · Pineapple 15% (all Starline)", 3),
+    ("2", "Paris Cream", "France", "Strawberry Millefeuille 40% (Starline) · Generis Raspberry 30% · Butter Cream 30% (Starline)", 5),
+    ("3", "Sangría", "Spain", "Grape Core 30% · Orangina 30% (Starline) · Lemonblast 15% · Berry Sorbet 25% (Starline)", 5),
+    ("4", "Pastel de Nata", "Portugal", "Waffle Shuffle 40% · Belgian Waffle 30% (Starline) · Darkside Kretek 5% · Barvy Orange 25%", 5),
+    ("5", "Cream Tea", "England", "Generis Raspberry 45% · Wild Strawberry 25% (Starline) · Butter Cream 30% (Starline)", 5),
+    ("6", "Brussels Waffle", "Belgium", "Belgian Waffle 35% (Starline) · Generis Raspberry 30% · Raf in the Jungle 35%", 5),
+    ("7", "Stroopwafel", "Netherlands", "Waffle Shuffle 40% · Orangina 30% (Starline) · Killer Milk 30%", 5),
+    ("8", "Irn-Bru", "Scotland", "Orangina 40% (Starline) · Barvy Orange 30% · Cream Soda 30%", 5),
+    ("9", "Alpine Choco", "Switzerland", "Raf in the Jungle 35% · Supermint 30% · Mountain Shake 35% (Shake)", 5),
+    ("10", "Apfelschorle", "Germany", "Apple Juice 35% (Starline) · Ice Granny 35% · Supernova 10% · Lemonblast 20%", 7),
+    ("11", "Almdudler", "Austria", "Grape Soda 35% (Starline) · Mountain Shake 35% (Shake) · Supernova 10% · Lemon 20% (Starline)", 7),
+    ("12", "Kofola", "Czechia", "Darkside Cola 35% · Double Banger 25% · Lemon 20% (Starline) · Bergamonstr 20%", 7),
+    ("13", "Maraska", "Croatia", "Code Cherry 40% · Wild Forest 25% · Lemonblast 15% · Wildberry 20%", 7),
+    ("14", "Bosanska Malina", "Bosnia", "Raspberry 30% (Starline) · Generis Raspberry 25% · Lemonblast 20% · Wild Strawberry 25% (Starline)", 7),
+    ("15", "Fläder & Päron", "Sweden", "Pear 30% · Bassberry 25% · Cosmo Flower 20% · Lemonblast 15% · Supernova 10%", 7),
+    ("16", "Fjord Chill", "Norway", "Nordic Shake 50% (Shake) · Supernova 10% · Apple Juice 40% (Starline)", 7),
+    ("17", "Lokum & Baklava", "Turkey", "Breaking Red 35% · Butter Cream 30% (Starline) · Polar Cream 35%", 7),
+    ("18", "Marrakech Mint", "Morocco", "Dark Supra 40% · Supermint 25% · Mint Lozenge 35% (Starline)", 9),
+    ("19", "Teranga Mango", "Senegal", "Mango 35% (Starline) · Lemonblast 35% · Pineapple Pulse 30%", 9),
+    ("20", "Qamar el-Din", "Egypt", "Nectarine 40% (Starline) · Lemonblast 30% · Virgin Peach 30%", 9),
+    ("21", "Cocoa Coast", "Côte d'Ivoire", "Raf in the Jungle 45% · Bounty Hunter 25% · Bananapapa 30%", 9),
+    ("22", "Figue de Barbarie", "Algeria", "Desert Eagle 45% · Torpedo 25% · Supernova 10% · Lemonblast 20%", 9),
+    ("23", "Pine Nut Tea", "Tunisia", "Mountain Shake 35% (Shake) · Lemon 30% (Starline) · Needls 35%", 9),
+    ("24", "Congo River", "DR Congo", "Papaya 45% (Starline) · Bananapapa 30% · Supernova 10% · Lemonblast 15%", 9),
+    ("25", "Rooibos Veld", "South Africa", "Red Tea 45% · Grape Core 30% · Supernova 10% · Lemonblast 15%", 9),
+    ("26", "Alvaro", "Ghana", "Pineapple 40% (Starline) · Passion Fruit 30% (Starline) · Supernova 10% · Lemonblast 20%", 11),
+    ("27", "Island Ponche", "Cape Verde", "Cuba Libre 35% (Starline) · Tropic Ray 30% · Lemon 15% (Starline) · Pineapple Pulse 20%", 11),
+    ("28", "Sencha Garden", "Japan", "Dark Supra 45% · Supermint 20% · Virgin Peach 35%", 11),
+    ("29", "Persian Garden", "Iran", "Breaking Red 30% · Cosmo Flower 25% · Grape Core 20% · Code Cherry 15% · Lemon 10% (Starline)", 11),
+    ("30", "Seoul Pear", "South Korea", "Pear 50% (Starline) · Supernova 10% · Peach 40% (Starline)", 11),
+    ("31", "Karak Majlis", "Qatar", "Killer Milk 35% · Darkside Kretek 30% · Glitch Ice Tea 35%", 11),
+    ("32", "Saudi Champagne", "Saudi Arabia", "Apple Juice 50% (Starline) · Supernova 10% · Mint Lozenge 40% (Starline)", 11),
+    ("33", "Istikan Chai", "Iraq", "Glitch Ice Tea 35% · Grape Jelly 30% (Starline) · Lemon 35% (Starline)", 11),
+    ("34", "Samarkand Melon", "Uzbekistan", "Melon 45% (Starline) · Torpedo 25% · Grape Core 30%", 13),
+    ("35", "Levant Limonana", "Jordan", "Lemon 40% (Starline) · Mint Lozenge 30% (Starline) · Supernova 10% · Lemonblast 20%", 13),
+    ("36", "Pavlova", "Australia", "Meringue Roulade 35% (Starline) · Falling Star 30% · Passion Fruit 35% (Starline)", 13),
+    ("37", "Kiwi & L&P", "New Zealand", "Cyber Kiwi 50% · Supernova 10% · Lemonblast 40%", 13),
+    ("38", "Malbec Hour", "Argentina", "Grape Core 35% · Blackcurrant 25% · Lemon 20% (Starline) · Wildberry 20%", 13),
+    ("39", "Rio Caipi", "Brazil", "Lemonblast 35% · Falling Star 35% · Supernova 10% · Fruittallity 20%", 13),
+    ("40", "Café Finca", "Colombia", "Raf in the Jungle 50% · Lemonblast 20% · Barvy Orange 30%", 13),
+    ("41", "Pomelo", "Uruguay", "Kalee Grapefruit 45% · Lemonblast 25% · Supernova 10% · Orangina 20% (Starline)", 13),
+    ("42", "Naranjilla", "Ecuador", "Green Bean 30% · Pineapple Pulse 25% · Passion Fruit 20% (Starline) · Lemonblast 25%", 15),
+    ("43", "Tereré", "Paraguay", "Lemongrass 30% (Starline) · Supermint 25% · Apple Juice 20% (Starline) · Lemon 25% (Starline)", 15),
+    ("44", "Agua de Sandía", "Mexico", "Red Alert 45% · Desert Eagle 25% · Supernova 10% · Lemon 20% (Starline)", 15),
+    ("45", "Diner Float", "USA", "Cream Soda 35% · Blueberry Crumble 30% (Starline) · Vanilla Cola 35% (Starline)", 15),
+    ("46", "Maple Breakfast", "Canada", "Waffle Shuffle 45% · Banana Marshmallow 20% (Starline) · Blueberry Blast 35%", 15),
+    ("47", "Raspado", "Panama", "Wild Shake 45% (Shake) · Supernova 10% · Tropical Smoothie 45% (Starline)", 15),
+    ("48", "Blue Curaçao", "Curaçao", "Barvy Orange 30% · Pineapple Pulse 25% · Lemon 20% (Starline) · Kalee Grapefruit 25%", 15),
+    ("49", "Barbancourt Punch", "Haiti", "Cuba Libre 40% (Starline) · Lemon 25% (Starline) · Falling Star 35%", 15),
+]
+
+# Order a mix from any of the three books (Alex, 19.12.2026): the mix goes into the same basket as the lounge menu
+# (localStorage "hws-order-<venue>", read by the menu page), priced as a Signature Mix from the menu.
+MIXO = {
+    "en": dict(btn="Order", added="Added to your order", where="Which lounge are you in?", open="Open order", change="Change lounge",
+               how="Tap «Order» next to a mix: it goes into one order with drinks and food from the menu, and you send it to the lounge on WhatsApp.",
+               price="Each mix is served as a Signature Mix, {p}K.", mixes="Mixes in this book", chef="Ten festive mixes by our chef",
+               kuta="Kuta", seminyak="Seminyak"),
+    "id": dict(btn="Pesan", added="Ditambahkan ke pesanan", where="Anda di lounge mana?", open="Buka pesanan", change="Ganti lounge",
+               how="Ketuk «Pesan» di samping mix: mix masuk ke satu pesanan bersama minuman dan makanan dari menu, lalu Anda kirim ke lounge lewat WhatsApp.",
+               price="Setiap mix disajikan sebagai Signature Mix, {p}K.", mixes="Mix di buku ini", chef="Sepuluh mix spesial dari chef kami",
+               kuta="Kuta", seminyak="Seminyak"),
+    "ru": dict(btn="Заказать", added="Добавлено в заказ", where="В каком вы лаунже?", open="Открыть заказ", change="Сменить лаунж",
+               how="Нажмите «Заказать» у микса: он попадёт в один заказ с напитками и едой из меню, а заказ уйдёт в лаунж через WhatsApp.",
+               price="Каждый микс подаём как Signature Mix, {p}K.", mixes="Миксы в этой книге", chef="Десять праздничных миксов от нашего шефа",
+               kuta="Кута", seminyak="Семиньяк"),
+    "fr": dict(btn="Commander", added="Ajouté à votre commande", where="Dans quel lounge êtes-vous\u00a0?", open="Ouvrir la commande", change="Changer de lounge",
+               how="Touchez «\u00a0Commander\u00a0» à côté d’un mélange\u00a0: il rejoint une seule commande avec les boissons et les plats du menu, que vous envoyez au lounge sur WhatsApp.",
+               price="Chaque mélange est servi en Signature Mix, {p}K.", mixes="Les mélanges de ce livre", chef="Dix mélanges festifs de notre chef",
+               kuta="Kuta", seminyak="Seminyak"),
+    "zh": dict(btn="点单", added="已加入订单", where="您在哪家酒廊？", open="查看订单", change="切换酒廊",
+               how="点击口味旁的「点单」，它会和菜单里的饮品、餐点合并成一份订单，再通过 WhatsApp 发送给酒廊。",
+               price="每款口味按 Signature Mix 供应，{p}K。", mixes="本册口味", chef="主厨特调的十款节日口味",
+               kuta="库塔", seminyak="水明漾"),
+    "ja": dict(btn="注文", added="注文に追加しました", where="どちらのラウンジにいますか？", open="注文を見る", change="ラウンジを変更",
+               how="ミックスの横の「注文」をタップすると、メニューのドリンクやフードと一緒にひとつの注文にまとまり、WhatsAppでラウンジに送れます。",
+               price="どのミックスもSignature Mix（{p}K）としてご提供します。", mixes="この本のミックス", chef="シェフが考えた10種のホリデーミックス",
+               kuta="クタ", seminyak="スミニャック"),
+    "ar": dict(btn="اطلب", added="أُضيف إلى طلبك", where="في أي صالة أنتم؟", open="افتح الطلب", change="غيّر الصالة",
+               how="اضغطوا «اطلب» بجانب الخلطة: تنضم إلى طلب واحد مع المشروبات والأطباق من القائمة، ثم ترسلونه إلى الصالة عبر واتساب.",
+               price="تُقدَّم كل خلطة كـ Signature Mix بسعر {p}K.", mixes="الخلطات في هذا الكتاب", chef="عشر خلطات احتفالية من الشيف",
+               kuta="كوتا", seminyak="سيمينياك"),
+}
+BOOK_TAG = {"main": "Mixbook", "ny": "New Year chef's mix", "ds": "Darkside 2027"}
+
+
+def sig_price():
+    """Price (in K) of the Signature Mix hookah on the lounge menu; a mix from a book is ordered at this price."""
+    d = json.loads((ROOT / "content" / "kitchen" / "seminyak.json").read_text(encoding="utf-8"))
+    for g in d["groups"]:
+        if g["id"] == "hookah":
+            for sub in g["subs"]:
+                for it in sub["items"]:
+                    if it["name"] == "Signature Mix":
+                        return int(re.sub(r"\D", "", it["price"]))
+    raise SystemExit("Signature Mix price not found in content/kitchen/seminyak.json")
+
+
+def mix_key(book, code):
+    return {"main": "mb", "ny": "ny", "ds": "ds"}[book] + str(code).replace("-", "")
+
+
+def mix_items(price=None):
+    """Basket entries for every mix in the three books: key -> {"n": [English line for the WhatsApp order], "p": [price in K]}."""
+    price = price or sig_price()
+    out = {}
+    for book, rows in (("main", [(c, n) for c, n, *_ in MB_MIXES]), ("ny", [(c, n) for c, n, *_ in NY_MIXES]),
+                       ("ds", [(c, n) for c, n, *_ in DS_MIXES])):
+        for code, name in rows:
+            out[mix_key(book, code)] = {"n": [f"Signature Mix · {BOOK_TAG[book]} #{code} {name}"], "p": [price]}
+    return out
+
+
 DS = {
     "en": dict(title="Darkside New Year Mix Book 2027 at HWS & Darkside, Bali",
                desc="The official New Year 2027 mix book by Darkside Indonesia: 16 festive mixes on Darkside, Shake and Starline tobacco. Flip through it and order your mix by number in Kuta and Seminyak.",
@@ -297,7 +416,7 @@ def build_page(lang, book="main"):
     ld = {"@context": "https://schema.org", "@type": "WebPage", "inLanguage": HREFLANG[lang],
           "name": m["title"], "description": m["desc"], "url": SITE + path_fn(lang),
           "about": {"@type": "BarOrPub", "name": "HWS & Darkside Lounge Bar", "url": SITE + "/"}}
-    extra = (f"<style>{CSS}</style>" +
+    extra = (f"<style>{CSS}{MIX_CSS}</style>" +
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
     if book == "ds":
         extra += ('<script>window.__pcHash=location.hash</script>'
@@ -321,25 +440,102 @@ def build_page(lang, book="main"):
             (f'<p class="credit">{esc(m["credit"])} · <a href="{DARKSIDE_URL}" rel="noopener">darkside.id</a></p>' if book == "main" else "")
             + (f'<p class="credit">{esc(ds["credit"])} · <a href="{DS_URL}" rel="noopener">darkside.id</a></p>' if book == "ds" else "")
             + f"<p>{switch}</p>" + cta_html(lang, "both") + "</div>" +
-            f"<script>{JS}</script>" + (pred_modal(lang) if book == "ds" else "") + footer(lang))
+            f"<script>{JS}</script>" + (pred_modal(lang) if book == "ds" else "") + mix_order_ui(lang) + footer(lang))
     return h + body
 
 
+def order_btn(lang, book, code):
+    return f'<button type="button" class="mx-add" data-mix="{mix_key(book, code)}">+ {esc(MIXO[lang]["btn"])}</button>'
+
+
 def extra_list(lang, book):
+    o = MIXO[lang]
+    how = f'<p class="mx-how">{esc(o["how"])} {esc(o["price"].format(p=sig_price()))}</p>'
     if book == "ds":
         u = PC.UI[lang]
         items = "".join(
             f'<li><a href="#pred={n}" data-pred="{n}"><span class="n">{n}</span>{esc(name)}</a>'
             f'<small dir="ltr">{esc(tob)}</small>'
-            f'<button type="button" class="pred-btn" data-pred="{n}">{esc(u["btn"])}</button></li>' for n, name, tob, pg in DS_MIXES)
-        return (f'<h2>{esc(DS[lang]["mixes"])}</h2><p class="pred-intro" id="pred">{esc(u["intro"])}</p>'
+            f'<span class="mx-row"><button type="button" class="pred-btn" data-pred="{n}">{esc(u["btn"])}</button>{order_btn(lang, book, n)}</span></li>'
+            for n, name, tob, pg in DS_MIXES)
+        return (f'<h2>{esc(DS[lang]["mixes"])}</h2>{how}<p class="pred-intro" id="pred">{esc(u["intro"])}</p>'
                 f'<p class="credit">{esc(DS[lang]["note"])}</p><ul class="mixes">{items}</ul>')
-    if book != "ny":
-        return ""
+    if book == "ny":
+        items = "".join(
+            f'<li><a href="#p={pg}"><span class="n">{n}</span>{esc(name)}</a>'
+            f'<small dir="ltr">{esc(ed)} · {esc(fl)}</small><span class="mx-row">{order_btn(lang, book, n)}</span></li>'
+            for n, name, ed, fl, pg in NY_MIXES)
+        return f'<h2>{esc(NY[lang]["mixes"])}</h2><p class="mx-chef">{esc(o["chef"])}</p>{how}<ul class="mixes">{items}</ul>'
     items = "".join(
-        f'<li><a href="#p={pg}"><span class="n">{n}</span>{esc(name)}</a>'
-        f'<small dir="ltr">{esc(ed)} · {esc(fl)}</small></li>' for n, name, ed, fl, pg in NY_MIXES)
-    return f'<h2>{esc(NY[lang]["mixes"])}</h2><ul class="mixes">{items}</ul>'
+        f'<li><a href="#p={pg}"><span class="n">{esc(code)}</span>{esc(name)}</a>'
+        f'<small dir="ltr">{esc(country)} · {esc(tob)}</small><span class="mx-row">{order_btn(lang, book, code)}</span></li>'
+        for code, name, country, tob, pg in MB_MIXES)
+    return (f'<h2>{esc(o["mixes"])}</h2>{how}<p class="credit">{esc(DS[lang]["note"])}</p>'
+            f'<ul class="mixes">{items}</ul>')
+
+
+def mix_order_ui(lang):
+    """Bottom bar with the basket count, the «which lounge» chooser and the script that adds a mix to the menu basket."""
+    o = MIXO[lang]
+    pre = "" if lang == "en" else f"/{lang}"
+    data = {"items": {k: {"n": v["n"][0], "p": v["p"][0]} for k, v in mix_items().items()},
+            "menu": {v: f"{pre}/menu/{v}/" for v in ("kuta", "seminyak")}, "vn": {v: o[v] for v in ("kuta", "seminyak")}}
+    js = MIX_JS.replace("__MX__", json.dumps(data, ensure_ascii=False)).replace("</", "<\\/")
+    return (f'<div class="mx-bar" id="mx-bar" hidden><a class="mx-go" id="mx-go" href="#"><span class="c" dir="ltr"></span>'
+            f'<span>{esc(o["open"])} {"←" if lang == "ar" else "→"}</span></a><button type="button" class="mx-chg" id="mx-chg">{esc(o["change"])}</button></div>'
+            f'<div class="mx-toast" id="mx-toast" hidden role="status">✓ {esc(o["added"])}</div>'
+            f'<div class="mx-where" id="mx-where" hidden role="dialog" aria-modal="true" aria-labelledby="mx-wh"><div class="mx-box">'
+            f'<button type="button" class="mx-x" id="mx-wx" aria-label="×">×</button><h3 id="mx-wh">{esc(o["where"])}</h3>'
+            f'<button type="button" class="mx-v" data-mxv="kuta">{esc(o["kuta"])}</button>'
+            f'<button type="button" class="mx-v" data-mxv="seminyak">{esc(o["seminyak"])}</button></div></div>'
+            f"<script>{js}</script>")
+
+
+MIX_CSS = """
+.mx-how{color:var(--muted);font-size:15px}
+.mx-chef{color:#d8b36a;font-weight:700;margin:-4px 0 8px}
+.mx-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.mx-row .pred-btn{margin:0}
+.mx-add{border:0;border-radius:999px;padding:9px 18px;background:#d8b36a;color:#120d05;font-weight:800;font-size:15px;cursor:pointer}
+.mx-add:active{transform:scale(.97)}
+.mx-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;gap:8px;max-width:560px;margin:0 auto}
+.mx-go{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 16px;border-radius:16px;background:#22c55e;color:#04120a;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.mx-go span{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}.mx-go .c{font-size:14px;font-weight:700}
+.mx-chg{flex:none;width:92px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);padding:0 8px;font-size:12px;line-height:1.25;cursor:pointer}
+body.mx-has-bar{padding-bottom:84px}
+.mx-toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);z-index:41;background:#111;border:1px solid #22c55e;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;white-space:nowrap}
+.mx-where{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;padding:20px}
+.mx-where[hidden],.mx-bar[hidden],.mx-toast[hidden]{display:none}
+.mx-box{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;width:min(100%,360px);display:grid;gap:10px}
+.mx-box h3{margin:0 28px 6px 0;font-size:20px}
+.mx-v{border:0;border-radius:12px;padding:14px;background:#d8b36a;color:#120d05;font-weight:800;font-size:17px;cursor:pointer}
+.mx-x{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);font-size:20px;cursor:pointer}
+[dir=rtl] .mx-x{right:auto;left:8px}[dir=rtl] .mx-box h3{margin:0 0 6px 28px}
+"""
+
+MIX_JS = r"""
+(()=>{const MX=__MX__,VK='hws-venue',$=id=>document.getElementById(id);let pend=null;
+const gv=()=>{try{const v=localStorage.getItem(VK);return MX.menu[v]?v:null}catch(e){return null}};
+function read(v){let st={items:{},table:'',other:'',name:'',note:'',t:Date.now()};
+  try{const x=JSON.parse(localStorage.getItem('hws-order-'+v)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x)}catch(e){}return st}
+function bar(){const v=gv(),b=$('mx-bar');let n=0;if(v){const s=read(v);n=Object.values(s.items).reduce((a,q)=>a+(+q||0),0)}
+  b.hidden=!n;document.body.classList.toggle('mx-has-bar',!!n);if(!n)return;
+  b.querySelector('.c').textContent='🛒 '+n+' · '+MX.vn[v];$('mx-go').href=MX.menu[v]+'#order'}
+function toast(){const t=$('mx-toast');t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>{t.hidden=true},1700)}
+function add(k,v){const s=read(v),key=k+':0',it=MX.items[k];if(!it)return;s.items[key]=(s.items[key]||0)+1;s.t=Date.now();
+  try{localStorage.setItem('hws-order-'+v,JSON.stringify(s));localStorage.setItem(VK,v)}catch(e){}
+  try{if(window.hwsTrack)hwsTrack('add_to_cart',{currency:'IDR',value:it.p*1000,venue:v,items:[{item_id:key,item_name:it.n,price:it.p*1000,quantity:1,item_category:v}]})}catch(e){}
+  bar();toast()}
+function ask(){$('mx-where').hidden=false;const b=$('mx-where').querySelector('.mx-v');if(b)b.focus()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-mix]');
+  if(b){e.preventDefault();const v=gv();if(v)add(b.dataset.mix,v);else{pend=b.dataset.mix;ask()}return}
+  const w=e.target.closest('[data-mxv]');
+  if(w){$('mx-where').hidden=true;const v=w.dataset.mxv;try{localStorage.setItem(VK,v)}catch(_){}if(pend){add(pend,v);pend=null}else bar();return}
+  if(e.target.id==='mx-where'||e.target.closest('#mx-wx')){$('mx-where').hidden=true;pend=null;return}
+  if(e.target.closest('#mx-chg')){pend=null;ask()}});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('mx-where').hidden){$('mx-where').hidden=true;pend=null}});
+bar();addEventListener('pageshow',bar);addEventListener('storage',bar);})();
+"""
 
 
 def pred_path(lang, n):

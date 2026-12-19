@@ -17,12 +17,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_journal import ROOT, SITE, LANGS, esc, head, nav, footer, cta_html, sitemap_block
+import build_mixbook as BM  # noqa: E402  mixes from the three Mixbooks can be ordered too (Alex, 19.12.2026)
 
 SRC = ROOT / "content" / "kitchen"
 IMG = "/menu/seminyak/img/"
 FORBIDDEN = [r"\btax", r"service charge", r"\bvip\b", r"royal\s*bharat", r"8191\s*159\s*3122", r"0819\s*1159"]
 
-UI_KEYS = ["title", "desc", "h1", "lead", "veg", "photos_note", "sections"]
+UI_KEYS = ["title", "desc", "h1", "lead", "veg", "photos_note", "sections", "mixbooks"]
 
 CSS = """
 .km-nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
@@ -39,6 +40,7 @@ CSS = """
 .km-veg{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.1em;color:#8fdcb2;border:1px solid #2c5a43;border-radius:999px;padding:1px 9px}
 .km-veg::before{content:"";width:6px;height:6px;border-radius:50%;background:#3ecf8e}
 .km-note{color:var(--muted);font-size:14px;margin:4px 0 4px}
+.km-mixlink{color:#d8b36a;font-weight:700;text-decoration:none}
 .km-i{display:grid;grid-template-columns:1fr auto;column-gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
 .km-i.ph{grid-template-columns:88px 1fr auto;grid-template-rows:auto 1fr}
 .km-i img{grid-row:1/3;width:88px;height:88px;object-fit:cover;border-radius:12px;background:var(--panel)}
@@ -189,6 +191,8 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
         gt = T("groups", g["id"], g["title"])
         chips.append(f'<a href="#{g["id"]}">{esc(gt)}</a>')
         parts = [f'<section class="km-g" id="{g["id"]}"><h2>{esc(gt)}</h2>']
+        if g["id"] == "hookah":
+            parts.append(f'<p class="km-note"><a class="km-mixlink" href="{BM.mixbook_path(lang)}">{esc(ui["mixbooks"])}</a></p>')
         if g.get("poster"):
             pp = "/photos/" + g["poster"] + "-" + lang
             parts.append(f'<img class="km-poster" src="{pp}.webp" srcset="{pp}-m.webp 540w, {pp}.webp 1080w" sizes="(max-width:520px) 100vw, 420px" width="1080" height="1350" alt="{esc(T("notes", g["poster_alt"], g["poster_alt"]))}" loading="lazy" decoding="async">')
@@ -234,6 +238,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
         parts.append("</section>")
         body.append("".join(parts))
 
+    order.update(BM.mix_items(BM.sig_price()))  # hidden entries: a mix ordered from a Mixbook page shows up in this basket
     ld = {"@context": "https://schema.org", "@type": "Menu", "name": ui["title"], "inLanguage": lang,
           "url": SITE + pv(lang), "description": ui["desc"],
           "hasMenuSection": [{"@type": "MenuSection", "name": T("groups", g["id"], g["title"]),
@@ -266,6 +271,8 @@ try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.items&&Date.no
 const qt=(new URLSearchParams(location.search).get('t')||(location.hash.match(/[#&]t=([\w-]+)/)||[])[1]||'').trim();
 if(qt){st.table=V.tables&&!V.tables.some(t=>t[0]===qt.toUpperCase())?'?':(V.tables?qt.toUpperCase():qt);if(st.table==='?')st.other=qt;}
 function save(){st.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+try{localStorage.setItem('hws-venue',V.id);}catch(e){}
+function reload(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x);else st.items={};}catch(e){}render();}
 const fmt=k=>(k>=1000?Math.floor(k/1000)+','+String(k%1000).padStart(3,'0'):String(k))+'K';
 function lines(){return Object.keys(st.items).map(k=>{const q=st.items[k],a=k.split(':'),it=O[a[0]];if(!it||!q)return null;const o=+a[1]||0;return {k,q,name:it.n[o]||it.n[0],price:it.p[o]};}).filter(Boolean);}
 const total=()=>lines().reduce((a,l)=>a+l.q*l.price,0),count=()=>lines().reduce((a,l)=>a+l.q,0);
@@ -322,6 +329,8 @@ $('km-go').onclick=()=>{const tb=st.table==='?'?st.other:st.table;if(!tb){$('km-
   trk('begin_checkout',{currency:'IDR',value:total()*1000,venue:V.id,table:V.tables?(st.table==='?'?'other':st.table):'text',items:lines().map(l=>itm(l.k,l.q)).filter(Boolean)});
   const w=window.open(url,'_blank');if(w){try{w.opener=null;}catch(_){}}else location.href=url;$('km-ok').hidden=false;};
 render();
+addEventListener('pageshow',e=>{if(e.persisted)reload();});addEventListener('storage',e=>{if(e.key===KEY)reload();});
+if(/order/.test(location.hash)&&count())open_();
 })();"""
 
 
