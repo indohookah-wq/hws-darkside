@@ -23,14 +23,9 @@ SRC = ROOT / "content" / "kitchen"
 IMG = "/menu/seminyak/img/"
 FORBIDDEN = [r"\btax", r"service charge", r"\bvip\b", r"royal\s*bharat", r"8191\s*159\s*3122", r"0819\s*1159"]
 
-UI_KEYS = ["title", "desc", "h1", "lead", "veg", "photos_note", "sections", "mixbooks"]
+UI_KEYS = ["title", "desc", "h1", "lead", "veg", "photos_note", "sections", "mixbooks", "collapse"]
 
 CSS = """
-.km-nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
- margin:0 -16px 6px;padding:10px 16px;background:rgba(12,9,18,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.km-nav::-webkit-scrollbar{display:none}
-.km-nav a{flex:0 0 auto;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:14px;line-height:1.3;white-space:nowrap}
-.km-nav a:hover{border-color:var(--violet)}
 .km-g{scroll-margin-top:70px;margin:38px 0 0}
 .km-g>h2{font-size:21px;text-transform:uppercase;letter-spacing:.1em;margin:0;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .km-strip{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin:16px 0 4px}
@@ -105,6 +100,74 @@ body.km-has-cart{padding-bottom:84px}
 @media (prefers-reduced-motion:reduce){.km-plan .zone-link .zl-glow{animation:none}}
 .km-switch{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:15px}
 """
+
+
+# Menu sections a guest opens one at a time, so drinks, European and Indian food are not mixed (Alex, 19.12.2026).
+# (id, groups in order, group whose first photo is the section picture, English subtitle or None = the group titles joined)
+BLOCKS = [
+    ("deals", ["nye", "two", "offers"], "two", None),
+    ("hookah", ["hookah"], None, "Express, Classic, Signature Mix, Premium, fruit and electronic"),
+    ("cocktails", ["cocktails"], None, "Signature and alcohol-free"),
+    ("drinks", ["beer", "drinks", "bar-snacks"], None, None),
+    ("coffee", ["coffee", "tea", "fresh"], None, None),
+    ("euro", ["pizza", "burgers", "pasta", "salads", "bites"], None, None),
+    ("indian", ["starters", "indo-chinese-starters", "tandoor", "soups", "veg-curries", "chicken", "mutton-seafood",
+                "biryani", "indo-chinese-rice", "breads", "thali"], None, "Starters · Tandoor · Soups · Curries · Biryani · Breads · Thali"),
+    ("desserts", ["desserts"], None, "Cakes, tiramisu, ice cream and Indian sweets"),
+]
+BLOCK_T = {"deals": "Offers", "deals_nye": "Offers & New Year", "hookah": "Hookahs", "cocktails": "Cocktails",
+           "drinks": "Beer & drinks", "coffee": "Coffee, tea & juices", "euro": "European food",
+           "indian": "Indian food", "desserts": "Desserts"}
+
+BLOCK_CSS = """
+.kb{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:14px 0 0}
+.kb-b{min-width:0;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.025);overflow:clip}
+.kb-b.open{border-color:var(--violet);box-shadow:0 0 0 1px rgba(155,92,255,.25),0 10px 30px rgba(0,0,0,.35)}
+.kb-h{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:14px;width:100%;min-height:84px;padding:10px 14px 10px 10px;border:0;background:transparent;color:var(--text);font-family:inherit;text-align:start;cursor:pointer}
+.kb-h img,.kb-h i{width:64px;height:64px;object-fit:cover;border-radius:12px;background:var(--panel)}
+.kb-h b{display:block;font-size:18px;line-height:1.25}
+.kb-h small{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin-top:3px}
+.kb-h em{font-style:normal;display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;white-space:nowrap}
+.kb-h em::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;margin-top:-4px}
+.kb-b.open .kb-h em::after{transform:rotate(-135deg);margin-top:4px}
+.kb-h:focus-visible{outline:2px solid var(--violet);outline-offset:-2px;border-radius:18px}
+.kb-b.open>.kb-h{position:sticky;top:0;z-index:6;min-height:57px;grid-template-columns:40px minmax(0,1fr) auto;padding:8px 14px 8px 10px;background:rgba(12,9,18,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.kb-b.open>.kb-h img,.kb-b.open>.kb-h i{width:40px;height:40px;border-radius:10px}
+.kb-b.open>.kb-h small{display:none}
+.kb-body{padding:0 14px 16px}
+.kb-js .kb-b:not(.open)>.kb-body{display:none}
+.kb-chips{position:sticky;top:57px;z-index:5;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:10px 14px;background:rgba(12,9,18,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.kb-chips::-webkit-scrollbar{display:none}
+.kb-chips button{flex:0 0 auto;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);font-family:inherit;font-size:14px;line-height:1.3;white-space:nowrap;cursor:pointer}
+.kb-chips button.on{border-color:var(--violet);background:rgba(155,92,255,.18)}
+.kb-body .km-g{margin:26px 0 0;scroll-margin-top:118px}
+.kb-body .km-g:first-of-type{margin-top:14px}
+.kb-body .km-g>h2{font-size:17px}
+.kb-b.single .km-g>h2{display:none}
+.kb-b.single .kb-body .km-g:first-of-type{margin-top:4px}
+.kb-close{display:block;width:100%;margin:18px 0 0;padding:11px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-family:inherit;font-size:15px;cursor:pointer}
+.kb-js .kb-b:not(.open) .kb-close{display:none}
+@media (prefers-reduced-motion:reduce){.kb-h em::after{transition:none}}
+"""
+
+BLOCK_JS = r"""(function(){
+const bs=[...document.querySelectorAll('.kb-b')];if(!bs.length)return;
+const to=(el,off)=>scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:'smooth'});
+const off=b=>{const h=b.querySelector('.kb-h'),c=b.querySelector('.kb-chips');return h.offsetHeight+(c?c.offsetHeight:0)+8;};
+function close(b){b.classList.remove('open');b.querySelector('.kb-h').setAttribute('aria-expanded','false');}
+function open(b,g){bs.forEach(o=>{if(o!==b)close(o);});b.classList.add('open');b.querySelector('.kb-h').setAttribute('aria-expanded','true');
+  try{if(window.hwsTrack)hwsTrack('select_content',{content_type:'menu_section',item_id:b.dataset.b});}catch(e){}
+  requestAnimationFrame(()=>to(g||b,g?off(b):8));}
+bs.forEach(b=>{
+  b.querySelector('.kb-h').addEventListener('click',()=>{if(b.classList.contains('open')){close(b);to(b,8);}else open(b);});
+  b.querySelector('.kb-close').addEventListener('click',()=>{close(b);to(b,8);});
+  b.querySelectorAll('[data-go]').forEach(c=>c.addEventListener('click',()=>{
+    b.querySelectorAll('[data-go]').forEach(x=>x.classList.toggle('on',x===c));to(document.getElementById(c.dataset.go),off(b));}));});
+function fromHash(){const id=(location.hash.match(/^#([\w-]+)$/)||[])[1];if(!id||id==='order')return;
+  const el=document.getElementById(id);const b=el&&(el.classList.contains('kb-b')?el:el.closest('.kb-b'));
+  if(b)open(b,el===b||b.classList.contains('single')?null:el);}
+fromHash();addEventListener('hashchange',fromHash);
+})();"""
 
 
 VENUES = ("seminyak", "kuta")  # same menu and prices in both lounges (Alex, 09.12.2026)
@@ -185,11 +248,13 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
         w, h = sizes.get(name, (480, 360))
         return f'<img src="{IMG}{name}" width="{w}" height="{h}" alt="" loading="lazy" decoding="async"{cls}>'
 
-    chips, body = [], []
+    gh, gn, gp, gtt = {}, {}, {}, {}  # per group: html, number of dishes, first photo, title
     order = {}  # id -> {"n": English name per option, "p": prices}
     for g in data["groups"]:
         gt = T("groups", g["id"], g["title"])
-        chips.append(f'<a href="#{g["id"]}">{esc(gt)}</a>')
+        gtt[g["id"]] = gt
+        gn[g["id"]] = sum(len(s["items"]) for s in g["subs"])
+        gp[g["id"]] = next((it["photo"] for s in g["subs"] for it in s["items"] if it.get("photo")), None) or (g.get("strip") or [None])[0]
         parts = [f'<section class="km-g" id="{g["id"]}"><h2>{esc(gt)}</h2>']
         if g["id"] == "hookah":
             parts.append(f'<p class="km-note"><a class="km-mixlink" href="{BM.mixbook_path(lang)}">{esc(ui["mixbooks"])}</a></p>')
@@ -236,7 +301,29 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                              + (f'<div class="km-d">{esc(d)}</div>' if d else "") + opts + "</div>")
             parts.append("</div>")
         parts.append("</section>")
-        body.append("".join(parts))
+        gh[g["id"]] = "".join(parts)
+
+    blocks, seen = [], set()
+    for bid, gids, pic, en_s in BLOCKS:
+        ids = [i for i in gids if i in gh]
+        if not ids:
+            continue
+        seen.update(ids)
+        tk = "deals_nye" if bid == "deals" and "nye" in ids else bid
+        bt = T("blocks", tk + ".t", BLOCK_T[tk])
+        bs = T("blocks", bid + ".s", en_s) if en_s else " · ".join(gtt[i] for i in ids)
+        ph = next((gp[i] for i in ([pic] if pic in ids else []) + ids if gp.get(i)), None)
+        pic_html = f'<img src="{IMG}{ph}" width="64" height="64" alt="" loading="lazy" decoding="async">' if ph else "<i></i>"
+        chips = ('<div class="kb-chips">' + "".join(f'<button type="button" data-go="{i}">{esc(gtt[i])}</button>' for i in ids)
+                 + "</div>") if len(ids) > 1 else ""
+        blocks.append(f'<section class="kb-b{" single" if len(ids) < 2 else ""}" id="b-{bid}" data-b="{bid}">'
+                      f'<button type="button" class="kb-h" aria-expanded="false" aria-controls="kb-{bid}">{pic_html}'
+                      f'<span><b>{esc(bt)}</b><small>{esc(bs)}</small></span><em dir="ltr">{sum(gn[i] for i in ids)}</em></button>'
+                      f'<div class="kb-body" id="kb-{bid}">{chips}{"".join(gh[i] for i in ids)}'
+                      f'<button type="button" class="kb-close">{esc(ui["collapse"])}</button></div></section>')
+    left = [g["id"] for g in data["groups"] if g["id"] not in seen]
+    if left:
+        sys.exit(f"menu groups that are in no section (BLOCKS): {left}")
 
     order.update(BM.mix_items(BM.sig_price()))  # hidden entries: a mix ordered from a Mixbook page shows up in this basket
     ld = {"@context": "https://schema.org", "@type": "Menu", "name": ui["title"], "inLanguage": lang,
@@ -247,13 +334,14 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                                                           "priceCurrency": "IDR"}}
                                               for s in g["subs"] for it in s["items"] if re.search(r"\d", it["price"])]}
                              for g in data["groups"] if g["id"] not in ("offers", "nye")]}
-    extra = f"<style>{CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
+    extra = f"<style>{CSS}{BLOCK_CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra)
     page = (h + nav(lang, pv) +
             f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
             f'<p class="km-hint">{esc(oui["hint"])}</p>' +
-            f'<nav class="km-nav" aria-label="{esc(ui["sections"])}">{"".join(chips)}</nav>'
-            + "".join(body) +
+            '<script>document.documentElement.classList.add("kb-js")</script>'
+            f'<div class="kb" role="navigation" aria-label="{esc(ui["sections"])}">{"".join(blocks)}</div>'
+            f'<script>{BLOCK_JS}</script>' +
             f'<p class="km-foot">{esc(ui["photos_note"])}</p>'
             + cta_html(lang, venue) + order_ui(lang, venue, order, oui) + footer(lang))
     return page

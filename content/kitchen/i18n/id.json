@@ -9,7 +9,8 @@
   "sections": "Bagian menu",
   "to_kuta": "Menu lounge Kuta →",
   "to_sem": "Menu lounge Seminyak →",
-  "mixbooks": "Pilih mix di Mixbook dan tambahkan ke pesanan ini →"
+  "mixbooks": "Pilih mix di Mixbook dan tambahkan ke pesanan ini →",
+  "collapse": "Tutup bagian"
  },
  "groups": {
   "bites": "Camilan untuk berbagi",
@@ -469,5 +470,20 @@
   "close": "Tutup",
   "pick": "Pilih mejamu di denah →",
   "where": "Kamu duduk di mana? Ketuk mejamu"
+ },
+ "blocks": {
+  "deals.t": "Promo",
+  "deals_nye.t": "Promo & Tahun Baru",
+  "hookah.t": "Shisha",
+  "cocktails.t": "Koktail",
+  "drinks.t": "Bir & minuman",
+  "coffee.t": "Kopi, teh & jus",
+  "euro.t": "Masakan Eropa",
+  "indian.t": "Masakan India",
+  "desserts.t": "Hidangan penutup",
+  "hookah.s": "Express, Classic, Signature Mix, Premium, buah dan elektrik",
+  "cocktails.s": "Signature dan tanpa alkohol",
+  "indian.s": "Pembuka · Tandoor · Sup · Kari · Biryani · Roti · Thali",
+  "desserts.s": "Kue, tiramisu, es krim dan manisan India"
  }
 }

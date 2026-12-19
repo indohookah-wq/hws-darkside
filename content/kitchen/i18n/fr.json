@@ -9,7 +9,8 @@
   "sections": "Rubriques de la carte",
   "to_kuta": "Carte du lounge de Kuta →",
   "to_sem": "Carte du lounge de Seminyak →",
-  "mixbooks": "Choisissez un mélange dans le Mixbook et ajoutez-le à cette commande →"
+  "mixbooks": "Choisissez un mélange dans le Mixbook et ajoutez-le à cette commande →",
+  "collapse": "Replier la section"
  },
  "groups": {
   "bites": "Snacks à partager",
@@ -469,5 +470,20 @@
   "close": "Fermer",
   "pick": "Choisir ma table sur le plan →",
   "where": "Où êtes-vous assis ? Touchez votre table"
+ },
+ "blocks": {
+  "deals.t": "Offres",
+  "deals_nye.t": "Offres et Nouvel An",
+  "hookah.t": "Chichas",
+  "cocktails.t": "Cocktails",
+  "drinks.t": "Bières et boissons",
+  "coffee.t": "Café, thé et jus",
+  "euro.t": "Cuisine européenne",
+  "indian.t": "Cuisine indienne",
+  "desserts.t": "Desserts",
+  "hookah.s": "Express, Classic, Signature Mix, Premium, sur fruit et électronique",
+  "cocktails.s": "Signatures et sans alcool",
+  "indian.s": "Entrées · Tandoor · Soupes · Currys · Biryani · Pains · Thali",
+  "desserts.s": "Gâteaux, tiramisu, glaces et douceurs indiennes"
  }
 }

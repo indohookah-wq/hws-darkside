@@ -9,7 +9,8 @@
   "sections": "菜单分类",
   "to_kuta": "库塔店菜单 →",
   "to_sem": "水明漾店菜单 →",
-  "mixbooks": "在 Mixbook 里挑选口味，加入这份订单 →"
+  "mixbooks": "在 Mixbook 里挑选口味，加入这份订单 →",
+  "collapse": "收起此栏目"
  },
  "groups": {
   "bites": "分享小食",
@@ -469,5 +470,20 @@
   "close": "关闭",
   "pick": "在平面图上选择桌号 →",
   "where": "您坐在哪里？点击您的桌子"
+ },
+ "blocks": {
+  "deals.t": "优惠活动",
+  "deals_nye.t": "优惠与新年",
+  "hookah.t": "水烟",
+  "cocktails.t": "鸡尾酒",
+  "drinks.t": "啤酒与饮品",
+  "coffee.t": "咖啡、茶与果汁",
+  "euro.t": "西式美食",
+  "indian.t": "印度美食",
+  "desserts.t": "甜点",
+  "hookah.s": "快速、经典、Signature Mix、Premium、水果和电子水烟",
+  "cocktails.s": "招牌与无酒精",
+  "indian.s": "开胃菜 · 馕坑烤 · 汤 · 咖喱 · 印度香饭 · 印度饼 · 塔利套餐",
+  "desserts.s": "蛋糕、提拉米苏、冰淇淋和印度甜品"
  }
 }
