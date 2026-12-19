@@ -115,6 +115,10 @@ BLOCKS = [
                 "biryani", "indo-chinese-rice", "breads", "thali"], None, "Starters · Tandoor · Soups · Curries · Biryani · Breads · Thali"),
     ("desserts", ["desserts"], None, "Cakes, tiramisu, ice cream and Indian sweets"),
 ]
+# Section covers: Gemini's neon art, text plates cut off by Claude (Alex, 20.12.2026). Sections without one use the first dish photo:
+# offers (real two-hookah photo). The beer cover is cropped to the glass, cola, water and nuts: the AI beer bottles had made-up labels.
+BLOCK_COVER = {"hookah": "sec-hookah.webp", "cocktails": "sec-cocktails.webp", "drinks": "sec-drinks.webp", "coffee": "sec-coffee.webp",
+               "euro": "sec-euro.webp", "indian": "sec-indian.webp", "desserts": "sec-desserts.webp"}
 BLOCK_T = {"deals": "Offers", "deals_nye": "Offers & New Year", "hookah": "Hookahs", "cocktails": "Cocktails",
            "drinks": "Beer & drinks", "coffee": "Coffee, tea & juices", "euro": "European food",
            "indian": "Indian food", "desserts": "Desserts"}
@@ -312,7 +316,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
         tk = "deals_nye" if bid == "deals" and "nye" in ids else bid
         bt = T("blocks", tk + ".t", BLOCK_T[tk])
         bs = T("blocks", bid + ".s", en_s) if en_s else " · ".join(gtt[i] for i in ids)
-        ph = next((gp[i] for i in ([pic] if pic in ids else []) + ids if gp.get(i)), None)
+        ph = BLOCK_COVER.get(bid) or next((gp[i] for i in ([pic] if pic in ids else []) + ids if gp.get(i)), None)
         pic_html = f'<img src="{IMG}{ph}" width="64" height="64" alt="" loading="lazy" decoding="async">' if ph else "<i></i>"
         chips = ('<div class="kb-chips">' + "".join(f'<button type="button" data-go="{i}">{esc(gtt[i])}</button>' for i in ids)
                  + "</div>") if len(ids) > 1 else ""
