@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Бронь стола · HWS &amp; Darkside Семиньяк</title>
+  <meta name="description" content="Выберите стол на схеме HWS &amp; Darkside Lounge Bar в Семиньяке и забронируйте его в WhatsApp в одно касание. Зал и терраса, каждый день 15:00–03:00.">
+  <meta name="theme-color" content="#07090e">
+  <link rel="canonical" href="https://hws-darkside.com/ru/book/seminyak/">
+  <link rel="alternate" hreflang="en" href="https://hws-darkside.com/book/seminyak/">
+  <link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/book/seminyak/">
+  <link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/book/seminyak/">
+  <link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/book/seminyak/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/book/seminyak/">
+  <link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/book/seminyak/">
+  <link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/book/seminyak/">
+  <link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/book/seminyak/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Бронь стола · HWS &amp; Darkside Семиньяк">
+  <meta property="og:description" content="Выберите стол на схеме HWS &amp; Darkside Lounge Bar в Семиньяке и забронируйте его в WhatsApp в одно касание. Зал и терраса, каждый день 15:00–03:00.">
+  <meta property="og:url" content="https://hws-darkside.com/ru/book/seminyak/">
+  <meta property="og:image" content="https://hws-darkside.com/photos/og.jpg">
+  <style>
+    :root {
+      --bg-page: #07090e;
+      --bg-card: #0e121b;
+      --bg-elevated: #141926;
+      --border-subtle: #1f2738;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --neon-cyan: #22d3ee;
+      --neon-purple: #c084fc;
+      --neon-pink: #f472b6;
+      --neon-blue: #3b82f6;
+      --neon-green: #22c55e;
+      --whatsapp: #25d366;
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.45;
+      overflow-x: hidden;
+    }
+    .app-shell {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 14px 12px 44px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: linear-gradient(135deg, #0d121d 0%, #131a29 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: #07090e;
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 14px rgba(34, 211, 238, 0.22);
+      flex-shrink: 0;
+      font-weight: 900;
+      font-size: 13px;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+    .hours-pill {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--neon-cyan);
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      padding: 5px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 5px;
+      margin-bottom: 12px;
+    }
+    .tab-btn {
+      --acc: 34, 211, 238;
+      appearance: none;
+      border: 1.5px solid rgba(var(--acc), 0.55);
+      background: rgba(var(--acc), 0.07);
+      color: #e2e8f0;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 8px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    #tab-outdoor { --acc: 244, 114, 182; }
+    .tab-btn:not(.active) {
+      animation: tabCall 2.2s ease-in-out infinite;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(var(--acc), 0.34), rgba(var(--acc), 0.12));
+      border-color: rgb(var(--acc));
+      color: #ffffff;
+      box-shadow: 0 0 18px rgba(var(--acc), 0.45), inset 0 0 12px rgba(var(--acc), 0.18);
+    }
+    @keyframes tabCall {
+      0%, 100% { box-shadow: 0 0 0 rgba(var(--acc), 0); }
+      50% { box-shadow: 0 0 16px rgba(var(--acc), 0.55); border-color: rgb(var(--acc)); }
+    }
+    .zone-link { cursor: pointer; }
+    .zone-link .zl-glow { animation: zlPulse 2.2s ease-in-out infinite; }
+    @keyframes zlPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    .zone-link:focus { outline: none; }
+    .zone-link:focus-visible .zl-pill { stroke: #ffffff; }
+    @media (prefers-reduced-motion: reduce) {
+      .tab-btn:not(.active), .zone-link .zl-glow { animation: none; }
+    }
+    .venue-link {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(37, 211, 102, 0.55);
+      padding: 7px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .field-hint {
+      margin: 6px 2px 0;
+      font-size: 12px;
+      line-height: 1.45;
+      color: #a5b4c8;
+    }
+    .field-hint b { color: #ffffff; font-weight: 700; }
+    .more-hint {
+      margin: 6px 2px 0;
+      font-size: 12px;
+      line-height: 1.4;
+      color: #f9a8d4;
+    }
+    .map-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 10px;
+      margin-bottom: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    .map-hint {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      padding: 2px 4px 8px;
+      flex-wrap: wrap;
+    }
+    .legend {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+    .svg-wrap {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #080b12;
+      border: 1px solid #1b2232;
+    }
+    svg.floor-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      user-select: none;
+    }
+    .hidden {
+      display: none !important;
+    }
+    .table-group {
+      cursor: pointer;
+    }
+    .table-group .tbl-frame {
+      transition: fill 0.18s ease, stroke 0.18s ease, stroke-width 0.18s ease;
+    }
+    .table-group:hover .tbl-frame {
+      stroke: #67e8f9;
+      stroke-width: 2.6;
+    }
+    .table-group.selected .tbl-frame {
+      fill: #12364a;
+      stroke: #22d3ee;
+      stroke-width: 3.4;
+      filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.55));
+    }
+    .table-group.selected .sofa-pad {
+      fill: #2563eb;
+      stroke: #93c5fd;
+    }
+    .table-group.selected .pouf-pad {
+      fill: #0e7490;
+      stroke: #22d3ee;
+    }
+    .chips-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .chip {
+      appearance: none;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .chip.active {
+      background: rgba(34, 211, 238, 0.16);
+      border-color: var(--neon-cyan);
+      color: #ffffff;
+    }
+    .booking-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 15px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+    .selected-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 14px;
+    }
+    .sel-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--neon-cyan);
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+    .sel-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .sel-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .sel-cap {
+      flex-shrink: 0;
+      text-align: right;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 10px;
+      border-radius: 11px;
+    }
+    .sel-cap-num {
+      font-size: 14px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .sel-cap-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 480px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .field label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+    .field input,
+    .field select {
+      width: 100%;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      color: #ffffff;
+      font-size: 14px;
+      padding: 10px 11px;
+      outline: none;
+    }
+    .field input:focus,
+    .field select:focus {
+      border-color: var(--neon-cyan);
+    }
+    .field-full {
+      grid-column: 1 / -1;
+    }
+    .wa-btn {
+      width: 100%;
+      appearance: none;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
+      color: #041309;
+      font-size: 15px;
+      font-weight: 800;
+      padding: 14px 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.28);
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .wa-btn:active {
+      transform: scale(0.99);
+    }
+    .preview-box {
+      margin-top: 10px;
+      background: #090d16;
+      border: 1px dashed #243047;
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      white-space: pre-line;
+    }
+  
+    .topnav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+    .topnav .back{color:var(--text-muted);text-decoration:none;font-size:14px;font-weight:600;padding:8px 0}
+    .langs{display:flex;flex-wrap:wrap;gap:4px}
+    .langs a{color:var(--text-muted);text-decoration:none;font-size:12px;font-weight:700;padding:6px 8px;border:1px solid var(--border-subtle);border-radius:8px}
+    .langs a.on{color:#fff;border-color:var(--neon-cyan)}
+    .wa-note{margin:10px 2px 0;font-size:12.5px;line-height:1.5;color:var(--text-muted)}
+    .preview-label{margin:14px 2px 6px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted)}
+    .preview-box{white-space:pre-wrap;text-align:left}
+    .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 2px 8px}
+    .foot a{color:var(--neon-cyan);text-decoration:none;font-weight:700;font-size:14px}
+    .svg-wrap,.floor-svg{direction:ltr}
+    [dir=rtl] .preview-box{text-align:left}
+    .table-group{cursor:pointer}
+    .brand-left{min-width:0;flex:1}
+    .hours-pill{flex:none}
+    @media (max-width:560px){.brand-title{white-space:normal;font-size:16px;line-height:1.25}.hours-pill{display:none}.tab-btn{font-size:13px}}
+    .table-group:focus{outline:none}
+    .table-group:focus-visible .tbl-frame{stroke:#fff}
+    /* Seminyak plan (Gemini's drawing, 20.12.2026) */
+    .floor-svg.sem .table-group:hover .zone-rect { stroke: #67e8f9; fill: rgba(34,211,238,0.18); }
+    .floor-svg.sem .table-group.selected .zone-rect { stroke: #a5f3fc; stroke-width: 2.8; fill: rgba(34,211,238,0.28); }
+    .floor-svg.sem .table-group.selected .sofa-line { stroke: #a5f3fc; stroke-width: 3.2; }
+    .floor-svg.sem .table-group.selected .chair-dot { fill: rgba(34,211,238,0.38); stroke: #a5f3fc; }
+    .floor-svg.sem .table-group.selected .bar-stroke { stroke: #fbcfe8; stroke-width: 4.2; }
+    .floor-svg.sem .table-group:focus-visible .zone-rect, .floor-svg.sem .table-group:focus-visible .bar-stroke { stroke: #ffffff; }
+  </style>
+<script>/* Google Analytics 4 (Alex, 19.12.2026): runs only on hws-darkside.com; hwsTrack(name, params) sends an event */
+(function(){var I='G-P05WQGTK9D';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+window.hwsTrack=function(n,p){try{gtag('event',n,p||{})}catch(e){}};
+if(!/(^|\.)hws-darkside\.com$/.test(location.hostname))return;
+gtag('js',new Date());gtag('config',I);
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)})();</script>
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="topnav"><a class="back" href="/ru/">← На главную</a><a class="venue-link" href="/ru/book/kuta/">Бронь в Куте →</a><div class="langs"><a href="/book/seminyak/" hreflang="en" lang="en">EN</a><a href="/id/book/seminyak/" hreflang="id" lang="id">ID</a><a href="/ru/book/seminyak/" class="on" hreflang="ru" lang="ru">RU</a><a href="/fr/book/seminyak/" hreflang="fr" lang="fr">FR</a><a href="/zh/book/seminyak/" hreflang="zh-Hans" lang="zh">中文</a><a href="/ja/book/seminyak/" hreflang="ja" lang="ja">日本語</a><a href="/ar/book/seminyak/" hreflang="ar" lang="ar">عربي</a></div></nav>
+    <div class="header">
+      <div class="brand-left">
+        <div class="brand-badge">HWS</div>
+        <div>
+          <div class="brand-title">HWS &amp; Darkside Lounge Bar Seminyak</div>
+          <div class="brand-sub">Jl. Camplung Tanduk · выберите стол</div>
+        </div>
+      </div>
+      <div class="hours-pill" dir="ltr">15:00 – 03:00</div>
+    </div>
+    <div class="tabs">
+      <button type="button" class="tab-btn active" id="tab-indoor" onclick="switchZone('indoor')">🛋️ Зал (внутри) · 5 столов + бар</button>
+      <button type="button" class="tab-btn" id="tab-outdoor" onclick="switchZone('outdoor')">🌴 Терраса (улица) · 6 столов + бар</button>
+    </div>
+    <div class="map-card">
+      <div class="map-hint">
+        <span>Нажмите на стол на схеме, чтобы выбрать</span>
+        <div class="legend">
+          <span><i class="legend-dot" style="background:#1b2742;border:1px solid #6b82ab;"></i>Стол</span>
+          <span><i class="legend-dot" style="background:#12364a;border:1px solid #22d3ee;"></i>Ваш выбор</span>
+        </div>
+      </div>
+<div class="svg-wrap">
+        <svg id="svg-indoor" class="floor-svg sem" viewBox="0 0 600 440" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="glowPinkIn" filterUnits="userSpaceOnUse" x="0" y="0" width="600" height="440">
+              <feGaussianBlur stdDeviation="3.5" result="b1" /><feGaussianBlur stdDeviation="7" result="b2" />
+              <feMerge><feMergeNode in="b2" /><feMergeNode in="b1" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+            <filter id="glowCyanIn" filterUnits="userSpaceOnUse" x="0" y="0" width="600" height="440">
+              <feGaussianBlur stdDeviation="3" result="b1" />
+              <feMerge><feMergeNode in="b1" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+          </defs>
+          <rect x="0" y="0" width="600" height="440" fill="#07090e" />
+          <path d="M 21 195 L 21 26 A 12 12 0 0 1 33 14 L 567 14 A 12 12 0 0 1 579 26 L 579 414 A 12 12 0 0 1 567 426 L 560 426" fill="none" stroke="rgba(34,211,238,0.22)" stroke-width="1.5" />
+          <g filter="url(#glowPinkIn)">
+            <line x1="82" y1="18" x2="408" y2="18" stroke="#ec4899" stroke-width="6" stroke-opacity="0.45" stroke-linecap="round" />
+            <line x1="82" y1="18" x2="408" y2="18" stroke="#f472b6" stroke-width="3" stroke-linecap="round" />
+            <line x1="82" y1="18" x2="408" y2="18" stroke="#fbcfe8" stroke-width="1.2" stroke-linecap="round" />
+          </g>
+          <text x="165" y="42" text-anchor="middle" fill="#f9a8d4" font-size="11" font-weight="800" letter-spacing="1.4">СТЕКЛО · КУХНЯ</text>
+          <g filter="url(#glowCyanIn)">
+            <line x1="36" y1="65" x2="36" y2="180" stroke="#22d3ee" stroke-width="3.6" stroke-linecap="round" />
+            <line x1="36" y1="65" x2="36" y2="180" stroke="#cffafe" stroke-width="1.2" stroke-linecap="round" />
+          </g>
+          <text x="50" y="122" text-anchor="middle" fill="#67e8f9" font-size="8.8" font-weight="800" letter-spacing="1.2" transform="rotate(-90 50 122)">БОЛЬШОЙ ЭКРАН</text>
+          <g filter="url(#glowPinkIn)">
+            <rect x="65" y="65" width="160" height="115" rx="10" fill="rgba(236,72,153,0.08)" stroke="#f472b6" stroke-width="2.4" />
+          </g>
+          <text x="145" y="127" text-anchor="middle" fill="#fce7f3" font-size="13.5" font-weight="800" letter-spacing="1.4">ТАНЦПОЛ</text>
+          <g id="node-B1" class="table-group" onclick="selectTable('B1')">
+            <path class="bar-stroke" d="M 70 225 A 195 195 0 0 1 265 405" fill="none" stroke="#f472b6" stroke-width="3.2" stroke-linecap="round" filter="url(#glowPinkIn)" />
+            <path d="M 70 239 A 181 181 0 0 1 251 405" fill="none" stroke="#fbcfe8" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round" />
+            <path d="M 70 225 A 195 195 0 0 1 265 405" fill="none" stroke="transparent" stroke-width="30" />
+            <rect x="60" y="300" width="176" height="56" fill="transparent" />
+            <text x="148" y="328" text-anchor="middle" fill="#f472b6" font-size="13.5" font-weight="800" letter-spacing="1">БАР НЕОН</text>
+            <text x="148" y="346" text-anchor="middle" fill="#f9a8d4" font-size="10" font-weight="700">B1 • 1–15 чел.</text>
+            <g filter="url(#glowCyanIn)">
+              <circle class="chair-dot" cx="96" cy="212" r="5.8" fill="#0b1628" stroke="#22d3ee" stroke-width="1.8" />
+              <circle class="chair-dot" cx="130" cy="221" r="5.8" fill="#0b1628" stroke="#22d3ee" stroke-width="1.8" />
+              <circle class="chair-dot" cx="163" cy="236" r="5.8" fill="#0b1628" stroke="#22d3ee" stroke-width="1.8" />
+              <circle class="chair-dot" cx="193" cy="256" r="5.8" fill="#0b1628" stroke="#22d3ee" stroke-width="1.8" />
+              <circle class="chair-dot" cx="220" cy="282" r="5.8" fill="#0b1628" stroke="#22d3ee" stroke-width="1.8" />
+              <circle class="chair-dot" cx="242" cy="312" r="5.8" fill="#0b1628" stroke="#22d3ee" stroke-width="1.8" />
+              <circle class="chair-dot" cx="261" cy="347" r="5.8" fill="#0b1628" stroke="#22d3ee" stroke-width="1.8" />
+            </g>
+          </g>
+          <g filter="url(#glowCyanIn)">
+            <text x="416" y="36" text-anchor="middle" fill="#67e8f9" font-size="7.5" font-weight="800" letter-spacing="0.6">СТОЛБ</text>
+            <rect x="404" y="42" width="24" height="24" rx="4" fill="#0a1628" stroke="#22d3ee" stroke-width="2" />
+            <text x="416" y="150" text-anchor="middle" fill="#67e8f9" font-size="7.5" font-weight="800" letter-spacing="0.6">СТОЛБ</text>
+            <rect x="404" y="156" width="24" height="24" rx="4" fill="#0a1628" stroke="#22d3ee" stroke-width="2" />
+            <text x="416" y="262" text-anchor="middle" fill="#67e8f9" font-size="7.5" font-weight="800" letter-spacing="0.6">СТОЛБ</text>
+            <rect x="404" y="268" width="24" height="24" rx="4" fill="#0a1628" stroke="#22d3ee" stroke-width="2" />
+          </g>
+          <g id="node-Z2" class="table-group" onclick="selectTable('Z2')">
+            <line class="sofa-line" x1="274" y1="62" x2="354" y2="62" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+            <rect class="zone-rect" x="278" y="70" width="72" height="50" rx="10" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanIn)" />
+            <text x="314" y="92" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">Z2</text>
+            <text x="314" y="108" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="600">1–6 чел.</text>
+            <line class="sofa-line" x1="274" y1="128" x2="354" y2="128" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+          </g>
+          <g id="node-Z1" class="table-group" onclick="selectTable('Z1')">
+            <line class="sofa-line" x1="274" y1="150" x2="354" y2="150" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+            <rect class="zone-rect" x="278" y="158" width="72" height="50" rx="10" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanIn)" />
+            <text x="314" y="180" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">Z1</text>
+            <text x="314" y="196" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="600">1–6 чел.</text>
+            <line class="sofa-line" x1="274" y1="216" x2="354" y2="216" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+          </g>
+          <g id="node-Z3" class="table-group" onclick="selectTable('Z3')">
+            <line class="sofa-line" x1="466" y1="62" x2="546" y2="62" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+            <rect class="zone-rect" x="470" y="70" width="72" height="50" rx="10" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanIn)" />
+            <text x="506" y="92" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">Z3</text>
+            <text x="506" y="108" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="600">1–6 чел.</text>
+            <line class="sofa-line" x1="466" y1="128" x2="546" y2="128" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+          </g>
+          <g id="node-Z4" class="table-group" onclick="selectTable('Z4')">
+            <rect class="zone-rect" x="470" y="182" width="72" height="66" rx="10" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanIn)" />
+            <text x="506" y="210" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">Z4</text>
+            <text x="506" y="228" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="600">1–3 чел.</text>
+            <line class="sofa-line" x1="551" y1="184" x2="551" y2="246" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+          </g>
+          <g id="node-Z5" class="table-group" onclick="selectTable('Z5')">
+            <line class="sofa-line" x1="466" y1="308" x2="546" y2="308" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+            <rect class="zone-rect" x="470" y="316" width="72" height="50" rx="10" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanIn)" />
+            <text x="506" y="338" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">Z5</text>
+            <text x="506" y="354" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="600">1–6 чел.</text>
+            <line class="sofa-line" x1="466" y1="374" x2="546" y2="374" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanIn)" />
+          </g>
+          <g filter="url(#glowCyanIn)">
+            <line x1="21" y1="245" x2="21" y2="414" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" />
+            <line x1="26" y1="245" x2="26" y2="410" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.7" stroke-linecap="round" />
+            <path d="M 21 414 Q 21 421 28 421 L 290 421" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M 26 410 Q 26 416 32 416 L 290 416" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.7" stroke-linecap="round" />
+            <line x1="350" y1="421" x2="572" y2="421" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" />
+            <line x1="350" y1="416" x2="572" y2="416" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.7" stroke-linecap="round" />
+          </g>
+          <g>
+            <line x1="21" y1="195" x2="21" y2="245" stroke="#67e8f9" stroke-width="1.2" stroke-dasharray="4 4" stroke-opacity="0.75" />
+            <line x1="21" y1="245" x2="56" y2="210" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" filter="url(#glowCyanIn)" />
+            <path d="M 56 210 A 50 50 0 0 1 71 245" fill="none" stroke="#67e8f9" stroke-width="1.2" stroke-dasharray="3 3" stroke-opacity="0.7" />
+            <text x="12" y="220" text-anchor="middle" fill="#67e8f9" font-size="8" font-weight="800" letter-spacing="0.8" transform="rotate(-90 12 220)">ВХОД</text>
+          </g>
+          <g>
+            <line x1="290" y1="421" x2="350" y2="421" stroke="#67e8f9" stroke-width="1.2" stroke-dasharray="4 4" stroke-opacity="0.75" />
+            <line x1="290" y1="421" x2="332" y2="379" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" filter="url(#glowCyanIn)" />
+            <path d="M 332 379 A 60 60 0 0 1 350 421" fill="none" stroke="#67e8f9" stroke-width="1.2" stroke-dasharray="3 3" stroke-opacity="0.7" />
+            <text x="320" y="366" text-anchor="middle" fill="#67e8f9" font-size="8.5" font-weight="800" letter-spacing="1">ВХОД</text>
+          </g>
+          <text x="465" y="406" text-anchor="middle" fill="#67e8f9" font-size="8" font-weight="700" letter-spacing="1.2" opacity="0.85">ПАНОРАМНОЕ ОСТЕКЛЕНИЕ</text>
+        </svg>
+        <svg id="svg-outdoor" class="floor-svg sem hidden" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="glowPinkOut" filterUnits="userSpaceOnUse" x="0" y="0" width="600" height="500">
+              <feGaussianBlur stdDeviation="3.5" result="b1" /><feGaussianBlur stdDeviation="7" result="b2" />
+              <feMerge><feMergeNode in="b2" /><feMergeNode in="b1" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+            <filter id="glowCyanOut" filterUnits="userSpaceOnUse" x="0" y="0" width="600" height="500">
+              <feGaussianBlur stdDeviation="3" result="b1" />
+              <feMerge><feMergeNode in="b1" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+          </defs>
+          <rect x="0" y="0" width="600" height="500" fill="#07090e" />
+          <rect x="14" y="12" width="572" height="476" rx="14" fill="#090d16" stroke="rgba(34,211,238,0.22)" stroke-width="1.5" />
+          <rect x="56" y="22" width="110" height="44" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.8" />
+          <text x="111" y="48" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="800" letter-spacing="0.8">ТУАЛЕТ</text>
+          <line x1="28" y1="74" x2="28" y2="178" stroke="#22c55e" stroke-width="1.3" stroke-dasharray="4 3" />
+          <text x="43" y="126" text-anchor="middle" fill="#94a3b8" font-size="7.8" font-weight="800" letter-spacing="0.7" transform="rotate(-90 43 126)">ЧИЛ ЗОНА · ОЖИДАНИЕ</text>
+          <circle cx="96" cy="108" r="15" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-width="1.8" />
+          <path d="M 96 100 C 100 100 102 104 100 108 C 102 112 98 115 96 113 C 94 115 90 112 92 108 C 90 104 92 100 96 100 Z" fill="#4ade80" fill-opacity="0.8" />
+          <text x="120" y="112" fill="#86efac" font-size="10.5" font-weight="700">Дерево</text>
+          <line x1="276" y1="82" x2="324" y2="82" stroke="#67e8f9" stroke-width="1.2" stroke-dasharray="4 4" stroke-opacity="0.75" />
+          <line x1="276" y1="82" x2="310" y2="48" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" filter="url(#glowCyanOut)" />
+          <path d="M 310 48 A 48 48 0 0 1 324 82" fill="none" stroke="#67e8f9" stroke-width="1.2" stroke-dasharray="3 3" stroke-opacity="0.7" />
+          <line x1="396" y1="196" x2="444" y2="196" stroke="#67e8f9" stroke-width="1.2" stroke-dasharray="4 4" stroke-opacity="0.75" />
+          <line x1="396" y1="196" x2="430" y2="162" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" filter="url(#glowCyanOut)" />
+          <path d="M 430 162 A 48 48 0 0 1 444 196" fill="none" stroke="#67e8f9" stroke-width="1.2" stroke-dasharray="3 3" stroke-opacity="0.7" />
+          <g id="node-B2" class="table-group" onclick="selectTable('B2')">
+            <path class="bar-stroke" d="M 276 82 L 276 196 L 396 196" fill="none" stroke="#ec4899" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowPinkOut)" />
+            <path d="M 276 82 L 276 196 L 396 196" fill="none" stroke="transparent" stroke-width="28" />
+            <rect x="282" y="168" width="110" height="22" fill="transparent" />
+            <g filter="url(#glowCyanOut)">
+              <circle class="chair-dot" cx="256" cy="116" r="5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.6" />
+              <circle class="chair-dot" cx="256" cy="144" r="5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.6" />
+              <circle class="chair-dot" cx="256" cy="172" r="5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.6" />
+              <circle class="chair-dot" cx="304" cy="215" r="5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.6" />
+              <circle class="chair-dot" cx="336" cy="215" r="5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.6" />
+              <circle class="chair-dot" cx="368" cy="215" r="5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.6" />
+            </g>
+            <text x="336" y="182" text-anchor="middle" fill="#fce7f3" font-size="9" font-weight="800" letter-spacing="0.4">B2 • БАРНАЯ СТОЙКА</text>
+          </g>
+          <line x1="94" y1="226" x2="94" y2="250" stroke="rgba(34,211,238,0.28)" stroke-width="1.2" stroke-dasharray="3 3" />
+          <line x1="94" y1="306" x2="94" y2="332" stroke="rgba(34,211,238,0.28)" stroke-width="1.2" stroke-dasharray="3 3" />
+          <g id="node-T10" class="table-group" onclick="selectTable('T10')">
+            <g filter="url(#glowCyanOut)">
+              <circle class="chair-dot" cx="94" cy="166" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="134" cy="197" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="94" cy="228" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+            </g>
+            <rect class="zone-rect" x="63" y="175" width="62" height="44" rx="9" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanOut)" />
+            <text x="94" y="195" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">T10</text>
+            <text x="94" y="209" text-anchor="middle" fill="#bae6fd" font-size="8.4" font-weight="600">1–3 чел.</text>
+          </g>
+          <g id="node-T6" class="table-group" onclick="selectTable('T6')">
+            <g filter="url(#glowCyanOut)">
+              <circle class="chair-dot" cx="94" cy="252" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="54" cy="283" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="134" cy="283" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="94" cy="314" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+            </g>
+            <rect class="zone-rect" x="63" y="261" width="62" height="44" rx="9" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanOut)" />
+            <text x="94" y="281" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">T6</text>
+            <text x="94" y="295" text-anchor="middle" fill="#bae6fd" font-size="8.4" font-weight="600">1–4 чел.</text>
+          </g>
+          <g id="node-T7" class="table-group" onclick="selectTable('T7')">
+            <g filter="url(#glowCyanOut)">
+              <circle class="chair-dot" cx="192" cy="252" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="152" cy="283" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="232" cy="283" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="192" cy="314" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+            </g>
+            <rect class="zone-rect" x="161" y="261" width="62" height="44" rx="9" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanOut)" />
+            <text x="192" y="281" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">T7</text>
+            <text x="192" y="295" text-anchor="middle" fill="#bae6fd" font-size="8.4" font-weight="600">1–4 чел.</text>
+          </g>
+          <g id="node-T8" class="table-group" onclick="selectTable('T8')">
+            <g filter="url(#glowCyanOut)">
+              <circle class="chair-dot" cx="94" cy="336" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="54" cy="367" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="134" cy="367" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="94" cy="398" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+            </g>
+            <rect class="zone-rect" x="63" y="345" width="62" height="44" rx="9" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanOut)" />
+            <text x="94" y="365" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">T8</text>
+            <text x="94" y="379" text-anchor="middle" fill="#bae6fd" font-size="8.4" font-weight="600">1–4 чел.</text>
+          </g>
+          <g id="node-T9" class="table-group" onclick="selectTable('T9')">
+            <g filter="url(#glowCyanOut)">
+              <circle class="chair-dot" cx="192" cy="336" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="152" cy="367" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="232" cy="367" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+              <circle class="chair-dot" cx="192" cy="398" r="4.5" fill="#0b1628" stroke="#22d3ee" stroke-width="1.5" />
+            </g>
+            <rect class="zone-rect" x="161" y="345" width="62" height="44" rx="9" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanOut)" />
+            <text x="192" y="365" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">T9</text>
+            <text x="192" y="379" text-anchor="middle" fill="#bae6fd" font-size="8.4" font-weight="600">1–4 чел.</text>
+          </g>
+          <g style="filter: drop-shadow(0 0 8px #22d3ee);">
+            <circle cx="340" cy="335" r="56" fill="none" stroke="rgba(34,211,238,0.25)" stroke-width="8" />
+            <circle cx="340" cy="335" r="50" fill="#081626" stroke="#22d3ee" stroke-width="3" />
+            <circle cx="340" cy="335" r="38" fill="none" stroke="#67e8f9" stroke-width="1.4" stroke-dasharray="5 5" />
+            <circle cx="340" cy="306" r="3.5" fill="#a5f3fc" />
+            <text x="340" y="334" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" letter-spacing="0.8">ФОНТАН</text>
+            <text x="340" y="350" text-anchor="middle" fill="#67e8f9" font-size="7.2" font-weight="700" letter-spacing="0.2">АФРОДИТА · LED</text>
+          </g>
+          <g id="node-T11" class="table-group" onclick="selectTable('T11')">
+            <rect class="zone-rect" x="492" y="198" width="66" height="52" rx="10" fill="rgba(14,165,233,0.1)" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyanOut)" />
+            <text x="525" y="221" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">T11</text>
+            <text x="525" y="236" text-anchor="middle" fill="#bae6fd" font-size="8.8" font-weight="600">1–3 чел.</text>
+            <line class="sofa-line" x1="566" y1="200" x2="566" y2="248" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" filter="url(#glowCyanOut)" />
+          </g>
+          <g filter="url(#glowPinkOut)">
+            <path d="M 584 276 A 70 70 0 0 0 584 406" fill="rgba(168,85,247,0.16)" stroke="#a855f7" stroke-width="2.8" />
+          </g>
+          <text x="546" y="336" text-anchor="middle" fill="#fce7f3" font-size="10.5" font-weight="800" letter-spacing="0.8">СЦЕНА</text>
+          <text x="546" y="350" text-anchor="middle" fill="#d8b4fe" font-size="8.5" font-weight="700">LED</text>
+          <line x1="34" y1="436" x2="210" y2="436" stroke="#22c55e" stroke-width="3" stroke-linecap="round" />
+          <text x="122" y="454" text-anchor="middle" fill="#86efac" font-size="8.2" font-weight="800" letter-spacing="0.8">ЗЕЛЁНАЯ ЗОНА</text>
+          <line x1="238" y1="436" x2="362" y2="436" stroke="#22d3ee" stroke-width="3.2" stroke-linecap="round" filter="url(#glowCyanOut)" />
+          <text x="300" y="454" text-anchor="middle" fill="#67e8f9" font-size="8.5" font-weight="800" letter-spacing="0.8">ВХОД · УЛИЦА</text>
+          <line x1="390" y1="436" x2="566" y2="436" stroke="#22c55e" stroke-width="3" stroke-linecap="round" />
+          <text x="478" y="454" text-anchor="middle" fill="#86efac" font-size="8.2" font-weight="800" letter-spacing="0.8">ЗЕЛЁНАЯ ЗОНА</text>
+          <text x="300" y="478" text-anchor="middle" fill="#94a3b8" font-size="8.2" font-weight="700" letter-spacing="1.2">JL. CAMPLUNG TANDUK • SEMINYAK</text>
+        </svg>
+      </div>
+    </div>
+    <div class="chips-bar" id="chips-bar"></div>
+    <div class="booking-panel" id="book">
+      <div class="selected-header">
+        <div>
+          <span class="sel-badge" id="sel-zone-badge"></span>
+          <div class="sel-title" id="sel-title"></div>
+          <div class="sel-desc" id="sel-desc"></div>
+        </div>
+        <div class="sel-cap">
+          <div class="sel-cap-num" id="sel-cap-num"></div>
+          <div class="sel-cap-sub" id="sel-cap-sub"></div>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="guest-count">Гостей</label>
+          <select id="guest-count" onchange="updatePreview()"></select>
+          <p class="more-hint" id="guest-more" hidden></p>
+        </div>
+        <div class="field">
+          <label for="book-time">Время (работаем 15:00–03:00)</label>
+          <select id="book-time" onchange="updatePreview()"><option value="15:00">15:00</option><option value="16:00">16:00</option><option value="17:00">17:00</option><option value="18:00">18:00</option><option value="19:00">19:00</option><option value="20:00">20:00</option><option value="21:00">21:00</option><option value="22:00">22:00</option><option value="23:00">23:00</option><option value="00:00">00:00</option><option value="01:00">01:00</option><option value="02:00">02:00</option></select>
+        </div>
+        <div class="field field-full">
+          <label for="book-date">Дата</label>
+          <input type="date" id="book-date" onchange="updatePreview()" />
+        </div>
+        <div class="field">
+          <label for="guest-name">Имя (по желанию)</label>
+          <input type="text" id="guest-name" maxlength="60" autocomplete="name" placeholder="например, Алекс" oninput="updatePreview()" />
+        </div>
+        <div class="field">
+          <label for="guest-phone">Телефон (по желанию)</label>
+          <input type="tel" id="guest-phone" maxlength="30" inputmode="tel" autocomplete="tel" placeholder="+62…" dir="ltr" oninput="updatePreview()" />
+        </div>
+        <div class="field field-full">
+          <label for="guest-note">Пожелания (кальян, напитки, повод, сдвинуть столы)</label>
+          <input type="text" id="guest-note" maxlength="140" placeholder="например, 2 кальяна, день рождения" oninput="updatePreview()" />
+          <p class="field-hint">Большая компания? Команда сдвинет диваны и столы, чтобы все сидели вместе. Напишите, какие столы и сколько вас, например: «сдвинуть T6 и T7, нас 8».</p>
+        </div>
+      </div>
+      <button type="button" class="wa-btn" onclick="sendWhatsApp()">📲 Забронировать стол в WhatsApp</button>
+      <p class="wa-note">Откроется WhatsApp с готовой заявкой на английском, чтобы команда сразу её поняла: просто нажмите «Отправить». Команда подтвердит стол в чате.</p>
+      <div class="preview-label">Сообщение команде (на английском)</div>
+      <div class="preview-box" id="wa-preview" dir="ltr"></div>
+    </div>
+    <div class="foot"><a href="/ru/menu/seminyak/">Меню Семиньяка →</a><a href="/ru/">← На главную</a></div>
+  </div>
+  <script>
+const D = {"tables": {"Z1": {"zone": "indoor", "min": 1, "max": 6, "title": "У танцпола", "desc": "Диванная зона в центре зала, рядом с танцполом и большим экраном. Два дивана друг напротив друга.", "cap": "до 6 чел.", "sub": "2 дивана", "team": "By the dance floor"}, "Z2": {"zone": "indoor", "min": 1, "max": 6, "title": "У кухни", "desc": "Диванная зона в среднем ряду, у стеклянной стены кухни. Два дивана друг напротив друга.", "cap": "до 6 чел.", "sub": "2 дивана", "team": "By the kitchen"}, "Z3": {"zone": "indoor", "min": 1, "max": 6, "title": "Дальний угол", "desc": "Диванная зона в дальнем углу зала, чуть в стороне от танцпола. Два дивана друг напротив друга.", "cap": "до 6 чел.", "sub": "2 дивана", "team": "Far corner"}, "Z4": {"zone": "indoor", "min": 1, "max": 3, "title": "Уютный стол на троих", "desc": "Небольшой стол с диваном вдоль стены, на одного–трёх гостей.", "cap": "до 3 чел.", "sub": "1 диван", "team": "Cosy table for three"}, "Z5": {"zone": "indoor", "min": 1, "max": 6, "title": "У панорамных окон", "desc": "Диванная зона у панорамных окон, недалеко от входа. Два дивана друг напротив друга.", "cap": "до 6 чел.", "sub": "2 дивана", "team": "By the panoramic windows"}, "B1": {"zone": "indoor", "min": 1, "max": 15, "title": "Неоновый бар", "desc": "Места на барных стульях у изогнутой неоновой стойки, у входа в зал. До 15 гостей у стойки.", "cap": "до 15 чел.", "sub": "барные стулья", "team": "Neon bar"}, "T10": {"zone": "outdoor", "min": 1, "max": 3, "title": "У чил-зоны", "desc": "Стол до трёх гостей рядом с чил-зоной и зоной ожидания, у дерева.", "cap": "до 3 чел.", "sub": "3 места", "team": "By the chill zone"}, "T6": {"zone": "outdoor", "min": 1, "max": 4, "title": "Левый ряд", "desc": "Стол на четверых в левом ряду террасы.", "cap": "до 4 чел.", "sub": "4 места", "team": "Left row"}, "T7": {"zone": "outdoor", "min": 1, "max": 4, "title": "У фонтана", "desc": "Стол на четверых рядом с T6, напротив фонтана.", "cap": "до 4 чел.", "sub": "4 места", "team": "Near the fountain"}, "T8": {"zone": "outdoor", "min": 1, "max": 4, "title": "Нижний ряд", "desc": "Стол на четверых в ряду ближе к зелёной зоне.", "cap": "до 4 чел.", "sub": "4 места", "team": "Front row"}, "T9": {"zone": "outdoor", "min": 1, "max": 4, "title": "У входа с улицы", "desc": "Стол на четверых рядом с T8, ближе к входу с улицы и фонтану.", "cap": "до 4 чел.", "sub": "4 места", "team": "By the street entrance"}, "T11": {"zone": "outdoor", "min": 1, "max": 3, "title": "У сцены", "desc": "Стол до трёх гостей с диваном у правой стены, рядом со сценой LED.", "cap": "до 3 чел.", "sub": "1 диван", "team": "By the stage"}, "B2": {"zone": "outdoor", "min": 1, "max": 6, "title": "Бар на террасе", "desc": "Места на барных стульях у Г-образной стойки, между двумя дверями. До 6 гостей.", "cap": "до 6 чел.", "sub": "барные стулья", "team": "Terrace bar"}}, "s": {"zoneIn": "ЗАЛ", "zoneOut": "ТЕРРАСА", "tableWord": "Стол", "more": "Этот стол до {n} чел. Для большей компании сдвинем столы: напишите в пожеланиях, какие."}, "m": {"hi": "Hi! I'd like to book a table at HWS & Darkside Seminyak.", "table": "Table", "hall": "Hall", "terrace": "Terrace", "date": "Date", "time": "Time", "guests": "Guests", "name": "Name", "phone": "Phone", "note": "Wishes", "loc": "en-GB", "join": "more than this table seats: please join tables"}, "venue": "seminyak", "wa": "6282314750132", "nye": "6282274075007", "def": "Z1", "maxg": 30};
+const T = D.tables;
+let selected = null, zone = 'indoor';
+const $ = id => document.getElementById(id);
+const BALI_TODAY = (() => { try { return new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Makassar'}).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } })();
+function switchZone(z) {
+  zone = z === 'outdoor' ? 'outdoor' : 'indoor';
+  $('svg-indoor').classList.toggle('hidden', zone !== 'indoor');
+  $('svg-outdoor').classList.toggle('hidden', zone !== 'outdoor');
+  $('tab-indoor').classList.toggle('active', zone === 'indoor');
+  $('tab-outdoor').classList.toggle('active', zone === 'outdoor');
+  renderChips();
+  if (!selected || T[selected].zone !== zone) selectTable(Object.keys(T).find(k => T[k].zone === zone), true);
+}
+function goZone(z) {
+  switchZone(z);
+  const tabs = document.querySelector('.tabs');
+  if (tabs && tabs.getBoundingClientRect().top < 0) tabs.scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+function renderChips() {
+  const bar = $('chips-bar'); bar.innerHTML = '';
+  Object.keys(T).filter(k => T[k].zone === zone).forEach(k => {
+    const b = document.createElement('button'); b.type = 'button';
+    b.className = 'chip' + (k === selected ? ' active' : '');
+    b.textContent = k + ' · ' + T[k].title; b.onclick = () => selectTable(k);
+    bar.appendChild(b);
+  });
+}
+function selectTable(id) {
+  if (!T[id]) return;
+  const t = T[id]; selected = id;
+  if (window.hwsTrack) hwsTrack('table_select', {venue: D.venue, table: id});
+  if (t.zone !== zone) { zone = t.zone; switchZone(zone); }
+  document.querySelectorAll('.table-group').forEach(el => el.classList.toggle('selected', el.id === 'node-' + id));
+  $('sel-zone-badge').textContent = t.zone === 'indoor' ? D.s.zoneIn : D.s.zoneOut;
+  $('sel-title').textContent = D.s.tableWord + ' ' + id + ' · ' + t.title;
+  $('sel-desc').textContent = t.desc;
+  $('sel-cap-num').textContent = t.cap; $('sel-cap-sub').textContent = t.sub;
+  const g = $('guest-count'), prev = parseInt(g.value, 10) || 2; g.innerHTML = '';
+  for (let i = t.min; i <= D.maxg; i++) { const o = document.createElement('option'); o.value = o.textContent = String(i); g.appendChild(o); }
+  g.value = String(Math.min(Math.max(prev, t.min), D.maxg));
+  renderChips(); updatePreview();
+}
+function fmtDate(d) { if (!d) return '-'; try { return new Date(d + 'T12:00:00Z').toLocaleDateString(D.m.loc, {weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); } catch (e) { return d; } }
+function buildMessage() {
+  const t = T[selected], m = D.m, v = id => $(id).value.trim().slice(0, 140);
+  const lines = [m.hi,
+    m.table + ': ' + selected + ' · ' + (t.zone === 'indoor' ? m.hall : m.terrace) + ' · ' + t.team,
+    m.date + ': ' + fmtDate($('book-date').value), m.time + ': ' + $('book-time').value,
+    m.guests + ': ' + $('guest-count').value + (tooMany() ? ' (' + m.join + ')' : '')];
+  if (v('guest-name')) lines.push(m.name + ': ' + v('guest-name'));
+  if (v('guest-phone')) lines.push(m.phone + ': ' + v('guest-phone'));
+  if (v('guest-note')) lines.push(m.note + ': ' + v('guest-note'));
+  return lines.join('\n');
+}
+function tooMany() { return selected && (parseInt($('guest-count').value, 10) || 0) > T[selected].max; }
+function updatePreview() {
+  if (!selected) return;
+  const h = $('guest-more'), over = tooMany();
+  h.hidden = !over; if (over) h.textContent = D.s.more.replace('{n}', T[selected].max);
+  $('wa-preview').textContent = buildMessage();
+}
+function sendWhatsApp() {
+  let num = D.wa;
+  if ($('book-date').value === '2026-12-31') num = D.nye; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
+  const url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(buildMessage());
+  if (window.hwsTrack) hwsTrack('booking_whatsapp', {venue: D.venue, method: 'table_plan', table: selected, guests: $('guest-count').value});
+  const w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
+}
+document.querySelectorAll('.zone-link').forEach(g => g.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goZone(g.id === 'go-hall' ? 'indoor' : 'outdoor'); } }));
+document.querySelectorAll('.table-group').forEach(g => { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button');
+  g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectTable(g.id.replace('node-', '')); } }); });
+const di = $('book-date'); di.min = BALI_TODAY; di.value = BALI_TODAY;
+$('book-time').value = '20:00';
+const want = (location.hash || '').replace('#', '').toUpperCase();
+selected = null; switchZone(T[want] ? T[want].zone : 'indoor'); selectTable(T[want] ? want : D.def, true);
+</script>
+</body>
+</html>

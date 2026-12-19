@@ -558,7 +558,7 @@ var s=document.createElement('script');s.async=true;s.src='https://www.googletag
         <figure><img src="/photos/sem-sign.webp" srcset="/photos/sem-sign-m.webp 700w, /photos/sem-sign.webp 1100w" sizes="(max-width:560px) 100vw, 600px" alt="HWS x Darkside Indonesia lion sign lit at night on the street in Seminyak" loading="lazy" width="1100" height="1467"><figcaption data-t="sem.cap4">Look for the lion sign</figcaption></figure>
         <figure><img src="/photos/sem-hall.webp" srcset="/photos/sem-hall-m.webp 600w, /photos/sem-hall.webp 655w" sizes="(max-width:560px) 100vw, 600px" alt="Lounge hall with grey sofas, arches and hookah logos on the columns" loading="lazy" width="655" height="873"><figcaption data-t="sem.cap5">The lounge hall</figcaption></figure>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px"><a class="btn hot" href="https://wa.me/6282314750132" target="_blank" rel="noopener" data-bk="Seminyak" data-t="sem.book">Book in Seminyak ↗</a><a class="btn" href="https://maps.app.goo.gl/yQwFXuYr5A3mQApJ8" target="_blank" rel="noopener" data-t="sem.map">Seminyak on Google Maps ↗</a><a class="btn" href="/menu/seminyak/" data-kmenu data-t="sem.kitchen">Seminyak menu →</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px"><a class="btn hot" href="/book/seminyak/" data-splan data-t="sem.book">Choose your table in Seminyak →</a><a class="btn" href="https://maps.app.goo.gl/yQwFXuYr5A3mQApJ8" target="_blank" rel="noopener" data-t="sem.map">Seminyak on Google Maps ↗</a><a class="btn" href="/menu/seminyak/" data-kmenu data-t="sem.kitchen">Seminyak menu →</a></div>
     </div>
   </section>
 
@@ -700,7 +700,7 @@ var s=document.createElement('script');s.async=true;s.src='https://www.googletag
   </div>
 </footer>
 
-<script src="/i18n.js?v=20261219a"></script>
+<script src="/i18n.js?v=20261220a"></script>
 <script src="/articles.js"></script>
 <script>
 (()=>{
@@ -776,7 +776,7 @@ function sendBooking(f,loc){const g=k=>String(f.get(k)||'').trim().slice(0,60);
   if(window.hwsTrack)hwsTrack('booking_whatsapp',{venue:loc==='Seminyak'?'seminyak':'kuta',method:'short_form',guests:g('guests')});
   const w=window.open(url,'_blank');if(w){try{w.opener=null}catch(_){}}else location.href=url}
 const bks=document.getElementById('bks'),bksForm=document.getElementById('bks-form');let bksLoc='Kuta',bksFrom=null;
-function openBk(loc){if(loc!=='Seminyak'){location.href=(LANG==='en'?'':'/'+LANG)+'/book/kuta/';return} /* Kuta: table plan page (12.12.2026) */
+function openBk(loc){location.href=(LANG==='en'?'':'/'+LANG)+'/book/'+(loc==='Seminyak'?'seminyak':'kuta')+'/';return; /* both lounges: table plan pages (Kuta 12.12.2026, Seminyak 20.12.2026); the short form below is no longer opened */
   bksLoc=loc==='Seminyak'?'Seminyak':'Kuta';document.getElementById('bks-h').textContent=T(bksLoc==='Seminyak'?'amen.sem':'amen.kuta');
   bksFrom=document.activeElement;bks.hidden=false;document.documentElement.classList.add('bks-open');bksForm.scrollTop=0;bksForm.focus({preventScroll:true})}
 function closeBk(){if(bks.hidden)return;bks.hidden=true;document.documentElement.classList.remove('bks-open');if(bksFrom&&bksFrom.focus)try{bksFrom.focus({preventScroll:true})}catch(_){}}
@@ -854,6 +854,7 @@ function setLang(l){if(!I18N[l])l='en';LANG=l;const d=I18N[l];
   document.querySelectorAll('[data-kmenu]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/seminyak/');
   document.querySelectorAll('[data-kmk]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/kuta/');
   document.querySelectorAll('[data-kplan]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/book/kuta/');
+  document.querySelectorAll('[data-splan]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/book/seminyak/');
   document.querySelectorAll('[data-nyeimg]').forEach(i=>{const b='/photos/nye-sets-'+l;i.src=b+'.webp';i.srcset=b+'-m.webp 540w, '+b+'.webp 1080w'});
   document.querySelectorAll('[data-nyewa]').forEach(a=>a.href='https://wa.me/6282274075007?text='+encodeURIComponent((l==='id'?I18N.id:I18N.en)['nye.msg']));
   document.querySelectorAll('[data-nyemenu]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/seminyak/#nye');

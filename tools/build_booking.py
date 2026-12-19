@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build the table-plan booking pages: /book/kuta/ and /<lang>/book/kuta/.
+"""Build the table-plan booking pages: /book/<venue>/ and /<lang>/book/<venue>/ for Kuta and Seminyak.
 
-Source: tools/booking/kuta.tpl.html (floor plan drawn by Gemini, 12.12.2026, made multilingual)
-and content/booking/kuta.json (texts in 7 languages, tables, WhatsApp numbers).
+Source per venue: tools/booking/<venue>.tpl.html (floor plan drawn by Gemini: Kuta 12.12.2026, Seminyak 20.12.2026,
+made multilingual) and content/booking/<venue>.json (texts in 7 languages, tables, WhatsApp numbers).
 The page speaks the guest's language; the WhatsApp message to the team is English
 (Indonesian on the Indonesian page). Run: python3 tools/build_booking.py
 """
@@ -18,10 +18,10 @@ TIMES = ["15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00",
 
 # English / Indonesian words for the message to the team
 MSG = {
-    "en": {"hi": "Hi! I'd like to book a table at HWS & Darkside Kuta.", "table": "Table", "hall": "Hall", "terrace": "Terrace",
+    "en": {"hi": "Hi! I'd like to book a table at HWS & Darkside {v}.", "table": "Table", "hall": "Hall", "terrace": "Terrace",
            "date": "Date", "time": "Time", "guests": "Guests", "name": "Name", "phone": "Phone", "note": "Wishes", "loc": "en-GB",
            "join": "more than this table seats: please join tables"},
-    "id": {"hi": "Halo! Saya mau pesan meja di HWS & Darkside Kuta.", "table": "Meja", "hall": "Ruangan", "terrace": "Teras",
+    "id": {"hi": "Halo! Saya mau pesan meja di HWS & Darkside {v}.", "table": "Meja", "hall": "Ruangan", "terrace": "Teras",
            "date": "Tanggal", "time": "Jam", "guests": "Tamu", "name": "Nama", "phone": "Telepon", "note": "Permintaan", "loc": "id-ID",
            "join": "lebih dari kapasitas meja ini: mohon gabungkan meja"},
 }
@@ -58,7 +58,7 @@ function renderChips() {
 function selectTable(id) {
   if (!T[id]) return;
   const t = T[id]; selected = id;
-  if (window.hwsTrack) hwsTrack('table_select', {venue: 'kuta', table: id});
+  if (window.hwsTrack) hwsTrack('table_select', {venue: D.venue, table: id});
   if (t.zone !== zone) { zone = t.zone; switchZone(zone); }
   document.querySelectorAll('.table-group').forEach(el => el.classList.toggle('selected', el.id === 'node-' + id));
   $('sel-zone-badge').textContent = t.zone === 'indoor' ? D.s.zoneIn : D.s.zoneOut;
@@ -93,7 +93,7 @@ function sendWhatsApp() {
   let num = D.wa;
   if ($('book-date').value === '2026-12-31') num = D.nye; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
   const url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(buildMessage());
-  if (window.hwsTrack) hwsTrack('booking_whatsapp', {venue: 'kuta', method: 'table_plan', table: selected, guests: $('guest-count').value});
+  if (window.hwsTrack) hwsTrack('booking_whatsapp', {venue: D.venue, method: 'table_plan', table: selected, guests: $('guest-count').value});
   const w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
 }
 document.querySelectorAll('.zone-link').forEach(g => g.addEventListener('keydown', e => {
@@ -111,11 +111,22 @@ def url(lang, path):
     return ("" if lang == "en" else "/" + lang) + path
 
 
+VENUES = ("kuta", "seminyak")
+
+
 def main():
-    data = json.load(open(os.path.join(ROOT, "content/booking/kuta.json"), encoding="utf-8"))
-    tpl = open(os.path.join(ROOT, "tools/booking/kuta.tpl.html"), encoding="utf-8").read()
+    paths = []
+    for venue in VENUES:
+        build(venue)
+        paths.append(f"/book/{venue}/")
+    sitemap(paths)
+
+
+def build(venue):
+    data = json.load(open(os.path.join(ROOT, f"content/booking/{venue}.json"), encoding="utf-8"))
+    tpl = open(os.path.join(ROOT, f"tools/booking/{venue}.tpl.html"), encoding="utf-8").read()
     S = data["strings"]
-    path = "/book/kuta/"
+    path = f"/book/{venue}/"
     for lang in LANGS:
         s = {k: v[lang] for k, v in S.items()}
         team = "id" if lang == "id" else "en"
@@ -123,7 +134,8 @@ def main():
         for tid, t in data["tables"].items():
             tables[tid] = {"zone": t["zone"], "min": t["min"], "max": t["max"], "title": t["title"][lang], "desc": t["desc"][lang],
                            "cap": S[t["cap"]][lang], "sub": S[t["sub"]][lang], "team": t["title"][team]}
-        js_data = {"tables": tables, "s": {k: s[k] for k in ("zoneIn", "zoneOut", "tableWord", "more")}, "m": MSG[team],
+        m = dict(MSG[team], hi=MSG[team]["hi"].format(v=data["venue"]))
+        js_data = {"tables": tables, "s": {k: s[k] for k in ("zoneIn", "zoneOut", "tableWord", "more")}, "m": m, "venue": venue,
                    "wa": data["whatsapp"], "nye": data["nye_whatsapp"], "def": data["default_table"], "maxg": MAX_GUESTS}
         script = SCRIPT.replace("__DATA__", json.dumps(js_data, ensure_ascii=False).replace("</", "<\\/"))
         langs = "".join(f'<a href="{url(l, path)}"{" class=\"on\"" if l == lang else ""} hreflang="{HREFLANG.get(l, l)}" lang="{l}">{LANG_LABEL[l]}</a>' for l in LANGS)
@@ -132,30 +144,32 @@ def main():
         times = "".join(f'<option value="{t}">{t}</option>' for t in TIMES)
         fill = {k: html.escape(v, quote=True) for k, v in s.items()}
         fill.update({"lang": lang, "dir": "rtl" if lang == "ar" else "ltr", "canonical": SITE + url(lang, path), "hreflang": hreflang,
-                     "langs": langs, "home": url(lang, "/") , "menuUrl": url(lang, "/menu/kuta/"), "times": times, "script": script})
+                     "langs": langs, "home": url(lang, "/"), "menuUrl": url(lang, f"/menu/{venue}/"), "kutaUrl": url(lang, "/book/kuta/"), "semUrl": url(lang, "/book/seminyak/"),
+                     "times": times, "script": script})
         out = tpl
         for k, v in fill.items():
             out = out.replace("{{" + k + "}}", v)
         left = [p for p in out.split("{{")[1:]]
         if left:
-            sys.exit(f"{lang}: unfilled placeholders: " + ", ".join(p.split('}}')[0] for p in left[:5]))
+            sys.exit(f"{venue} {lang}: unfilled placeholders: " + ", ".join(p.split('}}')[0] for p in left[:5]))
         d = os.path.join(ROOT, url(lang, path).lstrip("/"))
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(out)
-    sitemap(path)
-    print(f"OK: booking plan, Kuta, {len(data['tables'])} tables x {len(LANGS)} languages")
+    print(f"OK: booking plan, {data['venue']}, {len(data['tables'])} tables x {len(LANGS)} languages")
 
 
-def sitemap(path):
+def sitemap(paths):
     """Replace the /book/ entries of sitemap.xml, keep everything else."""
     import datetime, re
     p = os.path.join(ROOT, "sitemap.xml")
     sm = open(p, encoding="utf-8").read()
     sm = re.sub(r"\s*<url><loc>[^<]*/book/[^<]*</loc>.*?</url>", "", sm, flags=re.S)
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-    alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{HREFLANG.get(l, l)}" href="{SITE}{url(l, path)}"/>' for l in LANGS)
-    alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{path}"/>'
-    block = "".join(f"\n  <url><loc>{SITE}{url(l, path)}</loc><lastmod>{today}</lastmod>{alts}\n  </url>" for l in LANGS)
+    block = ""
+    for path in paths:
+        alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{HREFLANG.get(l, l)}" href="{SITE}{url(l, path)}"/>' for l in LANGS)
+        alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{path}"/>'
+        block += "".join(f"\n  <url><loc>{SITE}{url(l, path)}</loc><lastmod>{today}</lastmod>{alts}\n  </url>" for l in LANGS)
     sm = sm.replace("\n</urlset>", block + "\n</urlset>")
     open(p, "w", encoding="utf-8").write(sm)
 

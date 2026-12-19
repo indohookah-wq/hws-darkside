@@ -422,31 +422,31 @@ ja: {
       "sem.intro": "Behind the lion sign on Jl. Camplung Tanduk sits a Santorini-style courtyard: a white fountain in the fog, pink shutters, a blue balcony and a round neon bar. The same Darkside bowls and the same crew spirit as in Kuta, plus an open-air courtyard for warm nights.",
       "sem.rating": "★ 5.0 on Google", "sem.f2": "Courtyard · Neon bar",
       "sem.cap1": "The courtyard after dark", "sem.cap2": "Fountain in the courtyard", "sem.cap3": "The round neon bar", "sem.cap4": "Look for the lion sign", "sem.cap5": "The lounge hall",
-      "sem.book": "Book in Seminyak ↗", "sem.map": "Seminyak on Google Maps ↗" },
+      "sem.book": "Choose your table in Seminyak →", "sem.map": "Seminyak on Google Maps ↗" },
     ru: { "nav.lounge": "Кута", "nav.seminyak": "Семиньяк", "lounge.kicker": "Кута",
       "sem.kicker": "Семиньяк", "sem.title": "Вторая <em>дверь</em>",
       "sem.intro": "За вывеской со львом на Jl. Camplung Tanduk — дворик в стиле Санторини: белый фонтан в тумане, розовые ставни, синий балкон и круглый неоновый бар. Те же чаши Darkside и та же команда по духу, что в Куте, плюс открытый дворик для тёплых вечеров.",
       "sem.rating": "★ 5,0 в Google", "sem.f2": "Дворик · неоновый бар",
       "sem.cap1": "Дворик вечером", "sem.cap2": "Фонтан во дворике", "sem.cap3": "Круглый неоновый бар", "sem.cap4": "Ищи вывеску со львом", "sem.cap5": "Лаунж-зал",
-      "sem.book": "Бронь в Семиньяке ↗", "sem.map": "Семиньяк на Google Картах ↗" },
+      "sem.book": "Выбрать стол в Семиньяке →", "sem.map": "Семиньяк на Google Картах ↗" },
     zh: { "nav.lounge": "库塔", "nav.seminyak": "水明漾", "lounge.kicker": "库塔",
       "sem.kicker": "水明漾", "sem.title": "第二扇<em>门</em>",
       "sem.intro": "在 Jl. Camplung Tanduk 的狮子招牌后面，是一座圣托里尼风格的庭院：雾气中的白色喷泉、粉色百叶窗、蓝色阳台和一座圆形霓虹吧台。与库塔一样的 Darkside 烟锅和团队氛围，还有适合温暖夜晚的露天庭院。",
       "sem.rating": "★ 5.0 · Google 评分", "sem.f2": "庭院 · 霓虹吧台",
       "sem.cap1": "夜晚的庭院", "sem.cap2": "庭院里的喷泉", "sem.cap3": "圆形霓虹吧台", "sem.cap4": "找狮子招牌", "sem.cap5": "休闲大厅",
-      "sem.book": "预订水明漾店 ↗", "sem.map": "在 Google 地图查看水明漾店 ↗" },
+      "sem.book": "在水明漾店选座 →", "sem.map": "在 Google 地图查看水明漾店 ↗" },
     ar: { "nav.lounge": "كوتا", "nav.seminyak": "سيمينياك", "lounge.kicker": "كوتا",
       "sem.kicker": "سيمينياك", "sem.title": "الباب <em>الثاني</em>",
       "sem.intro": "خلف لافتة الأسد في شارع Jl. Camplung Tanduk يوجد فناء على طراز سانتوريني: نافورة بيضاء وسط الضباب، ونوافذ وردية، وشرفة زرقاء، وبار دائري بإضاءة نيون. رؤوس Darkside نفسها وروح الفريق نفسها كما في كوتا، مع فناء مفتوح للأمسيات الدافئة.",
       "sem.rating": "★ 5.0 على Google", "sem.f2": "فناء · بار نيون",
       "sem.cap1": "الفناء بعد الغروب", "sem.cap2": "النافورة في الفناء", "sem.cap3": "البار الدائري بإضاءة النيون", "sem.cap4": "ابحث عن لافتة الأسد", "sem.cap5": "صالة الجلوس",
-      "sem.book": "احجز في سيمينياك ↗", "sem.map": "سيمينياك على خرائط Google ↗" },
+      "sem.book": "اختر طاولتك في سيمينياك ←", "sem.map": "سيمينياك على خرائط Google ↗" },
     ja: { "nav.lounge": "クタ", "nav.seminyak": "スミニャック", "lounge.kicker": "クタ",
       "sem.kicker": "スミニャック", "sem.title": "もうひとつの<em>扉</em>",
       "sem.intro": "Jl. Camplung Tanduk のライオンの看板の奥には、サントリーニ風の中庭。霧の中の白い噴水、ピンクのよろい戸、青いバルコニー、そして円形のネオンバー。クタと同じDarksideのボウルとスタッフの雰囲気に、暖かい夜にぴったりのオープンエアの中庭が加わります。",
       "sem.rating": "★ 5.0 · Google評価", "sem.f2": "中庭 · ネオンバー",
       "sem.cap1": "夜の中庭", "sem.cap2": "中庭の噴水", "sem.cap3": "円形のネオンバー", "sem.cap4": "ライオンの看板が目印", "sem.cap5": "ラウンジホール",
-      "sem.book": "スミニャック店を予約 ↗", "sem.map": "Googleマップでスミニャック店 ↗" }
+      "sem.book": "スミニャック店で席を選ぶ →", "sem.map": "Googleマップでスミニャック店 ↗" }
   };
   for (const l in X) Object.assign(window.I18N[l], X[l]);
 })();
@@ -608,7 +608,7 @@ ja: {
       "sem.cap3": "Bar neon bundar",
       "sem.cap4": "Cari papan bergambar singa",
       "sem.cap5": "Ruang lounge",
-      "sem.book": "Pesan di Seminyak ↗",
+      "sem.book": "Pilih meja di Seminyak →",
       "sem.map": "Seminyak di Google Maps ↗"
     },
     fr: {
@@ -753,7 +753,7 @@ ja: {
       "sem.cap3": "Le bar rond en néon",
       "sem.cap4": "Cherchez l'enseigne au lion",
       "sem.cap5": "La salle du lounge",
-      "sem.book": "Réserver à Seminyak ↗",
+      "sem.book": "Choisir sa table à Seminyak →",
       "sem.map": "Seminyak sur Google Maps ↗"
     }
   };

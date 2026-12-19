@@ -1,0 +1,839 @@
+{
+ "venue": "Seminyak",
+ "whatsapp": "6282314750132",
+ "nye_whatsapp": "6282274075007",
+ "default_table": "Z1",
+ "strings": {
+  "back": {
+   "en": "← Main page",
+   "id": "← Beranda",
+   "ru": "← На главную",
+   "fr": "← Accueil",
+   "zh": "← 返回首页",
+   "ja": "← トップへ",
+   "ar": "→ الصفحة الرئيسية"
+  },
+  "menu": {
+   "en": "Seminyak menu →",
+   "id": "Menu Seminyak →",
+   "ru": "Меню Семиньяка →",
+   "fr": "Menu de Seminyak →",
+   "zh": "水明漾菜单 →",
+   "ja": "スミニャックのメニュー →",
+   "ar": "قائمة سيمينياك ←"
+  },
+  "hint": {
+   "en": "Tap a table on the plan to choose it",
+   "id": "Ketuk meja di denah untuk memilih",
+   "ru": "Нажмите на стол на схеме, чтобы выбрать",
+   "fr": "Touchez une table sur le plan pour la choisir",
+   "zh": "点击平面图上的桌子进行选择",
+   "ja": "見取り図のテーブルをタップして選択",
+   "ar": "اضغط على طاولة في المخطط لاختيارها"
+  },
+  "legTable": {
+   "en": "Table",
+   "id": "Meja",
+   "ru": "Стол",
+   "fr": "Table",
+   "zh": "桌位",
+   "ja": "テーブル",
+   "ar": "طاولة"
+  },
+  "legSel": {
+   "en": "Your choice",
+   "id": "Pilihanmu",
+   "ru": "Ваш выбор",
+   "fr": "Votre choix",
+   "zh": "已选",
+   "ja": "選択中",
+   "ar": "اختيارك"
+  },
+  "zoneIn": {
+   "en": "HALL",
+   "id": "RUANGAN",
+   "ru": "ЗАЛ",
+   "fr": "SALLE",
+   "zh": "室内",
+   "ja": "店内",
+   "ar": "القاعة"
+  },
+  "zoneOut": {
+   "en": "TERRACE",
+   "id": "TERAS",
+   "ru": "ТЕРРАСА",
+   "fr": "TERRASSE",
+   "zh": "露台",
+   "ja": "テラス",
+   "ar": "التراس"
+  },
+  "tableWord": {
+   "en": "Table",
+   "id": "Meja",
+   "ru": "Стол",
+   "fr": "Table",
+   "zh": "桌",
+   "ja": "テーブル",
+   "ar": "طاولة"
+  },
+  "fName": {
+   "en": "Your name (optional)",
+   "id": "Nama (opsional)",
+   "ru": "Имя (по желанию)",
+   "fr": "Nom (facultatif)",
+   "zh": "姓名（选填）",
+   "ja": "お名前（任意）",
+   "ar": "الاسم (اختياري)"
+  },
+  "phName": {
+   "en": "e.g. Alex",
+   "id": "mis. Alex",
+   "ru": "например, Алекс",
+   "fr": "ex. Alex",
+   "zh": "例如：Alex",
+   "ja": "例：Alex",
+   "ar": "مثلاً: Alex"
+  },
+  "fPhone": {
+   "en": "Phone (optional)",
+   "id": "Telepon (opsional)",
+   "ru": "Телефон (по желанию)",
+   "fr": "Téléphone (facultatif)",
+   "zh": "电话（选填）",
+   "ja": "電話番号（任意）",
+   "ar": "الهاتف (اختياري)"
+  },
+  "fGuests": {
+   "en": "Guests",
+   "id": "Tamu",
+   "ru": "Гостей",
+   "fr": "Personnes",
+   "zh": "人数",
+   "ja": "人数",
+   "ar": "عدد الضيوف"
+  },
+  "fDate": {
+   "en": "Date",
+   "id": "Tanggal",
+   "ru": "Дата",
+   "fr": "Date",
+   "zh": "日期",
+   "ja": "日付",
+   "ar": "التاريخ"
+  },
+  "fTime": {
+   "en": "Time (open 15:00–03:00)",
+   "id": "Jam (buka 15:00–03:00)",
+   "ru": "Время (работаем 15:00–03:00)",
+   "fr": "Heure (ouvert 15:00–03:00)",
+   "zh": "时间（营业 15:00–03:00）",
+   "ja": "時間（営業 15:00〜03:00）",
+   "ar": "الوقت (نفتح من 15:00 حتى 03:00)"
+  },
+  "fNote": {
+   "en": "Wishes (hookah, drinks, occasion, joining tables)",
+   "id": "Permintaan (shisha, minuman, acara, gabung meja)",
+   "ru": "Пожелания (кальян, напитки, повод, сдвинуть столы)",
+   "fr": "Souhaits (chicha, boissons, occasion, tables à réunir)",
+   "zh": "备注（水烟、饮品、场合、拼桌）",
+   "ja": "ご要望（シーシャ、ドリンク、記念日、テーブルの連結など）",
+   "ar": "طلبات (شيشة، مشروبات، مناسبة، ضمّ الطاولات)"
+  },
+  "phNote": {
+   "en": "e.g. 2 hookahs, a birthday",
+   "id": "mis. 2 shisha, ulang tahun",
+   "ru": "например, 2 кальяна, день рождения",
+   "fr": "ex. 2 chichas, un anniversaire",
+   "zh": "例如：2个水烟，过生日",
+   "ja": "例：シーシャ2台、誕生日",
+   "ar": "مثلاً: شيشتان، عيد ميلاد"
+  },
+  "btn": {
+   "en": "📲 Book this table on WhatsApp",
+   "id": "📲 Pesan meja ini lewat WhatsApp",
+   "ru": "📲 Забронировать стол в WhatsApp",
+   "fr": "📲 Réserver cette table sur WhatsApp",
+   "zh": "📲 通过 WhatsApp 预订此桌",
+   "ja": "📲 WhatsAppでこの席を予約",
+   "ar": "📲 احجز هذه الطاولة عبر واتساب"
+  },
+  "prevT": {
+   "en": "Your message to the team",
+   "id": "Pesan untuk tim",
+   "ru": "Сообщение команде (на английском)",
+   "fr": "Votre message à l'équipe (en anglais)",
+   "zh": "发给团队的消息（英文）",
+   "ja": "スタッフへのメッセージ（英語）",
+   "ar": "رسالتك إلى الفريق (بالإنجليزية)"
+  },
+  "note": {
+   "en": "WhatsApp opens with your request: just tap Send. The team confirms your table in the chat.",
+   "id": "WhatsApp terbuka dengan permintaanmu, tinggal tekan Kirim. Tim akan mengonfirmasi mejamu di chat.",
+   "ru": "Откроется WhatsApp с готовой заявкой на английском, чтобы команда сразу её поняла: просто нажмите «Отправить». Команда подтвердит стол в чате.",
+   "fr": "WhatsApp s'ouvre avec votre demande en anglais, pour que l'équipe la lise tout de suite : appuyez sur Envoyer. L'équipe confirme votre table dans le chat.",
+   "zh": "将打开 WhatsApp，预订请求已用英文写好，方便团队快速处理，点击发送即可。团队会在聊天中确认您的桌位。",
+   "ja": "予約リクエストはスタッフがすぐ読めるよう英語でWhatsAppに表示されます。送信を押すだけ。スタッフがチャットでお席を確定します。",
+   "ar": "يُفتح واتساب مع طلبك باللغة الإنجليزية ليفهمه الفريق فوراً، فقط اضغط إرسال. يؤكد الفريق طاولتك في المحادثة."
+  },
+  "more": {
+   "en": "This table seats up to {n}. For a bigger group we join tables: write which ones in your wishes.",
+   "id": "Meja ini muat sampai {n} orang. Untuk rombongan lebih besar kami gabungkan meja: tulis meja mana di permintaan.",
+   "ru": "Этот стол до {n} чел. Для большей компании сдвинем столы: напишите в пожеланиях, какие.",
+   "fr": "Cette table accueille jusqu'à {n} personnes. Pour un groupe plus grand, nous réunissons des tables : indiquez lesquelles dans vos souhaits.",
+   "zh": "这张桌最多坐{n}人。人数更多时我们会拼桌，请在备注中写明拼哪几张。",
+   "ja": "このテーブルは最大{n}名です。それ以上の場合はテーブルを連結します。ご要望欄にどのテーブルか書いてください。",
+   "ar": "تتسع هذه الطاولة حتى {n} أشخاص. للمجموعات الأكبر نضمّ الطاولات: اكتب أيها في الطلبات."
+  },
+  "title": {
+   "en": "Book a table · HWS & Darkside Seminyak",
+   "id": "Pesan meja · HWS & Darkside Seminyak",
+   "ru": "Бронь стола · HWS & Darkside Семиньяк",
+   "fr": "Réserver une table · HWS & Darkside Seminyak",
+   "zh": "预订座位 · HWS & Darkside 水明漾",
+   "ja": "テーブル予約 · HWS & Darkside スミニャック",
+   "ar": "احجز طاولة · HWS & Darkside سيمينياك"
+  },
+  "desc": {
+   "en": "Choose your table on the floor plan of HWS & Darkside Lounge Bar Seminyak and book it on WhatsApp in one tap. Hall and terrace, open daily 15:00–03:00.",
+   "id": "Pilih mejamu di denah HWS & Darkside Lounge Bar Seminyak dan pesan lewat WhatsApp sekali tekan. Ruangan dan teras, buka setiap hari 15:00–03:00.",
+   "ru": "Выберите стол на схеме HWS & Darkside Lounge Bar в Семиньяке и забронируйте его в WhatsApp в одно касание. Зал и терраса, каждый день 15:00–03:00.",
+   "fr": "Choisissez votre table sur le plan du HWS & Darkside Lounge Bar à Seminyak et réservez-la sur WhatsApp en un geste. Salle et terrasse, tous les jours 15:00–03:00.",
+   "zh": "在 HWS & Darkside Lounge Bar 水明漾店的平面图上选择座位，一键通过 WhatsApp 预订。室内和露台，每天 15:00–03:00 营业。",
+   "ja": "HWS & Darkside Lounge Bar スミニャック店の見取り図でお席を選び、WhatsAppでワンタップ予約。店内とテラス、毎日15:00〜03:00営業。",
+   "ar": "اختر طاولتك على مخطط HWS & Darkside Lounge Bar في سيمينياك واحجزها عبر واتساب بلمسة واحدة. القاعة والتراس، يومياً 15:00–03:00."
+  },
+  "brandsub": {
+   "en": "Jl. Camplung Tanduk · choose your table",
+   "id": "Jl. Camplung Tanduk · pilih mejamu",
+   "ru": "Jl. Camplung Tanduk · выберите стол",
+   "fr": "Jl. Camplung Tanduk · choisissez votre table",
+   "zh": "Jl. Camplung Tanduk · 选择座位",
+   "ja": "Jl. Camplung Tanduk · お席を選ぶ",
+   "ar": "Jl. Camplung Tanduk · اختر طاولتك"
+  },
+  "tabIn": {
+   "en": "🛋️ Hall (inside) · 5 tables + bar",
+   "id": "🛋️ Ruangan (dalam) · 5 meja + bar",
+   "ru": "🛋️ Зал (внутри) · 5 столов + бар",
+   "fr": "🛋️ Salle (intérieur) · 5 tables + bar",
+   "zh": "🛋️ 室内大厅 · 5张桌 + 吧台",
+   "ja": "🛋️ 店内 · 5卓＋バー",
+   "ar": "🛋️ القاعة (داخل) · 5 طاولات + بار"
+  },
+  "tabOut": {
+   "en": "🌴 Terrace (outside) · 6 tables + bar",
+   "id": "🌴 Teras (luar) · 6 meja + bar",
+   "ru": "🌴 Терраса (улица) · 6 столов + бар",
+   "fr": "🌴 Terrasse (extérieur) · 6 tables + bar",
+   "zh": "🌴 户外露台 · 6张桌 + 吧台",
+   "ja": "🌴 テラス · 6卓＋バー",
+   "ar": "🌴 التراس (خارج) · 6 طاولات + بار"
+  },
+  "noteHint": {
+   "en": "Big group? The team moves sofas and tables together so everyone sits as one group. Write which tables and how many of you, e.g. “join T6 and T7, we are 8”.",
+   "id": "Rombongan besar? Tim akan menggabungkan sofa dan meja supaya semua bisa duduk bersama. Tulis meja mana dan berapa orang, misalnya: “gabung T6 dan T7, kami 8 orang”.",
+   "ru": "Большая компания? Команда сдвинет диваны и столы, чтобы все сидели вместе. Напишите, какие столы и сколько вас, например: «сдвинуть T6 и T7, нас 8».",
+   "fr": "Un grand groupe ? L'équipe rapproche canapés et tables pour que tout le monde soit ensemble. Indiquez quelles tables et combien vous êtes, par ex. « réunir T6 et T7, nous sommes 8 ».",
+   "zh": "人多？团队会把沙发和桌子拼在一起，让大家坐在一起。请写明拼哪几张桌、共几人，例如：“拼T6和T7，共8人”。",
+   "ja": "大人数ですか？スタッフがソファとテーブルを寄せて、皆さんが一緒に座れるようにします。どのテーブルを何名で使うか書いてください。例：「T6とT7を連結、8名」",
+   "ar": "مجموعة كبيرة؟ يضمّ الفريق الكنبات والطاولات ليجلس الجميع معاً. اكتب أي الطاولات وكم عددكم، مثلاً: «ضمّ T6 وT7، نحن 8»."
+  },
+  "vKuta": {
+   "en": "Book Kuta →",
+   "id": "Pesan di Kuta →",
+   "ru": "Бронь в Куте →",
+   "fr": "Réserver Kuta →",
+   "zh": "预订库塔店 →",
+   "ja": "クタを予約 →",
+   "ar": "احجز في كوتا ←"
+  },
+  "s.glass": {
+   "en": "GLASS WALL · KITCHEN",
+   "id": "DINDING KACA · DAPUR",
+   "ru": "СТЕКЛО · КУХНЯ",
+   "fr": "VITRE · CUISINE",
+   "zh": "玻璃墙 · 厨房",
+   "ja": "ガラス壁・キッチン",
+   "ar": "جدار زجاجي · المطبخ"
+  },
+  "s.bigscreen": {
+   "en": "BIG SCREEN",
+   "id": "LAYAR BESAR",
+   "ru": "БОЛЬШОЙ ЭКРАН",
+   "fr": "GRAND ÉCRAN",
+   "zh": "大屏幕",
+   "ja": "大型スクリーン",
+   "ar": "شاشة كبيرة"
+  },
+  "s.dance": {
+   "en": "DANCE FLOOR",
+   "id": "LANTAI DANSA",
+   "ru": "ТАНЦПОЛ",
+   "fr": "PISTE DE DANSE",
+   "zh": "舞池",
+   "ja": "ダンスフロア",
+   "ar": "حلبة الرقص"
+  },
+  "s.neonbar": {
+   "en": "NEON BAR",
+   "id": "BAR NEON",
+   "ru": "БАР НЕОН",
+   "fr": "BAR NÉON",
+   "zh": "霓虹吧台",
+   "ja": "ネオンバー",
+   "ar": "بار النيون"
+  },
+  "s.pillar": {
+   "en": "PILLAR",
+   "id": "TIANG",
+   "ru": "СТОЛБ",
+   "fr": "PILIER",
+   "zh": "柱子",
+   "ja": "柱",
+   "ar": "عمود"
+  },
+  "s.entrance": {
+   "en": "ENTRANCE",
+   "id": "PINTU",
+   "ru": "ВХОД",
+   "fr": "ENTRÉE",
+   "zh": "入口",
+   "ja": "入口",
+   "ar": "مدخل"
+  },
+  "s.windows": {
+   "en": "PANORAMIC WINDOWS",
+   "id": "JENDELA PANORAMA",
+   "ru": "ПАНОРАМНОЕ ОСТЕКЛЕНИЕ",
+   "fr": "BAIES VITRÉES",
+   "zh": "全景落地窗",
+   "ja": "パノラマウィンドウ",
+   "ar": "نوافذ بانورامية"
+  },
+  "s.wc": {
+   "en": "TOILET",
+   "id": "TOILET",
+   "ru": "ТУАЛЕТ",
+   "fr": "TOILETTES",
+   "zh": "洗手间",
+   "ja": "トイレ",
+   "ar": "الحمّام"
+  },
+  "s.chill": {
+   "en": "CHILL ZONE · WAITING",
+   "id": "AREA SANTAI · TUNGGU",
+   "ru": "ЧИЛ ЗОНА · ОЖИДАНИЕ",
+   "fr": "DÉTENTE · ATTENTE",
+   "zh": "休闲区 · 等候",
+   "ja": "チルエリア・待合",
+   "ar": "استرخاء · انتظار"
+  },
+  "s.tree": {
+   "en": "Tree",
+   "id": "Pohon",
+   "ru": "Дерево",
+   "fr": "Arbre",
+   "zh": "树",
+   "ja": "木",
+   "ar": "شجرة"
+  },
+  "s.bar": {
+   "en": "BAR COUNTER",
+   "id": "MEJA BAR",
+   "ru": "БАРНАЯ СТОЙКА",
+   "fr": "COMPTOIR",
+   "zh": "吧台",
+   "ja": "バーカウンター",
+   "ar": "البار"
+  },
+  "s.fountain": {
+   "en": "FOUNTAIN",
+   "id": "AIR MANCUR",
+   "ru": "ФОНТАН",
+   "fr": "FONTAINE",
+   "zh": "喷泉",
+   "ja": "噴水",
+   "ar": "النافورة"
+  },
+  "s.statue": {
+   "en": "APHRODITE · LED",
+   "id": "APHRODITE · LED",
+   "ru": "АФРОДИТА · LED",
+   "fr": "APHRODITE · LED",
+   "zh": "阿佛洛狄忒 · LED",
+   "ja": "アフロディーテ・LED",
+   "ar": "أفروديت · LED"
+  },
+  "s.stage": {
+   "en": "STAGE",
+   "id": "PANGGUNG",
+   "ru": "СЦЕНА",
+   "fr": "SCÈNE",
+   "zh": "舞台",
+   "ja": "ステージ",
+   "ar": "المسرح"
+  },
+  "s.green": {
+   "en": "GREEN ZONE",
+   "id": "AREA HIJAU",
+   "ru": "ЗЕЛЁНАЯ ЗОНА",
+   "fr": "ESPACE VERT",
+   "zh": "绿化区",
+   "ja": "グリーンエリア",
+   "ar": "منطقة خضراء"
+  },
+  "s.street": {
+   "en": "ENTRANCE · STREET",
+   "id": "PINTU · JALAN",
+   "ru": "ВХОД · УЛИЦА",
+   "fr": "ENTRÉE · RUE",
+   "zh": "入口 · 街道",
+   "ja": "入口・通り",
+   "ar": "المدخل · الشارع"
+  },
+  "s.c13": {
+   "en": "1–3 guests",
+   "id": "1–3 orang",
+   "ru": "1–3 чел.",
+   "fr": "1–3 pers.",
+   "zh": "1–3人",
+   "ja": "1〜3名",
+   "ar": "1–3 أشخاص"
+  },
+  "s.c14": {
+   "en": "1–4 guests",
+   "id": "1–4 orang",
+   "ru": "1–4 чел.",
+   "fr": "1–4 pers.",
+   "zh": "1–4人",
+   "ja": "1〜4名",
+   "ar": "1–4 أشخاص"
+  },
+  "s.c16": {
+   "en": "1–6 guests",
+   "id": "1–6 orang",
+   "ru": "1–6 чел.",
+   "fr": "1–6 pers.",
+   "zh": "1–6人",
+   "ja": "1〜6名",
+   "ar": "1–6 أشخاص"
+  },
+  "s.c115": {
+   "en": "1–15 guests",
+   "id": "1–15 orang",
+   "ru": "1–15 чел.",
+   "fr": "1–15 pers.",
+   "zh": "1–15人",
+   "ja": "1〜15名",
+   "ar": "1–15 شخصاً"
+  },
+  "s.upto3": {
+   "en": "up to 3",
+   "id": "maks. 3 orang",
+   "ru": "до 3 чел.",
+   "fr": "jusqu'à 3",
+   "zh": "最多3人",
+   "ja": "最大3名",
+   "ar": "حتى 3 أشخاص"
+  },
+  "s.upto4": {
+   "en": "up to 4",
+   "id": "maks. 4 orang",
+   "ru": "до 4 чел.",
+   "fr": "jusqu'à 4",
+   "zh": "最多4人",
+   "ja": "最大4名",
+   "ar": "حتى 4 أشخاص"
+  },
+  "s.upto6": {
+   "en": "up to 6",
+   "id": "maks. 6 orang",
+   "ru": "до 6 чел.",
+   "fr": "jusqu'à 6",
+   "zh": "最多6人",
+   "ja": "最大6名",
+   "ar": "حتى 6 أشخاص"
+  },
+  "s.upto15": {
+   "en": "up to 15",
+   "id": "maks. 15 orang",
+   "ru": "до 15 чел.",
+   "fr": "jusqu'à 15",
+   "zh": "最多15人",
+   "ja": "最大15名",
+   "ar": "حتى 15 شخصاً"
+  },
+  "s.sofas2": {
+   "en": "2 sofas",
+   "id": "2 sofa",
+   "ru": "2 дивана",
+   "fr": "2 canapés",
+   "zh": "2张沙发",
+   "ja": "ソファ2台",
+   "ar": "كنبتان"
+  },
+  "s.sofa1": {
+   "en": "1 sofa",
+   "id": "1 sofa",
+   "ru": "1 диван",
+   "fr": "1 canapé",
+   "zh": "1张沙发",
+   "ja": "ソファ1台",
+   "ar": "كنبة واحدة"
+  },
+  "s.seats3": {
+   "en": "3 seats",
+   "id": "3 kursi",
+   "ru": "3 места",
+   "fr": "3 places",
+   "zh": "3个座位",
+   "ja": "3席",
+   "ar": "3 مقاعد"
+  },
+  "s.seats4": {
+   "en": "4 seats",
+   "id": "4 kursi",
+   "ru": "4 места",
+   "fr": "4 places",
+   "zh": "4个座位",
+   "ja": "4席",
+   "ar": "4 مقاعد"
+  },
+  "s.stools": {
+   "en": "bar stools",
+   "id": "kursi bar",
+   "ru": "барные стулья",
+   "fr": "tabourets de bar",
+   "zh": "吧凳",
+   "ja": "バースツール",
+   "ar": "مقاعد بار"
+  }
+ },
+ "tables": {
+  "Z1": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "By the dance floor",
+    "id": "Dekat lantai dansa",
+    "ru": "У танцпола",
+    "fr": "Près de la piste",
+    "zh": "舞池旁",
+    "ja": "ダンスフロア横",
+    "ar": "بجانب حلبة الرقص"
+   },
+   "desc": {
+    "en": "Sofa zone in the middle of the hall, next to the dance floor and the big screen. Two sofas facing each other.",
+    "id": "Area sofa di tengah ruangan, dekat lantai dansa dan layar besar. Dua sofa saling berhadapan.",
+    "ru": "Диванная зона в центре зала, рядом с танцполом и большим экраном. Два дивана друг напротив друга.",
+    "fr": "Coin canapés au milieu de la salle, près de la piste de danse et du grand écran. Deux canapés face à face.",
+    "zh": "大厅中央的沙发区，紧邻舞池和大屏幕。两张沙发相对而设。",
+    "ja": "ホール中央のソファ席。ダンスフロアと大型スクリーンのすぐ近く。向かい合わせのソファ2台。",
+    "ar": "منطقة كنبات في وسط القاعة، بجانب حلبة الرقص والشاشة الكبيرة. كنبتان متقابلتان."
+   }
+  },
+  "Z2": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "By the kitchen",
+    "id": "Dekat dapur",
+    "ru": "У кухни",
+    "fr": "Près de la cuisine",
+    "zh": "厨房旁",
+    "ja": "キッチン側",
+    "ar": "بجانب المطبخ"
+   },
+   "desc": {
+    "en": "Sofa zone in the middle row, by the glass wall of the kitchen. Two sofas facing each other.",
+    "id": "Area sofa di baris tengah, dekat dinding kaca dapur. Dua sofa saling berhadapan.",
+    "ru": "Диванная зона в среднем ряду, у стеклянной стены кухни. Два дивана друг напротив друга.",
+    "fr": "Coin canapés dans la rangée du milieu, près de la paroi vitrée de la cuisine. Deux canapés face à face.",
+    "zh": "中间一排的沙发区，靠近厨房玻璃墙。两张沙发相对而设。",
+    "ja": "中央列のソファ席。キッチンのガラス壁のそば。向かい合わせのソファ2台。",
+    "ar": "منطقة كنبات في الصف الأوسط، قرب الجدار الزجاجي للمطبخ. كنبتان متقابلتان."
+   }
+  },
+  "Z3": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "Far corner",
+    "id": "Pojok belakang",
+    "ru": "Дальний угол",
+    "fr": "Coin du fond",
+    "zh": "里侧角落",
+    "ja": "奥の角",
+    "ar": "الزاوية البعيدة"
+   },
+   "desc": {
+    "en": "Sofa zone in the far corner of the hall, a little away from the dance floor. Two sofas facing each other.",
+    "id": "Area sofa di pojok belakang ruangan, sedikit jauh dari lantai dansa. Dua sofa saling berhadapan.",
+    "ru": "Диванная зона в дальнем углу зала, чуть в стороне от танцпола. Два дивана друг напротив друга.",
+    "fr": "Coin canapés au fond de la salle, un peu à l'écart de la piste. Deux canapés face à face.",
+    "zh": "大厅里侧角落的沙发区，离舞池稍远。两张沙发相对而设。",
+    "ja": "ホール奥の角のソファ席。ダンスフロアから少し離れています。向かい合わせのソファ2台。",
+    "ar": "منطقة كنبات في الزاوية البعيدة من القاعة، بعيداً قليلاً عن حلبة الرقص. كنبتان متقابلتان."
+   }
+  },
+  "Z4": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 3,
+   "cap": "s.upto3",
+   "sub": "s.sofa1",
+   "title": {
+    "en": "Cosy table for three",
+    "id": "Meja santai bertiga",
+    "ru": "Уютный стол на троих",
+    "fr": "Table cosy pour trois",
+    "zh": "三人小桌",
+    "ja": "3名向けの小さな席",
+    "ar": "طاولة مريحة لثلاثة"
+   },
+   "desc": {
+    "en": "Smaller table with a sofa along the wall, for one to three guests.",
+    "id": "Meja lebih kecil dengan sofa di sepanjang dinding, untuk satu sampai tiga orang.",
+    "ru": "Небольшой стол с диваном вдоль стены, на одного–трёх гостей.",
+    "fr": "Petite table avec un canapé le long du mur, pour une à trois personnes.",
+    "zh": "靠墙摆放一张沙发的小桌，适合1到3人。",
+    "ja": "壁沿いにソファがある小さめの席。1〜3名向け。",
+    "ar": "طاولة أصغر مع كنبة على طول الجدار، لضيف واحد حتى ثلاثة."
+   }
+  },
+  "Z5": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.sofas2",
+   "title": {
+    "en": "By the panoramic windows",
+    "id": "Dekat jendela panorama",
+    "ru": "У панорамных окон",
+    "fr": "Près des baies vitrées",
+    "zh": "全景窗边",
+    "ja": "パノラマウィンドウ側",
+    "ar": "بجانب النوافذ البانورامية"
+   },
+   "desc": {
+    "en": "Sofa zone by the panoramic windows, close to the entrance. Two sofas facing each other.",
+    "id": "Area sofa dekat jendela panorama, dekat pintu masuk. Dua sofa saling berhadapan.",
+    "ru": "Диванная зона у панорамных окон, недалеко от входа. Два дивана друг напротив друга.",
+    "fr": "Coin canapés près des baies vitrées, non loin de l'entrée. Deux canapés face à face.",
+    "zh": "全景窗边的沙发区，靠近入口。两张沙发相对而设。",
+    "ja": "パノラマウィンドウ沿いのソファ席。入口の近く。向かい合わせのソファ2台。",
+    "ar": "منطقة كنبات بجانب النوافذ البانورامية، قرب المدخل. كنبتان متقابلتان."
+   }
+  },
+  "B1": {
+   "zone": "indoor",
+   "min": 1,
+   "max": 15,
+   "cap": "s.upto15",
+   "sub": "s.stools",
+   "title": {
+    "en": "Neon bar",
+    "id": "Bar neon",
+    "ru": "Неоновый бар",
+    "fr": "Bar néon",
+    "zh": "霓虹吧台",
+    "ja": "ネオンバー",
+    "ar": "بار النيون"
+   },
+   "desc": {
+    "en": "Seats on bar stools at the curved neon bar, by the hall entrance. Up to 15 guests at the counter.",
+    "id": "Kursi bar di bar neon melengkung, dekat pintu masuk ruangan. Sampai 15 orang di meja bar.",
+    "ru": "Места на барных стульях у изогнутой неоновой стойки, у входа в зал. До 15 гостей у стойки.",
+    "fr": "Places sur tabourets au bar néon incurvé, près de l'entrée de la salle. Jusqu'à 15 personnes au comptoir.",
+    "zh": "入口旁弧形霓虹吧台的吧凳座位，吧台最多可坐15人。",
+    "ja": "ホール入口そばの曲線ネオンバーのスツール席。カウンターは最大15名。",
+    "ar": "مقاعد بار عند بار النيون المنحني قرب مدخل القاعة. حتى 15 ضيفاً على البار."
+   }
+  },
+  "T10": {
+   "zone": "outdoor",
+   "min": 1,
+   "max": 3,
+   "cap": "s.upto3",
+   "sub": "s.seats3",
+   "title": {
+    "en": "By the chill zone",
+    "id": "Dekat area santai",
+    "ru": "У чил-зоны",
+    "fr": "Près du coin détente",
+    "zh": "休闲区旁",
+    "ja": "チルエリア横",
+    "ar": "بجانب منطقة الاسترخاء"
+   },
+   "desc": {
+    "en": "Table for up to three next to the chill and waiting area, by the tree.",
+    "id": "Meja sampai tiga orang dekat area santai dan tunggu, di samping pohon.",
+    "ru": "Стол до трёх гостей рядом с чил-зоной и зоной ожидания, у дерева.",
+    "fr": "Table jusqu'à trois personnes près du coin détente et d'attente, à côté de l'arbre.",
+    "zh": "最多3人的桌位，紧邻休闲等候区，在树旁。",
+    "ja": "チル・待合エリアの横、木のそばの最大3名の席。",
+    "ar": "طاولة حتى ثلاثة أشخاص بجانب منطقة الاسترخاء والانتظار، قرب الشجرة."
+   }
+  },
+  "T6": {
+   "zone": "outdoor",
+   "min": 1,
+   "max": 4,
+   "cap": "s.upto4",
+   "sub": "s.seats4",
+   "title": {
+    "en": "Left row",
+    "id": "Baris kiri",
+    "ru": "Левый ряд",
+    "fr": "Rangée de gauche",
+    "zh": "左排",
+    "ja": "左列",
+    "ar": "الصف الأيسر"
+   },
+   "desc": {
+    "en": "Table for four in the left row of the terrace.",
+    "id": "Meja untuk empat orang di baris kiri teras.",
+    "ru": "Стол на четверых в левом ряду террасы.",
+    "fr": "Table pour quatre dans la rangée de gauche de la terrasse.",
+    "zh": "露台左排的四人桌。",
+    "ja": "テラス左列の4名席。",
+    "ar": "طاولة لأربعة في الصف الأيسر من التراس."
+   }
+  },
+  "T7": {
+   "zone": "outdoor",
+   "min": 1,
+   "max": 4,
+   "cap": "s.upto4",
+   "sub": "s.seats4",
+   "title": {
+    "en": "Near the fountain",
+    "id": "Dekat air mancur",
+    "ru": "У фонтана",
+    "fr": "Près de la fontaine",
+    "zh": "喷泉旁",
+    "ja": "噴水そば",
+    "ar": "قرب النافورة"
+   },
+   "desc": {
+    "en": "Table for four next to T6, facing the fountain.",
+    "id": "Meja untuk empat orang di samping T6, menghadap air mancur.",
+    "ru": "Стол на четверых рядом с T6, напротив фонтана.",
+    "fr": "Table pour quatre à côté de T6, face à la fontaine.",
+    "zh": "T6旁的四人桌，面朝喷泉。",
+    "ja": "T6の隣、噴水向きの4名席。",
+    "ar": "طاولة لأربعة بجانب T6، مقابل النافورة."
+   }
+  },
+  "T8": {
+   "zone": "outdoor",
+   "min": 1,
+   "max": 4,
+   "cap": "s.upto4",
+   "sub": "s.seats4",
+   "title": {
+    "en": "Front row",
+    "id": "Baris depan",
+    "ru": "Нижний ряд",
+    "fr": "Rangée avant",
+    "zh": "前排",
+    "ja": "前列",
+    "ar": "الصف الأمامي"
+   },
+   "desc": {
+    "en": "Table for four in the row closest to the green zone.",
+    "id": "Meja untuk empat orang di baris terdekat area hijau.",
+    "ru": "Стол на четверых в ряду ближе к зелёной зоне.",
+    "fr": "Table pour quatre dans la rangée la plus proche de l'espace vert.",
+    "zh": "最靠近绿化区一排的四人桌。",
+    "ja": "グリーンエリアに一番近い列の4名席。",
+    "ar": "طاولة لأربعة في الصف الأقرب إلى المنطقة الخضراء."
+   }
+  },
+  "T9": {
+   "zone": "outdoor",
+   "min": 1,
+   "max": 4,
+   "cap": "s.upto4",
+   "sub": "s.seats4",
+   "title": {
+    "en": "By the street entrance",
+    "id": "Dekat pintu masuk jalan",
+    "ru": "У входа с улицы",
+    "fr": "Près de l'entrée côté rue",
+    "zh": "临街入口旁",
+    "ja": "通り側入口のそば",
+    "ar": "قرب مدخل الشارع"
+   },
+   "desc": {
+    "en": "Table for four next to T8, close to the street entrance and the fountain.",
+    "id": "Meja untuk empat orang di samping T8, dekat pintu masuk dari jalan dan air mancur.",
+    "ru": "Стол на четверых рядом с T8, ближе к входу с улицы и фонтану.",
+    "fr": "Table pour quatre à côté de T8, près de l'entrée côté rue et de la fontaine.",
+    "zh": "T8旁的四人桌，靠近临街入口和喷泉。",
+    "ja": "T8の隣、通り側入口と噴水に近い4名席。",
+    "ar": "طاولة لأربعة بجانب T8، قرب مدخل الشارع والنافورة."
+   }
+  },
+  "T11": {
+   "zone": "outdoor",
+   "min": 1,
+   "max": 3,
+   "cap": "s.upto3",
+   "sub": "s.sofa1",
+   "title": {
+    "en": "By the stage",
+    "id": "Dekat panggung",
+    "ru": "У сцены",
+    "fr": "Près de la scène",
+    "zh": "舞台旁",
+    "ja": "ステージそば",
+    "ar": "قرب المسرح"
+   },
+   "desc": {
+    "en": "Table for up to three with a sofa along the right wall, next to the LED stage.",
+    "id": "Meja sampai tiga orang dengan sofa di dinding kanan, dekat panggung LED.",
+    "ru": "Стол до трёх гостей с диваном у правой стены, рядом со сценой LED.",
+    "fr": "Table jusqu'à trois personnes avec un canapé le long du mur droit, près de la scène LED.",
+    "zh": "右侧靠墙带沙发的桌位，最多3人，紧邻LED舞台。",
+    "ja": "右側の壁沿いにソファがある最大3名の席。LEDステージの隣。",
+    "ar": "طاولة حتى ثلاثة أشخاص مع كنبة على الجدار الأيمن، بجانب مسرح LED."
+   }
+  },
+  "B2": {
+   "zone": "outdoor",
+   "min": 1,
+   "max": 6,
+   "cap": "s.upto6",
+   "sub": "s.stools",
+   "title": {
+    "en": "Terrace bar",
+    "id": "Bar teras",
+    "ru": "Бар на террасе",
+    "fr": "Bar de la terrasse",
+    "zh": "露台吧台",
+    "ja": "テラスバー",
+    "ar": "بار التراس"
+   },
+   "desc": {
+    "en": "Seats on bar stools at the L-shaped bar counter, between the two doors. Up to 6 guests.",
+    "id": "Kursi bar di meja bar berbentuk L, di antara dua pintu. Sampai 6 orang.",
+    "ru": "Места на барных стульях у Г-образной стойки, между двумя дверями. До 6 гостей.",
+    "fr": "Places sur tabourets au comptoir en L, entre les deux portes. Jusqu'à 6 personnes.",
+    "zh": "L形吧台的吧凳座位，位于两扇门之间，最多6人。",
+    "ja": "2つの扉の間にあるL字カウンターのスツール席。最大6名。",
+    "ar": "مقاعد بار عند البار على شكل L بين البابين. حتى 6 ضيوف."
+   }
+  }
+ }
+}

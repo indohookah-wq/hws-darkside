@@ -213,29 +213,29 @@ def venues(v):
 
 
 # Booking box (Alex, 18.12.2026): Kuta opens the interactive hall plan (/book/kuta/),
-# Seminyak opens the short booking form on the main page (/#book-seminyak) until its plan exists.
+# Seminyak opens its own table plan (/book/seminyak/, 20.12.2026).
 BOOK_CTA = {
-    "en": dict(kt='Tap your table on the hall plan and send the booking on WhatsApp. Open every day from 15:00 to 03:00.', st='Send a short booking request on WhatsApp. Open every day from 15:00 to 03:00.',
+    "en": dict(kt='Tap your table on the hall plan and send the booking on WhatsApp. Open every day from 15:00 to 03:00.', st='Tap your table on the plan of the hall or terrace and send the booking on WhatsApp. Open every day from 15:00 to 03:00.',
                plan="Choose your table · {}", sem="Book a table · {}",
-               text="Kuta: tap your table on the hall plan. Seminyak: send a short request. Open every day from 15:00 to 03:00."),
-    "id": dict(kt='Pilih meja di denah ruangan dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.', st='Kirim permintaan reservasi singkat lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.',
+               text="Kuta and Seminyak: tap your table on the plan and send the booking on WhatsApp. Open every day from 15:00 to 03:00."),
+    "id": dict(kt='Pilih meja di denah ruangan dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.', st='Pilih meja di denah ruangan atau teras dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.',
                plan="Pilih meja · {}", sem="Pesan meja · {}",
-               text="Kuta: pilih meja langsung di denah ruangan. Seminyak: kirim permintaan singkat. Buka setiap hari pukul 15.00–03.00."),
-    "ru": dict(kt='Выберите стол на схеме зала и отправьте бронь в WhatsApp. Открыты каждый день с 15:00 до 03:00.', st='Отправьте короткую заявку на бронь в WhatsApp. Открыты каждый день с 15:00 до 03:00.',
+               text="Kuta dan Seminyak: pilih meja langsung di denah dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00."),
+    "ru": dict(kt='Выберите стол на схеме зала и отправьте бронь в WhatsApp. Открыты каждый день с 15:00 до 03:00.', st='Выберите стол на схеме зала или террасы и отправьте бронь в WhatsApp. Открыты каждый день с 15:00 до 03:00.',
                plan="Выбрать стол на схеме · {}", sem="Забронировать · {}",
-               text="Кута: выберите стол прямо на схеме зала. Семиньяк: отправьте короткую заявку. Открыты каждый день с 15:00 до 03:00."),
-    "fr": dict(kt='Choisissez votre table sur le plan de la salle et envoyez la réservation sur WhatsApp. Ouvert tous les jours de 15 h à 3 h.', st='Envoyez une courte demande de réservation sur WhatsApp. Ouvert tous les jours de 15 h à 3 h.',
+               text="Кута и Семиньяк: выберите стол прямо на схеме и отправьте бронь в WhatsApp. Открыты каждый день с 15:00 до 03:00."),
+    "fr": dict(kt='Choisissez votre table sur le plan de la salle et envoyez la réservation sur WhatsApp. Ouvert tous les jours de 15 h à 3 h.', st='Choisissez votre table sur le plan de la salle ou de la terrasse et envoyez la réservation sur WhatsApp. Ouvert tous les jours de 15 h à 3 h.',
                plan="Choisir sa table · {}", sem="Réserver · {}",
-               text="Kuta : choisissez votre table sur le plan de la salle. Seminyak : envoyez une courte demande. Ouvert tous les jours de 15 h à 3 h."),
-    "zh": dict(kt='在大厅平面图上选好桌子，通过 WhatsApp 发送预订。每天 15:00 至凌晨 03:00 营业。', st='通过 WhatsApp 发送简短的预订请求。每天 15:00 至凌晨 03:00 营业。',
+               text="Kuta et Seminyak : choisissez votre table sur le plan et envoyez la réservation sur WhatsApp. Ouvert tous les jours de 15 h à 3 h."),
+    "zh": dict(kt='在大厅平面图上选好桌子，通过 WhatsApp 发送预订。每天 15:00 至凌晨 03:00 营业。', st='在大厅或露台平面图上选好桌子，通过 WhatsApp 发送预订。每天 15:00 至凌晨 03:00 营业。',
                plan="在平面图上选座 · {}", sem="预订 · {}",
-               text="库塔：直接在大厅平面图上选桌。水明漾：发送简短预订请求。每天 15:00 至凌晨 03:00 营业。"),
-    "ja": dict(kt='ホールの見取り図で席を選び、WhatsAppで予約を送信。毎日15:00〜翌3:00営業。', st='WhatsAppで簡単な予約リクエストを送るだけ。毎日15:00〜翌3:00営業。',
+               text="库塔和水明漾：直接在平面图上选桌，通过 WhatsApp 发送预订。每天 15:00 至凌晨 03:00 营业。"),
+    "ja": dict(kt='ホールの見取り図で席を選び、WhatsAppで予約を送信。毎日15:00〜翌3:00営業。', st='店内またはテラスの見取り図で席を選び、WhatsAppで予約を送信。毎日15:00〜翌3:00営業。',
                plan="見取り図で席を選ぶ · {}", sem="予約する · {}",
-               text="クタ：ホールの見取り図から席を選べます。スミニャック：簡単な予約リクエストを送るだけ。毎日15:00〜翌3:00営業。"),
-    "ar": dict(kt='اختر طاولتك على مخطط القاعة وأرسل الحجز عبر واتساب. مفتوحة يوميًا من 15:00 حتى 03:00.', st='أرسل طلب حجز قصيرًا عبر واتساب. مفتوحة يوميًا من 15:00 حتى 03:00.',
+               text="クタもスミニャックも、見取り図から席を選んでWhatsAppで予約を送信。毎日15:00〜翌3:00営業。"),
+    "ar": dict(kt='اختر طاولتك على مخطط القاعة وأرسل الحجز عبر واتساب. مفتوحة يوميًا من 15:00 حتى 03:00.', st='اختر طاولتك على مخطط القاعة أو التراس وأرسل الحجز عبر واتساب. مفتوحة يوميًا من 15:00 حتى 03:00.',
                plan="اختر طاولتك على المخطط · {}", sem="احجز · {}",
-               text="كوتا: اختر طاولتك مباشرة على مخطط القاعة. سيمينياك: أرسل طلب حجز قصيرًا. مفتوحة يوميًا من 15:00 حتى 03:00."),
+               text="كوتا وسيمينياك: اختر طاولتك مباشرة على المخطط وأرسل الحجز عبر واتساب. مفتوحة يوميًا من 15:00 حتى 03:00."),
 }
 
 
@@ -249,7 +249,7 @@ def cta_html(lang, venue, title=None, text=None):
         if v == "kuta":
             btns.append(f'<a class="btn wa" href="{pre}/book/kuta/">{esc(b["plan"].format(name))}</a>')
         else:
-            btns.append(f'<a class="btn wa" href="{pre}/#book-seminyak">{esc(b["sem"].format(name))}</a>')
+            btns.append(f'<a class="btn wa" href="{pre}/book/seminyak/">{esc(b["plan"].format(name))}</a>')
         btns.append(f'<a class="btn map" href="{MAPS[v]}" rel="noopener">Google Maps · {esc(name)}</a>')
     default = b["text"] if venue == "both" else b["kt"] if venue == "kuta" else b["st"]
     return (f'<aside class="cta"><h2>{esc(title or u["book"])}</h2><p>{text or esc(default)}</p>'
