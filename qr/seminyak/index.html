@@ -18,7 +18,9 @@
     if (c === 'en') break;
     if (langs.indexOf(c) > -1) { path = '/' + c + '/menu/seminyak/'; break; }
   }
-  location.replace(path + location.search + location.hash); /* keeps ?t=<table> for table QR codes */
+  var q = location.search;
+  if (!/[?&]utm_source=/.test(q)) q += (q ? '&' : '?') + 'utm_source=qr&utm_medium=table_tent&utm_campaign=menu_seminyak'; /* Google Analytics: count QR visits (19.12.2026) */
+  location.replace(path + q + location.hash); /* keeps ?t=<table> for table QR codes */
 })();
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=/menu/seminyak/"></noscript>

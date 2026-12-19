@@ -425,6 +425,12 @@
     .table-group:focus{outline:none}
     .table-group:focus-visible .tbl-frame{stroke:#fff}
   </style>
+<script>/* Google Analytics 4 (Alex, 19.12.2026): runs only on hws-darkside.com; hwsTrack(name, params) sends an event */
+(function(){var I='G-P05WQGTK9D';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+window.hwsTrack=function(n,p){try{gtag('event',n,p||{})}catch(e){}};
+if(!/(^|\.)hws-darkside\.com$/.test(location.hostname))return;
+gtag('js',new Date());gtag('config',I);
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)})();</script>
 </head>
 <body>
   <div class="app-shell">
@@ -789,6 +795,7 @@ function renderChips() {
 function selectTable(id) {
   if (!T[id]) return;
   const t = T[id]; selected = id;
+  if (window.hwsTrack) hwsTrack('table_select', {venue: 'kuta', table: id});
   if (t.zone !== zone) { zone = t.zone; switchZone(zone); }
   document.querySelectorAll('.table-group').forEach(el => el.classList.toggle('selected', el.id === 'node-' + id));
   $('sel-zone-badge').textContent = t.zone === 'indoor' ? D.s.zoneIn : D.s.zoneOut;
@@ -823,6 +830,7 @@ function sendWhatsApp() {
   let num = D.wa;
   if ($('book-date').value === '2026-12-31') num = D.nye; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
   const url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(buildMessage());
+  if (window.hwsTrack) hwsTrack('booking_whatsapp', {venue: 'kuta', method: 'table_plan', table: selected, guests: $('guest-count').value});
   const w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
 }
 document.querySelectorAll('.zone-link').forEach(g => g.addEventListener('keydown', e => {

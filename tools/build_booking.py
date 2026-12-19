@@ -58,6 +58,7 @@ function renderChips() {
 function selectTable(id) {
   if (!T[id]) return;
   const t = T[id]; selected = id;
+  if (window.hwsTrack) hwsTrack('table_select', {venue: 'kuta', table: id});
   if (t.zone !== zone) { zone = t.zone; switchZone(zone); }
   document.querySelectorAll('.table-group').forEach(el => el.classList.toggle('selected', el.id === 'node-' + id));
   $('sel-zone-badge').textContent = t.zone === 'indoor' ? D.s.zoneIn : D.s.zoneOut;
@@ -92,6 +93,7 @@ function sendWhatsApp() {
   let num = D.wa;
   if ($('book-date').value === '2026-12-31') num = D.nye; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
   const url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(buildMessage());
+  if (window.hwsTrack) hwsTrack('booking_whatsapp', {venue: 'kuta', method: 'table_plan', table: selected, guests: $('guest-count').value});
   const w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
 }
 document.querySelectorAll('.zone-link').forEach(g => g.addEventListener('keydown', e => {

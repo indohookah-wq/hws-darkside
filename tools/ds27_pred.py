@@ -260,11 +260,13 @@ MODAL_CSS = """
 MODAL_JS = r"""
 (()=>{const ov=document.getElementById('pcOv');if(!ov)return;const D=JSON.parse(document.getElementById('pcData').textContent);
 const inn=ov.querySelector('.pc-in'),bk=ov.querySelector('.pc-b'),wa=ov.querySelector('.wa');let t=null;
-function open(n){const d=D[n-1];bk.replaceChildren(document.getElementById('pcb'+n).content.cloneNode(true));
+let cur=0;const trk=(a,p)=>{try{if(window.hwsTrack)hwsTrack(a,p)}catch(e){}};
+function open(n){const d=D[n-1];cur=n;trk('prediction_open',{mix:n});bk.replaceChildren(document.getElementById('pcb'+n).content.cloneNode(true));
   wa.href='https://wa.me/?text='+encodeURIComponent(d.t+'\n'+d.u);inn.classList.remove('flip');ov.hidden=false;document.body.style.overflow='hidden';
   clearTimeout(t);t=setTimeout(()=>inn.classList.add('flip'),900);ov.querySelector('.pc-x').focus()}
 function close(){ov.hidden=true;clearTimeout(t);document.body.style.overflow=''}
 document.querySelectorAll('[data-pred]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();open(+b.dataset.pred)}));
+wa.addEventListener('click',()=>trk('share',{method:'whatsapp',content_type:'prediction',item_id:String(cur)}));
 inn.addEventListener('click',()=>{clearTimeout(t);inn.classList.toggle('flip')});
 ov.querySelector('.pc-x').onclick=close;ov.addEventListener('click',e=>{if(e.target===ov)close()});
 addEventListener('keydown',e=>{if(!ov.hidden&&e.key==='Escape')close()});

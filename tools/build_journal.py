@@ -305,6 +305,15 @@ def lang_links(lang, path_fn):
     return "".join(parts)
 
 
+GA_ID = "G-P05WQGTK9D"  # Google Analytics 4, stream «HWS site» (Alex, 19.12.2026)
+GA_HEAD = """<script>/* Google Analytics 4 (Alex, 19.12.2026): runs only on hws-darkside.com; hwsTrack(name, params) sends an event */
+(function(){var I='""" + GA_ID + """';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+window.hwsTrack=function(n,p){try{gtag('event',n,p||{})}catch(e){}};
+if(!/(^|\\.)hws-darkside\\.com$/.test(location.hostname))return;
+gtag('js',new Date());gtag('config',I);
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)})();</script>"""
+
+
 def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra=""):
     alts = "\n".join(f'<link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{alt_fn(l)}">' for l in LANGS)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}{alt_fn("en")}">'
@@ -325,6 +334,7 @@ def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra=""):
 <meta property="og:url" content="{SITE}{canon_path}">
 <meta property="og:image" content="{SITE}{image}">
 <meta name="theme-color" content="#0c0912">
+{GA_HEAD}
 <style>{CSS}</style>
 {extra}
 </head>

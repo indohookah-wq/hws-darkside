@@ -389,6 +389,12 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
   if(ok)document.dispatchEvent(new Event('hws-rating'))}).catch(()=>{});
 })();
 </script>
+<script>/* Google Analytics 4 (Alex, 19.12.2026): runs only on hws-darkside.com; hwsTrack(name, params) sends an event */
+(function(){var I='G-P05WQGTK9D';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+window.hwsTrack=function(n,p){try{gtag('event',n,p||{})}catch(e){}};
+if(!/(^|\.)hws-darkside\.com$/.test(location.hostname))return;
+gtag('js',new Date());gtag('config',I);
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)})();</script>
 </head>
 <body>
 <header class="top">
@@ -767,6 +773,7 @@ function bookUrl(o){let num=o.loc==='Seminyak'?'6282314750132':'6282314750131';
   return 'https://wa.me/'+num+'?text='+encodeURIComponent((LANG==='id'?I18N.id:I18N.en)['form.msg'](o))}
 function sendBooking(f,loc){const g=k=>String(f.get(k)||'').trim().slice(0,60);
   const url=bookUrl({loc:loc==='Seminyak'?'Seminyak':'Kuta',date:g('date'),time:g('time'),guests:g('guests'),name:g('name'),phone:g('phone')});
+  if(window.hwsTrack)hwsTrack('booking_whatsapp',{venue:loc==='Seminyak'?'seminyak':'kuta',method:'short_form',guests:g('guests')});
   const w=window.open(url,'_blank');if(w){try{w.opener=null}catch(_){}}else location.href=url}
 const bks=document.getElementById('bks'),bksForm=document.getElementById('bks-form');let bksLoc='Kuta',bksFrom=null;
 function openBk(loc){if(loc!=='Seminyak'){location.href=(LANG==='en'?'':'/'+LANG)+'/book/kuta/';return} /* Kuta: table plan page (12.12.2026) */
@@ -828,6 +835,7 @@ addEventListener('scroll',updateDock,{passive:true});addEventListener('resize',u
 /* wish wall: one Tally form per language (Alex 19.12.2026); opens as a popup, the link is the fallback */
 const WISH={en:'aOxkA9',id:'QorjOA',ru:'LDGVaG',fr:'9N1xo1',zh:'e5AyYE',ja:'WJoQjP',ar:'aOxkaE'};
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-wish]');if(!a)return;
+  if(window.hwsTrack)hwsTrack('wish_open',{lang:LANG});
   const id=a.dataset.wish||WISH.en,go=()=>{try{Tally.openPopup(id,{layout:'modal',width:640,overlay:true,hiddenFields:{src:'site'}});return true}catch(x){return false}};
   if(window.Tally){if(go())e.preventDefault();return}
   e.preventDefault();const s=document.createElement('script');s.src='https://tally.so/widgets/embed.js';s.async=true;
@@ -860,7 +868,7 @@ function setLang(l){if(!I18N[l])l='en';LANG=l;const d=I18N[l];
   if(sel.value!==l)sel.value=l;
   try{localStorage.setItem('hws-lang',l)}catch(e){}
   if(!art.hidden){const id=location.hash.slice(1);if(ART[id])route()}}
-sel.addEventListener('change',()=>{setLang(sel.value);if(LANGS.includes(location.hash.slice(1)))history.replaceState(null,'','#'+sel.value)});
+sel.addEventListener('change',()=>{if(window.hwsTrack)hwsTrack('lang_switch',{lang:sel.value});setLang(sel.value);if(LANGS.includes(location.hash.slice(1)))history.replaceState(null,'','#'+sel.value)});
 document.addEventListener('hws-rating',()=>document.querySelectorAll('[data-t]').forEach(el=>{const v=T(el.dataset.t);if(typeof v==='string'&&GTOK.test(v))el.innerHTML=gfill(v)}));
 (()=>{let l=window.FORCE_LANG||null;const h=location.hash.slice(1);if(!l&&LANGS.includes(h))l=h;
   if(!l){try{l=localStorage.getItem('hws-lang')}catch(e){}}

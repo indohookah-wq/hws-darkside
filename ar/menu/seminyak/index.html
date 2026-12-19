@@ -21,6 +21,12 @@
 <meta property="og:url" content="https://hws-darkside.com/ar/menu/seminyak/">
 <meta property="og:image" content="https://hws-darkside.com/photos/sem-bar-logo.webp">
 <meta name="theme-color" content="#0c0912">
+<script>/* Google Analytics 4 (Alex, 19.12.2026): runs only on hws-darkside.com; hwsTrack(name, params) sends an event */
+(function(){var I='G-P05WQGTK9D';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+window.hwsTrack=function(n,p){try{gtag('event',n,p||{})}catch(e){}};
+if(!/(^|\.)hws-darkside\.com$/.test(location.hostname))return;
+gtag('js',new Date());gtag('config',I);
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)})();</script>
 <style>
 :root{--bg:#0c0912;--panel:#16111f;--line:#2b2238;--text:#f1ecf7;--muted:#b3a8c4;--pink:#ff4fa3;--violet:#9b6bff;--cyan:#4fe0ff}
 *{box-sizing:border-box}
@@ -173,7 +179,10 @@ function save(){st.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(st))
 const fmt=k=>(k>=1000?Math.floor(k/1000)+','+String(k%1000).padStart(3,'0'):String(k))+'K';
 function lines(){return Object.keys(st.items).map(k=>{const q=st.items[k],a=k.split(':'),it=O[a[0]];if(!it||!q)return null;const o=+a[1]||0;return {k,q,name:it.n[o]||it.n[0],price:it.p[o]};}).filter(Boolean);}
 const total=()=>lines().reduce((a,l)=>a+l.q*l.price,0),count=()=>lines().reduce((a,l)=>a+l.q,0);
-function setQ(k,d){const q=Math.max(0,(st.items[k]||0)+d);if(q)st.items[k]=q;else delete st.items[k];save();render();}
+const trk=(n,p)=>{try{if(window.hwsTrack)hwsTrack(n,p);}catch(e){}};
+function itm(k,q){const a=k.split(':'),it=O[a[0]];if(!it)return null;const o=+a[1]||0;return {item_id:k,item_name:it.n[o]||it.n[0],price:(it.p[o]||0)*1000,quantity:q||1,item_category:V.id};}
+function setQ(k,d){const q=Math.max(0,(st.items[k]||0)+d);if(q)st.items[k]=q;else delete st.items[k];save();render();
+  if(d>0){const i=itm(k,1);if(i)trk('add_to_cart',{currency:'IDR',value:i.price,venue:V.id,items:[i]});}}
 function render(){
   document.querySelectorAll('.km-q').forEach(el=>{const q=st.items[el.dataset.q]||0;el.classList.toggle('on',q>0);el.querySelector('b').textContent=q;});
   const n=count(),bar=$('km-cart');bar.hidden=!n;document.body.classList.toggle('km-has-cart',!!n);
@@ -220,6 +229,7 @@ $('km-table').addEventListener('input',e=>{st.table=e.target.value.trim().slice(
 ['other','name','note'].forEach(f=>$('km-'+f).addEventListener('input',e=>{st[f]=e.target.value.trim().slice(0,f==='note'?160:60);save();}));
 $('km-go').onclick=()=>{const tb=st.table==='?'?st.other:st.table;if(!tb){$('km-err').hidden=false;if($('km-pick')&&st.table!=='?')openPick();else $(st.table==='?'?'km-other':'km-table').focus();return;}
   $('km-err').hidden=true;const url='https://wa.me/'+V.wa+'?text='+encodeURIComponent(msg());
+  trk('begin_checkout',{currency:'IDR',value:total()*1000,venue:V.id,table:V.tables?(st.table==='?'?'other':st.table):'text',items:lines().map(l=>itm(l.k,l.q)).filter(Boolean)});
   const w=window.open(url,'_blank');if(w){try{w.opener=null;}catch(_){}}else location.href=url;$('km-ok').hidden=false;};
 render();
 })();</script><footer><a href="/ar/">الصفحة الرئيسية</a><a href="/ar/journal/">كل المقالات</a><a href="/ar/faq/">أسئلة</a><span dir="ltr">15:00–03:00</span></footer>
