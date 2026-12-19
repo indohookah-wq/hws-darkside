@@ -98,6 +98,11 @@ body.km-has-cart{padding-bottom:84px}
 .km-plan .table-group.selected .pouf-pad{fill:#0e7490;stroke:#22d3ee}
 @keyframes zlPulse{0%,100%{opacity:.35}50%{opacity:.9}}
 @media (prefers-reduced-motion:reduce){.km-plan .zone-link .zl-glow{animation:none}}
+.km-plan .floor-svg.sem .table-group:hover .zone-rect{stroke:#67e8f9;fill:rgba(34,211,238,.18)}
+.km-plan .floor-svg.sem .table-group.selected .zone-rect{stroke:#a5f3fc;stroke-width:2.8;fill:rgba(34,211,238,.28)}
+.km-plan .floor-svg.sem .table-group.selected .sofa-line{stroke:#a5f3fc;stroke-width:3.2}
+.km-plan .floor-svg.sem .table-group.selected .chair-dot{fill:rgba(34,211,238,.38);stroke:#a5f3fc}
+.km-plan .floor-svg.sem .table-group.selected .bar-stroke{stroke:#fbcfe8;stroke-width:4.2}
 .km-switch{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:15px}
 """
 
@@ -426,20 +431,20 @@ if(/order/.test(location.hash)&&count())open_();
 })();"""
 
 
-def kuta_plan(lang):
-    """The Kuta floor plan (same SVG as /book/kuta/), labels in the page language, clicks handled by the order script."""
-    tpl = (ROOT / "tools" / "booking" / "kuta.tpl.html").read_text(encoding="utf-8")
+def venue_plan(lang, venue):
+    """The lounge's floor plan (same SVG as /book/<venue>/), labels in the page language, clicks handled by the order script."""
+    tpl = (ROOT / "tools" / "booking" / f"{venue}.tpl.html").read_text(encoding="utf-8")
     a = tpl.index('<div class="svg-wrap">')
     b = tpl.index("</svg>", tpl.index('id="svg-outdoor"')) + len("</svg>")
     svg = tpl[a:b] + "</div>"
-    S = json.loads((ROOT / "content" / "booking" / "kuta.json").read_text(encoding="utf-8"))["strings"]
+    S = json.loads((ROOT / "content" / "booking" / f"{venue}.json").read_text(encoding="utf-8"))["strings"]
     for k, v in S.items():
         svg = svg.replace("{{" + k + "}}", esc(v[lang]))
     svg = re.sub(r"onclick=.selectTable\('([A-Z0-9]+)'\).", r'data-tbl="\1" role="button" tabindex="0"', svg)
     svg = re.sub(r"onclick=.goZone\('(\w+)'\).", r'data-zone="\1"', svg)
     svg = svg.replace('id="svg-indoor"', 'id="kp-indoor"').replace('id="svg-outdoor"', 'id="kp-outdoor"')
     if "{{" in svg or "onclick" in svg:
-        sys.exit(f"{lang}: kuta plan for the menu has unfilled labels or handlers")
+        sys.exit(f"{lang}: {venue} plan for the menu has unfilled labels or handlers")
     return svg, S["tabIn"][lang], S["tabOut"][lang]
 
 
@@ -448,14 +453,14 @@ def order_ui(lang, venue, order, oui):
     team = dict(TEAM["id" if lang == "id" else "en"])
     team["hi"] = team["hi"].format(v=venue.capitalize())
     tables = None
-    if venue == "kuta":
-        b = json.loads((ROOT / "content" / "booking" / "kuta.json").read_text(encoding="utf-8"))
+    if (ROOT / "content" / "booking" / f"{venue}.json").exists():  # Kuta since 15.12.2026, Seminyak since 20.12.2026
+        b = json.loads((ROOT / "content" / "booking" / f"{venue}.json").read_text(encoding="utf-8"))
         tables = [[k, t["zone"]] for k, t in b["tables"].items()]
     picker = ""
     if tables:
         table_field = (f'<input type="hidden" id="km-table"><button type="button" class="km-tsel" id="km-tbtn">{esc(oui["pick"])}</button>'
                        f'<input id="km-other" maxlength="40" placeholder="{esc(oui["otherPh"])}" hidden>')
-        svg, tab_in, tab_out = kuta_plan(lang)
+        svg, tab_in, tab_out = venue_plan(lang, venue)
         picker = (f'<div class="km-sheet" id="km-pick" hidden role="dialog" aria-modal="true" aria-labelledby="km-ph"><div class="km-box">'
                   f'<h2 id="km-ph">{esc(oui["where"])}<button type="button" id="km-px" aria-label="{esc(oui["close"])}">×</button></h2>'
                   f'<div class="km-tabs"><button type="button" data-zone="indoor" class="on">{esc(tab_in)}</button><button type="button" data-zone="outdoor">{esc(tab_out)}</button></div>'
