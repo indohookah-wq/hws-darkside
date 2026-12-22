@@ -654,7 +654,7 @@ def order_ui(lang, venue, order, oui, nyb, nyopts):
     ex, U = esc, nyb
     nye = (f'<div class="km-sheet ny" id="kn" hidden role="dialog" aria-modal="true" aria-labelledby="kn-h"><div class="km-box">'
            f'<h2 id="kn-h">{ex(U["title"])}<button type="button" id="kn-x" aria-label="{ex(U["close"])}">×</button></h2>'
-           f'<p class="kn-v">HWS & Darkside · {ex(VENUE_T[lang][venue])}</p>'
+           f'<p class="kn-v"><span class="hx">HWS &amp; Darkside</span> · {ex(VENUE_T[lang][venue])}</p>'
            f'<h3>{ex(U["opt"])}</h3><div class="kn-o" id="kn-o"></div>'
            f'<div id="kn-dep"><h3>{ex(U["dep"])}</h3><div class="kn-c" id="kn-dc"></div><div class="km-f"><label for="kn-da">{ex(U["depOwn"])}</label><input id="kn-da" inputmode="numeric" maxlength="6" autocomplete="off"></div></div>'
            f'<h3>{ex(U["guests"])}</h3><div class="kn-g" dir="ltr"><button type="button" id="kn-m" aria-label="{ex(U["minus"])}">−</button><b id="kn-n" aria-live="polite"></b><button type="button" id="kn-p" aria-label="{ex(U["plus"])}">+</button></div><p class="kn-hint" id="kn-gh"></p>'

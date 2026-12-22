@@ -51,7 +51,7 @@ def front_html(art):
             '<stop offset="0" stop-color="#fff3cf"/><stop offset=".55" stop-color="#d8b36a"/><stop offset="1" stop-color="#a8823e"/>'
             '</linearGradient></defs><text x="315" y="112" text-anchor="middle" font-family="Archivo Black" font-size="140" '
             'letter-spacing="3" fill="url(#g)">2027</text></svg></div>'
-            '<div class="c">PREDICTION CARD</div><div class="m">HWS<i>x</i>DARKSIDE<small>KUTA · SEMINYAK · BALI</small></div></div>')
+            '<div class="c">PREDICTION CARD</div><div class="m"><span class="hx" style="font-size:1.35em">HWS &amp; Darkside</span><small>KUTA · SEMINYAK · BALI</small></div></div>')
 
 
 PAGE = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
@@ -68,14 +68,24 @@ PAGE = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 </style></head><body>%s</body></html>"""
 
 
+def logo_css():
+    """brand/logo.css with the lettering inside, because set_content() pages have no site root."""
+    css = (ROOT / "brand" / "logo.css").read_text(encoding="utf-8")
+    for f in ("hws-x-darkside-indonesia.svg", "hws-x-darkside.svg"):
+        uri = "data:image/svg+xml;base64," + base64.b64encode((ROOT / "brand" / f).read_bytes()).decode()
+        css = css.replace(f"/brand/{f}", uri)
+    return css
+
+
 async def main():
     art = art_uri()
+    logo = logo_css()
     flakes = "".join(f'<span class="sn" style="left:{x}px;top:{y}px;font-size:{s}px">❄</span>'
                      for x, y, s in [(60, 70, 40), (1100, 90, 52), (1040, 500, 34), (110, 480, 46), (560, 20, 22), (590, 590, 26)])
     async with async_playwright() as p:
         b = await p.chromium.launch()
         pg = await b.new_page()
-        await pg.set_content(PAGE % (FRONT_CSS + CARD_CSS, f'<div id="one">{front_html(art)}</div>'))
+        await pg.set_content(PAGE % (logo + FRONT_CSS + CARD_CSS, f'<div id="one">{front_html(art)}</div>'))
         await pg.wait_for_timeout(500)
         png = await pg.locator("#one").screenshot(omit_background=True)
         Image.open(io.BytesIO(png)).save(OUT / "card-front.webp", quality=88, method=6)
@@ -84,7 +94,7 @@ async def main():
         for lang in PRED:
             for n in range(1, 17):
                 body = f'<div id="share">{flakes}<div class="a">{front_html(art)}</div><div class="b">{back_html(lang, n)}</div></div>'
-                await pg.set_content(PAGE % (FRONT_CSS + CARD_CSS, body))
+                await pg.set_content(PAGE % (logo + FRONT_CSS + CARD_CSS, body))
                 await pg.wait_for_timeout(120)
                 png = await pg.locator("#share").screenshot()
                 Image.open(io.BytesIO(png)).convert("RGB").save(OUT / "pred" / f"{lang}-{n}.jpg", quality=84, optimize=True)

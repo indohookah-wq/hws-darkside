@@ -336,6 +336,7 @@ def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra=""):
 <meta name="theme-color" content="#0c0912">
 {GA_HEAD}
 <style>{CSS}</style>
+<link rel="stylesheet" href="/brand/logo.css?v=1">
 {extra}
 </head>
 <body>
@@ -344,7 +345,7 @@ def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra=""):
 
 
 def nav(lang, path_fn):
-    return (f'<nav class="top"><a class="brand" href="{home_path(lang)}" dir="ltr">HWS &amp; Darkside</a>'
+    return (f'<nav class="top"><a class="brand" href="{home_path(lang)}" dir="ltr" aria-label="HWS x Darkside"><img src="/brand/hws-x-darkside.svg" width="1235" height="230" alt=""></a>'
             f'<span class="langs">{lang_links(lang, path_fn)}</span></nav>')
 
 

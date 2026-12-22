@@ -37,7 +37,7 @@ en: {
   "form.err": "Add your name so the team knows who the table is for.", "form.dateFallback": "the chosen date",
   "form.ok": (g, t, d, n) => `Table for ${g} at ${t} on ${d}, held under ${n}. In the live site this request goes straight to the team's WhatsApp.`,
   "article.back": "← All stories", "article.next": "Read next",
-  "footer.tag": "HWS &amp; Darkside · Bali", "footer.credit": "Footage made with Nano Banana &amp; Veo 3.1", "footer.top": "Back to the top ↑",
+  "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> · Bali", "footer.credit": "Footage made with Nano Banana &amp; Veo 3.1", "footer.top": "Back to the top ↑",
   places: ["Mount Agung · 3,031 m", "Tegallalang · Gianyar", "Uluwatu · Bukit", "On the way", "HWS × Darkside", "Inside the lounge"],
 },
 
@@ -78,7 +78,7 @@ ru: {
   "form.err": "Укажите имя, чтобы команда знала, на кого бронь.", "form.dateFallback": "выбранную дату",
   "form.ok": (g, t, d, n) => `Столик на ${g} чел. в ${t}, ${d}, на имя ${n}. На рабочем сайте заявка сразу уйдёт команде в WhatsApp.`,
   "article.back": "← Все статьи", "article.next": "Читайте также",
-  "footer.tag": "HWS &amp; Darkside · Бали", "footer.credit": "Видео создано в Nano Banana и Veo 3.1", "footer.top": "Наверх ↑",
+  "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> · Бали", "footer.credit": "Видео создано в Nano Banana и Veo 3.1", "footer.top": "Наверх ↑",
   places: ["Вулкан Агунг · 3031 м", "Тегаллаланг · Гианьяр", "Улувату · Букит", "В пути", "HWS × Darkside", "Внутри лаунжа"],
 },
 
@@ -119,7 +119,7 @@ zh: {
   "form.err": "请填写姓名，以便我们为您保留座位。", "form.dateFallback": "所选日期",
   "form.ok": (g, t, d, n) => `已为 ${n} 预留 ${d} ${t} 的 ${g} 人座位。正式网站上，此请求会直接发送到团队的 WhatsApp。`,
   "article.back": "← 全部文章", "article.next": "继续阅读",
-  "footer.tag": "HWS &amp; Darkside · 巴厘岛", "footer.credit": "影像由 Nano Banana 与 Veo 3.1 制作", "footer.top": "返回顶部 ↑",
+  "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> · 巴厘岛", "footer.credit": "影像由 Nano Banana 与 Veo 3.1 制作", "footer.top": "返回顶部 ↑",
   places: ["阿贡火山 · 3,031 米", "德格拉朗 · 吉亚尼亚尔", "乌鲁瓦图 · 布基特", "在路上", "HWS × Darkside", "走进酒廊"],
 },
 
@@ -160,7 +160,7 @@ ar: {
   "form.err": "أضف اسمك ليعرف الفريق لمن الحجز.", "form.dateFallback": "التاريخ المختار",
   "form.ok": (g, t, d, n) => `طاولة لـ ${g} في ${t} بتاريخ ${d} باسم ${n}. في الموقع الفعلي يُرسل هذا الطلب مباشرة إلى واتساب الفريق.`,
   "article.back": "→ كل المقالات", "article.next": "اقرأ أيضًا",
-  "footer.tag": "HWS &amp; Darkside · بالي", "footer.credit": "المشاهد مصنوعة بـ Nano Banana و Veo 3.1", "footer.top": "العودة للأعلى ↑",
+  "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> · بالي", "footer.credit": "المشاهد مصنوعة بـ Nano Banana و Veo 3.1", "footer.top": "العودة للأعلى ↑",
   places: ["جبل أغونغ · 3,031 م", "تيغالالانغ · جيانيار", "أولواتو · بوكيت", "في الطريق", "HWS × Darkside", "داخل الصالة"],
 },
 
@@ -201,7 +201,7 @@ ja: {
   "form.err": "どなたのご予約か分かるよう、お名前をご入力ください。", "form.dateFallback": "ご指定の日",
   "form.ok": (g, t, d, n) => `${n} 様、${d} ${t}、${g}名様のお席を承りました。本番サイトでは、このリクエストはチームのWhatsAppに直接届きます。`,
   "article.back": "← 記事一覧", "article.next": "次に読む",
-  "footer.tag": "HWS &amp; Darkside · バリ", "footer.credit": "映像はNano Banana &amp; Veo 3.1で制作", "footer.top": "トップへ戻る ↑",
+  "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> · バリ", "footer.credit": "映像はNano Banana &amp; Veo 3.1で制作", "footer.top": "トップへ戻る ↑",
   places: ["アグン山 · 3,031m", "テガララン · ギャニャール", "ウルワツ · ブキット", "移動中", "HWS × Darkside", "ラウンジの中へ"],
 }
 };
@@ -224,7 +224,7 @@ ja: {
       "form.send": "Send on WhatsApp ↗",
       "form.ok": (g, t, d, n) => `Table for ${g} at ${t} on ${d}, under ${n}. Send it to the team on WhatsApp to confirm.`,
       "form.wa": (g, t, d, n) => `Hi! I'd like to book a table at HWS & Darkside Kuta: ${d}, ${t}, ${g} guests. Name: ${n}.`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · Kuta, Bali" },
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · Kuta, Bali" },
     ru: { "hero.eyebrow": "Кута, Бали · Кальянный лаунж", "rating": "★ 4,9 · 541 отзыв в Google",
       "offers.kicker": "Акции", "offers.title": "Шоты по <em>40k</em>", "offers.intro": "Садитесь за бар: наши фирменные шоты по 40 000 рупий.",
       "o1.t": "Шоты · 40 000 Rp", "o2.t": "6-й кальян бесплатно", "o2.p": "Собирайте штампы на карте лояльности — шестая чаша за наш счёт.",
@@ -240,7 +240,7 @@ ja: {
       "form.send": "Отправить в WhatsApp ↗",
       "form.ok": (g, t, d, n) => `Столик на ${g} чел. в ${t}, ${d}, на имя ${n}. Отправьте заявку команде в WhatsApp, чтобы подтвердить.`,
       "form.wa": (g, t, d, n) => `Здравствуйте! Хочу забронировать столик в HWS & Darkside Kuta: ${d}, ${t}, гостей: ${g}. Имя: ${n}.`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · Кута, Бали" },
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · Кута, Бали" },
     zh: { "hero.eyebrow": "巴厘岛库塔 · 水烟酒廊", "rating": "★ 4.9 · 541 条 Google 评价",
       "offers.kicker": "优惠", "offers.title": "<em>40k</em> 一杯的 Shots", "offers.intro": "坐到吧台来：招牌 shots 每杯仅 40,000 印尼盾。",
       "o1.t": "Shots · 40,000 印尼盾", "o2.t": "第 6 份水烟免费", "o2.p": "集点卡盖章，第六份由我们请客。",
@@ -256,7 +256,7 @@ ja: {
       "form.send": "通过 WhatsApp 发送 ↗",
       "form.ok": (g, t, d, n) => `${n}，${d} ${t}，${g} 人。请通过 WhatsApp 发送给团队以确认。`,
       "form.wa": (g, t, d, n) => `您好！我想预订 HWS & Darkside Kuta 的座位：${d} ${t}，${g} 人。姓名：${n}。`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · 巴厘岛库塔" },
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · 巴厘岛库塔" },
     ar: { "hero.eyebrow": "كوتا، بالي · صالة شيشة", "rating": "★ 4.9 · 541 مراجعة على Google",
       "offers.kicker": "العروض", "offers.title": "شوتات بـ <em>40 ألف</em>", "offers.intro": "اجلس على البار: أفضل الشوتات لدينا بـ 40,000 روبية فقط.",
       "o1.t": "شوتات · 40,000 روبية", "o2.t": "الشيشة السادسة مجانًا", "o2.p": "اجمع الأختام على بطاقة الولاء، والرأس السادس على حسابنا.",
@@ -272,7 +272,7 @@ ja: {
       "form.send": "أرسل عبر واتساب ↗",
       "form.ok": (g, t, d, n) => `طاولة لـ ${g} في ${t} بتاريخ ${d} باسم ${n}. أرسلها إلى الفريق عبر واتساب للتأكيد.`,
       "form.wa": (g, t, d, n) => `مرحبًا! أود حجز طاولة في HWS & Darkside Kuta: ${d}، ${t}، عدد الضيوف ${g}. الاسم: ${n}.`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · كوتا، بالي" },
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · كوتا، بالي" },
     ja: { "hero.eyebrow": "バリ島クタ · シーシャラウンジ", "rating": "★ 4.9 · Googleレビュー541件",
       "offers.kicker": "特典", "offers.title": "ショットは<em>40k</em>", "offers.intro": "バー席へどうぞ。人気のショットは1杯40,000ルピア。",
       "o1.t": "ショット · 40,000ルピア", "o2.t": "6本目のシーシャ無料", "o2.p": "ポイントカードにスタンプを集めると、6本目は無料です。",
@@ -288,7 +288,7 @@ ja: {
       "form.send": "WhatsAppで送信 ↗",
       "form.ok": (g, t, d, n) => `${n} 様、${d} ${t}、${g}名様。WhatsAppでチームに送信して確定してください。`,
       "form.wa": (g, t, d, n) => `こんにちは！HWS & Darkside Kutaの席を予約したいです：${d} ${t}、${g}名。名前：${n}。`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · バリ島クタ" }
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · バリ島クタ" }
   };
   for (const l in X) Object.assign(window.I18N[l], X[l]);
 })();
@@ -321,7 +321,7 @@ ja: {
       "form.loc": "Location",
       "form.ok": (g, t, d, n, l) => `Table for ${g} at ${t} on ${d}, under ${n}, in ${l || 'Kuta'}. Tap the button below to send it on WhatsApp.`,
       "form.wa": (g, t, d, n, l) => `Hi! I'd like to book a table at HWS & Darkside ${l || 'Kuta'}: ${d}, ${t}, ${g} guests. Name: ${n}.`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · Kuta &amp; Seminyak, Bali" },
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · Kuta &amp; Seminyak, Bali" },
     ru: { "hero.eyebrow": "Кальянный лаунж · Кута и Семиньяк, Бали", "hero.sr": " · кальянная и лаунж-бар в Куте и Семиньяке, Бали",
       "rating": "★ 4,9 · 500+ отзывов в Google", "rev.intro": "Больше 500 отзывов в Google Картах. Несколько свежих:",
       "offers.title": "Акции на кальян и <em>коктейли</em>", "offers.intro": "Штампы для постоянных гостей и коктейльные сеты для компании.",
@@ -335,7 +335,7 @@ ja: {
       "form.loc": "Заведение",
       "form.ok": (g, t, d, n, l) => `Столик на ${g} в ${t}, ${d}, на имя ${n}, ${l || 'Kuta'}. Нажми кнопку ниже, чтобы отправить заявку в WhatsApp.`,
       "form.wa": (g, t, d, n, l) => `Здравствуйте! Хочу забронировать столик в HWS & Darkside ${l || 'Kuta'}: ${d}, ${t}, гостей: ${g}. Имя: ${n}.`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · Кута и Семиньяк, Бали" },
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · Кута и Семиньяк, Бали" },
     zh: { "hero.eyebrow": "水烟酒廊 · 巴厘岛库塔和水明漾", "hero.sr": " · 巴厘岛库塔和水明漾的水烟吧",
       "rating": "★ 4.9 · 500+ 条 Google 评价", "rev.intro": "Google 地图上 500 多条评价，以下是几条最新的：",
       "offers.title": "水烟和鸡尾酒<em>优惠</em>", "offers.intro": "常客集点，还有朋友同行的鸡尾酒套餐。",
@@ -349,7 +349,7 @@ ja: {
       "form.loc": "门店",
       "form.ok": (g, t, d, n, l) => `${n}，${d} ${t}，${g} 位，${l || 'Kuta'} 店。点击下方按钮通过 WhatsApp 发送。`,
       "form.wa": (g, t, d, n, l) => `您好！我想预订 HWS & Darkside ${l || 'Kuta'} 的座位：${d} ${t}，${g} 位。姓名：${n}。`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · 巴厘岛库塔和水明漾" },
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · 巴厘岛库塔和水明漾" },
     ar: { "hero.eyebrow": "لاونج شيشة · كوتا وسيمينياك، بالي", "hero.sr": " · لاونج شيشة في كوتا وسيمينياك، بالي",
       "rating": "★ 4.9 · أكثر من 500 مراجعة على Google", "rev.intro": "أكثر من 500 مراجعة على خرائط Google. إليك بعض أحدثها:",
       "offers.title": "عروض الشيشة <em>والكوكتيلات</em>", "offers.intro": "أختام للزبائن الدائمين، وكوكتيلات للأصدقاء.",
@@ -363,7 +363,7 @@ ja: {
       "form.loc": "الفرع",
       "form.ok": (g, t, d, n, l) => `طاولة لـ ${g} الساعة ${t} يوم ${d} باسم ${n} في فرع ${l || 'Kuta'}. اضغط الزر أدناه لإرسال الطلب عبر واتساب.`,
       "form.wa": (g, t, d, n, l) => `مرحبًا! أود حجز طاولة في HWS & Darkside ${l || 'Kuta'}: ${d}، ${t}، عدد الضيوف ${g}. الاسم: ${n}.`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · كوتا وسيمينياك، بالي" },
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · كوتا وسيمينياك، بالي" },
     ja: { "hero.eyebrow": "シーシャラウンジ · バリ島クタ＆スミニャック", "hero.sr": " · バリ島クタとスミニャックのシーシャラウンジ",
       "rating": "★ 4.9 · Googleレビュー500件以上", "rev.intro": "Googleマップのレビューは500件以上。最近のものをいくつか：",
       "offers.title": "シーシャとカクテルの<em>特典</em>", "offers.intro": "常連さんのスタンプと、仲間向けのカクテルセット。",
@@ -377,7 +377,7 @@ ja: {
       "form.loc": "店舗",
       "form.ok": (g, t, d, n, l) => `${n} 様、${d} ${t}、${g}名様、${l || 'Kuta'}店。下のボタンからWhatsAppで送信してください。`,
       "form.wa": (g, t, d, n, l) => `こんにちは！HWS & Darkside ${l || 'Kuta'}の席を予約したいです：${d} ${t}、${g}名。名前：${n}。`,
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · バリ島クタ＆スミニャック" }
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · バリ島クタ＆スミニャック" }
   };
   for (const l in X) Object.assign(window.I18N[l], X[l]);
 })();
@@ -558,7 +558,7 @@ ja: {
       "form.loc": "Lokasi",
       "article.back": "← Semua cerita",
       "article.next": "Baca berikutnya",
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · Kuta &amp; Seminyak, Bali",
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · Kuta &amp; Seminyak, Bali",
       "footer.credit": "Video dibuat dengan Nano Banana &amp; Veo 3.1",
       "footer.top": "Kembali ke atas ↑",
       "places": ["Gunung Agung · 3.031 m", "Tegallalang · Gianyar", "Uluwatu · Bukit", "Dalam perjalanan", "HWS × Darkside", "Di dalam lounge"],
@@ -703,7 +703,7 @@ ja: {
       "form.loc": "Lieu",
       "article.back": "← Tous les articles",
       "article.next": "À lire ensuite",
-      "footer.tag": "HWS &amp; Darkside Lounge Bar · Kuta &amp; Seminyak, Bali",
+      "footer.tag": "<span class=\"hx\">HWS &amp; Darkside</span> Lounge Bar · Kuta &amp; Seminyak, Bali",
       "footer.credit": "Images réalisées avec Nano Banana &amp; Veo 3.1",
       "footer.top": "Retour en haut ↑",
       "places": ["Mont Agung · 3 031 m", "Tegallalang · Gianyar", "Uluwatu · Bukit", "En route", "HWS × Darkside", "Dans le lounge"],

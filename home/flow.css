@@ -69,6 +69,19 @@ section.band>.wrap>.kicker:first-child::before,.visit>div:first-child>.kicker::b
 @media (max-width:420px){.nav .btn::before{display:none}}
 @media (prefers-reduced-motion:reduce){.btn::before,.btn::after,.sheet:not([hidden]){animation:none!important;transition:none!important}.btn.hot::after{display:none}}
 @media (max-width:760px){main .btn{white-space:normal;text-align:center;line-height:1.25;max-width:100%}}
-/* the name in full width on phones: «Darkside» in Syne is about 6.6 times its size */
-@media (max-width:760px){.copy.hero .mark{font-size:min(12.6vw,72px)}}
 @media (max-width:420px){.copy.hero .g-badge{font-size:12px;letter-spacing:0;padding-inline:14px}.copy.hero .eyebrow{letter-spacing:.12em;font-size:11px}}
+/* first screen: the lion rises from the crater, the Mixbook logo stands under it (header logo: brand/logo.css).
+   The crater is at 50.8% x 35% of the wide frame (16:9) and 52.5% x 35% of the tall one (446:720); cover() crops from the centre,
+   so --cx / --cy follow it on every screen. The lion's chin is at 51.5% of its picture. */
+.stage{container-type:size}
+.copy.hero{--w:100vw;--h:100vh;--iw:max(var(--w),var(--h)*1.7778);--ih:max(var(--h),var(--w)*.5625);--cx:calc(var(--iw)*.0078);--cy:calc(var(--h)*.5 - var(--ih)*.15);--lh:min(var(--cy) - 78px,var(--w)*.5,320px);top:0;bottom:0;transform:none}
+@supports (width:1cqw){.copy.hero{--w:100cqw;--h:100cqh}}
+@media (max-aspect-ratio:20/23){.copy.hero{--iw:max(var(--w),var(--h)*.6194);--ih:max(var(--h),var(--w)*1.6143);--cx:calc(var(--iw)*.0247)}}
+.copy.hero .in{position:absolute;inset:max(var(--cy),190px) 0 auto;max-width:none;padding-left:var(--gut-l);padding-right:var(--gut-r);display:flex;flex-direction:column;align-items:center}
+.copy.hero .mark{order:-1;width:100%;margin:clamp(14px,3vh,34px) 0 14px;line-height:0;font-size:16px;text-shadow:none}
+.mark img{display:block;height:auto;filter:drop-shadow(0 3px 22px rgba(0,0,0,.5))}
+.mark .lockup{width:min(100%,860px,100vh);margin:0 auto}
+.mark .lion{position:absolute;bottom:100%;left:calc(50% + var(--cx));height:max(var(--lh),104px);width:auto;transform:translateX(-51.5%)}
+.copy.hero p{margin-top:clamp(12px,2.6vh,26px)}
+@media (max-height:820px){.copy.hero .cue{margin-top:16px}.copy.hero .cue span{height:26px}}
+@media (max-height:560px){.copy.hero .cue{display:none}.mark .lockup{width:min(74%,100vh)}}

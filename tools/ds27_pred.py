@@ -231,7 +231,7 @@ def back_html(lang, n):
             f'<div class="nu"><b>{n}</b></div><div class="nm"><span>{html.escape(NAMES[n - 1])}</span></div><div class="ru"></div>'
             f'<div class="lb">{html.escape(u["lbl"])}</div>'
             f'<div class="pr"><span{fam}>{html.escape(PRED[lang][n - 1])}</span></div>'
-            f'<div class="ft"><b>HWS &amp; Darkside Lounge Bar</b><i>KUTA · SEMINYAK · BALI · hws-darkside.com</i></div></div>')
+            f'<div class="ft"><b><span class="hx">HWS &amp; Darkside</span> Lounge Bar</b><i>KUTA · SEMINYAK · BALI · hws-darkside.com</i></div></div>')
 
 
 MODAL_CSS = """
