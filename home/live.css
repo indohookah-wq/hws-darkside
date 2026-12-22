@@ -51,7 +51,7 @@
 /* reader */
 .hk-r{position:fixed;inset:0;z-index:60;background:rgba(5,4,8,.8);display:grid;place-items:center;padding:20px}
 .hk-r[hidden]{display:none}
-.hk-box{--c:#22d3ee;--d:#c04dff;position:relative;width:min(1060px,100%);max-height:min(860px,100%);display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);border-radius:26px;overflow:hidden;background:#0d0b14;border:1px solid var(--c);box-shadow:0 0 70px -14px var(--c);animation:hkin .4s cubic-bezier(.2,.9,.2,1)}
+.hk-box{--c:#22d3ee;--d:#c04dff;position:relative;width:min(1060px,100%);max-height:min(860px,100%);display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);border-radius:26px;overflow:hidden;background:#0d0b14;border:1px solid var(--c);box-shadow:0 0 70px -14px var(--c);animation:hkin .4s cubic-bezier(.2,.9,.2,1)}
 @keyframes hkin{from{transform:translateY(26px) scale(.98);opacity:0}}
 .hk-side{position:relative;min-height:0;background:#07060b}
 .hk-side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
