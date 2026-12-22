@@ -10,7 +10,7 @@ Dish names stay in English in every language (that is how guests order them).
 Run from the repository root:  python3 tools/build_kitchen.py         (fails on any missing translation)
                                 python3 tools/build_kitchen.py --draft (English fallback for missing ones)
 """
-import json
+import hashlib, json
 import urllib.parse, re, sys
 from datetime import date
 from pathlib import Path
@@ -156,19 +156,35 @@ BLOCK_CSS = """
 .kb-b.single .kb-body .km-g:first-of-type{margin-top:4px}
 .kb-close{display:block;width:100%;margin:18px 0 0;padding:11px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-family:inherit;font-size:15px;cursor:pointer}
 .kb-js .kb-b:not(.open) .kb-close{display:none}
-@media (prefers-reduced-motion:reduce){.kb-h em::after{transition:none}}
+.kb-b{--c:#9b5cff;background:rgba(18,13,28,.85);transition:box-shadow .35s,border-color .35s}
+#b-deals{--c:#ffd15c}#b-hookah{--c:#b58cff}#b-cocktails{--c:#ff5fb8}#b-drinks{--c:#ffb02e}#b-coffee{--c:#e9c9a4}#b-euro{--c:#ff7a33}#b-indian{--c:#ff9d1f}#b-desserts{--c:#ff9ccf}
+.kb-h em{color:var(--c);font-weight:600}
+.kb-h img{transition:transform .45s cubic-bezier(.2,1.8,.4,1)}
+.kb-b.open{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 10px 30px rgba(0,0,0,.35)}
+.kb-b.hot{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 0 28px -2px var(--c)}
+.kb-b.hot .kb-h img{transform:scale(1.1)}
+.kb-body .km-i img{cursor:pointer}
+.kb-fx{position:fixed;inset:0;width:100%;height:100%;z-index:10;pointer-events:none}
+.kb-bg{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.kb-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,8,18,.72),rgba(11,8,18,.9) 60%)}
+.kb-bg img{width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){.kb-h em::after,.kb-b,.kb-h img{transition:none}}
 """
+
+# Live section effects: menu/fx.js, one shared file for all menu pages; the number changes with its content, so phones never keep an old copy.
+FX_V = hashlib.md5((ROOT / "menu" / "fx.js").read_bytes()).hexdigest()[:8]
+BG = {"seminyak": "sem-bar-m", "kuta": "kuta-hookah-bar-m"}  # faint photo of the lounge behind the menu
 
 BLOCK_JS = r"""(function(){
 const bs=[...document.querySelectorAll('.kb-b')];if(!bs.length)return;
 const to=(el,off)=>scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:'smooth'});
 const off=b=>{const h=b.querySelector('.kb-h'),c=b.querySelector('.kb-chips');return h.offsetHeight+(c?c.offsetHeight:0)+8;};
 function close(b){b.classList.remove('open');b.querySelector('.kb-h').setAttribute('aria-expanded','false');}
-function open(b,g){bs.forEach(o=>{if(o!==b)close(o);});b.classList.add('open');b.querySelector('.kb-h').setAttribute('aria-expanded','true');
+function open(b,g,o){bs.forEach(o=>{if(o!==b)close(o);});b.classList.add('open');b.querySelector('.kb-h').setAttribute('aria-expanded','true');
   try{if(window.hwsTrack)hwsTrack('select_content',{content_type:'menu_section',item_id:b.dataset.b});}catch(e){}
-  requestAnimationFrame(()=>to(g||b,g?off(b):8));}
+  requestAnimationFrame(()=>to(g||b,g?off(b):o||8));}  // o: a tapped section stops lower, so its smoke or steam has room to rise
 bs.forEach(b=>{
-  b.querySelector('.kb-h').addEventListener('click',()=>{if(b.classList.contains('open')){close(b);to(b,8);}else open(b);});
+  b.querySelector('.kb-h').addEventListener('click',()=>{if(b.classList.contains('open')){close(b);to(b,8);}else open(b,null,112);});
   b.querySelector('.kb-close').addEventListener('click',()=>{close(b);to(b,8);});
   b.querySelectorAll('[data-go]').forEach(c=>c.addEventListener('click',()=>{
     b.querySelectorAll('[data-go]').forEach(x=>x.classList.toggle('on',x===c));to(document.getElementById(c.dataset.go),off(b));}));});
@@ -350,7 +366,8 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
             f'<p class="km-hint">{esc(oui["hint"])}</p>' +
             '<script>document.documentElement.classList.add("kb-js")</script>'
             f'<div class="kb" role="navigation" aria-label="{esc(ui["sections"])}">{"".join(blocks)}</div>'
-            f'<script>{BLOCK_JS}</script>' +
+            f'<script>{BLOCK_JS}</script><script src="/menu/fx.js?v={FX_V}" defer></script>' +
+            f'<div class="kb-bg" aria-hidden="true"><img src="/photos/{BG[venue]}.webp" alt="" decoding="async" fetchpriority="low"></div>' +
             f'<p class="km-foot">{esc(ui["photos_note"])}</p>'
             + cta_html(lang, venue) + order_ui(lang, venue, order, oui) + footer(lang))
     return page
