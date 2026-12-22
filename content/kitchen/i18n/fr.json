@@ -10,7 +10,10 @@
   "to_kuta": "Carte du lounge de Kuta →",
   "to_sem": "Carte du lounge de Seminyak →",
   "mixbooks": "Choisissez un mélange dans le Mixbook et ajoutez-le à cette commande →",
-  "collapse": "Replier la section"
+  "collapse": "Replier la section",
+  "find": "Rechercher dans le menu",
+  "nofind": "Aucun résultat. Essayez un autre mot.",
+  "clearfind": "Effacer la recherche"
  },
  "groups": {
   "bites": "Snacks à partager",

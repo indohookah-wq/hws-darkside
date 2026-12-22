@@ -23,7 +23,7 @@ SRC = ROOT / "content" / "kitchen"
 IMG = "/menu/seminyak/img/"
 FORBIDDEN = [r"\btax", r"service charge", r"\bvip\b", r"royal\s*bharat", r"8191\s*159\s*3122", r"0819\s*1159"]
 
-UI_KEYS = ["title", "desc", "h1", "lead", "veg", "photos_note", "sections", "mixbooks", "collapse"]
+UI_KEYS = ["title", "desc", "h1", "lead", "veg", "photos_note", "sections", "mixbooks", "collapse", "find", "nofind", "clearfind"]
 
 CSS = """
 .km-g{scroll-margin-top:70px;margin:38px 0 0}
@@ -122,8 +122,8 @@ BLOCKS = [
 ]
 # Section covers: Gemini's neon art, text plates cut off by Claude (Alex, 20.12.2026). Sections without one use the first dish photo:
 # offers (real two-hookah photo). The beer cover is cropped to the glass, cola, water and nuts: the AI beer bottles had made-up labels.
-BLOCK_COVER = {"hookah": "sec-hookah.webp", "cocktails": "sec-cocktails.webp", "drinks": "sec-drinks.webp", "coffee": "sec-coffee.webp",
-               "euro": "sec-euro.webp", "indian": "sec-indian.webp", "desserts": "sec-desserts.webp"}
+BLOCK_COVER = {"hookah": "cov-hookah.webp", "cocktails": "cov-cocktails.webp", "drinks": "cov-drinks.webp", "coffee": "cov-coffee.webp",
+               "euro": "cov-euro.webp", "indian": "sec-indian.webp", "desserts": "sec-desserts.webp"}
 BLOCK_T = {"deals": "Offers", "deals_nye": "Offers & New Year", "hookah": "Hookahs", "cocktails": "Cocktails",
            "drinks": "Beer & drinks", "coffee": "Coffee, tea & juices", "euro": "European food",
            "indian": "Indian food", "desserts": "Desserts"}
@@ -156,24 +156,59 @@ BLOCK_CSS = """
 .kb-b.single .kb-body .km-g:first-of-type{margin-top:4px}
 .kb-close{display:block;width:100%;margin:18px 0 0;padding:11px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-family:inherit;font-size:15px;cursor:pointer}
 .kb-js .kb-b:not(.open) .kb-close{display:none}
-.kb-b{--c:#9b5cff;background:rgba(18,13,28,.85);transition:box-shadow .35s,border-color .35s}
-#b-deals{--c:#ffd15c}#b-hookah{--c:#b58cff}#b-cocktails{--c:#ff5fb8}#b-drinks{--c:#ffb02e}#b-coffee{--c:#e9c9a4}#b-euro{--c:#ff7a33}#b-indian{--c:#ff9d1f}#b-desserts{--c:#ff9ccf}
-.kb-h em{color:var(--c);font-weight:600}
-.kb-h img{transition:transform .45s cubic-bezier(.2,1.8,.4,1)}
-.kb-b.open{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 10px 30px rgba(0,0,0,.35)}
-.kb-b.hot{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 0 28px -2px var(--c)}
-.kb-b.hot .kb-h img{transform:scale(1.1)}
+/* Glass look (from Gemini's design, 22.12.2026): our lounge photo behind clear dark glass, neon line under every section name. No backdrop blur: it is slow on phones. */
+.kb{position:relative;gap:12px;margin-top:18px}
+.kb::before,.kb::after{content:"";position:absolute;width:30px;height:30px;pointer-events:none}
+.kb::before{top:-9px;left:-9px;border-top:2px solid #22d3ee;border-left:2px solid #22d3ee;border-top-left-radius:24px}
+.kb::after{bottom:-9px;right:-9px;border-bottom:2px solid #c04dff;border-right:2px solid #c04dff;border-bottom-right-radius:24px}
+.kb-b{--c:#9b5cff;--d:#22d3ee;position:relative;border-color:rgba(255,255,255,.24);background:rgba(8,7,18,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.22);transition:box-shadow .35s,background-color .35s}
+.kb-b::before{content:"";position:absolute;inset:-1px;border-radius:18px;padding:2px;background:linear-gradient(100deg,var(--c),var(--d));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box exclude,linear-gradient(#fff 0 0);opacity:0;transition:opacity .35s;pointer-events:none;z-index:7}
+#b-deals{--c:#ffd15c;--d:#ff5fb8}#b-hookah{--c:#22d3ee;--d:#c04dff}#b-cocktails{--c:#ff5fb8;--d:#38d6ff}#b-drinks{--c:#ffb02e;--d:#ff5fb8}#b-coffee{--c:#e9c9a4;--d:#8aa2ff}#b-euro{--c:#ff7a33;--d:#ff3d81}#b-indian{--c:#ffb81f;--d:#f0452b}#b-desserts{--c:#ff9ccf;--d:#b58cff}
+.kb-b.open{border-color:rgba(255,255,255,.24);background:rgba(8,7,18,.8);box-shadow:0 10px 34px rgba(0,0,0,.4)}
+.kb-b.open::before,.kb-b.hot::before{opacity:1}
+.kb-b.hot{box-shadow:0 0 30px -4px var(--c)}
+.kb-h{grid-template-columns:112px minmax(0,1fr) auto;gap:16px;padding:12px 16px 12px 12px;text-shadow:0 1px 4px rgba(0,0,0,.85)}
+.kb-h img,.kb-h i{width:112px;height:70px;border:1px solid rgba(255,255,255,.4);transition:transform .45s cubic-bezier(.2,1.8,.4,1)}
+.kb-h b{font-size:19px}
+.kb-h small{color:#ddd6ea}
+.kb-h em{color:#fff;font-weight:700;font-size:15px}
+.kb-h em::after{border-color:var(--c)}
+.kb-h span::after{content:"";display:block;height:3px;margin-top:9px;border-radius:9px;background:linear-gradient(90deg,var(--c),var(--d))}
+.kb-b.open>.kb-h{grid-template-columns:64px minmax(0,1fr) auto}
+.kb-b.open>.kb-h img,.kb-b.open>.kb-h i{width:64px;height:40px}
+.kb-b.open>.kb-h span::after{margin-top:5px}
+.kb-b.hot .kb-h img{transform:scale(1.07)}
 .kb-body .km-i img{cursor:pointer}
+.kb-body .km-d,.kb-body .km-note,.kb-body .km-s>h3{color:#cbc2da}
+@media (max-width:520px){.kb-h{grid-template-columns:92px minmax(0,1fr) auto;gap:12px;padding:10px 12px 10px 10px}.kb-h img,.kb-h i{width:92px;height:66px}.kb-h b{font-size:18px}
+.kb-b:not(.open) .kb-h small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
+.wrap>.lead,.km-hint,.km-foot,.top,footer{text-shadow:0 1px 5px rgba(0,0,0,.95),0 0 16px rgba(0,0,0,.7)}
+.wrap>.lead{color:#fff}.km-hint,.km-foot,.top a,footer,footer a{color:#e2dbee}
+.km-switch,.cta{background:rgba(8,7,18,.72)}
+.kb-find{position:relative;margin:14px 0 0}
+.kb-find input{width:100%;height:52px;padding:0 52px 0 48px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(8,7,18,.72);color:#fff;font-family:inherit;font-size:17px;outline:0;-webkit-appearance:none;appearance:none}
+.kb-find input::-webkit-search-cancel-button{display:none}
+.kb-find input::placeholder{color:#cbc2da;opacity:1}
+.kb-find input:focus{border-color:#22d3ee;box-shadow:0 0 18px -4px #22d3ee}
+.kb-find svg{position:absolute;left:18px;top:16px;width:20px;height:20px;pointer-events:none}
+.kb-find button{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+[dir=rtl] .kb-find input{padding:0 48px 0 52px}[dir=rtl] .kb-find svg{left:auto;right:18px}[dir=rtl] .kb-find button{right:auto;left:4px}
+.kb-none{margin:14px 0 0;padding:16px;border-radius:16px;background:rgba(8,7,18,.72);text-align:center}
+.kb-find [hidden],.kb-none[hidden],.no{display:none!important}
+.kb.find .kb-b:not(.no)>.kb-body{display:block}
+.kb.find .kb-chips,.kb.find .kb-close,.kb.find .km-poster,.kb.find .km-strip,.kb.find .km-note,.kb.find .km-book{display:none}
+.kb.find .kb-b{background:rgba(8,7,18,.8)}
+.kb.find .kb-h{pointer-events:none}.kb.find .kb-h em::after{display:none}
 .kb-fx{position:fixed;inset:0;width:100%;height:100%;z-index:10;pointer-events:none}
 .kb-bg{position:fixed;inset:0;z-index:-1;pointer-events:none}
-.kb-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,8,18,.72),rgba(11,8,18,.9) 60%)}
-.kb-bg img{width:100%;height:100%;object-fit:cover}
-@media (prefers-reduced-motion:reduce){.kb-h em::after,.kb-b,.kb-h img{transition:none}}
+.kb-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(8,6,16,.5),rgba(8,6,16,.3) 45%,rgba(8,6,16,.5))}
+.kb-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+@media (prefers-reduced-motion:reduce){.kb-h em::after,.kb-b,.kb-b::before,.kb-h img{transition:none}}
 """
 
 # Live section effects: menu/fx.js, one shared file for all menu pages; the number changes with its content, so phones never keep an old copy.
 FX_V = hashlib.md5((ROOT / "menu" / "fx.js").read_bytes()).hexdigest()[:8]
-BG = {"seminyak": "sem-bar-m", "kuta": "kuta-hookah-bar-m"}  # faint photo of the lounge behind the menu
+BG = {"seminyak": "sem-bar-logo", "kuta": "hall"}  # our own photo of the lounge behind the glass
 
 BLOCK_JS = r"""(function(){
 const bs=[...document.querySelectorAll('.kb-b')];if(!bs.length)return;
@@ -192,6 +227,28 @@ function fromHash(){const id=(location.hash.match(/^#([\w-]+)$/)||[])[1];if(!id|
   const el=document.getElementById(id);const b=el&&(el.classList.contains('kb-b')?el:el.closest('.kb-b'));
   if(b)open(b,el===b||b.classList.contains('single')?null:el);}
 fromHash();addEventListener('hashchange',fromHash);
+// search: names, descriptions and section titles, in the page language and in English dish names
+const kb=document.querySelector('.kb'),q=document.getElementById('kb-q'),x=document.getElementById('kb-qx'),none=document.getElementById('kb-none');if(!q)return;
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ё/g,'е');
+const latin=/^[\p{Script=Latin}\p{Script=Cyrillic}\d]/u;
+let idx=null;
+function has(t,w){let i=-1;while((i=t.indexOf(w,i+1))>=0){if(!latin.test(w)||!i||!/[\p{L}\d]/u.test(t[i-1]))return true;}return false;}  // from the start of a word; anywhere for Chinese, Japanese, Arabic
+const RU={мохито:'mojito',латте:'latte',капучино:'cappuccino',эспрессо:'espresso',американо:'americano',матча:'matcha',кола:'coca-cola',спрайт:'sprite',фанта:'fanta',швепс:'schweppes',бинтанг:'bintang',хайнекен:'heineken',маргарита:'marg',дайкири:'daiquiri',лагуна:'lagoon',колада:'colada',мартини:'martini',негрони:'negroni',космополитен:'cosmopolitan',маргерита:'margherita',карбонара:'carbonara',болоньезе:'bolognese',альфредо:'alfredo',пеперони:'pepperoni',салями:'salami',цезарь:'caesar',тирамису:'tiramisu',самоса:'samosa',тикка:'tikka',масала:'masala',наан:'naan',клаб:'club',бургер:'burger',манго:'mango',улун:'oolong',пуэр:'puer',редбул:'red bull',курица:'chicken',креветки:'prawn',баранина:'mutton'};
+function ru(w){if(w.length<3)return '';const k=Object.keys(RU).find(k=>k.startsWith(w)||(w.length>4&&w.startsWith(k.slice(0,-1))));return k?RU[k]:'';}  // Russian words for names that stay English on the menu
+function build(){idx=bs.map(b=>({b,em:b.querySelector('.kb-h em'),n:b.querySelector('.kb-h em').textContent,t:norm(b.querySelector('.kb-h b').textContent),
+  g:[...b.querySelectorAll('.km-g')].map(g=>({g,t:norm(g.querySelector('h2').textContent),
+    s:[...g.querySelectorAll('.km-s')].map(s=>({s,t:norm(s.querySelector('h3').firstChild.textContent),i:[...s.querySelectorAll('.km-i')].map(e=>({e,n:norm(e.querySelector('.km-n').textContent),d:norm((e.querySelector('.km-d')||{}).textContent||'')}))}))}))}));}
+function find(){const v=norm(q.value.trim()),ws=v.split(/\s+/).filter(Boolean),on=v.length>1||(v.length===1&&!latin.test(v));x.hidden=!q.value;
+  if(!on){if(!kb.classList.contains('find'))return;kb.classList.remove('find');none.hidden=true;kb.querySelectorAll('.no').forEach(e=>e.classList.remove('no'));idx.forEach(o=>{o.em.textContent=o.n;});return;}
+  if(!idx)build();if(!kb.classList.contains('find'))bs.forEach(close);kb.classList.add('find');
+  const m=(t,w)=>has(t,w)||(ru(w)&&has(t,ru(w)));
+  // first names and group titles; if nothing fits, section titles; then descriptions, so «mango» does not bring every drink
+  const T=[(o,g,s,i)=>ws.every(w=>ru(w)&&has(i.n,ru(w))),(o,g,s,i)=>ws.every(w=>m(i.n,w)||has(g.t,w)||has(s.t,w)),(o,g,s,i)=>ws.every(w=>m(i.n,w)||has(o.t,w)),(o,g,s,i)=>ws.every(w=>m(i.n+' '+i.d,w))];
+  const fit=T.find(f=>idx.some(o=>o.g.some(g=>g.s.some(s=>s.i.some(i=>f(o,g,s,i))))))||(()=>false);let sum=0;
+  idx.forEach(o=>{let c=0;o.g.forEach(g=>{let gc=0;g.s.forEach(s=>{let sc=0;s.i.forEach(i=>{const ok=fit(o,g,s,i);i.e.classList.toggle('no',!ok);if(ok)sc++;});s.s.classList.toggle('no',!sc);gc+=sc;});g.g.classList.toggle('no',!gc);c+=gc;});
+    o.b.classList.toggle('no',!c);o.em.textContent=c;sum+=c;});none.hidden=!!sum;}
+q.addEventListener('input',find);q.addEventListener('keydown',e=>{if(e.key==='Enter')q.blur();if(e.key==='Escape'){q.value='';find();}});
+x.addEventListener('click',()=>{q.value='';find();q.focus();});find();
 })();"""
 
 
@@ -365,6 +422,9 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
             f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
             f'<p class="km-hint">{esc(oui["hint"])}</p>' +
             '<script>document.documentElement.classList.add("kb-js")</script>'
+            f'<div class="kb-find"><svg viewBox="0 0 20 20" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg>'
+            f'<input type="search" id="kb-q" placeholder="{esc(ui["find"])}" aria-label="{esc(ui["find"])}" autocomplete="off" enterkeyhint="search"><button type="button" id="kb-qx" aria-label="{esc(ui["clearfind"])}" hidden>×</button></div>'
+            f'<p class="kb-none" id="kb-none" hidden>{esc(ui["nofind"])}</p>'
             f'<div class="kb" role="navigation" aria-label="{esc(ui["sections"])}">{"".join(blocks)}</div>'
             f'<script>{BLOCK_JS}</script><script src="/menu/fx.js?v={FX_V}" defer></script>' +
             f'<div class="kb-bg" aria-hidden="true"><img src="/photos/{BG[venue]}.webp" alt="" decoding="async" fetchpriority="low"></div>' +

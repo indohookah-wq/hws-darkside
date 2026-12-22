@@ -10,7 +10,10 @@
   "to_kuta": "库塔店菜单 →",
   "to_sem": "水明漾店菜单 →",
   "mixbooks": "在 Mixbook 里挑选口味，加入这份订单 →",
-  "collapse": "收起此栏目"
+  "collapse": "收起此栏目",
+  "find": "搜索菜单",
+  "nofind": "没有找到，换个词试试。",
+  "clearfind": "清除搜索"
  },
  "groups": {
   "bites": "分享小食",

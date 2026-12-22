@@ -10,7 +10,10 @@
   "to_kuta": "Menu lounge Kuta →",
   "to_sem": "Menu lounge Seminyak →",
   "mixbooks": "Pilih mix di Mixbook dan tambahkan ke pesanan ini →",
-  "collapse": "Tutup bagian"
+  "collapse": "Tutup bagian",
+  "find": "Cari di menu",
+  "nofind": "Tidak ditemukan. Coba kata lain.",
+  "clearfind": "Hapus pencarian"
  },
  "groups": {
   "bites": "Camilan untuk berbagi",

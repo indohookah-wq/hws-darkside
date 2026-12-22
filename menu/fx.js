@@ -71,11 +71,30 @@ const rtl=getComputedStyle(document.documentElement).direction==='rtl'||getCompu
 function fire(k,el,z,y){if(!FX[k]||!el)return;const b=el.getBoundingClientRect();M={x:b.left+b.width/2,m:rtl?-1:1};
   FX[k](M.x,(y===undefined?b.top+b.height/2:y)+scrollY,z);if(!run){run=1;last=performance.now();requestAnimationFrame(frame)}}
 function heat(s){s.classList.add('hot');clearTimeout(s._h);s._h=setTimeout(()=>s.classList.remove('hot'),1700)}
+const qf=document.getElementById('kb-q');if(qf)qf.addEventListener('input',()=>{P=[];jobs=[]});  // clear air while searching
 let touched=false;
 document.querySelector('.kb').addEventListener('click',e=>{touched=true;const s=e.target.closest('.kb-b');if(!s)return;
   const h=e.target.closest('.kb-h');
   if(h){if(s.classList.contains('open')){heat(s);fire(s.dataset.b,h.firstElementChild,1,s.getBoundingClientRect().top+h.offsetHeight/2)}return}  // the open header is sticky: take the section's own place
   if(e.target.matches('.km-i img'))fire(s.dataset.b,e.target,.6)});
+/* Quiet life of the closed menu (from Gemini's design): now and then a visible section breathes by itself. Stops while a section is open, during search,
+   on a hidden page and after a minute without a touch, so the phone does not get warm. */
+const CALM={
+ hookah(x,y){emit(2.4,42,t=>{const a=-1+Math.sin(t*2)*.5;add({x:x+R(-5,5),y:y-6,vx:Math.cos(a)*46,vy:Math.sin(a)*46,air:44,d:.3,s:R(5,8),gs:11,img:Math.random()<.45?S.smokeV:Math.random()<.4?S.smokeC:S.smokeW,a:.2,life:R(1.8,3),in:.1})})},
+ drinks(x,y){emit(2.2,9,()=>add({x:x+R(-34,34),y:y+R(4,22),vy:R(-60,-34),air:14,d:.1,s:R(2.5,6),img:S.bub,a:.9,life:R(.9,1.6),pop:1}))},
+ coffee(x,y){emit(2.4,34,t=>add({x:x+Math.sin(t*2.4)*7,y:y-8,vy:R(-46,-36),air:20,s:R(4,6),gs:7,img:S.steam,a:.2,life:R(1.3,2.1),in:.14}))},
+ cocktails(x,y){emit(1.8,8,()=>add({x:x+R(-40,40),y:y+R(-20,20),vy:R(-26,-8),air:10,s:R(4,8),img:pick([S.pink,S.cyan,S.white]),life:R(.6,1.2),add:1,tw:1}))},
+ deals(x,y){emit(1.6,12,()=>add({x:x+R(-44,44),y:y+R(-24,24),vy:R(-14,14),s:R(4,9),img:pick([S.gold,S.gold,S.pink]),life:R(.5,1.1),add:1,tw:1}))},
+ euro(x,y){emit(1.8,12,()=>add({x:x+R(-36,36),y:y+R(-6,24),vy:R(-70,-34),air:34,s:R(3,6),img:pick([S.gold,S.f2]),life:R(.8,1.5),add:1}))},
+ indian(x,y){emit(1.8,16,()=>add({x:x+R(-36,36),y:y+R(-6,20),vy:R(-34,-14),air:26,s:R(5,9),gs:8,img:pick([S.s1,S.s2,S.s3]),a:.35,life:R(1,1.8),in:.2}))},
+ desserts(x,y){emit(1.8,14,()=>add({x:x+R(-44,44),y:y-R(18,34),vy:R(16,34),air:10,s:R(3,7),img:S.sugar,life:R(1,1.8),add:1,tw:1}))}};
+const box=document.querySelector('.kb'),secs=[...document.querySelectorAll('.kb-b')];let alive=Date.now(),turn=0;
+['pointerdown','scroll','keydown'].forEach(n=>addEventListener(n,()=>{alive=Date.now()},{passive:true}));
+setInterval(()=>{if(document.hidden||Q<.6||Date.now()-alive>60000||box.classList.contains('find')||box.querySelector('.kb-b.open')||document.querySelector('.km-sheet:not([hidden])'))return;
+  const v=secs.filter(s=>{const r=s.getBoundingClientRect();return r.top>-20&&r.top+60<innerHeight});if(!v.length)return;
+  const s=v[turn++%v.length],h=v.find(x=>x.dataset.b==='hookah');
+  for(const e of new Set(h&&turn%2?[h,s]:[s])){const i=e.querySelector('.kb-h').firstElementChild,b=i.getBoundingClientRect();M={x:b.left+b.width/2,m:rtl?-1:1};CALM[e.dataset.b]&&CALM[e.dataset.b](M.x,b.top+b.height/2+scrollY)}
+  if(!run&&jobs.length){run=1;last=performance.now();requestAnimationFrame(frame)}},1500);
 /* one puff of smoke when the menu opens, so guests see that it is alive */
 setTimeout(()=>{const s=document.getElementById('b-hookah');if(!s||touched||location.hash||scrollY>40||document.hidden)return;
   const i=s.querySelector('.kb-h img'),b=i.getBoundingClientRect();if(b.bottom>innerHeight)return;heat(s);fire('hookah',i,1)},1000);
