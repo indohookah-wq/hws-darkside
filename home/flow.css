@@ -1,4 +1,4 @@
-/* Live buttons, quick tiles, burger tiles and scroll of the main page (22.12.2026). Works with home/flow.js. */
+/* Live buttons, burger menu and scroll of the main page (22.12.2026). Works with home/flow.js. */
 [data-ic=menu]{--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M7 3v7a3 3 0 0 0 3 3v8M4 3v7a3 3 0 0 0 3 3h3M10 3v7M18 21v-7h-3V8c0-3 1.500-5 3-5z%22/%3E%3C/svg%3E");--k:#ffb547}
 [data-ic=hookah]{--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M9 6h6l-1 3h-4zM12 9v5M12 14c-4 1-5 4-5 7h10c0-3-1-6-5-7zM15 16c5-1 5-6 3-8%22/%3E%3Cpath d=%22M11 4c-1-1 1-2 0-3M14 4c-1-1 1-2 0-3%22/%3E%3C/svg%3E");--k:#5cc8ff}
 [data-ic=gift]{--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7C9 7 7 6 7 4s4-2 5 3c1-5 5-5 5-3s-2 3-5 3z%22/%3E%3C/svg%3E");--k:#ff5fb8}
@@ -28,25 +28,14 @@ main .btn:not(.hot)::before{background:var(--k,currentColor)}
 main .btn:not(.hot):hover,main .btn:not(.hot).tap{background:rgba(255,255,255,.1);box-shadow:0 0 26px -6px var(--k,#fff)}
 .dock .btn::before,.dock .btn.hot::after{display:none}
 #mixes p .btn{margin:0 4px 10px 0}
-/* quick tiles on the first screen */
-.quick{pointer-events:auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;width:min(620px,100%);margin:24px auto 0}
-.quick a{grid-column:span 2;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:8px 10px;border-radius:18px;border:1px solid var(--k);background:rgba(8,7,14,.62);color:#fff;font:600 16px/1.2 var(--f-body);text-decoration:none;text-align:center;box-shadow:0 0 22px -9px var(--k),inset 0 0 22px -14px var(--k);transition:transform .2s,box-shadow .25s,background .25s}
-.quick a.w{grid-column:span 3}.quick a.s{--k:#d77bff}
-.quick a::before{width:25px;height:25px;background:var(--k);animation:qpulse 3.2s ease-in-out infinite}
-.quick a:nth-child(2)::before{animation-delay:.5s}.quick a:nth-child(3)::before{animation-delay:1s}.quick a:nth-child(4)::before{animation-delay:1.5s}.quick a:nth-child(5)::before{animation-delay:2s}
-@keyframes qpulse{0%,70%,100%{transform:none}80%{transform:scale(1.22) rotate(-7deg)}90%{transform:scale(1.1) rotate(5deg)}}
-.quick a:hover,.quick a.tap{transform:translateY(-3px);background:rgba(20,14,30,.8);box-shadow:0 0 34px -5px var(--k),inset 0 0 26px -12px var(--k)}
-.copy.hero .g-badge{margin-top:18px}.copy.hero .cue{margin-top:22px}
-/* burger menu: the big list on clear glass, a two-colour neon line under each name, like the lounge menu */
+/* burger menu: the big list on clear glass, like the lounge menu (no coloured lines: Alex) */
 .top.solid{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .sheet:not([hidden]){position:absolute;top:100%;inset-inline:auto 0;width:min(400px,calc(100% - 32px));margin:0 16px!important;grid-template-columns:.84fr 1fr!important;padding:6px 0;border:1px solid rgba(255,255,255,.26)!important;border-radius:22px!important;background:linear-gradient(160deg,rgba(22,14,34,.5),rgba(8,6,13,.62))!important;-webkit-backdrop-filter:blur(14px) saturate(1.35);backdrop-filter:blur(14px) saturate(1.35);box-shadow:0 24px 60px -18px #000,inset 0 1px 0 rgba(255,255,255,.14);animation:glassin .3s cubic-bezier(.2,.9,.2,1)}
 @keyframes glassin{from{opacity:0;transform:translateY(-10px)}}
-.sheet a{--c:#ff8a3d;--d:#ff5fb8;position:relative;grid-column:1/-1;display:block;padding:12px 22px 15px!important;font-family:var(--f-display);font-weight:700;font-size:20px!important;line-height:1.25;color:#fff;border-bottom:1px solid rgba(255,255,255,.1)!important;text-shadow:0 1px 10px rgba(0,0,0,.75);transition:background .2s}
-.sheet a::after{content:"";position:absolute;inset-inline-start:22px;bottom:8px;width:34px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--c),var(--d));box-shadow:0 0 10px var(--c);transition:width .3s}
-.sheet a:hover::after,.sheet a:active::after{width:96px}.sheet a:hover,.sheet a:active{background:rgba(255,255,255,.08)}
-.sheet a:nth-child(2){--c:#ff5fd0;--d:#a24dff}.sheet a:nth-child(3){--c:#ffb547;--d:#ff5f3d}.sheet a:nth-child(4){--c:#ff5fb8;--d:#ffb02e}.sheet a:nth-child(5){--c:#5cc8ff;--d:#a98bff}.sheet a:nth-child(6){--c:#a98bff;--d:#ff5fd0}.sheet a:nth-child(7){--c:#ffc83d;--d:#ff8a3d}.sheet a:nth-child(8){--c:#6ee7a8;--d:#22d3ee}.sheet a:nth-child(9){--c:#5ce1ff;--d:#6ee7a8}.sheet a:nth-child(10){--c:#9db4ff;--d:#5ce1ff}
-.sheet a[href*="instagram.com"]{grid-column:auto;font:600 13px/1.4 var(--f-body)!important;white-space:nowrap;padding-block:15px 13px!important;padding-inline:22px 0!important;border-bottom:0!important}.sheet a[href*="instagram.com"]::after{display:none}.sheet a[href*="instagram.com"]:last-child{padding-inline-start:8px!important}
-@media (max-height:700px){.sheet a{padding-block:8px 12px!important;font-size:18px!important}.sheet a::after{bottom:6px}}
+.sheet a{position:relative;grid-column:1/-1;display:block;padding:13px 22px!important;font-family:var(--f-display);font-weight:700;font-size:20px!important;line-height:1.25;color:#fff;border-bottom:1px solid rgba(255,255,255,.1)!important;text-shadow:0 1px 10px rgba(0,0,0,.75);transition:background .2s}
+.sheet a:hover,.sheet a:active{background:rgba(255,255,255,.1)}
+.sheet a[href*="instagram.com"]{grid-column:auto;font:600 13px/1.4 var(--f-body)!important;white-space:nowrap;padding-block:15px 13px!important;padding-inline:22px 0!important;border-bottom:0!important}.sheet a[href*="instagram.com"]:last-child{padding-inline-start:8px!important}
+@media (max-height:700px){.sheet a{padding-block:9px!important;font-size:18px!important}}
 .burger{border-color:rgba(255,138,61,.7)!important;box-shadow:0 0 18px -6px rgba(255,138,61,.9)}
 /* links of the wide header */
 .nav>a:not(.btn){position:relative;padding:8px 0}.nav>a:not(.btn)::after{content:"";position:absolute;inset:auto 0 2px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--ember),#d77bff);transform:scaleX(0);transition:transform .3s}
@@ -76,11 +65,10 @@ section.band>.wrap>.kicker:first-child::before,.visit>div:first-child>.kicker::b
 .rv{opacity:0;transform:translateY(34px)}.rv.in{opacity:1;transform:none;transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--dl,0s)}
 .kicker.rv:not(.in)::before{transform:scaleX(0)!important}
 @media (max-width:820px){.trio article{min-height:210px}}
-@media (max-width:760px){.quick{gap:8px;margin-top:18px}.quick a{min-height:52px;font-size:15px;gap:7px;padding:6px 6px;border-radius:15px}.quick a.w{font-size:14px;letter-spacing:-.01em}.quick a::before{width:21px;height:21px}.copy.hero .cue{margin-top:16px}.copy.hero .cue span{height:26px}main .row .btn{white-space:normal}}
-@media (max-width:760px) and (max-height:640px){.copy.hero .cue{display:none}}
+@media (max-width:760px){main .row .btn{white-space:normal}}
 @media (max-width:420px){.nav .btn::before{display:none}}
-@media (prefers-reduced-motion:reduce){.btn::before,.btn::after,.quick a::before,.sheet:not([hidden]){animation:none!important;transition:none!important}.btn.hot::after{display:none}}
-/* tablet on its side and low windows: five tiles in one row, a smaller name */
-@media (min-width:761px) and (max-height:900px){.quick{width:min(960px,100%);grid-template-columns:.8fr .9fr .8fr 1.1fr 1.35fr;margin-top:20px}.quick a,.quick a.w{grid-column:auto;min-height:54px;font-size:15px}.copy.hero .mark{font-size:min(12vw,20vh)}.copy.hero .cue{margin-top:16px}.copy.hero .cue span{height:26px}}
-@media (min-width:761px) and (max-height:560px){.copy.hero .cue{display:none}}
+@media (prefers-reduced-motion:reduce){.btn::before,.btn::after,.sheet:not([hidden]){animation:none!important;transition:none!important}.btn.hot::after{display:none}}
 @media (max-width:760px){main .btn{white-space:normal;text-align:center;line-height:1.25;max-width:100%}}
+/* the name in full width on phones: «Darkside» in Syne is about 6.6 times its size */
+@media (max-width:760px){.copy.hero .mark{font-size:min(12.6vw,72px)}}
+@media (max-width:420px){.copy.hero .g-badge{font-size:12px;letter-spacing:0;padding-inline:14px}.copy.hero .eyebrow{letter-spacing:.12em;font-size:11px}}
