@@ -35,10 +35,10 @@ function upgrade(){need();
   h.innerHTML=`<button type="button" aria-haspopup="dialog">${t.t}</button>`;p.textContent=t.s;$('.hk-read>span',o).textContent=T.ui.more});
  $$('#offers .amen li').forEach(l=>{const d=A[l.dataset.t];if(d&&!$('svg',l)){const w=l.textContent;l.innerHTML=svg(d,24)+`<span data-t="${l.dataset.t}">${w}</span>`;l.removeAttribute('data-t')}});
  let g=$('.hk-bars');if(!g){g=document.createElement('div');g.className='hk-bars';const m=$('#mixes .menu');m.before(g)}
- g.innerHTML=`<h4>${T.ui.bars}</h4>`+HK.filter(k=>T.hk[k].min).map(k=>{const t=T.hk[k];return`<button type="button" data-k="${k}" style="--c:${LOOK[k][0]};--d:${LOOK[k][1]};--a:${t.min[0]/80*100}%;--b:${t.min[1]/80*100}%"><span>${t.t}</span><i></i><b>${t.time}</b></button>`}).join('');
+ g.innerHTML=`<h4>${T.ui.bars}</h4>`+HK.filter(k=>T.hk[k].min).map(k=>{const t=T.hk[k];return`<button type="button" data-k="${k}" style="--c:${LOOK[k][0]};--d:${LOOK[k][1]};--a:${t.min[0]/120*100}%;--b:${t.min[1]/120*100}%"><span>${t.t}</span><i></i><b>${t.time}</b></button>`}).join('')+`<p class="hk-leg">${T.ui.leg}</p>`;
 }
 function html(k){const h=T.hk[k],t=h||T.of[k],w=(document.documentElement.lang==='en'?'':'/'+document.documentElement.lang);
- const facts=h?`<div class="hk-facts"><div><span>${T.ui.time}</span><b>${t.time}</b></div><div><span>${T.ui.pow}</span><b class="hk-pow" role="img" aria-label="${t.powt}">${[1,2,3,4,5].map(n=>`<i class="${n>=t.pow[0]&&n<=t.pow[1]?'on':''}"></i>`).join('')}</b></div><div><span>${T.ui.who}</span><b>${t.who}</b></div></div>`:'';
+ const facts=h?`<div class="hk-facts"><div><span>${T.ui.time}</span><b>${t.timef||t.time}</b></div><div><span>${T.ui.pow}</span><b class="hk-pow" role="img" aria-label="${t.powt}">${[1,2,3,4,5].map(n=>`<i class="${n>=t.pow[0]&&n<=t.pow[1]?'on':''}"></i>`).join('')}</b></div><div><span>${T.ui.who}</span><b>${t.who}</b></div></div>`:'';
  const set=h?HK:OF,i=set.indexOf(k),p=set[(i+set.length-1)%set.length],n=set[(i+1)%set.length],nm=x=>(T.hk[x]||T.of[x]).t;
  return`<div class="hk-side${k==='signature'?' book':''}">${k==='signature'?`<img class="b" src="${pic(k,1)}" alt=""><img src="${base}home/img/hk-signature-book.webp" alt="${t.alt||t.t}">`:h?`<img src="${pic(k)}" alt="${t.alt||t.t}">`:`<span class="hk-ic">${svg(I[k],48)}</span>`}</div><button class="hk-x" type="button" aria-label="${T.ui.close}">×</button>
  <div class="hk-txt"><h2 tabindex="-1" id="hk-h">${t.t}</h2><p class="hk-cost">${t.cost}</p>${facts}${t.body.map(b=>b[0]==='h'?`<h3>${b[1]}</h3>`:`<p>${b[1]}</p>`).join('')}

@@ -1,5 +1,5 @@
 (window.HWS_LIVE=window.HWS_LIVE||{}).id={
-ui:{read:'Baca',more:'Detail',bars:'Berapa lama tiap shisha',time:'Waktu',pow:'Kekuatan',who:'Cocok untuk',close:'Tutup',kuta:'Menu Kuta',sem:'Menu Seminyak',
+ui:{leg:'Untuk Signature, Premium, dan bowl buah, bagian terang pada garis berarti asap masih tebal tetapi rasanya lebih lembut.',read:'Baca',more:'Detail',bars:'Berapa lama tiap shisha',time:'Waktu',pow:'Kekuatan',who:'Cocok untuk',close:'Tutup',kuta:'Menu Kuta',sem:'Menu Seminyak',
  note:'Khusus tamu 18+. Shisha mengandung tembakau dan nikotin serta berbahaya bagi kesehatan. Waktu hanya perkiraan, tergantung seberapa sering Anda menghisap.',note18:'Khusus tamu 18+.'},
 hk:{
 express:{t:'Express Hookah',cost:'Rp 165.000',time:'25–35 menit',min:[25,35],pow:[1,4],powt:'ringan sampai kuat, sesuai pilihan',who:'Mampir sebentar',body:[
@@ -9,28 +9,31 @@ express:{t:'Express Hookah',cost:'Rp 165.000',time:'25–35 menit',min:[25,35],p
  ['h','Kapan pilih yang lain'],['p','Kalau bertiga atau malam baru dimulai, ambil Classic: waktunya dua kali lebih lama.']],
  links:[['/journal/shisha-first-time/','Pertama kali shisha: mulai dari mana →']]},
 classic:{t:'Classic',cost:'Rp 250.000',time:'60–80 menit',min:[60,80],pow:[1,2],powt:'ringan',who:'Pemula dan obrolan panjang',body:[
- ['p','Shisha paling lembut dan paling lama di menu. Awal yang mudah kalau ini shisha pertama Anda.'],
+ ['p','Shisha paling lembut di menu. Awal yang mudah kalau ini shisha pertama Anda.'],
  ['h','Isi bowl'],['p','Campuran dua tembakau: Al Fakher dari Uni Emirat Arab dan Adalya dari Istanbul. Keduanya memakai daun Virginia yang terang, nikotinnya lebih rendah daripada daun gelap, rasanya manis dan buah.'],
  ['h','Kenapa bisa lebih dari satu jam'],['p','Rata-rata sesi sekitar satu jam. Bisa lebih lama kalau panasnya dijaga, arang digeser dan diganti tepat waktu. Asap jadi kering atau pahit? Panggil kami, semenit beres.'],
  ['h','Minum apa'],['p','Teh mint, limun, atau air putih. Di cuaca panas, air harus selalu ada di meja.']],
  links:[['/journal/shisha-first-time/','Pertama kali shisha: mulai dari mana →'],['/journal/two-hookahs-save-100k/','Dua shisha, hemat 100K →']]},
-signature:{t:'Signature Mix',alt:'Sampul Mixbook HWS x Darkside',cost:'Rp 300.000',time:'sekitar satu jam',pow:[2,4],powt:'sedang, disesuaikan untuk Anda',who:'Yang mau racikan andalan',body:[
+signature:{t:'Signature Mix',alt:'Sampul Mixbook HWS x Darkside',cost:'Rp 300.000',time:'50–90 menit',timef:'50 menit rasa penuh, asap sampai 1,5 jam',min:[50,90],pow:[1,5],powt:'bebas, tinggal bilang',who:'Yang mau racikan andalan',body:[
  ['p','Buka Mixbook, tunjuk satu halaman, kami yang meracik. Semua mix sudah diuji, takaran tiap tembakau tertulis sampai persennya.'],
+ ['h','Berapa lama tahannya'],['p','Lima puluh menit pertama adalah yang terbaik: asap padat dan rasanya penuh. Setelah itu, sampai satu setengah jam, asap tetap tebal sementara rasanya melembut.'],
  ['h','Apa itu Darkside'],['p','Tembakau Rusia dari daun Burley gelap. Lebih kuat dari daun terang dan tahan panas, jadi rasanya padat dan tidak hangus di menit-menit pertama.'],
  ['h','Cara memilih dalam semenit'],['p','Tentukan satu hal: beri, jeruk, dessert, atau segar. Lalu sebut kekuatan dari satu sampai lima. Sisanya urusan hookah master.'],
+ ['h','Mau lebih ringan atau lebih kuat?'],['p','Di Mixbook tertulis kekuatan setiap mix. Mau lebih ringan atau lebih kuat? Bilang ke hookah master, kami sesuaikan di mix yang sama.'],
  ['h','Bisa pesan dulu'],['p','Setiap mix di Mixbook di situs ini punya tombol pesan. Mix pilihan langsung masuk ke pesanan Anda.']],
  links:[['/mixbook/','Buka Mixbook →'],['/mixbook/new-year/','Mixbook Tahun Baru →']]},
-premium:{t:'Premium Hookah',cost:'Rp 300.000',time:'sekitar satu jam',pow:[1,5],powt:'bebas, dari ringan sampai sangat kuat',who:'Yang sudah tahu seleranya',body:[
+premium:{t:'Premium Hookah',cost:'Rp 300.000',time:'50–90 menit',timef:'50 menit rasa penuh, asap sampai 1,5 jam',min:[50,90],pow:[1,5],powt:'bebas, dari ringan sampai sangat kuat',who:'Yang sudah tahu seleranya',body:[
  ['p','Mix yang tidak ada di buku. Ceritakan selera Anda, bowl diracik khusus untuk Anda.'],
  ['h','Caranya'],['p','Hookah master bertanya tiga hal: rasa yang disukai, rasa yang tidak disukai, dan seberapa kuat. Belum tahu? Sebut koktail atau dessert favorit, kita mulai dari situ.'],
+ ['h','Berapa lama tahannya'],['p','Lima puluh menit pertama adalah yang terbaik: asap padat dan rasanya penuh. Setelah itu, sampai satu setengah jam, asap tetap tebal sementara rasanya melembut.'],
  ['h','Jujur soal kekuatan'],['p','Darkside memakai daun gelap, nikotinnya lebih tinggi daripada tembakau shisha biasa. Kalau sudah lama tidak shisha, mulai dari tengah skala dan jangan saat perut kosong. Pusing? Berhenti dulu, minum air atau teh manis.'],
  ['h','Suka racikannya?'],['p','Catat atau foto komposisinya, lalu tunjukkan ke hookah master lain kali.']],
  links:[['/journal/shisha-strength-guide/','Cara memilih kekuatan →']]},
-fruit:{t:'Fruit Hookah',cost:'Rp 350.000',time:'50–65 menit',min:[50,65],pow:[1,3],powt:'ringan sampai sedang',who:'Foto dan rasa',body:[
+fruit:{t:'Fruit Hookah',cost:'Rp 350.000',time:'sampai 2 jam',timef:'1,5 jam rasa penuh, asap sampai 2 jam',min:[90,120],pow:[1,5],powt:'bebas, tinggal bilang',who:'Foto dan rasa',body:[
  ['p','Buah segar menggantikan bowl tanah liat. Bagian tengahnya dikeruk, tembakau ditata di dalam, arang di atasnya.'],
  ['h','Apa yang berubah'],['p','Daging buah memanas, sarinya menguap dan bercampur dengan asap. Asapnya lebih lembut dan lembap, dengan sentuhan rasa buahnya.'],
  ['h','Pilih buah apa'],['p','<b>Buah naga</b>: paling memukau di meja, rasanya halus. <b>Nanas</b>: manis dan tropis. <b>Grapefruit</b>: sedikit pahit. <b>Jeruk dan lemon</b>: segar dan cerah. <b>Apel</b>: klasik yang tenang.'],
- ['h','Kenapa tidak dua jam'],['p','Buahnya segar dan perlahan mengering karena panas. Rasa terbaik ada di empat puluh menit pertama, jadi foto dari awal.']],
+ ['h','Cukup untuk dua jam'],['p','Rasanya tetap jelas sekitar satu setengah jam. Setelah itu, sampai dua jam, asap masih padat tetapi rasanya memudar. Ambil foto di awal, saat buahnya masih paling segar.'],['p','Bowl buah juga bisa dibuat dengan kekuatan apa saja, tinggal sebutkan selera Anda.']],
  links:[['/journal/hookah-shisha-tea/','Hookah, shisha, nargile: apa bedanya? →']]},
 electronic:{t:'Electronic Hookah',cost:'Rp 300.000',time:'45 menit',min:[0,45],pow:[1,4],powt:'ringan sampai kuat, sesuai pilihan',who:'Yang tidak suka bau arang',body:[
  ['p','Tembakau Darkside yang sama, tetapi arangnya diganti pemanas listrik dengan layar. Suhunya terjaga sendiri.'],
@@ -45,9 +48,10 @@ tea:{t:'Tea & Cloud Harmony Set',cost:'Rp 400.000',time:'satu jam lebih',pow:[1,
  ['h','Teh yang diseduh berkali-kali'],['p','Teh Tiongkok yang bagus diseduh sebentar dan berulang. Seduhan pertama wangi bunga, yang ketiga lebih dalam dan manis. Daunnya tahan lama, jadi ini set paling santai di menu.'],
  ['h','Pilih teh apa'],['p','<b>Milk oolong</b>: lembut dan creamy. <b>Da Hong Pao</b>: hangat dengan aroma panggang. <b>Melati</b>: ringan dan harum bunga. <b>Shu puer</b>: pekat dan earthy, pas dengan tembakau kuat.']],
  links:[['/journal/hookah-shisha-tea/','Kenapa shisha ditemani teh →']]},
-pineapple:{t:'Tropical Pineapple Combo',cost:'Rp 400.000',time:'sekitar satu jam',pow:[1,3],powt:'ringan sampai sedang',who:'Kenangan dari Bali',body:[
+pineapple:{t:'Tropical Pineapple Combo',cost:'Rp 400.000',time:'sampai 2 jam',timef:'1,5 jam rasa penuh, asap sampai 2 jam',min:[90,120],pow:[1,5],powt:'bebas, tinggal bilang',who:'Kenangan dari Bali',body:[
  ['p','Dua nanas di meja: satu jadi shisha, satu lagi koktail. Set paling fotogenik di menu.'],
  ['h','Shisha'],['p','Bowl-nya nanas mini segar. Sarinya memanas bersama tembakau, asapnya jadi manis dan lembap.'],
+ ['p','Tahan sampai dua jam, dengan rasa yang jelas selama satu setengah jam pertama. Kekuatannya bebas.'],
  ['h','Koktail'],['p','Koktail nanas dengan arak BOOGE. Arak adalah minuman tradisional Bali, disuling dari nira palem atau beras. Tidak minum alkohol? Kami buat versi tanpa alkohol dengan harga yang sama.'],
  ['h','Kapan memesannya'],['p','Tepat setelah matahari terbenam: neon sudah menyala dan es di dalam nanas belum mencair.']],
  links:[['/journal/sunset-to-shisha-seminyak/','Dari sunset ke shisha: malam di Seminyak →']]}

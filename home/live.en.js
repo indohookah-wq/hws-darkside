@@ -1,5 +1,5 @@
 (window.HWS_LIVE=window.HWS_LIVE||{}).en={
-ui:{read:'Read',more:'Details',bars:'How long each one lasts',time:'Time',pow:'Strength',who:'Best for',close:'Close',kuta:'Kuta menu',sem:'Seminyak menu',
+ui:{leg:'For Signature, Premium and fruit bowls the light part of the bar means the smoke is still thick but the flavour is softer.',read:'Read',more:'Details',bars:'How long each one lasts',time:'Time',pow:'Strength',who:'Best for',close:'Close',kuta:'Kuta menu',sem:'Seminyak menu',
  note:'For guests 18+ only. Hookah contains tobacco and nicotine and is harmful to your health. Times are approximate and depend on how often you draw.',note18:'For guests 18+ only.'},
 hk:{
 express:{t:'Express Hookah',cost:'IDR 165,000',time:'25–35 min',min:[25,35],pow:[1,4],powt:'light to strong, your choice',who:'A quick stop',body:[
@@ -9,28 +9,31 @@ express:{t:'Express Hookah',cost:'IDR 165,000',time:'25–35 min',min:[25,35],po
  ['h','When to pick another'],['p','If there are three of you or the evening has just begun, take the Classic: it lasts twice as long.']],
  links:[['/journal/shisha-first-time/','First time with hookah: where to start →']]},
 classic:{t:'Classic',cost:'IDR 250,000',time:'60–80 min',min:[60,80],pow:[1,2],powt:'light',who:'First-timers and long talks',body:[
- ['p','The gentlest and longest hookah on the menu. An easy place to start if this is your first one.'],
+ ['p','The gentlest hookah on the menu. An easy place to start if this is your first one.'],
  ['h','What is in the bowl'],['p','A blend of two tobaccos: Al Fakher from the Emirates and Adalya from Istanbul. Both use light Virginia leaf, which carries less nicotine than dark leaf and tastes sweet and fruity.'],
  ['h','Why it lasts over an hour'],['p','A typical session runs about an hour. It goes longer when someone looks after the heat, moving and changing the coals in time. Smoke turned dry or bitter? Call us and we will fix it in a minute.'],
  ['h','What to drink with it'],['p','Mint tea, lemonade or plain water. In this heat, keep water on the table.']],
  links:[['/journal/shisha-first-time/','First time with hookah: where to start →'],['/journal/two-hookahs-save-100k/','Two hookahs, save 100K →']]},
-signature:{t:'Signature Mix',alt:'Cover of the HWS x Darkside Mixbook',cost:'IDR 300,000',time:'about an hour',pow:[2,4],powt:'medium, adjusted for you',who:'A proven favourite',body:[
+signature:{t:'Signature Mix',alt:'Cover of the HWS x Darkside Mixbook',cost:'IDR 300,000',time:'50–90 min',timef:'50 min of full flavour, smoke up to 1 h 30',min:[50,90],pow:[1,5],powt:'any, just tell us',who:'A proven favourite',body:[
  ['p','Leaf through the Mixbook, point at a page and we pack it. Every mix is tested, with the share of each tobacco written down to the percent.'],
+ ['h','How long it lasts'],['p','The first 50 minutes are the best part: dense smoke and a full, bright taste. After that, up to an hour and a half, the smoke stays thick while the flavour grows softer.'],
  ['h','What Darkside is'],['p','A Russian tobacco made on dark Burley leaf. It is stronger than light leaf and stands up to heat, so the flavour is dense and does not burn out in the first minutes.'],
  ['h','How to choose in a minute'],['p','Decide on one thing: berries, citrus, dessert or something fresh. Then name a strength from one to five. Your hookah master does the rest.'],
+ ['h','Lighter or stronger?'],['p','The Mixbook gives the strength of every mix. Want it lighter or stronger? Tell the master and we will adjust it in the same mix.'],
  ['h','You can order ahead'],['p','Every mix in the Mixbook on this site has an order button. The mix you pick goes straight into your order.']],
  links:[['/mixbook/','Open the Mixbook →'],['/mixbook/new-year/','New Year Mixbook →']]},
-premium:{t:'Premium Hookah',cost:'IDR 300,000',time:'about an hour',pow:[1,5],powt:'any, from light to very strong',who:'Those who know what they like',body:[
+premium:{t:'Premium Hookah',cost:'IDR 300,000',time:'50–90 min',timef:'50 min of full flavour, smoke up to 1 h 30',min:[50,90],pow:[1,5],powt:'any, from light to very strong',who:'Those who know what they like',body:[
  ['p','A mix you will not find in the book. Tell us what you like and the bowl is built just for you.'],
  ['h','How it works'],['p','The master asks three things: the flavours you love, the ones you cannot stand, and how strong. Not sure? Name a favourite cocktail or dessert and we will start from there.'],
+ ['h','How long it lasts'],['p','The first 50 minutes are the best part: dense smoke and a full, bright taste. After that, up to an hour and a half, the smoke stays thick while the flavour grows softer.'],
  ['h','An honest word on strength'],['p','Darkside is made on dark leaf and has more nicotine than ordinary hookah tobacco. If it has been a while, start mid-scale and do not smoke on an empty stomach. Feeling light-headed? Take a break and have some water or sweet tea.'],
  ['h','Did you like it?'],['p','Write the mix down or take a photo, and show it to the master next time.']],
  links:[['/journal/shisha-strength-guide/','How to choose the strength →']]},
-fruit:{t:'Fruit Hookah',cost:'IDR 350,000',time:'50–65 min',min:[50,65],pow:[1,3],powt:'light to medium',who:'Photos and flavour',body:[
+fruit:{t:'Fruit Hookah',cost:'IDR 350,000',time:'up to 2 hours',timef:'1 h 30 of flavour, smoke up to 2 h',min:[90,120],pow:[1,5],powt:'any, just tell us',who:'Photos and flavour',body:[
  ['p','A fresh fruit in place of the clay bowl. The master hollows it out, packs the tobacco inside and sets the coals on top.'],
  ['h','What changes in the taste'],['p','The flesh warms up, and its juice turns to vapour and joins the smoke. The smoke gets softer and more humid, with a note of the fruit itself.'],
  ['h','Which fruit to take'],['p','<b>Dragon fruit</b>: the showpiece, with a delicate taste. <b>Pineapple</b>: sweet and tropical. <b>Grapefruit</b>: slightly bitter. <b>Orange and lemon</b>: fresh and bright. <b>Apple</b>: a calm classic.'],
- ['h','Why not two hours'],['p','The fruit is alive and slowly dries in the heat. The best flavour comes in the first forty minutes, so take your photos early.']],
+ ['h','Enough for two hours'],['p','The flavour stays bright for about an hour and a half. After that, up to two hours, the smoke is still dense but the taste fades. Take your photos early, while the fruit looks its freshest.'],['p','We can make a fruit bowl at any strength too: just say how strong you like it.']],
  links:[['/journal/hookah-shisha-tea/','Hookah, shisha, nargile: what is the difference? →']]},
 electronic:{t:'Electronic Hookah',cost:'IDR 300,000',time:'45 min',min:[0,45],pow:[1,4],powt:'light to strong, your choice',who:'No smell of coals',body:[
  ['p','The same Darkside tobacco, but an electric heater with a screen in place of the coals. It holds the temperature by itself.'],
@@ -45,9 +48,10 @@ tea:{t:'Tea & Cloud Harmony Set',cost:'IDR 400,000',time:'an hour or more',pow:[
  ['h','Tea for many infusions'],['p','Good Chinese tea is steeped briefly and many times. The first infusion is floral, the third is deeper and sweeter. The leaves last a long while, so this is the slowest set on the menu.'],
  ['h','Which tea to choose'],['p','<b>Milk oolong</b>: soft and creamy. <b>Da Hong Pao</b>: warm and toasty. <b>Jasmine</b>: light and floral. <b>Shu puer</b>: thick and earthy, good with strong tobacco.']],
  links:[['/journal/hookah-shisha-tea/','Why we pour tea next to a hookah →']]},
-pineapple:{t:'Tropical Pineapple Combo',cost:'IDR 400,000',time:'about an hour',pow:[1,3],powt:'light to medium',who:'A Bali memory',body:[
+pineapple:{t:'Tropical Pineapple Combo',cost:'IDR 400,000',time:'up to 2 hours',timef:'1 h 30 of flavour, smoke up to 2 h',min:[90,120],pow:[1,5],powt:'any, just tell us',who:'A Bali memory',body:[
  ['p','Two pineapples on the table: one is the hookah, the other the cocktail. The most photogenic set on the menu.'],
  ['h','The hookah'],['p','The bowl is a fresh mini pineapple. Its juice warms up with the tobacco, and the smoke turns sweet and humid.'],
+ ['p','It lasts up to two hours, with bright flavour for the first hour and a half. Any strength you like.'],
  ['h','The cocktail'],['p','Pineapple, made with BOOGE arak. Arak is the traditional spirit of Bali, distilled from palm sap or rice. Not drinking alcohol? We make the same one without it, for the same price.'],
  ['h','When to order it'],['p','Right after sunset, when the neon is on and the ice in the pineapple has not melted yet.']],
  links:[['/journal/sunset-to-shisha-seminyak/','From sunset to shisha: an evening in Seminyak →']]}
