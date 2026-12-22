@@ -18,7 +18,7 @@ signature:{t:'Signature Mix',alt:'Couverture du Mixbook HWS x Darkside',cost:'30
  ['p','Feuilletez le Mixbook, montrez une page et nous préparons. Chaque mélange est testé, les proportions sont notées au pour cent près.'],
  ['h','Combien de temps ça dure'],['p','Les 50 premières minutes sont les meilleures : fumée dense, goût intense. Ensuite, jusqu’à une heure et demie, la fumée reste épaisse et le goût s’adoucit.'],
  ['h','Darkside, c’est quoi'],['p','Un tabac russe à base de feuille brune Burley. Plus fort que la feuille claire, il supporte bien la chaleur : le goût est dense et ne brûle pas dès les premières minutes.'],
- ['h','Choisir en une minute'],['p','Décidez d’une seule chose : fruits rouges, agrumes, dessert ou fraîcheur. Donnez ensuite une force de un à cinq. Le maître chicha s’occupe du reste.'],
+ ['h','Choisir en une minute'],['p','Décidez d’une seule chose : fruits rouges, agrumes, dessert ou fraîcheur. Donnez ensuite une force de un à dix. Le maître chicha s’occupe du reste.'],
  ['h','Plus légère ou plus forte ?'],['p','Le Mixbook indique la force de chaque mélange. Vous la voulez plus légère ou plus forte ? Dites-le au maître chicha, on l’ajuste dans le même mélange.'],
  ['h','Commander à l’avance'],['p','Sur ce site, chaque mélange du Mixbook a un bouton de commande. Votre choix s’ajoute directement à la commande.']],
  links:[['/mixbook/','Ouvrir le Mixbook →'],['/mixbook/new-year/','Mixbook du Nouvel An →']]},

@@ -18,7 +18,7 @@ signature:{t:'Signature Mix',alt:'Cover of the HWS x Darkside Mixbook',cost:'IDR
  ['p','Leaf through the Mixbook, point at a page and we pack it. Every mix is tested, with the share of each tobacco written down to the percent.'],
  ['h','How long it lasts'],['p','The first 50 minutes are the best part: dense smoke and a full, bright taste. After that, up to an hour and a half, the smoke stays thick while the flavour grows softer.'],
  ['h','What Darkside is'],['p','A Russian tobacco made on dark Burley leaf. It is stronger than light leaf and stands up to heat, so the flavour is dense and does not burn out in the first minutes.'],
- ['h','How to choose in a minute'],['p','Decide on one thing: berries, citrus, dessert or something fresh. Then name a strength from one to five. Your hookah master does the rest.'],
+ ['h','How to choose in a minute'],['p','Decide on one thing: berries, citrus, dessert or something fresh. Then name a strength from one to ten. Your hookah master does the rest.'],
  ['h','Lighter or stronger?'],['p','The Mixbook gives the strength of every mix. Want it lighter or stronger? Tell the master and we will adjust it in the same mix.'],
  ['h','You can order ahead'],['p','Every mix in the Mixbook on this site has an order button. The mix you pick goes straight into your order.']],
  links:[['/mixbook/','Open the Mixbook →'],['/mixbook/new-year/','New Year Mixbook →']]},

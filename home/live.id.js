@@ -18,7 +18,7 @@ signature:{t:'Signature Mix',alt:'Sampul Mixbook HWS x Darkside',cost:'Rp 300.00
  ['p','Buka Mixbook, tunjuk satu halaman, kami yang meracik. Semua mix sudah diuji, takaran tiap tembakau tertulis sampai persennya.'],
  ['h','Berapa lama tahannya'],['p','Lima puluh menit pertama adalah yang terbaik: asap padat dan rasanya penuh. Setelah itu, sampai satu setengah jam, asap tetap tebal sementara rasanya melembut.'],
  ['h','Apa itu Darkside'],['p','Tembakau Rusia dari daun Burley gelap. Lebih kuat dari daun terang dan tahan panas, jadi rasanya padat dan tidak hangus di menit-menit pertama.'],
- ['h','Cara memilih dalam semenit'],['p','Tentukan satu hal: beri, jeruk, dessert, atau segar. Lalu sebut kekuatan dari satu sampai lima. Sisanya urusan hookah master.'],
+ ['h','Cara memilih dalam semenit'],['p','Tentukan satu hal: beri, jeruk, dessert, atau segar. Lalu sebut kekuatan dari satu sampai sepuluh. Sisanya urusan hookah master.'],
  ['h','Mau lebih ringan atau lebih kuat?'],['p','Di Mixbook tertulis kekuatan setiap mix. Mau lebih ringan atau lebih kuat? Bilang ke hookah master, kami sesuaikan di mix yang sama.'],
  ['h','Bisa pesan dulu'],['p','Setiap mix di Mixbook di situs ini punya tombol pesan. Mix pilihan langsung masuk ke pesanan Anda.']],
  links:[['/mixbook/','Buka Mixbook →'],['/mixbook/new-year/','Mixbook Tahun Baru →']]},
