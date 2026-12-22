@@ -71,6 +71,21 @@ CSS = """
 .km-line .t{font-weight:700;line-height:1.3}
 .km-line .t small{display:block;color:var(--muted);font-weight:400}
 .km-line .s{font-weight:700;white-space:nowrap}
+/* New Year's Eve booking */
+.km-nb{min-height:46px;padding:11px 22px;border:0;border-radius:999px;background:linear-gradient(100deg,#f3c66b,#ff8a5c);color:#1d0f04;font-family:inherit;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 0 22px -6px #f3c66b}
+.km-nb:active{transform:scale(.97)}
+.km-cart .v{white-space:nowrap}.km-cart.ny{background:linear-gradient(100deg,#f3c66b,#ff8a5c);color:#1d0f04}
+.km-sheet.ny{z-index:29}#kn .km-box{border-color:rgba(243,198,107,.6)}#kn h3{margin:22px 0 10px;font-size:16px;letter-spacing:0;text-transform:none;color:var(--text);border:0;padding:0}
+.kn-v{margin:-4px 0 0;color:#f3c66b;font-weight:600;font-size:15px}
+.kn-o{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.kn-o button,.kn-c button{min-height:54px;padding:9px 8px;border:1px solid var(--line);border-radius:14px;background:transparent;color:var(--text);font-family:inherit;font-weight:700;font-size:15px;line-height:1.25;cursor:pointer}
+.kn-o button{grid-column:span 2}.kn-o button:nth-child(n+4){grid-column:span 3}
+.kn-o small{display:block;margin-top:3px;font-size:13px;font-weight:600;color:#f3c66b}
+.kn-o .on,.kn-c .on{border-color:#f3c66b;background:rgba(243,198,107,.16);box-shadow:0 0 0 1px #f3c66b}
+.kn-c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#kn-pay{grid-template-columns:1fr 1fr}
+.kn-g{display:inline-flex;align-items:center;gap:18px}.kn-g button{width:50px;height:50px;border-radius:50%;border:1px solid #f3c66b;background:transparent;color:var(--text);font-size:24px;line-height:1;cursor:pointer}.kn-g button:disabled{opacity:.3}.kn-g b{min-width:34px;text-align:center;font-size:26px}
+.kn-hint{margin:8px 0 0;font-size:14px;line-height:1.5;color:#cbc2da}.kn-hint:empty{display:none}#kn-dt{margin:-4px 0 10px}#kn-ds{margin:8px 0 12px;color:#f3c66b}
+#kn-str .km-str{padding:5px 0}#kn select{min-height:50px}#kn .km-go{min-height:54px}#kn [hidden]{display:none}
 .km-str{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;font-size:14px;color:var(--muted)}
 .km-str .n{display:flex;gap:6px}.km-str button{width:44px;height:44px;border:1px solid var(--line);border-radius:11px;background:transparent;color:var(--text);font:700 16px/1 inherit;font-family:inherit;cursor:pointer}
 .km-str button.on{background:linear-gradient(135deg,#22d3ee,#c04dff);border-color:transparent;color:#0b0910}
@@ -123,6 +138,7 @@ BLOCKS = [
                 "biryani", "indo-chinese-rice", "breads", "thali"], None, "Starters · Tandoor · Soups · Curries · Biryani · Breads · Thali"),
     ("desserts", ["desserts"], None, "Cakes, tiramisu, ice cream and Indian sweets"),
 ]
+FOOD = {i for b, ids, *_ in BLOCKS if b in ("euro", "indian", "desserts") for i in ids}
 # Section covers: Gemini's neon art, text plates cut off by Claude (Alex, 20.12.2026). Sections without one use the first dish photo:
 # offers (real two-hookah photo). The beer cover is cropped to the glass, cola, water and nuts: the AI beer bottles had made-up labels.
 BLOCK_COVER = {"hookah": "cov-hookah.webp", "cocktails": "cov-cocktails.webp", "drinks": "cov-drinks.webp", "coffee": "cov-coffee.webp",
@@ -323,6 +339,8 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
     if venue != "seminyak":
         for k in UI_VENUE_KEYS:
             ui[k] = tr[lang].get(f"ui_{venue}", {}).get(k) or tr["en"][f"ui_{venue}"][k]
+    nyb = {k: T("nyb", k, tr["en"]["nyb"][k]) for k in tr["en"]["nyb"]}
+    nyopts = [[it["key"][4:], T("names", it["key"], it["name"]), it["price"]] for g in data["groups"] if g["id"] == "nye" for x in g["subs"] for it in x["items"]]
     oui = {k: T("order", k, tr["en"]["order"][k]) for k in tr["en"]["order"]}
     pv = lambda l: path(l, venue)
     other = "kuta" if venue == "seminyak" else "seminyak"
@@ -374,6 +392,8 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                     oid = f"i{len(order)}"
                     full, short = option_labels(it["name"], len(ps)) if len(ps) > 1 else (None, None)
                     order[oid] = {"n": full or ([it.get("oname", it["name"])] if len(ps) == 1 else [f'{it["name"]} ({p}K)' for p in ps]), "p": ps}
+                    if g["id"] in FOOD:
+                        order[oid]["f"] = 1  # counts towards the food minimum of a New Year table
                     if g["id"] in ("hookah", "two"):  # the guest can pick the strength in the order; "h" is the card id of the main page
                         order[oid]["s"] = 2 if g["id"] == "two" else 1  # how many hookahs, each with its own strength
                         order[oid]["h"] = HOME_ID.get(it["name"], "") if g["id"] == "hookah" else ""
@@ -384,6 +404,9 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                     else:
                         opts = '<div class="km-opts" dir="ltr">' + "".join(
                             q(k, "+ " + esc((short[k] + " · ") if short else "") + f"{p}K") for k, p in enumerate(ps)) + "</div>"
+                if it["key"].startswith("nye:"):  # opens the booking sheet (nye_ui)
+                    nk = it["key"][4:]
+                    opts = f'<div class="km-opts"><button type="button" class="km-nb" data-nye="{nk}">{esc(nyb[{"deposit": "bookDep", "own": "bookOwn"}.get(nk, "book")])}</button></div>'
                 parts.append(f'<div class="{cls}">{alt_img}<div class="km-n"><bdi>{esc(nm)}</bdi></div>'
                              f'<div class="km-p" dir="ltr"><span>{old}{esc(it["price"])}</span>{ctl}</div>'
                              + (f'<div class="km-d">{esc(d)}</div>' if d else "") + opts + "</div>")
@@ -435,12 +458,24 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
             f'<script>{BLOCK_JS}</script><script src="/menu/fx.js?v={FX_V}" defer></script>' +
             f'<div class="kb-bg" aria-hidden="true"><img src="/photos/{BG[venue]}.webp" alt="" decoding="async" fetchpriority="low"></div>' +
             f'<p class="km-foot">{esc(ui["photos_note"])}</p>'
-            + cta_html(lang, venue) + order_ui(lang, venue, order, oui) + footer(lang))
+            + cta_html(lang, venue) + order_ui(lang, venue, order, oui, nyb, nyopts) + footer(lang))
     return page
 
 
 HOME_ID = {"Express Hookah": "express", "Classic": "classic", "Signature Mix": "signature", "Premium Hookah": "premium", "Fruit Hookah": "fruit",
            "Electronic Hookah": "electronic", "Tea & Cloud Harmony Set": "tea", "Tropical Pineapple Combo": "pineapple"}
+
+NYE_WA = "6282274075007"  # the New Year booking number (Alex, 10.12.2026); remove with the nye group after 1 January 2027
+VENUE_T = {"en": {"kuta": "Kuta", "seminyak": "Seminyak"}, "id": {"kuta": "Kuta", "seminyak": "Seminyak"}, "ru": {"kuta": "Кута", "seminyak": "Семиньяк"},
+           "fr": {"kuta": "Kuta", "seminyak": "Seminyak"}, "zh": {"kuta": "库塔", "seminyak": "水明漾"}, "ja": {"kuta": "クタ", "seminyak": "スミニャック"}, "ar": {"kuta": "كوتا", "seminyak": "سيمينياك"}}
+NYE_TEAM = {
+    "en": {"hi": "Hi! New Year's Eve booking, 31 December, HWS & Darkside {v}.", "o": {"set2": "Set for 2", "set4": "Set for 4", "set8": "Set for 8", "deposit": "Deposit", "own": "Own table from the menu"},
+           "opt": "Booking", "g": "Guests", "t": "Arrival", "tb": "Table", "help": "please help me choose, send photos", "d": "Dishes to prepare", "ds": "Dishes total", "tot": "To pay in advance", "pay": "Payment", "pt": "bank transfer", "pc": "cash at the lounge",
+           "bye": "Please confirm the table and send me the payment details."},
+    "id": {"hi": "Halo! Booking malam Tahun Baru, 31 Desember, HWS & Darkside {v}.", "o": {"set2": "Set untuk 2", "set4": "Set untuk 4", "set8": "Set untuk 8", "deposit": "Deposit", "own": "Meja sendiri dari menu"},
+           "opt": "Booking", "g": "Tamu", "t": "Datang", "tb": "Meja", "help": "tolong bantu pilih, kirim foto", "d": "Hidangan yang disiapkan", "ds": "Total hidangan", "tot": "Dibayar di muka", "pay": "Pembayaran", "pt": "transfer bank", "pc": "tunai di lounge",
+           "bye": "Mohon konfirmasi mejanya dan kirim detail pembayaran."},
+}
 
 TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian page
     "en": {"hi": "Hi! New order from the menu, HWS & Darkside {v}.", "table": "Table", "total": "Total", "name": "Name", "note": "Comment", "str": "strength", "nth": "hookah {n}", "lv": ["very light", "light", "medium", "strong", "very strong"]},
@@ -449,32 +484,38 @@ TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian pag
 
 ORDER_JS = r"""(function(){
 const O=__O__,U=__U__,V=__V__,$=id=>document.getElementById(id),KEY='hws-order-'+V.id;
-let st={items:{},table:'',other:'',name:'',note:'',t:Date.now()};
+const N=__N__,NK='hws-nye-'+V.id;
+let st={items:{},table:'',other:'',name:'',note:'',t:Date.now()},ny={items:{},opt:'set2',g:2,dep:500,time:'',table:'',name:'',note:'',pay:'t',str:[]},nm=false,pf='st';
+const B=()=>nm?ny:st;  // nm: the guest is choosing dishes for the New Year table; the + buttons fill that basket
+try{Object.assign(ny,JSON.parse(localStorage.getItem(NK)||'{}'));}catch(e){}
 try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x);}catch(e){}
 const qt=(new URLSearchParams(location.search).get('t')||(location.hash.match(/[#&]t=([\w-]+)/)||[])[1]||'').trim();
 if(qt){st.table=V.tables&&!V.tables.some(t=>t[0]===qt.toUpperCase())?'?':(V.tables?qt.toUpperCase():qt);if(st.table==='?')st.other=qt;}
-function save(){st.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+function save(){st.t=Date.now();try{localStorage.setItem(NK,JSON.stringify(ny));localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
 try{localStorage.setItem('hws-venue',V.id);}catch(e){}
 function reload(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x);else st.items={};}catch(e){}render();}
 const fmt=k=>(k>=1000?Math.floor(k/1000)+','+String(k%1000).padStart(3,'0'):String(k))+'K';
 /* strengths of a line: "3" for one hookah, "3-5" for a two-hookah promo, 0 = not chosen */
 function strs(v,n){const p=String(v||0).split('-').map(Number);return Array.from({length:n},(_,i)=>(p.length===1?p[0]:p[i])||0);}
-function lines(){return Object.keys(st.items).map(k=>{const q=st.items[k],a=k.split(':'),it=O[a[0]];if(!it||!q)return null;const o=+a[1]||0;return {k,q,name:it.n[o]||it.n[0],price:it.p[o],s:it.s?strs(a[2],it.s):[]};}).filter(Boolean);}
+function lines(){return Object.keys(B().items).map(k=>{const q=B().items[k],a=k.split(':'),it=O[a[0]];if(!it||!q)return null;const o=+a[1]||0;return {k,q,name:it.n[o]||it.n[0],price:it.p[o],f:it.f||0,s:it.s?strs(a[2],it.s):[]};}).filter(Boolean);}
 const total=()=>lines().reduce((a,l)=>a+l.q*l.price,0),count=()=>lines().reduce((a,l)=>a+l.q,0);
 const trk=(n,p)=>{try{if(window.hwsTrack)hwsTrack(n,p);}catch(e){}};
 function itm(k,q){const a=k.split(':'),it=O[a[0]];if(!it)return null;const o=+a[1]||0;return {item_id:k,item_name:it.n[o]||it.n[0],price:(it.p[o]||0)*1000,quantity:q||1,item_category:V.id};}
-function setQ(k,d){const q=Math.max(0,(st.items[k]||0)+d);if(q)st.items[k]=q;else delete st.items[k];save();render();
+function setQ(k,d){const q=Math.max(0,(B().items[k]||0)+d);if(q)B().items[k]=q;else delete B().items[k];save();render();
   if(d>0){const i=itm(k,1);if(i)trk('add_to_cart',{currency:'IDR',value:i.price,venue:V.id,items:[i]});}}
 /* the strengths are the third part of the key: i5:0:3, i0:0:3-5 */
-function setS(k,v){const a=k.split(':'),nk=a[0]+':'+(a[1]||0)+(v.some(Boolean)?':'+v.join('-'):'');if(nk===k)return;const o={};Object.keys(st.items).forEach(x=>{const y=x===k?nk:x;o[y]=(o[y]||0)+st.items[x];});st.items=o;save();render();}
+function setS(k,v){const a=k.split(':'),nk=a[0]+':'+(a[1]||0)+(v.some(Boolean)?':'+v.join('-'):'');if(nk===k)return;const o={};Object.keys(B().items).forEach(x=>{const y=x===k?nk:x;o[y]=(o[y]||0)+B().items[x];});B().items=o;save();render();}
 function render(){
-  document.querySelectorAll('.km-q').forEach(el=>{const b=el.dataset.q,q=Object.keys(st.items).reduce((a,k)=>a+(k===b||k.startsWith(b+':')?st.items[k]:0),0);el.classList.toggle('on',q>0);el.querySelector('b').textContent=q;});
-  const n=count(),bar=$('km-cart');bar.hidden=!n;document.body.classList.toggle('km-has-cart',!!n);
-  bar.querySelector('.c').textContent='🛒 '+n+' · '+fmt(total());
+  document.querySelectorAll('.km-q').forEach(el=>{const b=el.dataset.q,q=Object.keys(B().items).reduce((a,k)=>a+(k===b||k.startsWith(b+':')?B().items[k]:0),0);el.classList.toggle('on',q>0);el.querySelector('b').textContent=q;});
+  const n=count(),bar=$('km-cart');bar.hidden=!n&&!nm;bar.classList.toggle('ny',nm);document.body.classList.toggle('km-has-cart',!bar.hidden);
+  bar.querySelector('.c').textContent=nm?'🎄 '+N.bar+' · '+fmt(total()):'🛒 '+n+' · '+fmt(total());bar.querySelector('.v').textContent=nm?N.back:U.view;
+  if(!$('kn').hidden)renderNye();
   if(!$('km-sheet').hidden)renderSheet();
 }
-function renderSheet(){
-  const box=$('km-lines'),ls=lines();box.innerHTML='';
+function strRow(nm,cur,cb){const w=document.createElement('div');w.className='km-str';const c=document.createElement('span');c.textContent=nm+(cur?': '+U.levels[cur-1]:'');const g=document.createElement('span');g.className='n';g.dir='ltr';
+  [1,2,3,4,5].forEach(n=>{const x=document.createElement('button');x.type='button';x.textContent=n;x.className=n<=cur?'on':'';x.setAttribute('aria-label',nm+', '+n+': '+U.levels[n-1]);x.setAttribute('aria-pressed',String(n===cur));x.onclick=()=>cb(n===cur?0:n);g.appendChild(x);});
+  w.append(c,g);return w;}
+function drawLines(box,ls){box.innerHTML='';
   if(!ls.length){const p=document.createElement('p');p.className='km-note';p.textContent=U.empty;box.appendChild(p);}
   ls.forEach(l=>{const r=document.createElement('div');r.className='km-line';
     const t=document.createElement('div');t.className='t';t.dir='ltr';t.textContent=l.name;const sm=document.createElement('small');sm.textContent=fmt(l.price);t.appendChild(sm);
@@ -483,21 +524,21 @@ function renderSheet(){
     const b=document.createElement('b');b.textContent=l.q;
     const pl=document.createElement('button');pl.type='button';pl.className='p';pl.textContent='+';pl.setAttribute('aria-label',U.add);pl.onclick=()=>setQ(l.k,1);
     q.append(m,b,pl);const s=document.createElement('div');s.className='s';s.dir='ltr';s.textContent=fmt(l.q*l.price);r.append(t,q,s);
-    l.s.forEach((cur,i)=>{const nm=U.strength+(l.s.length>1?' · '+U.nth.replace('{n}',i+1):''),w=document.createElement('div');w.className='km-str';const c=document.createElement('span');c.textContent=nm+(cur?': '+U.levels[cur-1]:'');const g=document.createElement('span');g.className='n';g.dir='ltr';
-      [1,2,3,4,5].forEach(n=>{const x=document.createElement('button');x.type='button';x.textContent=n;x.className=n<=cur?'on':'';x.setAttribute('aria-label',nm+', '+n+': '+U.levels[n-1]);x.setAttribute('aria-pressed',String(n===cur));x.onclick=()=>{const v=l.s.slice();v[i]=n===cur?0:n;setS(l.k,v);};g.appendChild(x);});
-      w.append(c,g);r.appendChild(w);});
+    l.s.forEach((cur,i)=>r.appendChild(strRow(U.strength+(l.s.length>1?' · '+U.nth.replace('{n}',i+1):''),cur,n=>{const v=l.s.slice();v[i]=n;setS(l.k,v);})));
     box.appendChild(r);});
+}
+function renderSheet(){const ls=lines();drawLines($('km-lines'),ls);
   $('km-total').textContent=fmt(total());$('km-go').disabled=!ls.length;
 }
 const zoneOf=id=>{const t=(V.tables||[]).find(x=>x[0]===id);return t?t[1]:null;};
 function tlabel(){const b=$('km-tbtn');if(!b)return;const t=st.table;b.textContent=t&&t!=='?'&&zoneOf(t)?'✓ '+t+' · '+(zoneOf(t)==='indoor'?U.hall:U.terrace)+'  ✎':(t==='?'?'✓ '+U.other+'  ✎':U.pick);$('km-other').hidden=t!=='?';}
 function pzone(z){const p=$('km-pick');if(!p)return;$('kp-indoor').classList.toggle('hidden',z!=='indoor');$('kp-outdoor').classList.toggle('hidden',z!=='outdoor');
   p.querySelectorAll('.km-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.zone===z));}
-function openPick(){const p=$('km-pick');if(!p)return;p.hidden=false;pzone(zoneOf(st.table)||'indoor');
-  p.querySelectorAll('.table-group').forEach(g=>g.classList.toggle('selected',g.dataset.tbl===st.table));}
-function pickT(id){st.table=id;$('km-table').value=id;save();tlabel();$('km-err').hidden=true;$('km-pick').hidden=true;}
-if($('km-pick')){$('km-tbtn').onclick=openPick;$('km-px').onclick=()=>{$('km-pick').hidden=true;};
-  $('km-pother').onclick=()=>{pickT('?');setTimeout(()=>$('km-other').focus(),50);};
+function openPick(k){pf=k==='ny'?'ny':'st';const p=$('km-pick'),ct=(pf==='ny'?ny:st).table;if(!p)return;p.hidden=false;$('km-pother').textContent=pf==='ny'?N.thelp:U.other;pzone(zoneOf(ct)||'indoor');
+  p.querySelectorAll('.table-group').forEach(g=>g.classList.toggle('selected',g.dataset.tbl===ct));}
+function pickT(id){if(pf==='ny'){ny.table=id;save();$('km-pick').hidden=true;renderNye();return;}st.table=id;$('km-table').value=id;save();tlabel();$('km-err').hidden=true;$('km-pick').hidden=true;}
+if($('km-pick')){$('km-tbtn').onclick=()=>openPick();$('km-px').onclick=()=>{$('km-pick').hidden=true;};
+  $('km-pother').onclick=()=>{pickT('?');if(pf==='ny')return;setTimeout(()=>$('km-other').focus(),50);};
   $('km-pick').addEventListener('click',e=>{if(e.target.id==='km-pick'){$('km-pick').hidden=true;return;}
     const g=e.target.closest('[data-tbl]');if(g){pickT(g.dataset.tbl);return;}const z=e.target.closest('[data-zone]');if(z)pzone(z.dataset.zone);});
   $('km-pick').addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('[data-tbl],[data-zone]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();g.click();}});}
@@ -505,13 +546,53 @@ function open_(){$('km-sheet').hidden=false;$('km-err').hidden=true;$('km-ok').h
   const tb=$('km-table');tb.value=st.table||'';$('km-other').value=st.other||'';$('km-other').hidden=!(V.tables&&st.table==='?');tlabel();
   $('km-name').value=st.name||'';$('km-note').value=st.note||'';renderSheet();document.body.style.overflow='hidden';}
 function close_(){$('km-sheet').hidden=true;document.body.style.overflow='';}
+/* ---------- New Year's Eve booking ---------- */
+const SET={set2:[2,2,1,1250],set4:[4,4,2,2400],set8:[8,30,4,4590]},LIM=300;  // default guests, most guests, hookahs, price in K
+const isSet=()=>!!SET[ny.opt],nyTot=()=>isSet()?SET[ny.opt][3]+(ny.opt==='set8'?Math.max(0,ny.g-8)*575:0):ny.opt==='deposit'?ny.dep:total();
+const foodK=()=>lines().reduce((a,l)=>a+(l.f?l.q*l.price:0),0);
+function openNye(o){nm=true;if(o&&o!==ny.opt)setOpt(o);$('kn').hidden=false;document.body.style.overflow='hidden';$('kn-err').hidden=true;
+  $('kn-time').value=ny.time;$('kn-name').value=ny.name;$('kn-note').value=ny.note;$('kn-da').value=[500,1000,2000,3000].includes(ny.dep)?'':ny.dep;render();if(o)$('kn').querySelector('.km-box').scrollTop=0;}
+function closeNye(stay){$('kn').hidden=true;document.body.style.overflow='';if(!stay)nm=false;render();}
+function setOpt(o){ny.opt=o;if(SET[o]){ny.g=SET[o][0];ny.str=ny.str.slice(0,SET[o][2]);}save();}
+function renderNye(){
+  const o=$('kn-o');o.innerHTML='';V.nyo.forEach(([k,n,p])=>{const b=document.createElement('button');b.type='button';b.className=k===ny.opt?'on':'';b.setAttribute('aria-pressed',String(k===ny.opt));b.textContent=n;if(p){const s=document.createElement('small');s.dir='ltr';s.textContent=p;b.appendChild(s);}b.onclick=()=>{setOpt(k);$('kn-err').hidden=true;render();};o.appendChild(b);});
+  $('kn-dep').hidden=ny.opt!=='deposit';const dc=$('kn-dc');dc.innerHTML='';[500,1000,2000,3000].forEach(n=>{const b=document.createElement('button');b.type='button';b.dir='ltr';b.textContent=fmt(n);b.className=n===ny.dep?'on':'';b.onclick=()=>{ny.dep=n;$('kn-da').value='';save();renderNye();};dc.appendChild(b);});
+  const mx=isSet()?SET[ny.opt][1]:30;$('kn-n').textContent=ny.g;$('kn-m').disabled=ny.g<=1;$('kn-p').disabled=ny.g>=mx;$('kn-gh').textContent=ny.opt==='set2'?N.more2:ny.opt==='set4'?N.more4:'';
+  const sb=$('kn-str');sb.innerHTML='';if(isSet()){const c=SET[ny.opt][2],h=document.createElement('h3');h.textContent=U.strength;sb.appendChild(h);for(let i=0;i<c;i++)sb.appendChild(strRow(U.nth.replace('{n}',i+1).replace(/^./,x=>x.toUpperCase()),ny.str[i]||0,n=>{ny.str[i]=n;save();renderNye();}));}
+  $('kn-dish').hidden=isSet();if(!isSet()){const ls=lines(),t=total();$('kn-dt').textContent=ny.opt==='own'?N.dishOwn:N.dishDep;$('kn-lines').innerHTML='';if(ls.length)drawLines($('kn-lines'),ls);$('kn-menu').textContent=ls.length?N.more:N.pick;
+    $('kn-ds').textContent=!ls.length?'':ny.opt==='own'?(foodK()<LIM?N.min.replace('{n}',fmt(LIM-foodK())):''):t<=ny.dep?N.left.replace('{n}',fmt(ny.dep-t)):N.over.replace('{n}',fmt(t-ny.dep));}
+  $('kn-table').textContent=ny.table==='?'?N.tset:ny.table?'✓ '+ny.table+' · '+(zoneOf(ny.table)==='indoor'?U.hall:U.terrace)+'  ✎':N.tpick;
+  document.querySelectorAll('#kn-pay button').forEach(b=>{b.classList.toggle('on',b.dataset.pay===ny.pay);b.setAttribute('aria-pressed',String(b.dataset.pay===ny.pay));});
+  $('kn-total').textContent=fmt(nyTot());$('kn-ex').textContent=ny.opt==='set8'&&ny.g>8?N.extra.replace('{n}',ny.g-8):'';
+}
+function nyeMsg(){const m=V.team.ny,t=V.team,ls=lines(),out=[m.hi,'',m.opt+': '+m.o[ny.opt]+' — '+fmt(nyTot()),m.g+': '+ny.g,m.t+': '+ny.time,m.tb+': '+(ny.table==='?'?m.help:ny.table)];
+  if(isSet())for(let i=0;i<SET[ny.opt][2];i++)if(ny.str[i])out.push(t.nth.replace('{n}',i+1).replace(/^./,x=>x.toUpperCase())+': '+t.str+' '+ny.str[i]+'/5, '+t.lv[ny.str[i]-1]);
+  if(!isSet()&&ls.length){out.push('',m.d+':');ls.forEach(l=>out.push(l.q+' × '+l.name+sm(l.s)+' — '+fmt(l.q*l.price)));if(ny.opt==='deposit')out.push(m.ds+': '+fmt(total()));}
+  out.push('',m.tot+': '+fmt(nyTot()),m.pay+': '+(ny.pay==='c'?m.pc:m.pt),t.name+': '+ny.name);if(ny.note)out.push(t.note+': '+ny.note);out.push('',m.bye);return out.join('\n');}
+function nyeErr(x,id){const e=$('kn-err');e.textContent=x;e.hidden=false;const f=$(id);f.scrollIntoView({block:'center'});if(f.focus)f.focus({preventScroll:true});}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-nye]');if(b)openNye(b.dataset.nye);});
+$('kn-x').onclick=()=>closeNye();$('kn').addEventListener('click',e=>{if(e.target.id==='kn')closeNye();});
+$('kn-m').onclick=()=>{ny.g=Math.max(1,ny.g-1);save();renderNye();};$('kn-p').onclick=()=>{ny.g++;save();renderNye();};
+$('kn-da').addEventListener('input',e=>{const n=parseInt(e.target.value.replace(/\D/g,''),10);ny.dep=n?(n>=100000?Math.round(n/1000):n):0;save();renderNye();});
+$('kn-time').onchange=e=>{ny.time=e.target.value;save();};['name','note'].forEach(f=>$('kn-'+f).addEventListener('input',e=>{ny[f]=e.target.value.trim();save();}));
+$('kn-pay').addEventListener('click',e=>{const b=e.target.closest('[data-pay]');if(b){ny.pay=b.dataset.pay;save();renderNye();}});
+$('kn-table').onclick=()=>openPick('ny');
+$('kn-menu').onclick=()=>{closeNye(true);const h=document.querySelector('.kb-b.open>.kb-h');if(h)h.click();const k=document.querySelector('.kb-find')||document.querySelector('.kb');if(k)k.scrollIntoView({block:'start'});};
+$('kn-go').onclick=()=>{
+  if(ny.opt==='deposit'&&ny.dep<LIM)return nyeErr(N.depMin,'kn-da');
+  if(ny.opt==='own'&&!count())return nyeErr(N.eDish,'kn-menu');
+  if(ny.opt==='own'&&foodK()<LIM)return nyeErr(N.min.replace('{n}',fmt(LIM-foodK())),'kn-menu');
+  if(!ny.time)return nyeErr(N.eTime,'kn-time');if(!ny.table)return nyeErr(N.eTable,'kn-table');if(!ny.name)return nyeErr(N.eName,'kn-name');
+  $('kn-err').hidden=true;const url='https://wa.me/__NW__?text='+encodeURIComponent(nyeMsg());
+  trk('booking_whatsapp',{venue:V.id,method:'nye_'+ny.opt,table:ny.table==='?'?'other':ny.table,guests:ny.g});
+  const w=window.open(url,'_blank');if(w){try{w.opener=null;}catch(_){}}else location.href=url;};
 function sm(a){const m=V.team,f=n=>n+'/5, '+m.lv[n-1];if(!a.some(Boolean))return '';
   return a.length===1?' ('+m.str+' '+f(a[0])+')':' ('+m.str+': '+a.map((n,i)=>n?m.nth.replace('{n}',i+1)+' – '+f(n):'').filter(Boolean).join('; ')+')';}
 function msg(){const m=V.team,ls=lines(),tb=st.table==='?'?st.other:st.table;
   const out=[m.hi,m.table+': '+tb,''];ls.forEach(l=>out.push(l.q+' × '+l.name+sm(l.s)+' — '+fmt(l.q*l.price)));
   out.push('',m.total+': '+fmt(total()));if(st.name)out.push(m.name+': '+st.name);if(st.note)out.push(m.note+': '+st.note);return out.join('\n');}
-document.addEventListener('click',e=>{const b=e.target.closest('.km-q button');if(!b||b.closest('#km-lines'))return;const k=b.parentElement.dataset.q;if(b.classList.contains('p')){setQ(k,1);return;}const hit=st.items[k]?k:Object.keys(st.items).find(x=>x.startsWith(k+':'));if(hit)setQ(hit,-1);});
-$('km-cart').onclick=open_;$('km-x').onclick=close_;$('km-more').onclick=close_;
+document.addEventListener('click',e=>{const b=e.target.closest('.km-q button');if(!b||b.closest('#km-lines'))return;const k=b.parentElement.dataset.q;if(b.classList.contains('p')){setQ(k,1);return;}const hit=B().items[k]?k:Object.keys(B().items).find(x=>x.startsWith(k+':'));if(hit)setQ(hit,-1);});
+$('km-cart').onclick=()=>nm?openNye():open_();$('km-x').onclick=close_;$('km-more').onclick=close_;
 $('km-sheet').addEventListener('click',e=>{if(e.target.id==='km-sheet')close_();});
 $('km-clear').onclick=()=>{st.items={};save();render();renderSheet();};
 $('km-table').addEventListener('change',e=>{st.table=e.target.value.trim();$('km-other').hidden=!(V.tables&&st.table==='?');save();});
@@ -547,7 +628,7 @@ def venue_plan(lang, venue):
     return svg, S["tabIn"][lang], S["tabOut"][lang]
 
 
-def order_ui(lang, venue, order, oui):
+def order_ui(lang, venue, order, oui, nyb, nyopts):
     """Order basket: + buttons on the dishes, a bar at the bottom, a sheet with the order; sends it to the lounge's WhatsApp."""
     team = dict(TEAM["id" if lang == "id" else "en"])
     team["hi"] = team["hi"].format(v=venue.capitalize())
@@ -567,11 +648,30 @@ def order_ui(lang, venue, order, oui):
                   f'<div class="km-sec"><button type="button" id="km-pother">{esc(oui["other"])}</button></div></div></div>')
     else:
         table_field = f'<input id="km-table" maxlength="40" placeholder="{esc(oui["tablePh"])}" autocomplete="off"><input id="km-other" hidden>'
-    v = {"id": venue, "wa": WA[venue], "tables": tables, "team": team}
-    js = (ORDER_JS.replace("__O__", json.dumps(order, ensure_ascii=False))
-          .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "add", "less", "hall", "terrace", "other", "pick", "strength", "levels", "nth")}, ensure_ascii=False))
+    team["ny"] = dict(NYE_TEAM["id" if lang == "id" else "en"])
+    team["ny"]["hi"] = team["ny"]["hi"].format(v=venue.capitalize())
+    v = {"id": venue, "wa": WA[venue], "tables": tables, "team": team, "nyo": nyopts}
+    ex, U = esc, nyb
+    nye = (f'<div class="km-sheet ny" id="kn" hidden role="dialog" aria-modal="true" aria-labelledby="kn-h"><div class="km-box">'
+           f'<h2 id="kn-h">{ex(U["title"])}<button type="button" id="kn-x" aria-label="{ex(U["close"])}">×</button></h2>'
+           f'<p class="kn-v">HWS & Darkside · {ex(VENUE_T[lang][venue])}</p>'
+           f'<h3>{ex(U["opt"])}</h3><div class="kn-o" id="kn-o"></div>'
+           f'<div id="kn-dep"><h3>{ex(U["dep"])}</h3><div class="kn-c" id="kn-dc"></div><div class="km-f"><label for="kn-da">{ex(U["depOwn"])}</label><input id="kn-da" inputmode="numeric" maxlength="6" autocomplete="off"></div></div>'
+           f'<h3>{ex(U["guests"])}</h3><div class="kn-g" dir="ltr"><button type="button" id="kn-m" aria-label="{ex(U["minus"])}">−</button><b id="kn-n" aria-live="polite"></b><button type="button" id="kn-p" aria-label="{ex(U["plus"])}">+</button></div><p class="kn-hint" id="kn-gh"></p>'
+           f'<div id="kn-str"></div>'
+           f'<div id="kn-dish"><h3>{ex(U["dishes"])}</h3><p class="kn-hint" id="kn-dt"></p><div id="kn-lines"></div><p class="kn-hint" id="kn-ds"></p><button type="button" class="km-tsel" id="kn-menu"></button></div>'
+           f'<h3>{ex(U["time"])}</h3><div class="km-f"><select id="kn-time" aria-label="{ex(U["time"])}"><option value="">{ex(U["timePh"])}</option>' + "".join(f"<option>{h:02d}:00</option>" for h in (*range(15, 24), 0, 1)) + '</select></div>'
+           f'<h3>{ex(U["table"])}</h3><button type="button" class="km-tsel" id="kn-table"></button>'
+           f'<div class="km-f"><label for="kn-name">{ex(U["name"])}</label><input id="kn-name" maxlength="60" autocomplete="name"></div>'
+           f'<div class="km-f"><label for="kn-note">{ex(U["note"])}</label><input id="kn-note" maxlength="200" placeholder="{ex(U["notePh"])}"></div>'
+           f'<h3>{ex(U["pay"])}</h3><div class="kn-c" id="kn-pay"><button type="button" data-pay="t">{ex(U["payT"])}</button><button type="button" data-pay="c">{ex(U["payC"])}</button></div>'
+           f'<div class="km-tot"><span>{ex(U["total"])}</span><span id="kn-total" dir="ltr"></span></div><p class="kn-hint" id="kn-ex"></p>'
+           f'<p class="km-err" id="kn-err" role="alert" hidden></p><button type="button" class="km-go" id="kn-go">{ex(U["send"])}</button><p class="kn-hint">{ex(U["after"])}</p></div></div>')
+    js = (ORDER_JS.replace("__NW__", NYE_WA).replace("__O__", json.dumps(order, ensure_ascii=False))
+          .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "view", "add", "less", "hall", "terrace", "other", "pick", "strength", "levels", "nth")}, ensure_ascii=False))
           .replace("__V__", json.dumps(v, ensure_ascii=False))).replace("</", "<\\/")
-    return (f'<button type="button" class="km-cart" id="km-cart" hidden><span class="c" dir="ltr"></span><span>{esc(oui["view"])}</span></button>'
+    js = js.replace("__N__", json.dumps({k: x for k, x in nyb.items() if k not in ("title", "venue", "book", "bookDep", "bookOwn", "after", "send")}, ensure_ascii=False).replace("</", "<\\/"))
+    return (nye + f'<button type="button" class="km-cart" id="km-cart" hidden><span class="c" dir="ltr"></span><span class="v">{esc(oui["view"])}</span></button>'
             f'<div class="km-sheet" id="km-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="km-h"><div class="km-box">'
             f'<h2 id="km-h">{esc(oui["title"])}<button type="button" id="km-x" aria-label="{esc(oui["close"])}">×</button></h2>'
             f'<div id="km-lines"></div><div class="km-tot"><span>{esc(oui["total"])}</span><span id="km-total" dir="ltr"></span></div>'
