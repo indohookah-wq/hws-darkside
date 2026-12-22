@@ -87,7 +87,7 @@ CSS = """
 .kn-hint{margin:8px 0 0;font-size:14px;line-height:1.5;color:#cbc2da}.kn-hint:empty{display:none}#kn-dt{margin:-4px 0 10px}#kn-ds{margin:8px 0 12px;color:#f3c66b}
 #kn-str .km-str{padding:5px 0}#kn select{min-height:50px}#kn .km-go{min-height:54px}#kn [hidden]{display:none}
 .km-str{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;font-size:14px;color:var(--muted)}
-.km-str .n{display:flex;gap:6px}.km-str button{width:44px;height:44px;border:1px solid var(--line);border-radius:11px;background:transparent;color:var(--text);font:700 16px/1 inherit;font-family:inherit;cursor:pointer}
+.km-str .n{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;flex:1 1 100%}@media (max-width:559px){.km-str .n{grid-template-columns:repeat(5,minmax(0,1fr))}}.km-str button{width:100%;height:44px;border:1px solid var(--line);border-radius:11px;background:transparent;color:var(--text);font:700 16px/1 inherit;font-family:inherit;cursor:pointer}
 .km-str button.on{background:linear-gradient(135deg,#22d3ee,#c04dff);border-color:transparent;color:#0b0910}
 .km-tot{display:flex;justify-content:space-between;font-size:18px;font-weight:800;margin:14px 0 4px}
 .km-f{display:grid;gap:6px;margin:12px 0 0}
@@ -486,9 +486,13 @@ ORDER_JS = r"""(function(){
 const O=__O__,U=__U__,V=__V__,$=id=>document.getElementById(id),KEY='hws-order-'+V.id;
 const N=__N__,NK='hws-nye-'+V.id;
 let st={items:{},table:'',other:'',name:'',note:'',t:Date.now()},ny={items:{},opt:'set2',g:2,dep:500,time:'',table:'',name:'',note:'',pay:'t',str:[]},nm=false,pf='st';
+/* strength is 1-10 since 23.12.2026: baskets saved on the old 1-5 scale are doubled once */
+const up=o=>{if(o.sc!==10){const it={};Object.keys(o.items||{}).forEach(k=>{const a=k.split(':');if(a[2])a[2]=a[2].split('-').map(n=>n*2).join('-');it[a.join(':')]=o.items[k];});o.items=it;if(o.str)o.str=o.str.map(n=>n*2);o.sc=10;}};
+const lvl=n=>Math.ceil(n/2)-1;
 const B=()=>nm?ny:st;  // nm: the guest is choosing dishes for the New Year table; the + buttons fill that basket
 try{Object.assign(ny,JSON.parse(localStorage.getItem(NK)||'{}'));}catch(e){}
 try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x);}catch(e){}
+up(st);up(ny);
 const qt=(new URLSearchParams(location.search).get('t')||(location.hash.match(/[#&]t=([\w-]+)/)||[])[1]||'').trim();
 if(qt){st.table=V.tables&&!V.tables.some(t=>t[0]===qt.toUpperCase())?'?':(V.tables?qt.toUpperCase():qt);if(st.table==='?')st.other=qt;}
 function save(){st.t=Date.now();try{localStorage.setItem(NK,JSON.stringify(ny));localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
@@ -512,8 +516,8 @@ function render(){
   if(!$('kn').hidden)renderNye();
   if(!$('km-sheet').hidden)renderSheet();
 }
-function strRow(nm,cur,cb){const w=document.createElement('div');w.className='km-str';const c=document.createElement('span');c.textContent=nm+(cur?': '+U.levels[cur-1]:'');const g=document.createElement('span');g.className='n';g.dir='ltr';
-  [1,2,3,4,5].forEach(n=>{const x=document.createElement('button');x.type='button';x.textContent=n;x.className=n<=cur?'on':'';x.setAttribute('aria-label',nm+', '+n+': '+U.levels[n-1]);x.setAttribute('aria-pressed',String(n===cur));x.onclick=()=>cb(n===cur?0:n);g.appendChild(x);});
+function strRow(nm,cur,cb){const w=document.createElement('div');w.className='km-str';const c=document.createElement('span');c.textContent=nm+(cur?': '+cur+'/10, '+U.levels[lvl(cur)]:'');const g=document.createElement('span');g.className='n';g.dir='ltr';
+  [1,2,3,4,5,6,7,8,9,10].forEach(n=>{const x=document.createElement('button');x.type='button';x.textContent=n;x.className=n<=cur?'on':'';x.setAttribute('aria-label',nm+', '+n+': '+U.levels[lvl(n)]);x.setAttribute('aria-pressed',String(n===cur));x.onclick=()=>cb(n===cur?0:n);g.appendChild(x);});
   w.append(c,g);return w;}
 function drawLines(box,ls){box.innerHTML='';
   if(!ls.length){const p=document.createElement('p');p.className='km-note';p.textContent=U.empty;box.appendChild(p);}
@@ -566,7 +570,7 @@ function renderNye(){
   $('kn-total').textContent=fmt(nyTot());$('kn-ex').textContent=ny.opt==='set8'&&ny.g>8?N.extra.replace('{n}',ny.g-8):'';
 }
 function nyeMsg(){const m=V.team.ny,t=V.team,ls=lines(),out=[m.hi,'',m.opt+': '+m.o[ny.opt]+' — '+fmt(nyTot()),m.g+': '+ny.g,m.t+': '+ny.time,m.tb+': '+(ny.table==='?'?m.help:ny.table)];
-  if(isSet())for(let i=0;i<SET[ny.opt][2];i++)if(ny.str[i])out.push(t.nth.replace('{n}',i+1).replace(/^./,x=>x.toUpperCase())+': '+t.str+' '+ny.str[i]+'/5, '+t.lv[ny.str[i]-1]);
+  if(isSet())for(let i=0;i<SET[ny.opt][2];i++)if(ny.str[i])out.push(t.nth.replace('{n}',i+1).replace(/^./,x=>x.toUpperCase())+': '+t.str+' '+ny.str[i]+'/10, '+t.lv[lvl(ny.str[i])]);
   if(!isSet()&&ls.length){out.push('',m.d+':');ls.forEach(l=>out.push(l.q+' × '+l.name+sm(l.s)+' — '+fmt(l.q*l.price)));if(ny.opt==='deposit')out.push(m.ds+': '+fmt(total()));}
   out.push('',m.tot+': '+fmt(nyTot()),m.pay+': '+(ny.pay==='c'?m.pc:m.pt),t.name+': '+ny.name);if(ny.note)out.push(t.note+': '+ny.note);out.push('',m.bye);return out.join('\n');}
 function nyeErr(x,id){const e=$('kn-err');e.textContent=x;e.hidden=false;const f=$(id);f.scrollIntoView({block:'center'});if(f.focus)f.focus({preventScroll:true});}
@@ -586,7 +590,7 @@ $('kn-go').onclick=()=>{
   $('kn-err').hidden=true;const url='https://wa.me/__NW__?text='+encodeURIComponent(nyeMsg());
   trk('booking_whatsapp',{venue:V.id,method:'nye_'+ny.opt,table:ny.table==='?'?'other':ny.table,guests:ny.g});
   const w=window.open(url,'_blank');if(w){try{w.opener=null;}catch(_){}}else location.href=url;};
-function sm(a){const m=V.team,f=n=>n+'/5, '+m.lv[n-1];if(!a.some(Boolean))return '';
+function sm(a){const m=V.team,f=n=>n+'/10, '+m.lv[lvl(n)];if(!a.some(Boolean))return '';
   return a.length===1?' ('+m.str+' '+f(a[0])+')':' ('+m.str+': '+a.map((n,i)=>n?m.nth.replace('{n}',i+1)+' – '+f(n):'').filter(Boolean).join('; ')+')';}
 function msg(){const m=V.team,ls=lines(),tb=st.table==='?'?st.other:st.table;
   const out=[m.hi,m.table+': '+tb,''];ls.forEach(l=>out.push(l.q+' × '+l.name+sm(l.s)+' — '+fmt(l.q*l.price)));
@@ -605,7 +609,7 @@ $('km-go').onclick=()=>{const tb=st.table==='?'?st.other:st.table;if(!tb){$('km-
 render();
 addEventListener('pageshow',e=>{if(e.persisted)reload();});addEventListener('storage',e=>{if(e.key===KEY)reload();});
 /* from a hookah card of the main page: #order&add=fruit:3 puts that hookah (strength 3) into the order once */
-const ad=location.hash.match(/[#&]add=(\w+)(?::([1-5]))?/);
+const ad=location.hash.match(/[#&]add=(\w+)(?::(10|[1-9]))?/);
 if(ad){const id=Object.keys(O).find(k=>O[k].h===ad[1]);history.replaceState(null,'',location.pathname+location.search+'#order');if(id)setQ(id+':0'+(ad[2]?':'+ad[2]:''),1);}
 if(/order/.test(location.hash)&&count())open_();
 })();"""

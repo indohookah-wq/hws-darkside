@@ -37,11 +37,12 @@ function upgrade(){need();
  let g=$('.hk-bars');if(!g){g=document.createElement('div');g.className='hk-bars';const m=$('#mixes .menu');m.before(g)}
  g.innerHTML=`<h4>${T.ui.bars}</h4>`+HK.filter(k=>T.hk[k].min).map(k=>{const t=T.hk[k];return`<button type="button" data-k="${k}" style="--c:${LOOK[k][0]};--d:${LOOK[k][1]};--a:${t.min[0]/120*100}%;--b:${t.min[1]/120*100}%"><span>${t.t}</span><i></i><b>${t.time}</b></button>`}).join('')+`<p class="hk-leg">${T.ui.leg}</p>`;
 }
-/* the guest picks the strength (1-5), the same in every hookah (Alex, 22.12.2026); it is remembered and goes into the order */
-let str=0;try{str=+localStorage.getItem('hws-strength')||0;if(!(str>=1&&str<=5))str=0}catch(e){}
-const dial=()=>`<div class="hk-dial" role="group" aria-labelledby="hk-dh"><h3 id="hk-dh">${T.ui.strh}</h3><div class="hk-nums" dir="ltr">${[1,2,3,4,5].map(n=>`<button type="button" data-str="${n}" aria-label="${n}: ${T.ui.lv[n-1]}">${n}</button>`).join('')}</div><p class="hk-lv" aria-live="polite"></p></div>`;
+/* the guest picks the strength (1-10 since 23.12.2026, two numbers per word), the same in every hookah (Alex, 22.12.2026); it is remembered and goes into the order */
+let str=0;try{str=+localStorage.getItem('hws-str10')||2*localStorage.getItem('hws-strength')||0;if(!(str>=1&&str<=10))str=0}catch(e){}
+const lvl=n=>Math.ceil(n/2)-1;
+const dial=()=>`<div class="hk-dial" role="group" aria-labelledby="hk-dh"><h3 id="hk-dh">${T.ui.strh}</h3><div class="hk-nums" dir="ltr">${[1,2,3,4,5,6,7,8,9,10].map(n=>`<button type="button" data-str="${n}" aria-label="${n}: ${T.ui.lv[lvl(n)]}">${n}</button>`).join('')}</div><p class="hk-lv" aria-live="polite"></p></div>`;
 function setStr(){const d=box&&$('.hk-dial',box);if(!d)return;$$('[data-str]',d).forEach(b=>{const n=+b.dataset.str;b.classList.toggle('on',n<=str);b.classList.toggle('me',n===str);b.setAttribute('aria-pressed',String(n===str))});
- $('.hk-lv',d).innerHTML=str?`<b>${T.ui.lv[str-1]}</b> · ${T.ui.lvh[str-1]}`:T.ui.strp;
+ $('.hk-lv',d).innerHTML=str?`<b>${str}/10 · ${T.ui.lv[lvl(str)]}</b> · ${T.ui.lvh[lvl(str)]}`:T.ui.strp;
  $$('[data-ord]',box).forEach(a=>a.href=a.dataset.ord+'#order&add='+cur+(str?':'+str:''))}
 function html(k){const h=T.hk[k],t=h||T.of[k],w=(document.documentElement.lang==='en'?'':'/'+document.documentElement.lang);
  const facts=h?`<div class="hk-facts"><div><span>${T.ui.time}</span><b>${t.timef||t.time}</b></div><div><span>${T.ui.who}</span><b>${t.who}</b></div></div>${dial()}`:'';
@@ -52,7 +53,7 @@ function html(k){const h=T.hk[k],t=h||T.of[k],w=(document.documentElement.lang==
  ${t.links?`<div class="hk-more">${t.links.map(([a,b])=>`<a href="${w}${a}">${b}</a>`).join('')}</div>`:''}<p class="hk-note">${h?T.ui.note:T.ui.note18}</p>
  <div class="hk-nav"><button type="button" data-go="${p}">← ${nm(p)}</button><button type="button" data-go="${n}">${nm(n)} →</button></div></div>`}
 function show(k,push){if(!T||!LOOK[k])return;cur=k;if(!box){box=document.createElement('div');box.className='hk-r';box.hidden=true;document.body.appendChild(box);
-  box.addEventListener('click',e=>{const sb=e.target.closest('[data-str]');if(sb){str=+sb.dataset.str;try{localStorage.setItem('hws-strength',str)}catch(_){}setStr();if(window.hwsFx)hwsFx('hookah',sb,.18+str*.1);if(window.hwsTrack)hwsTrack('select_content',{content_type:'strength',content_id:cur+'_'+str});return}const g=e.target.closest('[data-go]');if(g){history.replaceState(null,'','#hk-'+g.dataset.go);show(g.dataset.go);return}if(e.target===box||e.target.closest('.hk-x'))shut();else if(e.target.closest('.hk-side'))puff()});
+  box.addEventListener('click',e=>{const sb=e.target.closest('[data-str]');if(sb){str=+sb.dataset.str;try{localStorage.setItem('hws-str10',str)}catch(_){}setStr();if(window.hwsFx)hwsFx('hookah',sb,.18+str*.05);if(window.hwsTrack)hwsTrack('select_content',{content_type:'strength',content_id:cur+'_'+str});return}const g=e.target.closest('[data-go]');if(g){history.replaceState(null,'','#hk-'+g.dataset.go);show(g.dataset.go);return}if(e.target===box||e.target.closest('.hk-x'))shut();else if(e.target.closest('.hk-side'))puff()});
   box.addEventListener('keydown',e=>{if(e.key==='Escape')shut();if(e.key==='Tab'){const f=$$('button,a[href]',box),a=document.activeElement;if(e.shiftKey&&(a===f[0]||a.id==='hk-h')){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&a===f[f.length-1]){e.preventDefault();f[0].focus()}}})}
  if(box.hidden){last=document.activeElement;if(push)history.pushState({hk:1},'','#hk-'+k)}
  if(window.hwsFx)hwsFx.clear();box.innerHTML=`<div class="hk-box" role="dialog" aria-modal="true" aria-labelledby="hk-h">${html(k)}</div>`;paint(box.firstChild,k);setStr();box.hidden=false;document.documentElement.style.overflow='hidden';$('#hk-h').focus({preventScroll:true});setTimeout(puff,260);

@@ -1,5 +1,5 @@
 /* Live effects of the menu sections (Alex, 22.12.2026): tap a section or a dish photo and its picture gives off smoke, sparks, bubbles, steam, fire, spices, sugar or fireworks.
-   Used by every menu page; FX has one function per section (data-b in tools/build_kitchen.py). Off when the phone asks for reduced motion. Slow phones get fewer particles (Q). */
+   Used by every menu page; FX has one function per section (data-b in tools/build_kitchen.py). Off when the phone asks for reduced motion. Slow phones get fewer particles (Q, never below half; it recovers by itself, and the quiet effects never switch off because of it, Alex 23.12.2026). */
 (function(){
 const kbox=document.querySelector('.kb');if((!kbox&&!document.querySelector('[data-fx]'))||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 const R=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.random()*a.length|0],TAU=Math.PI*2;
@@ -18,7 +18,7 @@ const S={
 
 /* ---------- engine: particles live in page coordinates, so they stay with the page while it scrolls ---------- */
 const cv=document.createElement('canvas');cv.className='kb-fx';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);
-const g=cv.getContext('2d');let W,H,D,P=[],jobs=[],last=0,run=0,Q=1,slow=0,M={x:0,m:1};
+const g=cv.getContext('2d');let W,H,D,P=[],jobs=[],last=0,run=0,Q=1,slow=0,avg=16,M={x:0,m:1};
 const size=()=>{D=Math.min(devicePixelRatio||1,1.5);const w=document.documentElement.clientWidth,h=innerHeight;if(w===W&&h===H)return;W=w;H=h;cv.width=W*D;cv.height=H*D};size();addEventListener('resize',size);
 /* swirling air: turns a straight stream into curls */
 const air=(x,y,t)=>[Math.sin(y*.021+t*1.1)*1+Math.sin(y*.047-x*.013+t*1.7)*.7, Math.cos(x*.019-t*.9)*.7+Math.cos(x*.041+y*.017+t*1.3)*.5];
@@ -49,7 +49,7 @@ const FX={
 };
 
 function frame(now){
- const raw=now-last,dt=Math.min(raw/1000,.04);if(raw>30&&raw<400){if(++slow>10){Q=Math.max(.35,Q*.7);slow=0}}else if(slow)slow-=.5;last=now;const T=now/1000,sy=scrollY;
+ const raw=now-last,dt=Math.min(raw/1000,.04);if(raw<400)avg+=(raw-avg)*.06;if(avg>40){if(++slow>24){Q=Math.max(.5,Q*.8);slow=0}}else{slow=0;if(avg<26&&Q<1)Q=Math.min(1,Q+.006)}last=now;const T=now/1000,sy=scrollY;
  for(const j of jobs.slice()){j.t+=dt;M=j.M;if(j.once){if(j.t>=0){j.once();j.done=1}continue}
   j.acc+=dt*j.rate;while(j.acc>1){j.acc--;j.fn(j.t)}if(j.t>j.dur)j.done=1}
  jobs=jobs.filter(j=>!j.done);
@@ -94,7 +94,7 @@ const CALM={
  desserts(x,y){emit(1.8,14,()=>add({x:x+R(-44,44),y:y-R(18,34),vy:R(16,34),air:10,s:R(3,7),img:S.sugar,life:R(1,1.8),add:1,tw:1}))}};
 const box=document.querySelector('.kb'),secs=[...document.querySelectorAll('.kb-b')];let alive=Date.now(),turn=0;
 ['pointerdown','scroll','keydown'].forEach(n=>addEventListener(n,()=>{alive=Date.now()},{passive:true}));
-setInterval(()=>{if(document.hidden||Q<.6||Date.now()-alive>60000||box.classList.contains('find')||box.querySelector('.kb-b.open')||document.querySelector('.km-sheet:not([hidden])'))return;
+setInterval(()=>{if(document.hidden||Date.now()-alive>60000||box.classList.contains('find')||box.querySelector('.kb-b.open')||document.querySelector('.km-sheet:not([hidden])'))return;
   const v=secs.filter(s=>{const r=s.getBoundingClientRect();return r.top>-20&&r.top+60<innerHeight});if(!v.length)return;
   const s=v[turn++%v.length],h=v.find(x=>x.dataset.b==='hookah');
   for(const e of new Set(h&&turn%2?[h,s]:[s])){const i=e.querySelector('.kb-h').firstElementChild,b=i.getBoundingClientRect();M={x:b.left+b.width/2,m:rtl?-1:1};CALM[e.dataset.b]&&CALM[e.dataset.b](M.x,b.top+b.height/2+scrollY)}
