@@ -19,7 +19,7 @@ New Year 2027 lines (NY): the goal is early table bookings at both lounges. Seat
 11. new-year-last-tables | NY: the last week before New Year's Eve: tables are going, message the lounge you want on WhatsApp today. Short and direct. Venue: both. (not before 2026-12-23)
 12. groups-big-table | Coming with friends: booking a big table for 4+ on Friday and Saturday, group offers from the site. → groups-big-table (2026-12-19)
 13. indian-kitchen-seminyak | Indian food with shisha in Seminyak: the kitchen, pairing spice and mixes. Only dishes listed on the site. (on hold: Alex will confirm the kitchen setup)
-14. loyalty-sixth-hookah | Regulars: stamps and the free sixth hookah, how it works.
+14. loyalty-sixth-hookah | Regulars: stamps and the free sixth hookah, how it works. → loyalty-sixth-hookah (2026-12-22)
 15. laptop-early-evening | Early evening is quiet: working from the lounge after 15:00 before the music gets louder. For digital nomads.
 16. kuta-after-beachwalk | After the beach and Beachwalk mall on Jl. Pantai Kuta: where to sit down in the evening.
 17. shisha-culture-arab-bali | Shisha traditions from the Arab world and how a Bali lounge serves it. For Arabic-speaking guests.
