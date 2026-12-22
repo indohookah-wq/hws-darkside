@@ -48,6 +48,7 @@
   "pick": "Choose your table on the plan →",
   "where": "Where are you sitting? Tap your table",
   "strength": "Strength",
+  "nth": "hookah {n}",
   "levels": ["Very light", "Light", "Medium", "Strong", "Very strong"]
  }
 }

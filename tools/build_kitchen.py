@@ -375,7 +375,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                     full, short = option_labels(it["name"], len(ps)) if len(ps) > 1 else (None, None)
                     order[oid] = {"n": full or ([it.get("oname", it["name"])] if len(ps) == 1 else [f'{it["name"]} ({p}K)' for p in ps]), "p": ps}
                     if g["id"] in ("hookah", "two"):  # the guest can pick the strength in the order; "h" is the card id of the main page
-                        order[oid]["s"] = 1
+                        order[oid]["s"] = 2 if g["id"] == "two" else 1  # how many hookahs, each with its own strength
                         order[oid]["h"] = HOME_ID.get(it["name"], "") if g["id"] == "hookah" else ""
                     q = lambda k, label: (f'<span class="km-q" data-q="{oid}:{k}"><button type="button" class="m" aria-label="{esc(oui["less"])}">−</button>'
                                           f'<b>0</b><button type="button" class="p" aria-label="{esc(oui["add"])}">{label}</button></span>')
@@ -443,8 +443,8 @@ HOME_ID = {"Express Hookah": "express", "Classic": "classic", "Signature Mix": "
            "Electronic Hookah": "electronic", "Tea & Cloud Harmony Set": "tea", "Tropical Pineapple Combo": "pineapple"}
 
 TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian page
-    "en": {"hi": "Hi! New order from the menu, HWS & Darkside {v}.", "table": "Table", "total": "Total", "name": "Name", "note": "Comment", "str": "strength", "lv": ["very light", "light", "medium", "strong", "very strong"]},
-    "id": {"hi": "Halo! Pesanan baru dari menu, HWS & Darkside {v}.", "table": "Meja", "total": "Total", "name": "Nama", "note": "Catatan", "str": "kekuatan", "lv": ["sangat ringan", "ringan", "sedang", "kuat", "sangat kuat"]},
+    "en": {"hi": "Hi! New order from the menu, HWS & Darkside {v}.", "table": "Table", "total": "Total", "name": "Name", "note": "Comment", "str": "strength", "nth": "hookah {n}", "lv": ["very light", "light", "medium", "strong", "very strong"]},
+    "id": {"hi": "Halo! Pesanan baru dari menu, HWS & Darkside {v}.", "table": "Meja", "total": "Total", "name": "Nama", "note": "Catatan", "str": "kekuatan", "nth": "shisha {n}", "lv": ["sangat ringan", "ringan", "sedang", "kuat", "sangat kuat"]},
 }
 
 ORDER_JS = r"""(function(){
@@ -457,14 +457,16 @@ function save(){st.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(st))
 try{localStorage.setItem('hws-venue',V.id);}catch(e){}
 function reload(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x);else st.items={};}catch(e){}render();}
 const fmt=k=>(k>=1000?Math.floor(k/1000)+','+String(k%1000).padStart(3,'0'):String(k))+'K';
-function lines(){return Object.keys(st.items).map(k=>{const q=st.items[k],a=k.split(':'),it=O[a[0]];if(!it||!q)return null;const o=+a[1]||0;return {k,q,name:it.n[o]||it.n[0],price:it.p[o],s:it.s?(+a[2]||0):-1};}).filter(Boolean);}
+/* strengths of a line: "3" for one hookah, "3-5" for a two-hookah promo, 0 = not chosen */
+function strs(v,n){const p=String(v||0).split('-').map(Number);return Array.from({length:n},(_,i)=>(p.length===1?p[0]:p[i])||0);}
+function lines(){return Object.keys(st.items).map(k=>{const q=st.items[k],a=k.split(':'),it=O[a[0]];if(!it||!q)return null;const o=+a[1]||0;return {k,q,name:it.n[o]||it.n[0],price:it.p[o],s:it.s?strs(a[2],it.s):[]};}).filter(Boolean);}
 const total=()=>lines().reduce((a,l)=>a+l.q*l.price,0),count=()=>lines().reduce((a,l)=>a+l.q,0);
 const trk=(n,p)=>{try{if(window.hwsTrack)hwsTrack(n,p);}catch(e){}};
 function itm(k,q){const a=k.split(':'),it=O[a[0]];if(!it)return null;const o=+a[1]||0;return {item_id:k,item_name:it.n[o]||it.n[0],price:(it.p[o]||0)*1000,quantity:q||1,item_category:V.id};}
 function setQ(k,d){const q=Math.max(0,(st.items[k]||0)+d);if(q)st.items[k]=q;else delete st.items[k];save();render();
   if(d>0){const i=itm(k,1);if(i)trk('add_to_cart',{currency:'IDR',value:i.price,venue:V.id,items:[i]});}}
-/* strength 1-5 of a hookah is the third part of its key: i5:0:3 */
-function setS(k,n){const a=k.split(':'),nk=a[0]+':'+(a[1]||0)+(n?':'+n:'');if(nk===k)return;const o={};Object.keys(st.items).forEach(x=>{const y=x===k?nk:x;o[y]=(o[y]||0)+st.items[x];});st.items=o;save();render();}
+/* the strengths are the third part of the key: i5:0:3, i0:0:3-5 */
+function setS(k,v){const a=k.split(':'),nk=a[0]+':'+(a[1]||0)+(v.some(Boolean)?':'+v.join('-'):'');if(nk===k)return;const o={};Object.keys(st.items).forEach(x=>{const y=x===k?nk:x;o[y]=(o[y]||0)+st.items[x];});st.items=o;save();render();}
 function render(){
   document.querySelectorAll('.km-q').forEach(el=>{const b=el.dataset.q,q=Object.keys(st.items).reduce((a,k)=>a+(k===b||k.startsWith(b+':')?st.items[k]:0),0);el.classList.toggle('on',q>0);el.querySelector('b').textContent=q;});
   const n=count(),bar=$('km-cart');bar.hidden=!n;document.body.classList.toggle('km-has-cart',!!n);
@@ -481,9 +483,9 @@ function renderSheet(){
     const b=document.createElement('b');b.textContent=l.q;
     const pl=document.createElement('button');pl.type='button';pl.className='p';pl.textContent='+';pl.setAttribute('aria-label',U.add);pl.onclick=()=>setQ(l.k,1);
     q.append(m,b,pl);const s=document.createElement('div');s.className='s';s.dir='ltr';s.textContent=fmt(l.q*l.price);r.append(t,q,s);
-    if(l.s>=0){const w=document.createElement('div');w.className='km-str';const c=document.createElement('span');c.textContent=U.strength+(l.s?': '+U.levels[l.s-1]:'');const g=document.createElement('span');g.className='n';g.dir='ltr';
-      [1,2,3,4,5].forEach(n=>{const x=document.createElement('button');x.type='button';x.textContent=n;x.className=n<=l.s?'on':'';x.setAttribute('aria-label',U.strength+' '+n+': '+U.levels[n-1]);x.setAttribute('aria-pressed',String(n===l.s));x.onclick=()=>setS(l.k,n===l.s?0:n);g.appendChild(x);});
-      w.append(c,g);r.appendChild(w);}
+    l.s.forEach((cur,i)=>{const nm=U.strength+(l.s.length>1?' · '+U.nth.replace('{n}',i+1):''),w=document.createElement('div');w.className='km-str';const c=document.createElement('span');c.textContent=nm+(cur?': '+U.levels[cur-1]:'');const g=document.createElement('span');g.className='n';g.dir='ltr';
+      [1,2,3,4,5].forEach(n=>{const x=document.createElement('button');x.type='button';x.textContent=n;x.className=n<=cur?'on':'';x.setAttribute('aria-label',nm+', '+n+': '+U.levels[n-1]);x.setAttribute('aria-pressed',String(n===cur));x.onclick=()=>{const v=l.s.slice();v[i]=n===cur?0:n;setS(l.k,v);};g.appendChild(x);});
+      w.append(c,g);r.appendChild(w);});
     box.appendChild(r);});
   $('km-total').textContent=fmt(total());$('km-go').disabled=!ls.length;
 }
@@ -503,8 +505,10 @@ function open_(){$('km-sheet').hidden=false;$('km-err').hidden=true;$('km-ok').h
   const tb=$('km-table');tb.value=st.table||'';$('km-other').value=st.other||'';$('km-other').hidden=!(V.tables&&st.table==='?');tlabel();
   $('km-name').value=st.name||'';$('km-note').value=st.note||'';renderSheet();document.body.style.overflow='hidden';}
 function close_(){$('km-sheet').hidden=true;document.body.style.overflow='';}
+function sm(a){const m=V.team,f=n=>n+'/5, '+m.lv[n-1];if(!a.some(Boolean))return '';
+  return a.length===1?' ('+m.str+' '+f(a[0])+')':' ('+m.str+': '+a.map((n,i)=>n?m.nth.replace('{n}',i+1)+' – '+f(n):'').filter(Boolean).join('; ')+')';}
 function msg(){const m=V.team,ls=lines(),tb=st.table==='?'?st.other:st.table;
-  const out=[m.hi,m.table+': '+tb,''];ls.forEach(l=>out.push(l.q+' × '+l.name+(l.s>0?' ('+m.str+' '+l.s+'/5, '+m.lv[l.s-1]+')':'')+' — '+fmt(l.q*l.price)));
+  const out=[m.hi,m.table+': '+tb,''];ls.forEach(l=>out.push(l.q+' × '+l.name+sm(l.s)+' — '+fmt(l.q*l.price)));
   out.push('',m.total+': '+fmt(total()));if(st.name)out.push(m.name+': '+st.name);if(st.note)out.push(m.note+': '+st.note);return out.join('\n');}
 document.addEventListener('click',e=>{const b=e.target.closest('.km-q button');if(!b||b.closest('#km-lines'))return;const k=b.parentElement.dataset.q;if(b.classList.contains('p')){setQ(k,1);return;}const hit=st.items[k]?k:Object.keys(st.items).find(x=>x.startsWith(k+':'));if(hit)setQ(hit,-1);});
 $('km-cart').onclick=open_;$('km-x').onclick=close_;$('km-more').onclick=close_;
@@ -565,7 +569,7 @@ def order_ui(lang, venue, order, oui):
         table_field = f'<input id="km-table" maxlength="40" placeholder="{esc(oui["tablePh"])}" autocomplete="off"><input id="km-other" hidden>'
     v = {"id": venue, "wa": WA[venue], "tables": tables, "team": team}
     js = (ORDER_JS.replace("__O__", json.dumps(order, ensure_ascii=False))
-          .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "add", "less", "hall", "terrace", "other", "pick", "strength", "levels")}, ensure_ascii=False))
+          .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "add", "less", "hall", "terrace", "other", "pick", "strength", "levels", "nth")}, ensure_ascii=False))
           .replace("__V__", json.dumps(v, ensure_ascii=False))).replace("</", "<\\/")
     return (f'<button type="button" class="km-cart" id="km-cart" hidden><span class="c" dir="ltr"></span><span>{esc(oui["view"])}</span></button>'
             f'<div class="km-sheet" id="km-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="km-h"><div class="km-box">'

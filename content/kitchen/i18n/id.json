@@ -477,6 +477,7 @@
   "pick": "Pilih mejamu di denah →",
   "where": "Kamu duduk di mana? Ketuk mejamu",
   "strength": "Kekuatan",
+  "nth": "shisha {n}",
   "levels": ["Sangat ringan", "Ringan", "Sedang", "Kuat", "Sangat kuat"]
  },
  "blocks": {

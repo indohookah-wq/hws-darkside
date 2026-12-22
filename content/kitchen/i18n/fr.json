@@ -477,6 +477,7 @@
   "pick": "Choisir ma table sur le plan →",
   "where": "Où êtes-vous assis ? Touchez votre table",
   "strength": "Force",
+  "nth": "chicha {n}",
   "levels": ["Très légère", "Légère", "Moyenne", "Forte", "Très forte"]
  },
  "blocks": {
