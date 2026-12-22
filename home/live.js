@@ -1,7 +1,7 @@
 /* Main page: hookahs and offers as live cards with a reader (22.12.2026, Alex). Texts: home/live.<lang>.js (window.HWS_LIVE[lang]).
    Upgrades the static .mix, .offers and .amen lists; effects come from menu/fx.js (window.hwsFx). #hk-<id> opens a card. */
 (()=>{
-const L=window.HWS_LIVE||{},$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const L=window.HWS_LIVE=window.HWS_LIVE||{},V=(document.currentScript&&document.currentScript.dataset.v)||'',LG=['en','id','ru','fr','zh','ja','ar'],asked={},$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const HK=['express','classic','signature','premium','fruit','electronic','tea','pineapple'],OF=['shots','sixth','squad','combo','happy'];
 const LOOK={express:['#22d3ee','#c04dff','hookah'],classic:['#5cc8ff','#8a7bff','hookah'],signature:['#e9e4f5','#c04dff','deals'],premium:['#ff9d3d','#a24dff','hookah'],fruit:['#ff4f6d','#ff4fd0','juice'],electronic:['#38e6a4','#c04dff','volt'],tea:['#ffd27a','#ff5fb8','coffee'],pineapple:['#ffc233','#4be08a','cocktails'],
  shots:['#ff7a33','#ff3d81','euro'],sixth:['#5ce1ff','#b58cff','deals'],squad:['#ff5fb8','#ffb02e','cocktails'],combo:['#b58cff','#38d6ff','hookah'],happy:['#38e6a4','#22d3ee','volt']};
@@ -20,8 +20,10 @@ const base='/',home=$('#home')||document.body,lang=()=>L[document.documentElemen
 const mixes=$$('#mixes .mix'),offs=$$('#offers .offers article');let T=null,box,last=null,cur=null;
 const paint=(e,k)=>{e.style.setProperty('--c',LOOK[k][0]);e.style.setProperty('--d',LOOK[k][1])};
 const pic=(k,m)=>`${base}home/img/hk-${k}${m?'-m':''}.webp`;
-function upgrade(){
- T=L[lang()];if(!T){return}
+/* texts of one language, loaded when needed */
+function need(){const l=document.documentElement.lang;if(L[l]||asked[l]||!LG.includes(l))return;asked[l]=1;const s=document.createElement('script');s.src=`${base}home/live.${l}.js?v=${V}`;s.onload=()=>{upgrade();hash()};document.head.appendChild(s)}
+function upgrade(){need();
+ T=L[lang()];if(!T)return;
  document.documentElement.classList.add('live');
  for(const[s,f]of[['#mixes','hall'],['#offers','sem-bar-logo']]){const b=$(s);if(b&&!$('.hk-bg',b))b.insertAdjacentHTML('afterbegin',`<div class="hk-bg" aria-hidden="true"><img src="${base}photos/${f}.webp" alt="" loading="lazy"></div>`)}
  mixes.forEach((m,i)=>{const k=HK[i],t=T.hk[k];paint(m,k);m.dataset.fx=LOOK[k][2];m.dataset.k=k;
@@ -60,8 +62,6 @@ document.addEventListener('click',e=>{const c=e.target.closest('#mixes .mix,.hk-
 addEventListener('popstate',hash);
 upgrade();hash();
 new MutationObserver(()=>{upgrade();if(cur&&T)show(cur)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
-/* the header gets a solid ground over the text sections, so the page no longer shows through the links */
-const top=$('.top'),first=$('#home section.band');if(top&&first){const f=()=>top.classList.toggle('solid',first.getBoundingClientRect().top<70||!!$('#article:not([hidden])'));addEventListener('scroll',f,{passive:true});addEventListener('hashchange',f);f()}
 /* a card breathes by itself now and then while the hookah section is on screen */
 let n=0;setInterval(()=>{if(document.hidden||!window.hwsFx||cur)return;const v=mixes.filter(m=>{const r=m.getBoundingClientRect();return r.top>40&&r.top+r.width<innerHeight});if(v.length){const m=v[n++%v.length];{const e=$('.hk-pic',m),r=e.getBoundingClientRect();hwsFx(m.dataset.k==='tea'?'coffee':'hookah',e,.42,r.top+r.height*.24)}}},4200);
 })();

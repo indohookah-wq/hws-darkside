@@ -77,3 +77,12 @@
 .hk-bars button{grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:5px 0}.hk-bars i{grid-column:1/-1;grid-row:2}
 .hk-r{padding:0;place-items:end stretch}.hk-box{grid-template-columns:1fr;grid-template-rows:auto;max-height:94dvh;overflow-y:auto;border-radius:24px 24px 0 0;border-width:1px 0 0}.hk-side{height:46vw;min-height:190px;max-height:320px}.hk-side img{object-position:50% 8%}.hk-side.book img{object-position:50% 50%;padding:14px}.hk-side .hk-ic{width:120px;height:120px}.hk-side .hk-ic svg{width:76px;height:76px}.hk-txt{overflow:visible;padding:20px 18px max(24px,env(safe-area-inset-bottom))}.hk-x{position:fixed;top:calc(6dvh + 12px)}}
 @media (prefers-reduced-motion:reduce){.live *,.hk-r *{animation:none!important;transition:none!important}}
+/* tablet upright and narrow windows: the links do not fit in one row, so they move into the same burger menu as on phones; the Book button stays */
+@media (min-width:761px) and (max-width:1240px){
+.nav a:not(.btn){display:none}
+.burger{pointer-events:auto;display:inline-flex;flex-direction:column;justify-content:center;gap:6px;width:44px;height:44px;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:rgba(10,8,7,.35);cursor:pointer}
+.burger i{display:block;height:1.5px;background:var(--sand);transition:transform .25s}
+.burger[aria-expanded=true] i:first-of-type{transform:translateY(3.75px) rotate(45deg)}.burger[aria-expanded=true] i:last-of-type{transform:translateY(-3.75px) rotate(-45deg)}
+.sheet:not([hidden]){pointer-events:auto;display:grid;margin:0 16px 0 auto;width:min(380px,calc(100% - 32px));background:var(--ink-2);border:1px solid var(--line);border-radius:14px;overflow:hidden auto;max-height:calc(100vh - 100px)}
+[dir=rtl] .sheet:not([hidden]){margin:0 auto 0 16px}
+.sheet a{display:block;padding:14px 18px;font-family:var(--f-display);font-weight:700;font-size:19px;text-decoration:none;border-bottom:1px solid var(--line)}.sheet a:last-child{border-bottom:0}}
