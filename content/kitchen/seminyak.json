@@ -133,6 +133,13 @@
      "note": "",
      "items": [
       {
+       "key": "offer:guess3",
+       "name": "Guess 3 flavors",
+       "price": "",
+       "desc": "The hookah master packs a mix of three secret flavors. Guess all three and this hookah is free, and your next hookah is 200K. Miss one and you pay the usual price. One hookah, one player, guests 18+.",
+       "photo": "g-offer-guess3.webp"
+      },
+      {
        "key": "offer:combo",
        "name": "Hookah + signature cocktail",
        "price": "100K",

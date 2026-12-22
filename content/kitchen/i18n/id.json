@@ -425,7 +425,8 @@
   "two:signature": "Dua shisha dengan racikan Darkside pilihan dari Mixbook kami.",
   "two:premium": "Dua mix yang dibuat bersama Anda dengan tembakau Darkside elite, dari ringan sampai sangat kuat.",
   "two:fruit": "Dua bowl dari buah segar, misalnya nanas dan buah naga.",
-  "two:electronic": "Dua shisha elektrik dengan tembakau Darkside: tanpa arang, tanpa bau arang."
+  "two:electronic": "Dua shisha elektrik dengan tembakau Darkside: tanpa arang, tanpa bau arang.",
+  "offer:guess3": "Shisha master meracik campuran tiga rasa rahasia. Tebak ketiganya dan shisha ini gratis, shisha berikutnya 200K. Ada yang salah, bayar harga biasa. Satu shisha, satu pemain, tamu 18+."
  },
  "ui_kuta": {
   "title": "Menu dengan harga · HWS & Darkside Lounge Bar Kuta",
@@ -442,7 +443,8 @@
   "nye:set4": "Paket 4 orang",
   "nye:set8": "Paket 8 orang",
   "nye:deposit": "Deposit",
-  "nye:own": "Meja pilihanmu"
+  "nye:own": "Meja pilihanmu",
+  "offer:guess3": "Tebak 3 rasa"
  },
  "order": {
   "hint": "Ketuk + untuk menambah makanan dan minuman, lalu kirim pesananmu ke tim lewat WhatsApp.",

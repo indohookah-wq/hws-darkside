@@ -425,7 +425,8 @@
   "two:signature": "两支水烟，用我们Mixbook里精选的Darkside口味。",
   "two:premium": "两款和您一起用高端Darkside烟草调配的口味，从清淡到浓烈。",
   "two:fruit": "两个用新鲜水果雕成的烟碗，比如菠萝和火龙果。",
-  "two:electronic": "两支Darkside烟草的电子水烟：不用炭，没有炭味。"
+  "two:electronic": "两支Darkside烟草的电子水烟：不用炭，没有炭味。",
+  "offer:guess3": "水烟师调配三种秘密口味的混合烟。全部猜中，这支水烟免费，下一支只需200K。猜错按正常价格付款。一支水烟限一位玩家，仅限18岁以上。"
  },
  "ui_kuta": {
   "title": "菜单与价格 · HWS & Darkside Lounge Bar 库塔店",
@@ -442,7 +443,8 @@
   "nye:set4": "4人套餐",
   "nye:set8": "8人套餐",
   "nye:deposit": "预付订金",
-  "nye:own": "自选菜单桌"
+  "nye:own": "自选菜单桌",
+  "offer:guess3": "猜中3种口味"
  },
  "order": {
   "hint": "点击 + 添加菜品和饮品，然后通过 WhatsApp 把订单发给团队。",

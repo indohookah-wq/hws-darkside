@@ -425,7 +425,8 @@
   "two:signature": "Deux chichas aux mélanges Darkside choisis dans notre Mixbook.",
   "two:premium": "Deux mix composés avec vous sur du tabac Darkside d'exception, du léger au très fort.",
   "two:fruit": "Deux foyers taillés dans des fruits frais, par exemple ananas et fruit du dragon.",
-  "two:electronic": "Deux chichas électroniques au tabac Darkside : sans charbon, sans odeur de charbon."
+  "two:electronic": "Deux chichas électroniques au tabac Darkside : sans charbon, sans odeur de charbon.",
+  "offer:guess3": "Le maître chicha prépare un mélange de trois saveurs secrètes. Trouvez les trois : cette chicha est offerte et la suivante coûte 200K. Une erreur, et vous payez le prix habituel. Une chicha, un joueur, 18 ans et plus."
  },
  "ui_kuta": {
   "title": "Carte et prix · HWS & Darkside Lounge Bar Kuta",
@@ -442,7 +443,8 @@
   "nye:set4": "Formule pour 4",
   "nye:set8": "Formule pour 8",
   "nye:deposit": "Acompte",
-  "nye:own": "Votre propre table"
+  "nye:own": "Votre propre table",
+  "offer:guess3": "Devinez 3 saveurs"
  },
  "order": {
   "hint": "Touchez + pour ajouter plats et boissons, puis envoyez votre commande à l'équipe sur WhatsApp.",
