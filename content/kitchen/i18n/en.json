@@ -46,6 +46,8 @@
   "sent": "WhatsApp opens with your order: just tap Send. The team confirms it in the chat. You pay at your table as usual.",
   "close": "Close",
   "pick": "Choose your table on the plan →",
-  "where": "Where are you sitting? Tap your table"
+  "where": "Where are you sitting? Tap your table",
+  "strength": "Strength",
+  "levels": ["Very light", "Light", "Medium", "Strong", "Very strong"]
  }
 }

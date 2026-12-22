@@ -475,7 +475,9 @@
   "sent": "WhatsApp terbuka dengan pesananmu, tinggal tekan Kirim. Tim akan mengonfirmasi di chat. Bayar di meja seperti biasa.",
   "close": "Tutup",
   "pick": "Pilih mejamu di denah →",
-  "where": "Kamu duduk di mana? Ketuk mejamu"
+  "where": "Kamu duduk di mana? Ketuk mejamu",
+  "strength": "Kekuatan",
+  "levels": ["Sangat ringan", "Ringan", "Sedang", "Kuat", "Sangat kuat"]
  },
  "blocks": {
   "deals.t": "Promo",

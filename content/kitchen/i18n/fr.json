@@ -475,7 +475,9 @@
   "sent": "WhatsApp s'ouvre avec votre commande en anglais, pour que l'équipe la lise tout de suite : appuyez sur Envoyer. L'équipe la confirme dans le chat, et vous réglez à table comme d'habitude.",
   "close": "Fermer",
   "pick": "Choisir ma table sur le plan →",
-  "where": "Où êtes-vous assis ? Touchez votre table"
+  "where": "Où êtes-vous assis ? Touchez votre table",
+  "strength": "Force",
+  "levels": ["Très légère", "Légère", "Moyenne", "Forte", "Très forte"]
  },
  "blocks": {
   "deals.t": "Offres",

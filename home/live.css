@@ -66,7 +66,14 @@
 .hk-facts{display:grid;gap:2px;margin:0 0 18px;border-block:1px solid rgba(255,255,255,.16);padding:8px 0}
 .hk-facts div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:center;min-height:36px}
 .hk-facts span{color:#b3a894;font-size:15px}.hk-facts b{font-weight:600}
-.hk-pow{display:flex;gap:5px}.hk-pow i{width:26px;height:9px;border-radius:9px;background:rgba(255,255,255,.14)}.hk-pow i.on{background:linear-gradient(90deg,var(--c),var(--d))}
+.hk-dial{margin:0 0 20px;padding:16px;border:1px solid rgba(255,255,255,.2);border-radius:18px;background:rgba(255,255,255,.04)}
+.hk-txt .hk-dial h3{margin:0 0 12px}
+.hk-nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.hk-nums button{min-height:52px;border:1px solid rgba(255,255,255,.3);border-radius:14px;background:rgba(8,7,14,.6);color:#fff;font:700 20px/1 var(--f-body);cursor:pointer;transition:background .25s,border-color .25s,transform .2s,box-shadow .25s}
+.hk-nums button:hover{border-color:var(--c)}.hk-nums button:active{transform:scale(.94)}.hk-nums button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hk-nums .on{border-color:transparent;background:linear-gradient(135deg,var(--c),var(--d));color:#0b0910}
+.hk-nums .me{box-shadow:0 0 0 2px #fff,0 0 24px -2px var(--c)}
+.hk-txt .hk-lv{margin:12px 0 0;min-height:3em;font-size:16px;line-height:1.5}.hk-lv b{color:#fff}
 .hk-note{font-size:14px;line-height:1.5;color:#a99c88!important}.hk-note a{color:inherit}
 .hk-go{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px}.hk-go .btn{min-height:48px;letter-spacing:.02em;text-transform:none;font-size:15px}
 .hk-more{display:grid;gap:6px;margin:0 0 4px}.hk-more a{color:var(--c)}

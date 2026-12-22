@@ -196,7 +196,7 @@ def mix_items(price=None):
     for book, rows in (("main", [(c, n) for c, n, *_ in MB_MIXES]), ("ny", [(c, n) for c, n, *_ in NY_MIXES]),
                        ("ds", [(c, n) for c, n, *_ in DS_MIXES])):
         for code, name in rows:
-            out[mix_key(book, code)] = {"n": [f"Signature Mix · {BOOK_TAG[book]} #{code} {name}"], "p": [price]}
+            out[mix_key(book, code)] = {"n": [f"Signature Mix · {BOOK_TAG[book]} #{code} {name}"], "p": [price], "s": 1}
     return out
 
 
