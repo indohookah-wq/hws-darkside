@@ -3,8 +3,7 @@
 const $$=(s,r=document)=>[...r.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* first match wins; the icon is CSS, so a language change does not remove it */
 const IC=[['[data-wish]','heart'],['[data-jall],a[href="#journal"]','news'],['[data-mbk],[data-mbny],[data-mbds]','book'],['[data-kplan],[data-splan],[data-bk]','table'],['[data-kmk],[data-kmenu],[data-nyemenu]','menu'],['a[href="#mixes"]','hookah'],['a[href="#offers"]','gift'],['a[href="#reviews"]','star'],['a[href="#visit"],a[href*="maps.app"]','pin'],['a[href="#lounge"],a[href="#seminyak"]','door'],['[data-faq]','ask'],['a[href*="instagram.com"]','insta'],['a[href^="tel:"]','phone'],['a[href*="wa.me"]','wa'],['a[href*="bachata"]','dance']];
-$$('.btn,#sheet a').forEach(b=>{if(b.closest('.hk-r'))return;const m=IC.find(x=>b.matches(x[0]));if(m)b.dataset.ic=m[1]});
-const sheet=document.getElementById('sheet');if(sheet){sheet.dataset.live='';$$('a',sheet).forEach((a,i)=>a.style.animationDelay=i*.03+'s')}
+$$('.btn').forEach(b=>{if(b.closest('.hk-r'))return;const m=IC.find(x=>b.matches(x[0]));if(m)b.dataset.ic=m[1]});
 /* a small effect of its own for every kind of button */
 const FX={menu:'euro',hookah:'hookah',gift:'deals',table:'cocktails',book:'hookah',heart:'desserts',star:'deals',news:'coffee',pin:'volt',wa:'drinks',phone:'drinks',door:'volt',ask:'volt',insta:'desserts',dance:'deals'};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ic]');if(!b)return;b.classList.add('tap');setTimeout(()=>b.classList.remove('tap'),450);

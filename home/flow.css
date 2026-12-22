@@ -37,12 +37,16 @@ main .btn:not(.hot):hover,main .btn:not(.hot).tap{background:rgba(255,255,255,.1
 @keyframes qpulse{0%,70%,100%{transform:none}80%{transform:scale(1.22) rotate(-7deg)}90%{transform:scale(1.1) rotate(5deg)}}
 .quick a:hover,.quick a.tap{transform:translateY(-3px);background:rgba(20,14,30,.8);box-shadow:0 0 34px -5px var(--k),inset 0 0 26px -12px var(--k)}
 .copy.hero .g-badge{margin-top:18px}.copy.hero .cue{margin-top:22px}
-/* burger menu as tiles */
-.sheet:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;padding:12px;background:rgba(12,9,18,.97)!important;border-color:rgba(255,255,255,.18)!important;border-radius:22px!important}
-.sheet[data-live] a{display:flex;align-items:center;gap:11px;min-height:54px;padding:10px 13px;border:1px solid rgba(255,255,255,.14)!important;border-radius:15px;background:rgba(255,255,255,.04);font:600 16px/1.2 var(--f-body);animation:tilein .4s both cubic-bezier(.2,.9,.2,1)}
-.sheet[data-live] a::before{width:23px;height:23px;background:var(--k)}
-.sheet[data-live] a:hover,.sheet[data-live] a.tap{border-color:var(--k)!important;box-shadow:0 0 24px -8px var(--k)}
-@keyframes tilein{from{opacity:0;transform:translateY(12px)}}
+/* burger menu: the big list on clear glass, a two-colour neon line under each name, like the lounge menu */
+.top.solid{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.sheet:not([hidden]){position:absolute;top:100%;inset-inline:auto 0;width:min(400px,calc(100% - 32px));margin:0 16px!important;grid-template-columns:.84fr 1fr!important;padding:6px 0;border:1px solid rgba(255,255,255,.26)!important;border-radius:22px!important;background:linear-gradient(160deg,rgba(22,14,34,.5),rgba(8,6,13,.62))!important;-webkit-backdrop-filter:blur(14px) saturate(1.35);backdrop-filter:blur(14px) saturate(1.35);box-shadow:0 24px 60px -18px #000,inset 0 1px 0 rgba(255,255,255,.14);animation:glassin .3s cubic-bezier(.2,.9,.2,1)}
+@keyframes glassin{from{opacity:0;transform:translateY(-10px)}}
+.sheet a{--c:#ff8a3d;--d:#ff5fb8;position:relative;grid-column:1/-1;display:block;padding:12px 22px 15px!important;font-family:var(--f-display);font-weight:700;font-size:20px!important;line-height:1.25;color:#fff;border-bottom:1px solid rgba(255,255,255,.1)!important;text-shadow:0 1px 10px rgba(0,0,0,.75);transition:background .2s}
+.sheet a::after{content:"";position:absolute;inset-inline-start:22px;bottom:8px;width:34px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--c),var(--d));box-shadow:0 0 10px var(--c);transition:width .3s}
+.sheet a:hover::after,.sheet a:active::after{width:96px}.sheet a:hover,.sheet a:active{background:rgba(255,255,255,.08)}
+.sheet a:nth-child(2){--c:#ff5fd0;--d:#a24dff}.sheet a:nth-child(3){--c:#ffb547;--d:#ff5f3d}.sheet a:nth-child(4){--c:#ff5fb8;--d:#ffb02e}.sheet a:nth-child(5){--c:#5cc8ff;--d:#a98bff}.sheet a:nth-child(6){--c:#a98bff;--d:#ff5fd0}.sheet a:nth-child(7){--c:#ffc83d;--d:#ff8a3d}.sheet a:nth-child(8){--c:#6ee7a8;--d:#22d3ee}.sheet a:nth-child(9){--c:#5ce1ff;--d:#6ee7a8}.sheet a:nth-child(10){--c:#9db4ff;--d:#5ce1ff}
+.sheet a[href*="instagram.com"]{grid-column:auto;font:600 13px/1.4 var(--f-body)!important;white-space:nowrap;padding-block:15px 13px!important;padding-inline:22px 0!important;border-bottom:0!important}.sheet a[href*="instagram.com"]::after{display:none}.sheet a[href*="instagram.com"]:last-child{padding-inline-start:8px!important}
+@media (max-height:700px){.sheet a{padding-block:8px 12px!important;font-size:18px!important}.sheet a::after{bottom:6px}}
 .burger{border-color:rgba(255,138,61,.7)!important;box-shadow:0 0 18px -6px rgba(255,138,61,.9)}
 /* links of the wide header */
 .nav>a:not(.btn){position:relative;padding:8px 0}.nav>a:not(.btn)::after{content:"";position:absolute;inset:auto 0 2px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--ember),#d77bff);transform:scaleX(0);transition:transform .3s}
@@ -75,9 +79,8 @@ section.band>.wrap>.kicker:first-child::before,.visit>div:first-child>.kicker::b
 @media (max-width:760px){.quick{gap:8px;margin-top:18px}.quick a{min-height:52px;font-size:15px;gap:7px;padding:6px 6px;border-radius:15px}.quick a.w{font-size:14px;letter-spacing:-.01em}.quick a::before{width:21px;height:21px}.copy.hero .cue{margin-top:16px}.copy.hero .cue span{height:26px}main .row .btn{white-space:normal}}
 @media (max-width:760px) and (max-height:640px){.copy.hero .cue{display:none}}
 @media (max-width:420px){.nav .btn::before{display:none}}
-@media (prefers-reduced-motion:reduce){.btn::before,.btn::after,.quick a::before,.sheet a{animation:none!important;transition:none!important}.btn.hot::after{display:none}}
+@media (prefers-reduced-motion:reduce){.btn::before,.btn::after,.quick a::before,.sheet:not([hidden]){animation:none!important;transition:none!important}.btn.hot::after{display:none}}
 /* tablet on its side and low windows: five tiles in one row, a smaller name */
 @media (min-width:761px) and (max-height:900px){.quick{width:min(960px,100%);grid-template-columns:.8fr .9fr .8fr 1.1fr 1.35fr;margin-top:20px}.quick a,.quick a.w{grid-column:auto;min-height:54px;font-size:15px}.copy.hero .mark{font-size:min(12vw,20vh)}.copy.hero .cue{margin-top:16px}.copy.hero .cue span{height:26px}}
 @media (min-width:761px) and (max-height:560px){.copy.hero .cue{display:none}}
 @media (max-width:760px){main .btn{white-space:normal;text-align:center;line-height:1.25;max-width:100%}}
-.sheet[data-live] a[data-ic=insta]{font-size:14px}
