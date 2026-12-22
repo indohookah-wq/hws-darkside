@@ -1,7 +1,7 @@
 /* Live effects of the menu sections (Alex, 22.12.2026): tap a section or a dish photo and its picture gives off smoke, sparks, bubbles, steam, fire, spices, sugar or fireworks.
    Used by every menu page; FX has one function per section (data-b in tools/build_kitchen.py). Off when the phone asks for reduced motion. Slow phones get fewer particles (Q). */
 (function(){
-if(!document.querySelector('.kb-b')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const kbox=document.querySelector('.kb');if((!kbox&&!document.querySelector('[data-fx]'))||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 const R=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.random()*a.length|0],TAU=Math.PI*2;
 /* ---------- sprites, drawn once ---------- */
 const mk=(s,f)=>{const c=document.createElement('canvas');c.width=c.height=s;f(c.getContext('2d'),s);return c};
@@ -42,6 +42,8 @@ const FX={
   burst(x,y,60*k,360*k,[S.gold,S.gold,S.f2],{g:190,s:4,streak:0,air:30,life:1.5})},
  desserts(x,y,k){emit(1.8*k,62,()=>add({x:x+R(-46,60)*k,y:y-R(40,66)*k,vx:R(-6,12),vy:R(26,64),air:20,s:R(4,10),img:S.sugar,life:R(1.1,1.9),add:1,tw:1}));
   for(let i=0;i<34*k;i++)add({x,y,vx:R(-170,240)*k,vy:R(-340,-130)*k,g:430,d:.7,s:R(9,15),bar:pick(['#ff7ab8','#ffd35c','#7fe3ff','#b58cff','#fff']),r:R(0,6),vr:R(-9,9),life:R(1.1,1.9),in:.02})},
+ juice(x,y,k){flash(x,y,S.pink,54*k);burst(x,y,70*k,380*k,[S.pink,S.pink,S.f3,S.gold],{g:520,d:1.2,s:9});later(.15,()=>emit(1.3*k,34,()=>add({x:x+R(-30,30)*k,y:y+R(-10,10),vy:R(-130,-50)*k,air:30,s:R(4,13)*k,img:S.bub,a:.8,life:R(.8,1.6),pop:1})))},
+ volt(x,y,k){flash(x,y,S.cyan,70*k);for(let n=0;n<4;n++)later(n*.16,()=>{burst(x,y,26*k,520*k,[S.cyan,S.white,S.violet],{g:0,d:3.4,life:.55});flash(x+R(-30,30)*k,y+R(-30,30)*k,S.violet,34*k)})},
  deals(x,y,k){const sh=[[x,y,[S.gold,S.white]],[x+R(90,150)*k,y-R(30,60)*k,[S.pink,S.white]],[x+R(220,290)*k,y+R(-26,10)*k,[S.cyan,S.violet]],[x+R(60,110)*k,y-R(70,110)*k,[S.green,S.gold]]];
   sh.forEach(([a,b,c],i)=>later(i*.33,()=>{a=Math.min(a,W-40);flash(a,b,c[0],50*k);const n=54*k;for(let j=0;j<n;j++){const q=j/n*TAU,v=R(.86,1.05)*400*k*(j%3?1:.55);add({x:a,y:b,vx:Math.cos(q)*v,vy:Math.sin(q)*v,g:95,d:1.7,s:R(8,14),img:pick(c),life:R(1.1,1.9),add:1,streak:1,in:.01,tw:j%2})}}))}
 };
@@ -67,9 +69,11 @@ function frame(now){
  P=next;
  if(P.length||jobs.length)requestAnimationFrame(frame);else{run=0;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height)}
 }
-const rtl=getComputedStyle(document.documentElement).direction==='rtl'||getComputedStyle(document.querySelector('.kb-h')).direction==='rtl';
-function fire(k,el,z,y){if(!FX[k]||!el)return;const b=el.getBoundingClientRect();M={x:b.left+b.width/2,m:rtl?-1:1};
+const isRtl=()=>getComputedStyle(document.querySelector('.kb-h')||document.documentElement).direction==='rtl',rtl=isRtl();
+function fire(k,el,z,y){if(!FX[k]||!el)return;const b=el.getBoundingClientRect();M={x:b.left+b.width/2,m:isRtl()?-1:1};
   FX[k](M.x,(y===undefined?b.top+b.height/2:y)+scrollY,z);if(!run){run=1;last=performance.now();requestAnimationFrame(frame)}}
+window.hwsFx=fire;fire.clear=()=>{P=[];jobs=[]};  // main page: hwsFx('hookah', element, size)
+if(!kbox)return;
 function heat(s){s.classList.add('hot');clearTimeout(s._h);s._h=setTimeout(()=>s.classList.remove('hot'),1700)}
 const qf=document.getElementById('kb-q');if(qf)qf.addEventListener('input',()=>{P=[];jobs=[]});  // clear air while searching
 let touched=false;
