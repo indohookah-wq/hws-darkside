@@ -38,7 +38,7 @@ function upgrade(){
 function html(k){const h=T.hk[k],t=h||T.of[k],w=(document.documentElement.lang==='en'?'':'/'+document.documentElement.lang);
  const facts=h?`<div class="hk-facts"><div><span>${T.ui.time}</span><b>${t.time}</b></div><div><span>${T.ui.pow}</span><b class="hk-pow" role="img" aria-label="${t.powt}">${[1,2,3,4,5].map(n=>`<i class="${n>=t.pow[0]&&n<=t.pow[1]?'on':''}"></i>`).join('')}</b></div><div><span>${T.ui.who}</span><b>${t.who}</b></div></div>`:'';
  const set=h?HK:OF,i=set.indexOf(k),p=set[(i+set.length-1)%set.length],n=set[(i+1)%set.length],nm=x=>(T.hk[x]||T.of[x]).t;
- return`<div class="hk-side">${h?`<img src="${pic(k)}" alt="${t.alt||t.t}">`:`<span class="hk-ic">${svg(I[k],48)}</span>`}</div><button class="hk-x" type="button" aria-label="${T.ui.close}">×</button>
+ return`<div class="hk-side${k==='signature'?' book':''}">${k==='signature'?`<img class="b" src="${pic(k,1)}" alt=""><img src="${base}home/img/hk-signature-book.webp" alt="${t.alt||t.t}">`:h?`<img src="${pic(k)}" alt="${t.alt||t.t}">`:`<span class="hk-ic">${svg(I[k],48)}</span>`}</div><button class="hk-x" type="button" aria-label="${T.ui.close}">×</button>
  <div class="hk-txt"><h2 tabindex="-1" id="hk-h">${t.t}</h2><p class="hk-cost">${t.cost}</p>${facts}${t.body.map(b=>b[0]==='h'?`<h3>${b[1]}</h3>`:`<p>${b[1]}</p>`).join('')}
  <div class="hk-go"><a class="btn hot" href="${w}/menu/kuta/#${h?'hookah':'offers'}">${T.ui.kuta}</a><a class="btn" href="${w}/menu/seminyak/#${h?'hookah':'offers'}">${T.ui.sem}</a></div>
  ${t.links?`<div class="hk-more">${t.links.map(([a,b])=>`<a href="${w}${a}">${b}</a>`).join('')}</div>`:''}<p class="hk-note">${h?T.ui.note:T.ui.note18}</p>
