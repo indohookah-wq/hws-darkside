@@ -855,7 +855,7 @@ function setLang(l){if(!I18N[l])l='en';LANG=l;const d=I18N[l];
   document.querySelectorAll('[data-kmk]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/kuta/');
   document.querySelectorAll('[data-kplan]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/book/kuta/');
   document.querySelectorAll('[data-splan]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/book/seminyak/');
-  document.querySelectorAll('[data-g3img]').forEach(i=>{const b='/photos/promo-guess3-'+(l==='ru'?'ru':'en');i.src=b+'.webp';i.srcset=b+'-m.webp 540w, '+b+'.webp 1080w'});
+  document.querySelectorAll('[data-g3img]').forEach(i=>{const o=l==='en'||l==='ru',b='/photos/promo-guess3-'+(o?l:'4x5-'+l);i.height=o?1080:1350;i.src=b+'.webp';i.srcset=b+'-m.webp 540w, '+b+'.webp 1080w'});
   document.querySelectorAll('[data-nyeimg]').forEach(i=>{const b='/photos/nye-sets-'+l;i.src=b+'.webp';i.srcset=b+'-m.webp 540w, '+b+'.webp 1080w'});
   document.querySelectorAll('[data-nyewa]').forEach(a=>a.href='https://wa.me/6282274075007?text='+encodeURIComponent((l==='id'?I18N.id:I18N.en)['nye.msg']));
   document.querySelectorAll('[data-nyemenu]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/seminyak/#nye');
