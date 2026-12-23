@@ -21,7 +21,7 @@ KEY = "7aa539680fa6a755adc1d14eb9dce8ce"
 HOST = "hws-darkside.com"
 SITE = f"https://{HOST}"
 ROOT = Path(__file__).resolve().parent.parent
-HOMES = [f"{SITE}/"] + [f"{SITE}/{l}/" for l in ("id", "ru", "fr", "zh", "ja", "ar")]
+HOMES = [f"{SITE}/"] + [f"{SITE}/{l}/" for l in ("id", "ru", "fr", "zh", "ja", "ar", "hi")]
 # Files that change what the main pages show, although the main pages themselves did not change.
 HOME_ASSETS = ("i18n.js", "articles.js", "home/", "brand/")
 

@@ -11,7 +11,8 @@
    "fr": "Écran 43\" · coin jeux",
    "zh": "43英寸屏幕 · 游戏区",
    "ja": "43インチ画面 · ゲームエリア",
-   "ar": "شاشة 43 بوصة · منطقة الألعاب"
+   "ar": "شاشة 43 بوصة · منطقة الألعاب",
+   "hi": "43\" स्क्रीन · गेम ज़ोन"
   },
   "s.barwork": {
    "en": "BAR WORK AREA",
@@ -20,7 +21,8 @@
    "fr": "ESPACE DU BAR",
    "zh": "吧台工作区",
    "ja": "バー作業エリア",
-   "ar": "منطقة عمل البار"
+   "ar": "منطقة عمل البار",
+   "hi": "बार का कार्यक्षेत्र"
   },
   "s.bar": {
    "en": "BAR COUNTER",
@@ -29,7 +31,8 @@
    "fr": "COMPTOIR DU BAR",
    "zh": "吧台",
    "ja": "バーカウンター",
-   "ar": "البار"
+   "ar": "البار",
+   "hi": "बार काउंटर"
   },
   "s.wc": {
    "en": "Toilet entrance on the left",
@@ -38,7 +41,8 @@
    "fr": "Toilettes à gauche",
    "zh": "洗手间入口在左侧",
    "ja": "トイレ入口は左側",
-   "ar": "مدخل الحمّام على اليسار"
+   "ar": "مدخل الحمّام على اليسار",
+   "hi": "शौचालय बाईं ओर"
   },
   "s.col": {
    "en": "COLUMN",
@@ -47,7 +51,8 @@
    "fr": "COLONNE",
    "zh": "立柱",
    "ja": "柱",
-   "ar": "عمود"
+   "ar": "عمود",
+   "hi": "खंभा"
   },
   "s.ps5sofas": {
    "en": "PS5 zone · 2 sofas",
@@ -56,7 +61,8 @@
    "fr": "Coin PS5 · 2 canapés",
    "zh": "PS5区 · 2张沙发",
    "ja": "PS5エリア · ソファ2台",
-   "ar": "ركن PS5 · كنبتان"
+   "ar": "ركن PS5 · كنبتان",
+   "hi": "PS5 ज़ोन · 2 सोफ़े"
   },
   "s.upto6": {
    "en": "up to 6",
@@ -65,7 +71,8 @@
    "fr": "jusqu'à 6",
    "zh": "最多6人",
    "ja": "最大6名",
-   "ar": "حتى 6 أشخاص"
+   "ar": "حتى 6 أشخاص",
+   "hi": "6 तक"
   },
   "s.sofas33": {
    "en": "2 sofas (3 each)",
@@ -74,7 +81,8 @@
    "fr": "2 canapés (3 places)",
    "zh": "2张沙发（每张3人）",
    "ja": "ソファ2台（各3名）",
-   "ar": "كنبتان (3 لكل كنبة)"
+   "ar": "كنبتان (3 لكل كنبة)",
+   "hi": "2 सोफ़े (3-3 लोग)"
   },
   "s.sofas2": {
    "en": "2 sofas",
@@ -83,7 +91,8 @@
    "fr": "2 canapés",
    "zh": "2张沙发",
    "ja": "ソファ2台",
-   "ar": "كنبتان"
+   "ar": "كنبتان",
+   "hi": "2 सोफ़े"
   },
   "s.window": {
    "en": "PANORAMIC WINDOW",
@@ -92,7 +101,8 @@
    "fr": "BAIE VITRÉE",
    "zh": "全景窗",
    "ja": "パノラマ窓",
-   "ar": "نافذة بانورامية"
+   "ar": "نافذة بانورامية",
+   "hi": "बड़ी खिड़की"
   },
   "s.toterrace": {
    "en": "⬇ WAY OUT TO THE TERRACE ⬇",
@@ -101,7 +111,8 @@
    "fr": "⬇ SORTIE VERS LA TERRASSE ⬇",
    "zh": "⬇ 通往户外露台 ⬇",
    "ja": "⬇ テラスへの出口 ⬇",
-   "ar": "⬇ الخروج إلى التراس ⬇"
+   "ar": "⬇ الخروج إلى التراس ⬇",
+   "hi": "⬇ टैरेस की ओर ⬇"
   },
   "s.podium": {
    "en": "PODIUM",
@@ -110,7 +121,8 @@
    "fr": "ESTRADE",
    "zh": "平台",
    "ja": "ステージ",
-   "ar": "منصة"
+   "ar": "منصة",
+   "hi": "मंच"
   },
   "s.path": {
    "en": "NEON PATH",
@@ -119,7 +131,8 @@
    "fr": "ALLÉE NÉON",
    "zh": "霓虹步道",
    "ja": "ネオンの小道",
-   "ar": "ممر النيون"
+   "ar": "ممر النيون",
+   "hi": "नियॉन रास्ता"
   },
   "s.led": {
    "en": "LED LIGHTS",
@@ -128,7 +141,8 @@
    "fr": "LED",
    "zh": "LED灯带",
    "ja": "LEDライト",
-   "ar": "إضاءة LED"
+   "ar": "إضاءة LED",
+   "hi": "LED लाइट"
   },
   "s.tree": {
    "en": "TREE",
@@ -137,7 +151,8 @@
    "fr": "ARBRE",
    "zh": "树",
    "ja": "木",
-   "ar": "شجرة"
+   "ar": "شجرة",
+   "hi": "पेड़"
   },
   "s.p2g24": {
    "en": "2 poufs · 2–4",
@@ -146,7 +161,8 @@
    "fr": "2 poufs · 2–4",
    "zh": "2个坐墩 · 2–4人",
    "ja": "プフ2脚 · 2〜4名",
-   "ar": "2 بوف · 2–4"
+   "ar": "2 بوف · 2–4",
+   "hi": "2 पूफ़ · 2–4"
   },
   "s.umbrella": {
    "en": "☂ UNDER THE UMBRELLA",
@@ -155,7 +171,8 @@
    "fr": "☂ SOUS LE PARASOL",
    "zh": "☂ 遮阳伞下",
    "ja": "☂ パラソルの下",
-   "ar": "☂ تحت المظلة"
+   "ar": "☂ تحت المظلة",
+   "hi": "☂ छतरी के नीचे"
   },
   "s.p2": {
    "en": "2 poufs",
@@ -164,7 +181,8 @@
    "fr": "2 poufs",
    "zh": "2个坐墩",
    "ja": "プフ2脚",
-   "ar": "2 بوف"
+   "ar": "2 بوف",
+   "hi": "2 पूफ़"
   },
   "s.g24": {
    "en": "2–4 guests",
@@ -173,7 +191,8 @@
    "fr": "2–4 pers.",
    "zh": "2–4人",
    "ja": "2〜4名",
-   "ar": "2–4 أشخاص"
+   "ar": "2–4 أشخاص",
+   "hi": "2–4 मेहमान"
   },
   "s.p3": {
    "en": "3 poufs",
@@ -182,7 +201,8 @@
    "fr": "3 poufs",
    "zh": "3个坐墩",
    "ja": "プフ3脚",
-   "ar": "3 بوف"
+   "ar": "3 بوف",
+   "hi": "3 पूफ़"
   },
   "s.g36": {
    "en": "3–6 guests",
@@ -191,7 +211,8 @@
    "fr": "3–6 pers.",
    "zh": "3–6人",
    "ja": "3〜6名",
-   "ar": "3–6 أشخاص"
+   "ar": "3–6 أشخاص",
+   "hi": "3–6 मेहमान"
   },
   "s.sidewalk": {
    "en": "SIDEWALK · JL. PANTAI KUTA",
@@ -200,7 +221,8 @@
    "fr": "TROTTOIR · JL. PANTAI KUTA",
    "zh": "人行道 · JL. PANTAI KUTA",
    "ja": "歩道 · JL. PANTAI KUTA",
-   "ar": "الرصيف · JL. PANTAI KUTA"
+   "ar": "الرصيف · JL. PANTAI KUTA",
+   "hi": "फुटपाथ · JL. PANTAI KUTA"
   },
   "title": {
    "en": "Book a table · HWS & Darkside Kuta",
@@ -209,7 +231,8 @@
    "fr": "Réserver une table · HWS & Darkside Kuta",
    "zh": "预订座位 · HWS & Darkside 库塔",
    "ja": "テーブル予約 · HWS & Darkside クタ",
-   "ar": "احجز طاولة · HWS & Darkside كوتا"
+   "ar": "احجز طاولة · HWS & Darkside كوتا",
+   "hi": "मेज़ बुक करें · HWS & Darkside Kuta"
   },
   "desc": {
    "en": "Choose your table on the floor plan of HWS & Darkside Lounge Bar Kuta and book it on WhatsApp in one tap. Hall and terrace, open daily 15:00–03:00.",
@@ -218,7 +241,8 @@
    "fr": "Choisissez votre table sur le plan du HWS & Darkside Lounge Bar à Kuta et réservez-la sur WhatsApp en un geste. Salle et terrasse, tous les jours 15:00–03:00.",
    "zh": "在 HWS & Darkside Lounge Bar 库塔店的平面图上选择座位，一键通过 WhatsApp 预订。室内和露台，每天 15:00–03:00 营业。",
    "ja": "HWS & Darkside Lounge Bar クタ店の見取り図でお席を選び、WhatsAppでワンタップ予約。店内とテラス、毎日15:00〜03:00営業。",
-   "ar": "اختر طاولتك على مخطط HWS & Darkside Lounge Bar في كوتا واحجزها عبر واتساب بلمسة واحدة. القاعة والتراس، يومياً 15:00–03:00."
+   "ar": "اختر طاولتك على مخطط HWS & Darkside Lounge Bar في كوتا واحجزها عبر واتساب بلمسة واحدة. القاعة والتراس، يومياً 15:00–03:00.",
+   "hi": "HWS & Darkside Lounge Bar Kuta के नक्शे पर अपनी मेज़ चुनें और WhatsApp पर बुक करें। हॉल और टैरेस, हर दिन 15:00–03:00 खुला।"
   },
   "brandsub": {
    "en": "Jl. Pantai Kuta · choose your table",
@@ -227,7 +251,8 @@
    "fr": "Jl. Pantai Kuta · choisissez votre table",
    "zh": "Jl. Pantai Kuta · 选择座位",
    "ja": "Jl. Pantai Kuta · お席を選ぶ",
-   "ar": "Jl. Pantai Kuta · اختر طاولتك"
+   "ar": "Jl. Pantai Kuta · اختر طاولتك",
+   "hi": "Jl. Pantai Kuta · अपनी मेज़ चुनें"
   },
   "back": {
    "en": "← Main page",
@@ -236,7 +261,8 @@
    "fr": "← Accueil",
    "zh": "← 返回首页",
    "ja": "← トップへ",
-   "ar": "→ الصفحة الرئيسية"
+   "ar": "→ الصفحة الرئيسية",
+   "hi": "← मुख्य पेज"
   },
   "menu": {
    "en": "Kuta menu →",
@@ -245,7 +271,8 @@
    "fr": "Menu de Kuta →",
    "zh": "库塔菜单 →",
    "ja": "クタのメニュー →",
-   "ar": "قائمة كوتا ←"
+   "ar": "قائمة كوتا ←",
+   "hi": "कुटा का मेन्यू →"
   },
   "tabIn": {
    "en": "🛋️ Hall (inside) · 8 tables",
@@ -254,7 +281,8 @@
    "fr": "🛋️ Salle (intérieur) · 8 tables",
    "zh": "🛋️ 室内大厅 · 8张桌",
    "ja": "🛋️ 店内 · 8卓",
-   "ar": "🛋️ القاعة (داخل) · 8 طاولات"
+   "ar": "🛋️ القاعة (داخل) · 8 طاولات",
+   "hi": "🛋️ हॉल (अंदर) · 8 मेज़"
   },
   "tabOut": {
    "en": "🌴 Terrace (outside) · 6 tables",
@@ -263,7 +291,8 @@
    "fr": "🌴 Terrasse (extérieur) · 6 tables",
    "zh": "🌴 户外露台 · 6张桌",
    "ja": "🌴 テラス · 6卓",
-   "ar": "🌴 التراس (خارج) · 6 طاولات"
+   "ar": "🌴 التراس (خارج) · 6 طاولات",
+   "hi": "🌴 टैरेस (बाहर) · 6 मेज़"
   },
   "hint": {
    "en": "Tap a table on the plan to choose it",
@@ -272,7 +301,8 @@
    "fr": "Touchez une table sur le plan pour la choisir",
    "zh": "点击平面图上的桌子进行选择",
    "ja": "見取り図のテーブルをタップして選択",
-   "ar": "اضغط على طاولة في المخطط لاختيارها"
+   "ar": "اضغط على طاولة في المخطط لاختيارها",
+   "hi": "चुनने के लिए नक्शे पर मेज़ टैप करें"
   },
   "legTable": {
    "en": "Table",
@@ -281,7 +311,8 @@
    "fr": "Table",
    "zh": "桌位",
    "ja": "テーブル",
-   "ar": "طاولة"
+   "ar": "طاولة",
+   "hi": "मेज़"
   },
   "legSel": {
    "en": "Your choice",
@@ -290,7 +321,8 @@
    "fr": "Votre choix",
    "zh": "已选",
    "ja": "選択中",
-   "ar": "اختيارك"
+   "ar": "اختيارك",
+   "hi": "आपकी पसंद"
   },
   "zoneIn": {
    "en": "HALL",
@@ -299,7 +331,8 @@
    "fr": "SALLE",
    "zh": "室内",
    "ja": "店内",
-   "ar": "القاعة"
+   "ar": "القاعة",
+   "hi": "हॉल"
   },
   "zoneOut": {
    "en": "TERRACE",
@@ -308,7 +341,8 @@
    "fr": "TERRASSE",
    "zh": "露台",
    "ja": "テラス",
-   "ar": "التراس"
+   "ar": "التراس",
+   "hi": "टैरेस"
   },
   "tableWord": {
    "en": "Table",
@@ -317,7 +351,8 @@
    "fr": "Table",
    "zh": "桌",
    "ja": "テーブル",
-   "ar": "طاولة"
+   "ar": "طاولة",
+   "hi": "मेज़"
   },
   "fName": {
    "en": "Your name (optional)",
@@ -326,7 +361,8 @@
    "fr": "Nom (facultatif)",
    "zh": "姓名（选填）",
    "ja": "お名前（任意）",
-   "ar": "الاسم (اختياري)"
+   "ar": "الاسم (اختياري)",
+   "hi": "आपका नाम (वैकल्पिक)"
   },
   "phName": {
    "en": "e.g. Alex",
@@ -335,7 +371,8 @@
    "fr": "ex. Alex",
    "zh": "例如：Alex",
    "ja": "例：Alex",
-   "ar": "مثلاً: Alex"
+   "ar": "مثلاً: Alex",
+   "hi": "जैसे Alex"
   },
   "fPhone": {
    "en": "Phone (optional)",
@@ -344,7 +381,8 @@
    "fr": "Téléphone (facultatif)",
    "zh": "电话（选填）",
    "ja": "電話番号（任意）",
-   "ar": "الهاتف (اختياري)"
+   "ar": "الهاتف (اختياري)",
+   "hi": "फ़ोन (वैकल्पिक)"
   },
   "fGuests": {
    "en": "Guests",
@@ -353,7 +391,8 @@
    "fr": "Personnes",
    "zh": "人数",
    "ja": "人数",
-   "ar": "عدد الضيوف"
+   "ar": "عدد الضيوف",
+   "hi": "मेहमान"
   },
   "fDate": {
    "en": "Date",
@@ -362,7 +401,8 @@
    "fr": "Date",
    "zh": "日期",
    "ja": "日付",
-   "ar": "التاريخ"
+   "ar": "التاريخ",
+   "hi": "तारीख"
   },
   "fTime": {
    "en": "Time (open 15:00–03:00)",
@@ -371,7 +411,8 @@
    "fr": "Heure (ouvert 15:00–03:00)",
    "zh": "时间（营业 15:00–03:00）",
    "ja": "時間（営業 15:00〜03:00）",
-   "ar": "الوقت (نفتح من 15:00 حتى 03:00)"
+   "ar": "الوقت (نفتح من 15:00 حتى 03:00)",
+   "hi": "समय (15:00–03:00 खुला)"
   },
   "fNote": {
    "en": "Wishes (hookah, drinks, occasion, joining tables)",
@@ -380,7 +421,8 @@
    "fr": "Souhaits (chicha, boissons, occasion, tables à réunir)",
    "zh": "备注（水烟、饮品、场合、拼桌）",
    "ja": "ご要望（シーシャ、ドリンク、記念日、テーブルの連結など）",
-   "ar": "طلبات (شيشة، مشروبات، مناسبة، ضمّ الطاولات)"
+   "ar": "طلبات (شيشة، مشروبات، مناسبة، ضمّ الطاولات)",
+   "hi": "इच्छाएँ (हुक्का, ड्रिंक, अवसर, मेज़ें जोड़ना)"
   },
   "phNote": {
    "en": "e.g. 2 hookahs, a birthday",
@@ -389,7 +431,8 @@
    "fr": "ex. 2 chichas, un anniversaire",
    "zh": "例如：2个水烟，过生日",
    "ja": "例：シーシャ2台、誕生日",
-   "ar": "مثلاً: شيشتان، عيد ميلاد"
+   "ar": "مثلاً: شيشتان، عيد ميلاد",
+   "hi": "जैसे 2 हुक्के, जन्मदिन"
   },
   "btn": {
    "en": "📲 Book this table on WhatsApp",
@@ -398,7 +441,8 @@
    "fr": "📲 Réserver cette table sur WhatsApp",
    "zh": "📲 通过 WhatsApp 预订此桌",
    "ja": "📲 WhatsAppでこの席を予約",
-   "ar": "📲 احجز هذه الطاولة عبر واتساب"
+   "ar": "📲 احجز هذه الطاولة عبر واتساب",
+   "hi": "📲 यह मेज़ WhatsApp पर बुक करें"
   },
   "prevT": {
    "en": "Your message to the team",
@@ -407,7 +451,8 @@
    "fr": "Votre message à l'équipe (en anglais)",
    "zh": "发给团队的消息（英文）",
    "ja": "スタッフへのメッセージ（英語）",
-   "ar": "رسالتك إلى الفريق (بالإنجليزية)"
+   "ar": "رسالتك إلى الفريق (بالإنجليزية)",
+   "hi": "टीम के लिए आपका संदेश"
   },
   "note": {
    "en": "WhatsApp opens with your request: just tap Send. The team confirms your table in the chat.",
@@ -416,7 +461,8 @@
    "fr": "WhatsApp s'ouvre avec votre demande en anglais, pour que l'équipe la lise tout de suite : appuyez sur Envoyer. L'équipe confirme votre table dans le chat.",
    "zh": "将打开 WhatsApp，预订请求已用英文写好，方便团队快速处理，点击发送即可。团队会在聊天中确认您的桌位。",
    "ja": "予約リクエストはスタッフがすぐ読めるよう英語でWhatsAppに表示されます。送信を押すだけ。スタッフがチャットでお席を確定します。",
-   "ar": "يُفتح واتساب مع طلبك باللغة الإنجليزية ليفهمه الفريق فوراً، فقط اضغط إرسال. يؤكد الفريق طاولتك في المحادثة."
+   "ar": "يُفتح واتساب مع طلبك باللغة الإنجليزية ليفهمه الفريق فوراً، فقط اضغط إرسال. يؤكد الفريق طاولتك في المحادثة.",
+   "hi": "WhatsApp आपके अनुरोध के साथ खुलेगा: बस भेजें दबाएँ। टीम चैट में मेज़ की पुष्टि करेगी।"
   },
   "s.tohall": {
    "en": "⬆ HALL",
@@ -425,7 +471,8 @@
    "fr": "⬆ SALLE",
    "zh": "⬆ 回室内",
    "ja": "⬆ 店内へ",
-   "ar": "⬆ القاعة"
+   "ar": "⬆ القاعة",
+   "hi": "⬆ हॉल"
   },
   "vSem": {
    "en": "Book Seminyak →",
@@ -434,7 +481,8 @@
    "fr": "Réserver Seminyak →",
    "zh": "预订水明漾店 →",
    "ja": "スミニャックを予約 →",
-   "ar": "احجز في سيمينياك ←"
+   "ar": "احجز في سيمينياك ←",
+   "hi": "सेमिन्याक में बुक करें →"
   },
   "noteHint": {
    "en": "Big group? The team moves sofas and tables together so everyone sits as one group. Write which tables and how many of you, e.g. “join L2 and L3, we are 10”.",
@@ -443,7 +491,8 @@
    "fr": "Un grand groupe ? L'équipe rapproche canapés et tables pour que tout le monde soit ensemble. Indiquez quelles tables et combien vous êtes, par ex. « réunir L2 et L3, nous sommes 10 ».",
    "zh": "人多？团队会把沙发和桌子拼在一起，让大家坐在一起。请写明拼哪几张桌、共几人，例如：“拼L2和L3，共10人”。",
    "ja": "大人数ですか？スタッフがソファとテーブルを寄せて、皆さんが一緒に座れるようにします。どのテーブルを何名で使うか書いてください。例：「L2とL3を連結、10名」",
-   "ar": "مجموعة كبيرة؟ يضمّ الفريق الكنبات والطاولات ليجلس الجميع معاً. اكتب أي الطاولات وكم عددكم، مثلاً: «ضمّ L2 وL3، نحن 10»."
+   "ar": "مجموعة كبيرة؟ يضمّ الفريق الكنبات والطاولات ليجلس الجميع معاً. اكتب أي الطاولات وكم عددكم، مثلاً: «ضمّ L2 وL3، نحن 10».",
+   "hi": "बड़ा ग्रुप है? टीम सोफ़े और मेज़ें जोड़ देगी, ताकि सब साथ बैठें। लिखें कि कौन-सी मेज़ें और कितने लोग, जैसे “join L2 and L3, we are 10”।"
   },
   "more": {
    "en": "This table seats up to {n}. For a bigger group we join tables: write which ones in your wishes.",
@@ -452,7 +501,8 @@
    "fr": "Cette table accueille jusqu'à {n} personnes. Pour un groupe plus grand, nous réunissons des tables : indiquez lesquelles dans vos souhaits.",
    "zh": "这张桌最多坐{n}人。人数更多时我们会拼桌，请在备注中写明拼哪几张。",
    "ja": "このテーブルは最大{n}名です。それ以上の場合はテーブルを連結します。ご要望欄にどのテーブルか書いてください。",
-   "ar": "تتسع هذه الطاولة حتى {n} أشخاص. للمجموعات الأكبر نضمّ الطاولات: اكتب أيها في الطلبات."
+   "ar": "تتسع هذه الطاولة حتى {n} أشخاص. للمجموعات الأكبر نضمّ الطاولات: اكتب أيها في الطلبات.",
+   "hi": "इस मेज़ पर {n} लोग तक बैठ सकते हैं। बड़े ग्रुप के लिए हम मेज़ें जोड़ते हैं: इच्छाओं में लिखें कि कौन-सी।"
   }
  },
  "tables": {
@@ -469,7 +519,8 @@
     "fr": "Près de la baie vitrée",
     "zh": "靠窗",
     "ja": "窓際",
-    "ar": "بجانب النافذة"
+    "ar": "بجانب النافذة",
+    "hi": "खिड़की के पास"
    },
    "desc": {
     "en": "Left row by the panoramic window and the main entrance. Two soft sofas facing each other.",
@@ -478,7 +529,8 @@
     "fr": "Rangée gauche, près de la baie vitrée et de l'entrée principale. Deux canapés moelleux face à face.",
     "zh": "左排，靠全景窗和正门。两张软沙发相对而放。",
     "ja": "パノラマ窓と正面入口そばの左列。ふかふかのソファ2台が向かい合わせ。",
-    "ar": "الصف الأيسر بجانب النافذة البانورامية والمدخل الرئيسي. كنبتان مريحتان متقابلتان."
+    "ar": "الصف الأيسر بجانب النافذة البانورامية والمدخل الرئيسي. كنبتان مريحتان متقابلتان.",
+    "hi": "बड़ी खिड़की और मुख्य प्रवेश के पास बाईं कतार। आमने-सामने दो मुलायम सोफ़े।"
    }
   },
   "L2": {
@@ -494,7 +546,8 @@
     "fr": "Rangée gauche, milieu",
     "zh": "左排中间",
     "ja": "左列・中央",
-    "ar": "الصف الأيسر، الوسط"
+    "ar": "الصف الأيسر، الوسط",
+    "hi": "बाईं कतार, बीच में"
    },
    "desc": {
     "en": "Middle of the left row. Two sofas facing each other, good for a group.",
@@ -503,7 +556,8 @@
     "fr": "Milieu de la rangée gauche. Deux canapés face à face, idéal en groupe.",
     "zh": "左排中间。两张沙发相对，适合朋友聚会。",
     "ja": "左列の中央。ソファ2台が向かい合わせで、グループにぴったり。",
-    "ar": "وسط الصف الأيسر. كنبتان متقابلتان، مناسبة للمجموعات."
+    "ar": "وسط الصف الأيسر. كنبتان متقابلتان، مناسبة للمجموعات.",
+    "hi": "बाईं कतार का बीच। आमने-सामने दो सोफ़े, ग्रुप के लिए अच्छे।"
    }
   },
   "L3": {
@@ -519,7 +573,8 @@
     "fr": "Rangée gauche",
     "zh": "左排",
     "ja": "左列",
-    "ar": "الصف الأيسر"
+    "ar": "الصف الأيسر",
+    "hi": "बाईं कतार"
    },
    "desc": {
     "en": "Left row, closer to the PS5 corner. Two soft sofas facing each other.",
@@ -528,7 +583,8 @@
     "fr": "Rangée gauche, plus près du coin PS5. Deux canapés moelleux face à face.",
     "zh": "左排，靠近PS5区。两张软沙发相对而放。",
     "ja": "左列、PS5エリア寄り。ふかふかのソファ2台が向かい合わせ。",
-    "ar": "الصف الأيسر، أقرب إلى ركن PS5. كنبتان مريحتان متقابلتان."
+    "ar": "الصف الأيسر، أقرب إلى ركن PS5. كنبتان مريحتان متقابلتان.",
+    "hi": "बाईं कतार, PS5 वाले कोने के पास। आमने-सामने दो मुलायम सोफ़े।"
    }
   },
   "L4": {
@@ -544,7 +600,8 @@
     "fr": "Coin PS5",
     "zh": "PS5区",
     "ja": "PS5エリア",
-    "ar": "ركن PS5"
+    "ar": "ركن PS5",
+    "hi": "PS5 का कोना"
    },
    "desc": {
     "en": "PlayStation 5 corner with two sofas, under the screen and by the left wall: play and relax.",
@@ -553,7 +610,8 @@
     "fr": "Coin PlayStation 5 avec deux canapés, sous l'écran et le long du mur gauche : jouer et se détendre.",
     "zh": "PlayStation 5角落，两张沙发分别在屏幕下方和左墙边，可以游戏也可以放松。",
     "ja": "PlayStation 5のコーナー。画面下と左の壁沿いにソファ2台。ゲームもくつろぎも。",
-    "ar": "ركن PlayStation 5 مع كنبتين، تحت الشاشة وبجانب الجدار الأيسر: للعب والاسترخاء."
+    "ar": "ركن PlayStation 5 مع كنبتين، تحت الشاشة وبجانب الجدار الأيسر: للعب والاسترخاء.",
+    "hi": "दो सोफ़ों वाला PlayStation 5 का कोना, स्क्रीन के नीचे, बाईं दीवार के पास: खेलें और आराम करें।"
    }
   },
   "C5": {
@@ -569,7 +627,8 @@
     "fr": "Au centre, près du bar",
     "zh": "中央，靠近吧台",
     "ja": "中央・バー前",
-    "ar": "في الوسط قرب البار"
+    "ar": "في الوسط قرب البار",
+    "hi": "बीच में, बार के पास"
    },
    "desc": {
     "en": "Central table between the two columns, right in front of the bar counter.",
@@ -578,7 +637,8 @@
     "fr": "Table centrale entre les deux colonnes, juste devant le comptoir du bar.",
     "zh": "两根立柱之间的中央桌，正对吧台。",
     "ja": "2本の柱の間、バーカウンターの正面にある中央のテーブル。",
-    "ar": "طاولة في الوسط بين العمودين، أمام البار مباشرة."
+    "ar": "طاولة في الوسط بين العمودين، أمام البار مباشرة.",
+    "hi": "दो खंभों के बीच की मेज़, बार काउंटर के ठीक सामने।"
    }
   },
   "R6": {
@@ -594,7 +654,8 @@
     "fr": "À droite, près de la baie",
     "zh": "右侧靠窗",
     "ja": "右側・窓際",
-    "ar": "يمين، بجانب النافذة"
+    "ar": "يمين، بجانب النافذة",
+    "hi": "दाईं ओर, खिड़की के पास"
    },
    "desc": {
     "en": "Right row by the panoramic window. Two soft sofas facing each other.",
@@ -603,7 +664,8 @@
     "fr": "Rangée droite, près de la baie vitrée. Deux canapés moelleux face à face.",
     "zh": "右排，靠全景窗。两张软沙发相对而放。",
     "ja": "パノラマ窓そばの右列。ふかふかのソファ2台が向かい合わせ。",
-    "ar": "الصف الأيمن بجانب النافذة البانورامية. كنبتان مريحتان متقابلتان."
+    "ar": "الصف الأيمن بجانب النافذة البانورامية. كنبتان مريحتان متقابلتان.",
+    "hi": "बड़ी खिड़की के पास दाईं कतार। आमने-सामने दो मुलायम सोफ़े।"
    }
   },
   "R7": {
@@ -619,7 +681,8 @@
     "fr": "Rangée droite, milieu",
     "zh": "右排中间",
     "ja": "右列・中央",
-    "ar": "الصف الأيمن، الوسط"
+    "ar": "الصف الأيمن، الوسط",
+    "hi": "दाईं कतार, बीच में"
    },
    "desc": {
     "en": "Middle of the right row, level with the columns. Two sofas facing each other.",
@@ -628,7 +691,8 @@
     "fr": "Milieu de la rangée droite, au niveau des colonnes. Deux canapés face à face.",
     "zh": "右排中间，与立柱齐平。两张沙发相对。",
     "ja": "右列の中央、柱と同じ並び。ソファ2台が向かい合わせ。",
-    "ar": "وسط الصف الأيمن، بمحاذاة العمودين. كنبتان متقابلتان."
+    "ar": "وسط الصف الأيمن، بمحاذاة العمودين. كنبتان متقابلتان.",
+    "hi": "दाईं कतार का बीच, खंभों के बराबर। आमने-सामने दो सोफ़े।"
    }
   },
   "R8": {
@@ -644,7 +708,8 @@
     "fr": "Près du bar et des WC",
     "zh": "靠近吧台和洗手间",
     "ja": "バーとトイレの近く",
-    "ar": "قرب البار والحمّام"
+    "ar": "قرب البار والحمّام",
+    "hi": "बार और शौचालय के पास"
    },
    "desc": {
     "en": "Top of the right row, next to the bar counter and the way to the WC.",
@@ -653,7 +718,8 @@
     "fr": "En haut de la rangée droite, près du bar et du passage vers les WC.",
     "zh": "右排最里面，靠近吧台和去洗手间的通道。",
     "ja": "右列の奥、バーカウンターとトイレへの通路のそば。",
-    "ar": "أعلى الصف الأيمن، قرب البار والممر إلى الحمّام."
+    "ar": "أعلى الصف الأيمن، قرب البار والممر إلى الحمّام.",
+    "hi": "दाईं कतार का ऊपरी सिरा, बार काउंटर और शौचालय के रास्ते के पास।"
    }
   },
   "L9": {
@@ -669,7 +735,8 @@
     "fr": "Estrade gauche",
     "zh": "左侧平台",
     "ja": "左のステージ",
-    "ar": "المنصة اليسرى"
+    "ar": "المنصة اليسرى",
+    "hi": "मंच, बाईं ओर"
    },
    "desc": {
     "en": "On the white podium by the left window, next to the neon path. Two poufs: one guest each, two can share.",
@@ -678,7 +745,8 @@
     "fr": "Sur l'estrade blanche près de la fenêtre gauche, à côté de l'allée néon. Deux poufs : un par pouf, à deux c'est possible.",
     "zh": "左窗边的白色平台上，挨着霓虹步道。 两个坐墩：每人一个，也可两人共坐。",
     "ja": "左の窓そばの白いステージ上、ネオンの小道の隣。 プフ2脚：1人1脚、2人掛けも可。",
-    "ar": "على المنصة البيضاء بجانب النافذة اليسرى، قرب ممر النيون. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+    "ar": "على المنصة البيضاء بجانب النافذة اليسرى، قرب ممر النيون. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين.",
+    "hi": "बाईं खिड़की के पास सफ़ेद मंच पर, नियॉन रास्ते के बगल में। दो पूफ़: एक-एक मेहमान, दो भी बैठ सकते हैं।"
    }
   },
   "R10": {
@@ -694,7 +762,8 @@
     "fr": "Estrade droite",
     "zh": "右侧平台",
     "ja": "右のステージ",
-    "ar": "المنصة اليمنى"
+    "ar": "المنصة اليمنى",
+    "hi": "मंच, दाईं ओर"
    },
    "desc": {
     "en": "On the white podium by the right window, by the blue LED lights. Two poufs: one guest each, two can share.",
@@ -703,7 +772,8 @@
     "fr": "Sur l'estrade blanche près de la fenêtre droite, près des LED bleues. Deux poufs : un par pouf, à deux c'est possible.",
     "zh": "右窗边的白色平台上，靠近蓝色LED灯带。 两个坐墩：每人一个，也可两人共坐。",
     "ja": "右の窓そばの白いステージ上、青いLEDライトのそば。 プフ2脚：1人1脚、2人掛けも可。",
-    "ar": "على المنصة البيضاء بجانب النافذة اليمنى، قرب إضاءة LED الزرقاء. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+    "ar": "على المنصة البيضاء بجانب النافذة اليمنى، قرب إضاءة LED الزرقاء. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين.",
+    "hi": "दाईं खिड़की के पास सफ़ेद मंच पर, नीली LED रोशनी के पास। दो पूफ़: एक-एक मेहमान, दो भी बैठ सकते हैं।"
    }
   },
   "R11": {
@@ -719,7 +789,8 @@
     "fr": "Sous le parasol, haut",
     "zh": "遮阳伞下（上）",
     "ja": "パラソルの下（上）",
-    "ar": "تحت المظلة، أعلى"
+    "ar": "تحت المظلة، أعلى",
+    "hi": "छतरी के नीचे, ऊपर वाली"
    },
    "desc": {
     "en": "Top half of the double table under the big umbrella on the gravel. Two poufs: one guest each, two can share.",
@@ -728,7 +799,8 @@
     "fr": "Moitié haute de la table double sous le grand parasol, sur le gravier. Deux poufs : un par pouf, à deux c'est possible.",
     "zh": "碎石地上大遮阳伞下连体桌的上半部分。 两个坐墩：每人一个，也可两人共坐。",
     "ja": "砂利敷きの大きなパラソル下、連結テーブルの上側。 プフ2脚：1人1脚、2人掛けも可。",
-    "ar": "النصف العلوي من الطاولة المزدوجة تحت المظلة الكبيرة على الحصى. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+    "ar": "النصف العلوي من الطاولة المزدوجة تحت المظلة الكبيرة على الحصى. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين.",
+    "hi": "बजरी पर बड़ी छतरी के नीचे दोहरी मेज़ का ऊपरी हिस्सा। दो पूफ़: एक-एक मेहमान, दो भी बैठ सकते हैं।"
    }
   },
   "R12": {
@@ -744,7 +816,8 @@
     "fr": "Sous le parasol, bas",
     "zh": "遮阳伞下（下）",
     "ja": "パラソルの下（下）",
-    "ar": "تحت المظلة، أسفل"
+    "ar": "تحت المظلة، أسفل",
+    "hi": "छतरी के नीचे, नीचे वाली"
    },
    "desc": {
     "en": "Bottom half of the double table under the umbrella. Two poufs: one guest each, two can share.",
@@ -753,7 +826,8 @@
     "fr": "Moitié basse de la table double sous le parasol. Deux poufs : un par pouf, à deux c'est possible.",
     "zh": "遮阳伞下连体桌的下半部分。 两个坐墩：每人一个，也可两人共坐。",
     "ja": "パラソル下、連結テーブルの下側。 プフ2脚：1人1脚、2人掛けも可。",
-    "ar": "النصف السفلي من الطاولة المزدوجة تحت المظلة. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+    "ar": "النصف السفلي من الطاولة المزدوجة تحت المظلة. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين.",
+    "hi": "छतरी के नीचे दोहरी मेज़ का निचला हिस्सा। दो पूफ़: एक-एक मेहमान, दो भी बैठ सकते हैं।"
    }
   },
   "L13": {
@@ -769,7 +843,8 @@
     "fr": "Près de l'allée néon",
     "zh": "霓虹步道旁",
     "ja": "ネオンの小道沿い",
-    "ar": "بجانب ممر النيون"
+    "ar": "بجانب ممر النيون",
+    "hi": "नियॉन रास्ते के पास"
    },
    "desc": {
     "en": "Cosy spot on the gravel next to the neon path. Two poufs: one guest each, two can share.",
@@ -778,7 +853,8 @@
     "fr": "Coin cosy sur le gravier, près de l'allée néon. Deux poufs : un par pouf, à deux c'est possible.",
     "zh": "霓虹步道旁碎石地上的舒适角落。 两个坐墩：每人一个，也可两人共坐。",
     "ja": "ネオンの小道沿い、砂利敷きの居心地よい席。 プフ2脚：1人1脚、2人掛けも可。",
-    "ar": "مكان مريح على الحصى بجانب ممر النيون. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+    "ar": "مكان مريح على الحصى بجانب ممر النيون. مقعدا بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين.",
+    "hi": "नियॉन रास्ते के बगल में बजरी पर आरामदायक जगह। दो पूफ़: एक-एक मेहमान, दो भी बैठ सकते हैं।"
    }
   },
   "L14": {
@@ -794,7 +870,8 @@
     "fr": "Près de l'arbre, 3 poufs",
     "zh": "树旁，3个坐墩",
     "ja": "木のそば・プフ3脚",
-    "ar": "بجانب الشجرة، 3 بوف"
+    "ar": "بجانب الشجرة، 3 بوف",
+    "hi": "पेड़ के पास, 3 पूफ़"
    },
    "desc": {
     "en": "Roomy corner by the tree and the blue LED lights. Three poufs: one guest each, two can share.",
@@ -803,7 +880,8 @@
     "fr": "Coin spacieux près de l'arbre et des LED bleues. Trois poufs : un par pouf, à deux c'est possible.",
     "zh": "树和蓝色LED灯带旁的宽敞角落。 三个坐墩：每人一个，也可两人共坐。",
     "ja": "木と青いLEDライトのそばの広いコーナー。 プフ3脚：1人1脚、2人掛けも可。",
-    "ar": "ركن واسع بجانب الشجرة وإضاءة LED الزرقاء. ثلاثة مقاعد بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين."
+    "ar": "ركن واسع بجانب الشجرة وإضاءة LED الزرقاء. ثلاثة مقاعد بوف: ضيف لكل مقعد، ويمكن الجلوس اثنين.",
+    "hi": "पेड़ और नीली LED रोशनी के पास खुला कोना। तीन पूफ़: एक-एक मेहमान, दो भी बैठ सकते हैं।"
    }
   }
  }

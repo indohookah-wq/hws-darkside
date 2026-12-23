@@ -24,7 +24,7 @@ SRC = ROOT / "content" / "journal"
 SITE = "https://hws-darkside.com"
 LANGS = ["en", "id", "ru", "fr", "zh", "ja", "ar"]
 HREFLANG = {"en": "en", "id": "id", "ru": "ru", "fr": "fr", "zh": "zh-Hans", "ja": "ja", "ar": "ar", "hi": "hi"}
-MENU_LANGS = LANGS + ["hi"]  # Hindi: only the two menus so far (the kitchen partners asked, Alex, 24.12.2026); its other links go to the English pages
+MENU_LANGS = LANGS + ["hi"]  # Hindi (Alex, 24.12.2026): menus, main page and booking; articles, FAQ and Mixbooks have none, links go to English
 LANG_NAME = {"en": "English", "id": "Indonesia", "ru": "Русский", "fr": "Français",
              "zh": "中文", "ja": "日本語", "ar": "العربية", "hi": "हिन्दी"}
 WA = {"kuta": "6282314750131", "seminyak": "6282314750132"}
@@ -47,7 +47,7 @@ UI = {
                book="Pesan meja", book_text="Kirim pesan ke lounge lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.",
                home="Halaman utama", all="Semua artikel", faqlink="FAQ", read="Baca", more="Baca juga",
                venue={"kuta": "Kuta", "seminyak": "Seminyak", "both": "Kuta & Seminyak"}),
-    "hi": dict(home="मुख्य पेज (English)", all="सभी लेख (English)", faqlink="सवाल-जवाब (English)", book="मेज़ बुक करें",  # menu pages only
+    "hi": dict(home="मुख्य पेज", all="सभी लेख (English)", faqlink="सवाल-जवाब (English)", book="मेज़ बुक करें",  # menu pages only
                venue={"kuta": "कुटा", "seminyak": "सेमिन्याक", "both": "कुटा और सेमिन्याक"}),
     "ru": dict(journal="Журнал", h1="Заметки с острова",
                lead="Гиды и истории от HWS & Darkside, двух кальянных лаунжей на Бали, в Куте и Семиньяке. Открыты каждый день с 15:00 до 03:00.",
@@ -196,7 +196,7 @@ def page_path(lang, slug=None):
 
 
 def home_path(lang):
-    return "/" if lang in ("en", "hi") else f"/{lang}/"
+    return "/" if lang == "en" else f"/{lang}/"
 
 
 def faq_path(lang):
@@ -263,7 +263,7 @@ BOOK_CTA = {
 def cta_html(lang, venue, title=None, text=None):
     u = UI[lang]
     b = BOOK_CTA[lang]
-    pre = "" if lang in ("en", "hi") else f"/{lang}"
+    pre = "" if lang == "en" else f"/{lang}"
     btns = []
     for v in venues(venue):
         name = u["venue"][v]

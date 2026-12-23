@@ -659,11 +659,8 @@ def venue_plan(lang, venue):
     b = tpl.index("</svg>", tpl.index('id="svg-outdoor"')) + len("</svg>")
     svg = tpl[a:b] + "</div>"
     S = json.loads((ROOT / "content" / "booking" / f"{venue}.json").read_text(encoding="utf-8"))["strings"]
-    if lang == "hi":  # the booking pages have no Hindi yet, so its plan labels live next to the menu translation
-        for k, x in json.loads((SRC / "i18n" / "plan-hi.json").read_text(encoding="utf-8"))[venue].items():
-            S[k]["hi"] = x
     for k, v in S.items():
-        svg = svg.replace("{{" + k + "}}", esc(v.get(lang, v["en"])))
+        svg = svg.replace("{{" + k + "}}", esc(v[lang]))
     svg = re.sub(r"onclick=.selectTable\('([A-Z0-9]+)'\).", r'data-tbl="\1" role="button" tabindex="0"', svg)
     svg = re.sub(r"onclick=.goZone\('(\w+)'\).", r'data-zone="\1"', svg)
     svg = svg.replace('id="svg-indoor"', 'id="kp-indoor"').replace('id="svg-outdoor"', 'id="kp-outdoor"')

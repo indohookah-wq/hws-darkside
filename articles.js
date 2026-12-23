@@ -1054,3 +1054,6 @@ const A = {
 };
 for (const l in A) window.I18N[l] = Object.assign(window.I18N[l] || {}, A[l]);
 })();
+
+/* Hindi: the cards are translated, the articles open in English */
+if(window.I18N.hi){const E=window.I18N.en.art,H={"hookah-kuta": {"meta": "गाइड · English", "title": "कुटा में हुक्का, 2026: कीमतें, समय और क्या मिलता है", "desc": "बाली में हुक्का कितने का है, लाउंज कब तक खुले रहते हैं और अपनी पसंद की स्ट्रेंथ कैसे ऑर्डर करें।"}, "kuta-night": {"meta": "रास्ता · English", "title": "रात में कुटा: सूर्यास्त से सुबह 3 बजे तक", "desc": "कुटा की शाम का आसान प्लान: सूर्यास्त पर समुद्र तट, खाना, आराम से हुक्का और, मन हो तो, क्लब।"}, "hookah-shisha-tea": {"meta": "जानकारी · English", "title": "हुक्का, शीशा, नरगिले: क्या फ़र्क है?", "desc": "एक पाइप, कई नाम। चिलम में असल में क्या होता है, उसे कैसे गरम करते हैं और साथ में चाय क्यों।"}};window.I18N.hi.art=Object.fromEntries(Object.keys(E).map(k=>[k,{...E[k],...H[k]}]))}

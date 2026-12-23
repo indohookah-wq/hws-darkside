@@ -9,8 +9,8 @@ The page speaks the guest's language; the WhatsApp message to the team is Englis
 import html, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ["en", "id", "ru", "fr", "zh", "ja", "ar"]
-LANG_LABEL = {"en": "EN", "id": "ID", "ru": "RU", "fr": "FR", "zh": "中文", "ja": "日本語", "ar": "عربي"}
+LANGS = ["en", "id", "ru", "fr", "zh", "ja", "ar", "hi"]
+LANG_LABEL = {"en": "EN", "id": "ID", "ru": "RU", "fr": "FR", "zh": "中文", "ja": "日本語", "ar": "عربي", "hi": "हिन्दी"}
 HREFLANG = {"zh": "zh-Hans"}
 SITE = "https://hws-darkside.com"
 MAX_GUESTS = 30  # big groups: the team moves sofas and tables together (CLAUDE.md)
