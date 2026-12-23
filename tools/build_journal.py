@@ -11,6 +11,7 @@ Run from the repository root:  python3 tools/build_journal.py
 Use --check to validate the sources without writing anything.
 The script exits with an error if an article breaks the content rules.
 """
+import hashlib
 import html
 import json
 import re
@@ -176,6 +177,14 @@ RATING_JS = (
 
 def esc(s):
     return html.escape(str(s), quote=True)
+
+
+def alive(doc):
+    """Pages with the hookah, tea or sunset picture get the script that brings it to life (alive/journal.js)."""
+    if not re.search(r'<img[^>]+/photos/j-(?:hookah|tea|night)', doc):
+        return doc
+    v = hashlib.md5((ROOT / "alive" / "journal.js").read_bytes()).hexdigest()[:8]
+    return doc.replace("</body>", f'<script src="/alive/journal.js?v={v}" defer></script>\n</body>')
 
 
 def page_path(lang, slug=None):
@@ -588,12 +597,12 @@ def main():
         for lang, doc in build_article(a, articles).items():
             p = ROOT / page_path(lang, a["slug"]).strip("/") / "index.html"
             p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(doc, encoding="utf-8")
+            p.write_text(alive(doc), encoding="utf-8")
             written += 1
     for lang, doc in build_index(articles).items():
         p = ROOT / page_path(lang).strip("/") / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(doc, encoding="utf-8")
+        p.write_text(alive(doc), encoding="utf-8")
         written += 1
     (ROOT / "sitemap.xml").write_text(build_sitemap(articles), encoding="utf-8")
     print(f"OK: {len(articles)} articles, {written} pages written, sitemap updated")

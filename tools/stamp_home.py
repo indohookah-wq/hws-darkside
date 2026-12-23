@@ -6,11 +6,13 @@ R = Path(__file__).resolve().parent.parent
 h = lambda *p: hashlib.md5(b"".join(x.read_bytes() for x in p)).hexdigest()[:8]
 v, fx = h(*sorted([*(R / "home").glob("live*"), *(R / "home").glob("flow*")])), h(R / "alive/cards.js")
 cv = h(R / "mixbook/covers.js")
+jr = h(R / "alive/journal.js")
 for l in ("", "id/", "ru/", "fr/", "zh/", "ja/", "ar/"):
     p = R / l / "index.html"; s = p.read_text(encoding="utf-8")
     s = re.sub(r"(/home/(?:live|flow)\.(?:css|js)\?v=)\w+", rf"\g<1>{v}", s)
     s = re.sub(r'data-v="\w+"', f'data-v="{v}"', s)
     s = re.sub(r"(/alive/cards\.js\?v=)\w+", rf"\g<1>{fx}", s)
+    s = re.sub(r"(/alive/journal\.js\?v=)\w+", rf"\g<1>{jr}", s)
     s = re.sub(r"(/mixbook/covers\.js\?v=)\w+", rf"\g<1>{cv}", s)
     p.write_text(s, encoding="utf-8")
 print("home", v, "alive", fx)
