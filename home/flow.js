@@ -20,3 +20,14 @@ if('IntersectionObserver'in window){
   $$('section.band .kicker,section.band h3.title,section.band .intro,.tue,.place-hero,.place-pair figure,.trio article,.offers article,.hk-bars,.mix,.quotes figure,.post,.facts div,.bkc').forEach(b=>{if(b.getBoundingClientRect().top<innerHeight)return;const i=[...b.parentNode.children].indexOf(b);if(b.matches('.place-pair figure,.trio article,.offers article,.mix,.quotes figure,.post'))b.style.setProperty('--dl',i%4*.08+'s');b.classList.add('rv');up.observe(b)});
  }}
 })();
+/* Kuta slideshow: swipe, arrows, turns every 5 s while on screen; stops for 12 s after a touch */
+(()=>{const S=document.getElementById('kshow');if(!S)return;const T=S.querySelector('.ks-track'),F=[...T.children],D=[...S.querySelectorAll('.ks-d i')],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let n=-1,seen=false,hold=0;
+const mark=()=>{const i=Math.max(0,Math.min(F.length-1,Math.round(T.scrollLeft/(T.clientWidth||1))));if(i===n)return;n=i;F.forEach((f,j)=>f.classList.toggle('on',j===i));D.forEach((d,j)=>d.classList.toggle('on',j===i));[i,i+1].forEach(j=>{const m=F[j%F.length].querySelector('img');if(seen)m.loading='eager'})};
+const go=i=>{i=(i+F.length)%F.length;T.scrollTo({left:i*T.clientWidth,behavior:calm?'auto':'smooth'})};
+const wait=()=>{hold=Date.now()+12000};
+T.addEventListener('scroll',mark,{passive:true});['pointerdown','touchstart','keydown','wheel'].forEach(e=>S.addEventListener(e,wait,{passive:true}));
+S.querySelector('.ks-p').addEventListener('click',()=>{wait();go(n-1)});S.querySelector('.ks-n').addEventListener('click',()=>{wait();go(n+1)});
+addEventListener('resize',()=>T.scrollTo({left:Math.max(0,n)*T.clientWidth,behavior:'instant'}));
+new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen){const k=n;n=-1;mark();if(k<0)hold=Date.now()}},{threshold:.4}).observe(S);
+mark();if(!calm)setInterval(()=>{if(seen&&!document.hidden&&Date.now()>hold)go(n+1)},5000)})();

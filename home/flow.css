@@ -90,3 +90,20 @@ section.band>.wrap>.kicker:first-child::before,.visit>div:first-child>.kicker::b
 main .btn:not(.hot){border-color:rgba(255,255,255,.62);box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
 #nye,#lounge,#seminyak,#everyone,#offers,#mixes,#reviews,#journal,#visit,.trio article:nth-child(n){--c:#fff}
 .trio article{border-color:rgba(255,255,255,.45)}
+/* Kuta slideshow (Alex, 23.12.2026): six new photos, swipes by hand and turns by itself */
+.kshow .ks-track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;direction:ltr;overscroll-behavior-x:contain}
+.kshow .ks-track::-webkit-scrollbar{display:none}
+.kshow figure{position:relative;flex:0 0 100%;height:100%;margin:0;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always}
+.kshow figure::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,rgba(0,0,0,.62));pointer-events:none}
+.kshow figure img,.kshow:hover figure img{transform:none;transition:none}
+.kshow figure.on img{animation:ksz 7s ease-out both}
+@keyframes ksz{from{transform:scale(1)}to{transform:scale(1.06)}}
+.kshow figcaption{z-index:1;bottom:34px!important;color:#fff!important;max-width:calc(100% - 32px)}
+[dir=rtl] .kshow figcaption{direction:rtl}
+.ks-b{position:absolute;top:50%;width:46px;height:46px;margin-top:-23px;padding:0;border:1px solid rgba(255,255,255,.6);border-radius:50%;background:rgba(8,7,18,.5);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 0 14px -4px rgba(255,255,255,.7)}
+.ks-b svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ks-p{left:12px}.ks-n{right:12px}
+.ks-d{position:absolute;left:16px;bottom:16px;display:flex;gap:7px;pointer-events:none}[dir=rtl] .ks-d{left:auto;right:16px;direction:ltr}
+.ks-d i{width:18px;height:3px;border-radius:3px;background:rgba(255,255,255,.38)}.ks-d i.on{background:#fff;box-shadow:0 0 10px #fff}
+@media (max-width:560px){.ks-b{width:44px;height:44px;margin-top:-22px;background:rgba(8,7,18,.38)}.ks-p{left:8px}.ks-n{right:8px}}
+@media (prefers-reduced-motion:reduce){.kshow figure.on img{animation:none}}
