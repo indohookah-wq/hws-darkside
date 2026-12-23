@@ -272,13 +272,13 @@ MB = {
 
 # The shelf with three living covers and the reader: mixbook/live.js, live.css, covers.js (Alex, 23.12.2026, the same as on HWS At Home).
 SHELF = {
-    "en": dict(close="Close", pages="Pages, swipe to turn", page="Page", prev="Previous page", next="Next page", find="Find a mix: mango, mint, Japan", none="No mix with this word in this book. Try another word or book.", swipe="Swipe the pages: the mixes appear here.", show="Show the page", mixes="{0} mixes", hint="Tap a book, turn the pages and order your mix."),
-    "id": dict(close="Tutup", pages="Halaman, geser untuk membuka", page="Halaman", prev="Halaman sebelumnya", next="Halaman berikutnya", find="Cari mix: mango, mint, Japan", none="Tidak ada mix dengan kata ini di buku ini. Coba kata atau buku lain.", swipe="Geser halamannya: mix muncul di sini.", show="Lihat halaman", mixes="{0} mix", hint="Ketuk buku, balik halamannya, lalu pesan mix Anda."),
-    "ru": dict(close="Закрыть", pages="Страницы, листайте вбок", page="Страница", prev="Предыдущая страница", next="Следующая страница", find="Найти микс: mango, mint, Japan", none="В этой книге такого нет. Попробуйте другое слово или книгу.", swipe="Листайте страницы: миксы появятся здесь.", show="Показать страницу", mixes="{0} миксов", hint="Нажмите на книгу, листайте страницы и заказывайте микс."),
-    "fr": dict(close="Fermer", pages="Pages, faites glisser", page="Page", prev="Page précédente", next="Page suivante", find="Chercher (en anglais) : mango, mint, Japan", none="Aucun mélange avec ce mot dans ce livre. Essayez un autre mot ou un autre livre.", swipe="Tournez les pages : les mélanges apparaissent ici.", show="Voir la page", mixes="{0} mélanges", hint="Touchez un livre, tournez les pages et commandez votre mélange."),
-    "zh": dict(close="关闭", pages="左右滑动翻页", page="页", prev="上一页", next="下一页", find="搜索（英文）：mango, mint, Japan", none="本书没有相关配方。换个英文词或另一本书试试。", swipe="滑动翻页，配方会显示在这里。", show="查看页面", mixes="{0} 款配方", hint="点开一本，翻阅页面，选好口味直接下单。"),
-    "ja": dict(close="閉じる", pages="スワイプでページをめくる", page="ページ", prev="前のページ", next="次のページ", find="検索（英語）：mango, mint, Japan", none="この本には見つかりません。別の言葉か別の本をお試しください。", swipe="ページをめくると、ここにミックスが表示されます。", show="ページを表示", mixes="{0}種", hint="本をタップしてページをめくり、気に入ったミックスを注文できます。"),
-    "ar": dict(close="إغلاق", pages="الصفحات، اسحب للتقليب", page="صفحة", prev="الصفحة السابقة", next="الصفحة التالية", find="ابحث بالإنجليزية: mango, mint, Japan", none="لا توجد خلطة بهذه الكلمة في هذا الكتاب. جرّب كلمة أو كتابًا آخر.", swipe="اسحب الصفحات لتظهر الخلطات هنا.", show="اعرض الصفحة", mixes="{0} خلطة", hint="المس كتابًا وقلّب صفحاته واطلب خلطتك."),
+    "en": dict(close="Close", pages="Pages, swipe to turn", page="Page", prev="Previous page", next="Next page", swipe="Swipe the pages: the mixes appear here.", show="Show the page", mixes="{0} mixes", hint="Tap a book, turn the pages and order your mix."),
+    "id": dict(close="Tutup", pages="Halaman, geser untuk membuka", page="Halaman", prev="Halaman sebelumnya", next="Halaman berikutnya", swipe="Geser halamannya: mix muncul di sini.", show="Lihat halaman", mixes="{0} mix", hint="Ketuk buku, balik halamannya, lalu pesan mix Anda."),
+    "ru": dict(close="Закрыть", pages="Страницы, листайте вбок", page="Страница", prev="Предыдущая страница", next="Следующая страница", swipe="Листайте страницы: миксы появятся здесь.", show="Показать страницу", mixes="{0} миксов", hint="Нажмите на книгу, листайте страницы и заказывайте микс."),
+    "fr": dict(close="Fermer", pages="Pages, faites glisser", page="Page", prev="Page précédente", next="Page suivante", swipe="Tournez les pages : les mélanges apparaissent ici.", show="Voir la page", mixes="{0} mélanges", hint="Touchez un livre, tournez les pages et commandez votre mélange."),
+    "zh": dict(close="关闭", pages="左右滑动翻页", page="页", prev="上一页", next="下一页", swipe="滑动翻页，配方会显示在这里。", show="查看页面", mixes="{0} 款配方", hint="点开一本，翻阅页面，选好口味直接下单。"),
+    "ja": dict(close="閉じる", pages="スワイプでページをめくる", page="ページ", prev="前のページ", next="次のページ", swipe="ページをめくると、ここにミックスが表示されます。", show="ページを表示", mixes="{0}種", hint="本をタップしてページをめくり、気に入ったミックスを注文できます。"),
+    "ar": dict(close="إغلاق", pages="الصفحات، اسحب للتقليب", page="صفحة", prev="الصفحة السابقة", next="الصفحة التالية", swipe="اسحب الصفحات لتظهر الخلطات هنا.", show="اعرض الصفحة", mixes="{0} خلطة", hint="المس كتابًا وقلّب صفحاته واطلب خلطتك."),
 }
 
 CSS = """
@@ -323,7 +323,7 @@ def shelf_html(lang, book):
     cards = "".join(
         f'<a class="bk" data-b="{k}" href="{href[k](lang)}"><span class="cv"><img src="{b["dir"]}01.webp" alt="" width="1000" height="1414"></span>'
         f'<b dir="auto">{b["t"]}</b><small>{count(len(b["m"]))}</small></a>' for k, b in data.items())
-    texts = {k: u[k] for k in ("close", "pages", "page", "prev", "next", "find", "none", "swipe", "show")}
+    texts = {k: u[k] for k in ("close", "pages", "page", "prev", "next", "swipe", "show")}
     texts.update(own=book, price=sig_price(), order=MIXO[lang]["btn"])
     v = version()
     return (f'<p>{esc(u["hint"])}</p><div class="shelf" id="shelf">{cards}</div>',
