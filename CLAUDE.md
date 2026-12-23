@@ -67,7 +67,7 @@ A booking box with WhatsApp and Google Maps buttons is added automatically at th
 ## Content rules (the build refuses articles that break the first five)
 1. Never mention VIP tables or VIP booking.
 2. Never mention the boarding-pass bonus (it was cancelled).
-3. Never mention taxes or service charge. One exception (Alex, 23.12.2026): the order itself. The order sheet of both menus and the WhatsApp order show subtotal, service 5%, tax 10% and the total (`FEES`, `gross()` in `tools/build_kitchen.py`); both are taken from the menu price. Not on the New Year sets and the deposit: those are final amounts.
+3. Never mention taxes or service charge. One exception (Alex, 23.12.2026): the order itself. The order sheet of both menus and the WhatsApp order show subtotal, service 5%, tax 10% and the total (`FEES`, `gross()` in `tools/build_kitchen.py`); both are taken from the menu price, and the total is rounded up to a whole thousand with a «Rounding» line. Not on the New Year sets and the deposit: those are final amounts.
 4. No swearing, no calls to drink or get drunk. Alcohol can be named as a menu item, never pushed.
 5. Only WhatsApp numbers: Kuta +62 823-1475-0131 (`wa.me/6282314750131`), Seminyak +62 823-1475-0132 (`wa.me/6282314750132`).
 6. Only real facts. Use what is on this site (main page texts in `i18n.js`, FAQ pages, existing articles, menu) and the facts below. Never invent prices, dishes, events, opening dates, awards or reviews. Quotes only from real Google reviews already on the site, with the name as shown there.
