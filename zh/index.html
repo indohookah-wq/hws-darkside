@@ -735,12 +735,16 @@ function pump(){while(inflight<6&&qi<order.length){const i=order[qi++];if(imgs[i
 load(0);pump();
 function nearest(i){if(ready[i])return i;for(let d=1;d<N;d++){if(i-d>=0&&ready[i-d])return i-d;if(i+d<N&&ready[i+d])return i+d}return -1}
 function cover(im,alpha){const iw=im.naturalWidth,ih=im.naturalHeight;const s=Math.max(W/iw,H/ih);const dw=iw*s,dh=ih*s;ctx.globalAlpha=alpha;ctx.drawImage(im,(W-dw)/2,(H-dh)/2,dw,dh);ctx.globalAlpha=1}
+/* The walk to the door in Kuta (frames 126-160): one photo, so zoom it smoothly instead of blending two frames (no double letters). */
+const WALK={'/f':[0.5008, 0.7275, 3.1],'/p':[0.5, 0.5215, 3.7]},walkE=t=>t*t*(3-2*t)*.55+t*.45;
+function walk(im,n,k){const[ax,ay,z]=WALK[DIR],q=Math.pow(z,walkE((n+k-121)/51)-walkE((n-121)/51));const s=Math.max(W/im.naturalWidth,H/im.naturalHeight),dw=im.naturalWidth*s,dh=im.naturalHeight*s,x=(W-dw)/2+ax*dw,y=(H-dh)/2+ay*dh;ctx.drawImage(im,x-ax*dw*q,y-ay*dh*q,dw*q,dh*q)}
 let lastDrawn=-1;
 function draw(t){const f=t*(N-1);const i=Math.floor(f),k=f-i;want=i;
   // pull frames near the playhead to the front of the queue
   for(let d=0;d<6;d++){if(i+d<N)load(i+d)}
-  const key=Math.round(f*12);if(key===lastDrawn)return;lastDrawn=key;
+  const key=Math.round(f*(f>=125&&f<160?60:12));if(key===lastDrawn)return;lastDrawn=key;
   const a=nearest(i);if(a<0){ctx.fillStyle='#0a0807';ctx.fillRect(0,0,W,H);return}
+  if(a===i&&i>=125&&i<160){walk(imgs[a],i+1,k);return}
   cover(imgs[a],1);
   if(a===i&&k>.04&&i+1<N&&ready[i+1])cover(imgs[i+1],k)}
 resize();addEventListener('resize',resize);
