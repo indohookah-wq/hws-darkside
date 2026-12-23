@@ -227,6 +227,7 @@ BLOCK_CSS = """
 
 # Live section effects: menu/fx.js, one shared file for all menu pages; the number changes with its content, so phones never keep an old copy.
 FX_V = hashlib.md5((ROOT / "menu" / "fx.js").read_bytes()).hexdigest()[:8]
+COVERS_V = hashlib.md5((ROOT / "mixbook" / "covers.js").read_bytes()).hexdigest()[:8]  # the breathing lion on «2 x Signature Mix»
 BG = {"seminyak": "sem-bar-logo", "kuta": "hall"}  # our own photo of the lounge behind the glass
 
 BLOCK_JS = r"""(function(){
@@ -455,7 +456,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
             f'<input type="search" id="kb-q" placeholder="{esc(ui["find"])}" aria-label="{esc(ui["find"])}" autocomplete="off" enterkeyhint="search"><button type="button" id="kb-qx" aria-label="{esc(ui["clearfind"])}" hidden>×</button></div>'
             f'<p class="kb-none" id="kb-none" hidden>{esc(ui["nofind"])}</p>'
             f'<div class="kb" role="navigation" aria-label="{esc(ui["sections"])}">{"".join(blocks)}</div>'
-            f'<script>{BLOCK_JS}</script><script src="/menu/fx.js?v={FX_V}" defer></script>' +
+            f'<script>{BLOCK_JS}</script><script src="/menu/fx.js?v={FX_V}" defer></script><script src="/mixbook/covers.js?v={COVERS_V}" defer></script>' +
             f'<div class="kb-bg" aria-hidden="true"><img src="/photos/{BG[venue]}.webp" alt="" decoding="async" fetchpriority="low"></div>' +
             f'<p class="km-foot">{esc(ui["photos_note"])}</p>'
             + cta_html(lang, venue) + order_ui(lang, venue, order, oui, nyb, nyopts) + footer(lang))
