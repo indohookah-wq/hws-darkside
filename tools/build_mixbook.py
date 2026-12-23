@@ -10,6 +10,7 @@ New Year Mix Book 2027 (/mixbook/darkside-2027/, images in mixbook/ds27/, mixes 
 
 Run from the repository root:  python3 tools/build_mixbook.py
 """
+import hashlib
 import json
 import re
 import sys
@@ -269,45 +270,19 @@ MB = {
                credit="الخلطات من Darkside Indonesia", prev="الصفحة السابقة", next="الصفحة التالية", close="إغلاق", page="صفحة"),
 }
 
+# The shelf with three living covers and the reader: mixbook/live.js, live.css, covers.js (Alex, 23.12.2026, the same as on HWS At Home).
+SHELF = {
+    "en": dict(close="Close", pages="Pages, swipe to turn", page="Page", prev="Previous page", next="Next page", find="Find a mix: mango, mint, Japan", none="No mix with this word in this book. Try another word or book.", swipe="Swipe the pages: the mixes appear here.", show="Show the page", mixes="{0} mixes", hint="Tap a book, turn the pages and order your mix."),
+    "id": dict(close="Tutup", pages="Halaman, geser untuk membuka", page="Halaman", prev="Halaman sebelumnya", next="Halaman berikutnya", find="Cari mix: mango, mint, Japan", none="Tidak ada mix dengan kata ini di buku ini. Coba kata atau buku lain.", swipe="Geser halamannya: mix muncul di sini.", show="Lihat halaman", mixes="{0} mix", hint="Ketuk buku, balik halamannya, lalu pesan mix Anda."),
+    "ru": dict(close="Закрыть", pages="Страницы, листайте вбок", page="Страница", prev="Предыдущая страница", next="Следующая страница", find="Найти микс: mango, mint, Japan", none="В этой книге такого нет. Попробуйте другое слово или книгу.", swipe="Листайте страницы: миксы появятся здесь.", show="Показать страницу", mixes="{0} миксов", hint="Нажмите на книгу, листайте страницы и заказывайте микс."),
+    "fr": dict(close="Fermer", pages="Pages, faites glisser", page="Page", prev="Page précédente", next="Page suivante", find="Chercher (en anglais) : mango, mint, Japan", none="Aucun mélange avec ce mot dans ce livre. Essayez un autre mot ou un autre livre.", swipe="Tournez les pages : les mélanges apparaissent ici.", show="Voir la page", mixes="{0} mélanges", hint="Touchez un livre, tournez les pages et commandez votre mélange."),
+    "zh": dict(close="关闭", pages="左右滑动翻页", page="页", prev="上一页", next="下一页", find="搜索（英文）：mango, mint, Japan", none="本书没有相关配方。换个英文词或另一本书试试。", swipe="滑动翻页，配方会显示在这里。", show="查看页面", mixes="{0} 款配方", hint="点开一本，翻阅页面，选好口味直接下单。"),
+    "ja": dict(close="閉じる", pages="スワイプでページをめくる", page="ページ", prev="前のページ", next="次のページ", find="検索（英語）：mango, mint, Japan", none="この本には見つかりません。別の言葉か別の本をお試しください。", swipe="ページをめくると、ここにミックスが表示されます。", show="ページを表示", mixes="{0}種", hint="本をタップしてページをめくり、気に入ったミックスを注文できます。"),
+    "ar": dict(close="إغلاق", pages="الصفحات، اسحب للتقليب", page="صفحة", prev="الصفحة السابقة", next="الصفحة التالية", find="ابحث بالإنجليزية: mango, mint, Japan", none="لا توجد خلطة بهذه الكلمة في هذا الكتاب. جرّب كلمة أو كتابًا آخر.", swipe="اسحب الصفحات لتظهر الخلطات هنا.", show="اعرض الصفحة", mixes="{0} خلطة", hint="المس كتابًا وقلّب صفحاته واطلب خلطتك."),
+}
+
 CSS = """
-.wrap{max-width:1200px}
 .txt{max-width:760px;margin:0 auto}
-.mb{margin:8px auto 18px;overflow:hidden;padding:6px 0 4px}
-.mb-stage{position:relative;margin:0 auto;perspective:2400px;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline:none;
-  width:min(100%,calc((100vh - 200px)*1000/1414));width:min(100%,calc((100svh - 200px)*1000/1414));aspect-ratio:1000/1414}
-.mb-stage.spread{width:min(100%,calc((100vh - 200px)*2000/1414));width:min(100%,calc((100svh - 200px)*2000/1414));aspect-ratio:2000/1414}
-.mb-slot{position:absolute;top:0;height:100%;width:50%;container-type:size;background:#050505}
-.mb-l{left:0}.mb-r{right:0}
-.mb-stage:not(.spread) .mb-l{display:none}
-.mb-stage:not(.spread) .mb-r{width:100%}
-.mb-slot.empty{background:transparent}
-.mb-stage.spread .mb-slot:not(.empty){box-shadow:0 18px 40px rgba(0,0,0,.55)}
-.mb-stage.spread::after{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 18px);width:36px;pointer-events:none;
-  background:linear-gradient(90deg,transparent,rgba(0,0,0,.45) 45%,rgba(255,255,255,.06) 50%,rgba(0,0,0,.45) 55%,transparent);z-index:3}
-.mb-stage .pg{display:block;width:100%;height:100%;object-fit:cover;cursor:zoom-in;-webkit-user-drag:none}
-.leaf{position:absolute;top:0;height:100%;width:50%;transform-style:preserve-3d;z-index:5;will-change:transform}
-.mb-stage:not(.spread) .leaf{width:100%}
-.leaf .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:#050505;container-type:size}
-.leaf .face.back{transform:rotateY(180deg)}
-.leaf .face::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.35),transparent 25%,transparent 75%,rgba(0,0,0,.35))}
-.mb-stage .pg-cover{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:14cqh 8cqw 10cqh;
-  background:radial-gradient(ellipse at 50% 35%,#2a2a2a 0,#121212 45%,#060606 100%);color:#f1f1f1;font-family:"Arial Black",Arial,sans-serif;cursor:default}
-.pg-cover .t1{font-size:11cqw;font-weight:900;letter-spacing:.04em;line-height:1}
-.pg-cover .t2{font:400 4.6cqw/1.2 Arial,sans-serif;letter-spacing:.08em;margin-top:2cqh}
-.pg-cover .mk{font-size:8.5cqw;font-weight:900;letter-spacing:.03em;line-height:1.1}
-.pg-cover .mk i{font:italic 400 9cqw Georgia,serif;margin:0 .15em}
-.pg-cover .mk small{display:block;font:700 3.2cqw/1.4 Arial,sans-serif;letter-spacing:.5em;margin-top:1.5cqh}
-.pg-cover .ln{font:400 3.6cqw/1.7 Arial,sans-serif;color:#cfcfcf}
-.pg-cover .ln b{color:#fff}
-.pg-cover a{color:#ff8fc6;text-decoration:none}
-.mb-bar{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:14px;font-size:15px;color:var(--muted)}
-.mb-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:26px;line-height:1;cursor:pointer}
-.mb-btn:disabled{opacity:.35;cursor:default}
-.mb-hint{text-align:center;color:var(--muted);font-size:14px;margin:8px 0 0}
-.mb-zoom{position:fixed;inset:0;z-index:50;background:#050508;overflow:auto;-webkit-overflow-scrolling:touch}
-.mb-zoom img{display:block;width:min(100%,1654px);height:auto;margin:0 auto}
-@media (max-width:899px){.mb-zoom img{width:200vw;max-width:none}}
-.mb-close{position:fixed;top:12px;right:12px;z-index:51;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:#fff;font-size:28px;cursor:pointer}
 .credit{color:var(--muted);font-size:14px}
 .mb-switch{display:inline-block;margin:4px 0 0;padding:10px 16px;border:1px solid var(--violet);border-radius:999px;text-decoration:none;color:var(--text);font-weight:600;font-size:15px}
 .mixes{list-style:none;padding:0;margin:8px 0 24px;display:grid;gap:8px}
@@ -317,54 +292,43 @@ CSS = """
 .mixes small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
 """
 
-JS = r"""
-(()=>{const T=[...document.querySelectorAll('.mb-pages .pg')],N=T.length;
-const st=document.getElementById('mbStage'),L=st.querySelector('.mb-l'),R=st.querySelector('.mb-r');
-const cnt=document.getElementById('mbCount'),pb=document.getElementById('mbPrev'),nb=document.getElementById('mbNext');
-const Z=document.getElementById('mbZoom'),ZI=document.getElementById('mbZimg'),ZC=document.getElementById('mbClose');
-const mq=matchMedia('(min-width: 900px)'),still=matchMedia('(prefers-reduced-motion: reduce)');
-let sp=mq.matches,i=0,busy=false;
-const S=()=>Math.floor(N/2)+1, pair=s=>[s*2-1,s*2];
-function load(k){const t=T[k];if(t&&t.dataset.src&&!t.getAttribute('src'))t.src=t.dataset.src}
-function node(k){if(k<0||k>=N)return null;load(k);const c=T[k].cloneNode(true);if(c.dataset.src&&!c.getAttribute('src'))c.src=c.dataset.src;c.dataset.k=k;return c}
-function fill(el,k){el.replaceChildren();const n=node(k);if(n)el.appendChild(n);el.classList.toggle('empty',!n)}
-function page(){return sp?Math.max(0,pair(i)[0]):i}
-function bar(){if(sp){const[l,r]=pair(i);cnt.textContent=(l<0?r+1:r>=N?l+1:(l+1)+'–'+(r+1))+' / '+N;pb.disabled=i===0;nb.disabled=i===S()-1}
-  else{cnt.textContent=(i+1)+' / '+N;pb.disabled=i===0;nb.disabled=i===N-1}
-  history.replaceState(null,'','#p='+(page()+1))}
-function render(){st.classList.toggle('spread',sp);if(sp){const[l,r]=pair(i);fill(L,l);fill(R,r);[l-2,l-1,r+1,r+2].forEach(load)}
-  else{L.replaceChildren();fill(R,i);[i+1,i+2,i-1].forEach(load)}bar()}
-function leaf(side,front,back){const lf=document.createElement('div');lf.className='leaf';
-  if(sp){lf.style[side]='0';lf.style.transformOrigin=side==='right'?'left center':'right center'}else{lf.style.left='0';lf.style.transformOrigin='left center'}
-  const f=document.createElement('div');f.className='face front';const b=document.createElement('div');b.className='face back';
-  const a=node(front),c=node(back);if(a)f.appendChild(a);if(c)b.appendChild(c);lf.append(f,b);st.appendChild(lf);return lf}
-function anim(lf,from,to,done){if(still.matches){lf.remove();done();return}
-  lf.animate([{transform:'rotateY('+from+'deg)'},{transform:'rotateY('+to+'deg)'}],{duration:700,easing:'cubic-bezier(.35,.1,.2,1)'}).finished.then(()=>{done();lf.remove();busy=false})}
-function go(d){if(busy)return;
-  if(sp){const s=i+d;if(s<0||s>=S())return;busy=!still.matches;const[l,r]=pair(i),[l2,r2]=pair(s);
-    if(d>0){fill(R,r2);const lf=leaf('right',r,l2);i=s;anim(lf,0,-180,()=>{fill(L,l2);bar()})}
-    else{fill(L,l2);const lf=leaf('left',l,r2);i=s;anim(lf,0,180,()=>{fill(R,r2);bar()})}
-    [l2-2,l2-1,r2+1,r2+2].forEach(load)}
-  else{const j=i+d;if(j<0||j>=N)return;busy=!still.matches;
-    if(d>0){fill(R,j);const lf=leaf('left',i,-1);i=j;anim(lf,0,-180,()=>bar())}
-    else{const lf=leaf('left',j,-1);i=j;anim(lf,-180,0,()=>{fill(R,j);bar()})}
-    [i+1,i+2,i-1].forEach(load)}
-  if(still.matches){render()}}
-pb.onclick=()=>go(-1);nb.onclick=()=>go(1);
-let x0=null,y0=0;st.addEventListener('pointerdown',e=>{x0=e.clientX;y0=e.clientY});
-st.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0,dy=e.clientY-y0;x0=null;
-  if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){go(dx<0?1:-1);return}
-  if(Math.abs(dx)<8&&Math.abs(dy)<8){const p=e.target.closest('[data-k]');if(p&&p.dataset.zoom)zoom(p.dataset.zoom,p.alt)}});
-st.addEventListener('pointercancel',()=>{x0=null});
-function zoom(src,alt){ZI.onload=()=>{Z.scrollLeft=(Z.scrollWidth-Z.clientWidth)/2};ZI.src=src;ZI.alt=alt||'';Z.hidden=false;Z.scrollTop=0;document.body.style.overflow='hidden';ZC.focus()}
-function unzoom(){Z.hidden=true;ZI.removeAttribute('src');document.body.style.overflow=''}
-ZC.onclick=unzoom;
-addEventListener('keydown',e=>{if(!Z.hidden){if(e.key==='Escape')unzoom();return}
-  if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1)});
-mq.addEventListener('change',()=>{const p=page();sp=mq.matches;i=sp?Math.floor((p+1)/2):p;render()});
-function fromHash(){const h=/p=(\d+)/.exec(location.hash);if(h){const p=Math.min(N,Math.max(1,+h[1]))-1;i=sp?Math.floor((p+1)/2):p}}
-addEventListener('hashchange',()=>{fromHash();render();st.scrollIntoView({block:'center'})});fromHash();render()})();
-"""
+
+def books_js():
+    """mixbook/books.js: pages and mixes of the three books for the reader. Mix: [basket key, number, name, small line, page]."""
+    def rows(book, src):
+        return [[mix_key(book, r[0]), str(r[0]), r[1], line, r[-1]] for r, line in src]
+    data = {
+        "main": dict(t="Mixbook 2026", tag="Mixbook", dir="/mixbook/p/", n=len(PAGES), m=rows("main", [(r, f"{r[2]}. {r[3]}") for r in MB_MIXES])),
+        "ny": dict(t="New Year Mixbook 2027", tag="New Year Mixbook", dir="/mixbook/ny/", n=len(NY_PAGES), m=rows("ny", [(r, r[3]) for r in NY_MIXES])),
+        "ds": dict(t="Darkside Mix Book 2027", tag="Darkside 2027", dir="/mixbook/ds27/", n=len(DS_PAGES), m=rows("ds", [(r, r[2]) for r in DS_MIXES])),
+    }
+    return data, "window.MBOOKS=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n"
+
+
+def version():
+    h = hashlib.md5(books_js()[1].encode())
+    for f in ("live.js", "live.css", "covers.js"):
+        h.update((ROOT / "mixbook" / f).read_bytes())
+    return h.hexdigest()[:8]
+
+
+def shelf_html(lang, book):
+    u, data = SHELF[lang], books_js()[0]
+    href = {"main": mixbook_path, "ny": ny_path, "ds": ds_path}
+
+    def count(n):
+        if lang == "ru":
+            return f"{n} " + ("микса" if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else "миксов")
+        return u["mixes"].replace("{0}", str(n))
+    cards = "".join(
+        f'<a class="bk" data-b="{k}" href="{href[k](lang)}"><span class="cv"><img src="{b["dir"]}01.webp" alt="" width="1000" height="1414"></span>'
+        f'<b dir="auto">{b["t"]}</b><small>{count(len(b["m"]))}</small></a>' for k, b in data.items())
+    texts = {k: u[k] for k in ("close", "pages", "page", "prev", "next", "find", "none", "swipe", "show")}
+    texts.update(own=book, price=sig_price(), order=MIXO[lang]["btn"])
+    v = version()
+    return (f'<p>{esc(u["hint"])}</p><div class="shelf" id="shelf">{cards}</div>',
+            f'<div class="mbr" id="mbr" hidden></div><script>window.MBT={json.dumps(texts, ensure_ascii=False)}</script>'
+            f'<script src="/mixbook/books.js?v={v}"></script><script src="/mixbook/covers.js?v={v}"></script><script src="/mixbook/live.js?v={v}"></script>')
 
 
 def mixbook_path(lang):
@@ -379,19 +343,6 @@ def ds_path(lang):
     return mixbook_path(lang) + "darkside-2027/"
 
 
-def cover_html(kind, lang):
-    if kind == "cover":
-        return ('<div class="pg pg-cover" role="img" aria-label="Mixbook — Special Edition 2026 — HWS × Darkside Indonesia">'
-                '<div><div class="t1">MIXBOOK</div><div class="t2">SPECIAL EDITION · 2026</div></div>'
-                '<div class="mk">HWS<i>x</i>DARKSIDE<small>INDONESIA</small></div></div>')
-    return ('<div class="pg pg-cover">'
-            '<div class="mk">HWS<i>x</i>DARKSIDE<small>INDONESIA</small></div>'
-            '<div class="ln"><b>Kuta</b> · Jl. Pantai Kuta<br><a href="https://wa.me/6282314750131">WhatsApp +62 823-1475-0131</a><br>'
-            '<b>Seminyak</b> · Jl. Camplung Tanduk<br><a href="https://wa.me/6282314750132">WhatsApp +62 823-1475-0132</a><br>'
-            '15:00 – 03:00</div>'
-            '<div class="ln">@hookahwelcomeshisha · @hws_seminyak</div></div>')
-
-
 def build_page(lang, book="main"):
     import json
     m = dict(MB[lang])
@@ -399,24 +350,16 @@ def build_page(lang, book="main"):
     ds = DS[lang]
     if book == "ny":
         m.update(title=ny["title"], desc=ny["desc"])
-        page_list, img_dir, path_fn, h1, og = NY_PAGES, "/mixbook/ny", ny_path, ny["h1"], "/mixbook/ny/03-z.webp"
+        path_fn, h1, og = ny_path, ny["h1"], "/mixbook/ny/03-z.webp"
     elif book == "ds":
         m.update(title=ds["title"], desc=ds["desc"])
-        page_list, img_dir, path_fn, h1, og = DS_PAGES, "/mixbook/ds27", ds_path, ds["h1"], "/mixbook/ds27/01-z.webp"
+        path_fn, h1, og = ds_path, ds["h1"], "/mixbook/ds27/01-z.webp"
     else:
-        page_list, img_dir, path_fn, h1, og = PAGES, "/mixbook/p", mixbook_path, "Mixbook", "/mixbook/p/02-z.webp"
-    pages = []
-    for idx, p in enumerate(page_list, start=1):
-        if p in ("cover", "back"):
-            pages.append(cover_html(p, lang))
-        else:
-            alt = f'{h1} — {m["page"]} {idx}' if book == "ds" else f'{h1} HWS x Darkside — {m["page"]} {idx}'
-            pages.append(f'<img class="pg" data-src="{img_dir}/{p}.webp" data-zoom="{img_dir}/{p}-z.webp" '
-                         f'alt="{esc(alt)}" width="1000" height="1414" decoding="async" draggable="false">')
+        path_fn, h1, og = mixbook_path, "Mixbook", "/mixbook/p/02-z.webp"
     ld = {"@context": "https://schema.org", "@type": "WebPage", "inLanguage": HREFLANG[lang],
           "name": m["title"], "description": m["desc"], "url": SITE + path_fn(lang),
           "about": {"@type": "BarOrPub", "name": "HWS & Darkside Lounge Bar", "url": SITE + "/"}}
-    extra = (f"<style>{CSS}{MIX_CSS}</style>" +
+    extra = (f'<style>{CSS}{MIX_CSS}</style><link rel="stylesheet" href="/mixbook/live.css?v={version()}">' +
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
     if book == "ds":
         extra += ('<script>window.__pcHash=location.hash</script>'
@@ -426,21 +369,13 @@ def build_page(lang, book="main"):
     links = {"main": (mixbook_path(lang), ny["to_main"]), "ny": (ny_path(lang), ny["to_ny"]), "ds": (ds_path(lang), ds["to_ds"])}
     switch = " ".join(f'<a class="mb-switch" href="{href}">{esc(label)}</a>'
                       for k, (href, label) in links.items() if k != book)
+    shelf, reader = shelf_html(lang, book)
     body = (nav(lang, path_fn) +
-            f'<div class="txt"><h1>{esc(h1)}</h1><p class="lead">{esc(m["desc"])}</p><p>{switch}</p></div>'
-            f'<div class="mb" dir="ltr"><div class="mb-stage" id="mbStage" tabindex="0" aria-label="{esc(h1)}">'
-            f'<div class="mb-slot mb-l"></div><div class="mb-slot mb-r"></div></div>'
-            f'<div class="mb-bar"><button class="mb-btn" id="mbPrev" type="button" aria-label="{esc(m["prev"])}">‹</button>'
-            f'<span id="mbCount" aria-live="polite">1 / {len(page_list)}</span>'
-            f'<button class="mb-btn" id="mbNext" type="button" aria-label="{esc(m["next"])}">›</button></div>'
-            f'<p class="mb-hint">{esc(m["hint"])}</p></div>'
-            f'<div class="mb-pages" hidden>{"".join(pages)}</div>'
-            f'<div class="mb-zoom" id="mbZoom" hidden><button class="mb-close" id="mbClose" type="button" aria-label="{esc(m["close"])}">×</button><img id="mbZimg" alt=""></div>'
-            f'<div class="txt"><p>{esc(m["order"])}</p>' + extra_list(lang, book) +
+            f'<div class="txt"><h1>{esc(h1)}</h1><p class="lead">{esc(m["desc"])}</p>{shelf}' + extra_list(lang, book) +
             (f'<p class="credit">{esc(m["credit"])} · <a href="{DARKSIDE_URL}" rel="noopener">darkside.id</a></p>' if book == "main" else "")
             + (f'<p class="credit">{esc(ds["credit"])} · <a href="{DS_URL}" rel="noopener">darkside.id</a></p>' if book == "ds" else "")
             + f"<p>{switch}</p>" + cta_html(lang, "both") + "</div>" +
-            f"<script>{JS}</script>" + (pred_modal(lang) if book == "ds" else "") + mix_order_ui(lang) + footer(lang))
+            reader + (pred_modal(lang) if book == "ds" else "") + mix_order_ui(lang) + footer(lang))
     return h + body
 
 
@@ -621,6 +556,7 @@ def main():
         for suf in ("", "-z"):
             if not (ROOT / "mixbook" / "ds27" / f"{p}{suf}.webp").exists():
                 sys.exit(f"missing mixbook/ds27/{p}{suf}.webp")
+    (ROOT / "mixbook" / "books.js").write_text(books_js()[1], encoding="utf-8")
     for lang in LANGS:
         for book, fn in (("main", mixbook_path), ("ny", ny_path), ("ds", ds_path)):
             out = ROOT / fn(lang).strip("/") / "index.html"
