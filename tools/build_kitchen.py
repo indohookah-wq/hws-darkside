@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Seminyak kitchen menu page in 7 languages.
+"""Build the Seminyak kitchen menu page in 8 languages (Hindi since 24.12.2026).
 
 Source: content/kitchen/seminyak.json (dishes, prices, English descriptions, photos)
         content/kitchen/i18n/<lang>.json (translations of UI, group and subgroup titles, notes and descriptions)
@@ -16,7 +16,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_journal import ROOT, SITE, LANGS, esc, head, nav, footer, cta_html, sitemap_block
+from build_journal import ROOT, SITE, MENU_LANGS as LANGS, esc, head, nav, footer, cta_html, sitemap_block
 import build_mixbook as BM  # noqa: E402  mixes from the three Mixbooks can be ordered too (Alex, 19.12.2026)
 
 SRC = ROOT / "content" / "kitchen"
@@ -213,6 +213,8 @@ BLOCK_CSS = """
 .kb-find input:focus{border-color:#22d3ee;box-shadow:0 0 18px -4px #22d3ee}
 .kb-find svg{position:absolute;left:18px;top:16px;width:20px;height:20px;pointer-events:none}
 .kb-find button{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+/* Devanagari letters are joined by a line on top: no spacing between them */
+:lang(hi) *{letter-spacing:0!important}
 [dir=rtl] .kb-find input{padding:0 48px 0 52px}[dir=rtl] .kb-find svg{left:auto;right:18px}[dir=rtl] .kb-find button{right:auto;left:4px}
 .kb-none{margin:14px 0 0;padding:16px;border-radius:16px;background:rgba(8,7,18,.72);text-align:center}
 .kb-find [hidden],.kb-none[hidden],.no{display:none!important}
@@ -259,7 +261,7 @@ const RU={мохито:'mojito',латте:'latte',капучино:'cappuccino'
 function ru(w){if(w.length<3)return '';const k=Object.keys(RU).find(k=>k.startsWith(w)||(w.length>4&&w.startsWith(k.slice(0,-1))));return k?RU[k]:'';}  // Russian words for names that stay English on the menu
 function build(){idx=bs.map(b=>({b,em:b.querySelector('.kb-h em'),n:b.querySelector('.kb-h em').textContent,t:norm(b.querySelector('.kb-h b').textContent),
   g:[...b.querySelectorAll('.km-g')].map(g=>({g,t:norm(g.querySelector('h2').textContent),
-    s:[...g.querySelectorAll('.km-s')].map(s=>({s,t:norm(s.querySelector('h3').firstChild.textContent),i:[...s.querySelectorAll('.km-i')].map(e=>({e,n:norm(e.querySelector('.km-n').textContent),d:norm((e.querySelector('.km-d')||{}).textContent||'')}))}))}))}));}
+    s:[...g.querySelectorAll('.km-s')].map(s=>({s,t:norm(s.querySelector('h3').firstChild.textContent),i:[...s.querySelectorAll('.km-i')].map(e=>({e,n:norm(e.querySelector('.km-n').textContent+(document.documentElement.lang==='hi'?' '+((e.querySelector('.km-d')||{}).textContent||'').split(':')[0]:'')),d:norm((e.querySelector('.km-d')||{}).textContent||'')}))}))}))}));}
 function find(){const v=norm(q.value.trim()),ws=v.split(/\s+/).filter(Boolean),on=v.length>1||(v.length===1&&!latin.test(v));x.hidden=!q.value;
   if(!on){if(!kb.classList.contains('find'))return;kb.classList.remove('find');none.hidden=true;kb.querySelectorAll('.no').forEach(e=>e.classList.remove('no'));idx.forEach(o=>{o.em.textContent=o.n;});return;}
   if(!idx)build();if(!kb.classList.contains('find'))bs.forEach(close);kb.classList.add('find');
@@ -365,9 +367,9 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
         gp[g["id"]] = next((it["photo"] for s in g["subs"] for it in s["items"] if it.get("photo")), None) or (g.get("strip") or [None])[0]
         parts = [f'<section class="km-g" id="{g["id"]}"><h2>{esc(gt)}</h2>']
         if g["id"] == "hookah":
-            parts.append(f'<p class="km-note"><a class="km-mixlink" href="{BM.mixbook_path(lang)}">{esc(ui["mixbooks"])}</a></p>')
+            parts.append(f'<p class="km-note"><a class="km-mixlink" href="{BM.mixbook_path("en" if lang == "hi" else lang)}">{esc(ui["mixbooks"])}</a></p>')
         if g.get("poster"):
-            pp = "/photos/" + g["poster"] + "-" + lang
+            pp = "/photos/" + g["poster"] + "-" + ("en" if lang == "hi" else lang)  # no Hindi posters yet
             parts.append(f'<img class="km-poster" src="{pp}.webp" srcset="{pp}-m.webp 540w, {pp}.webp 1080w" sizes="(max-width:520px) 100vw, 420px" width="1080" height="1350" alt="{esc(T("notes", g["poster_alt"], g["poster_alt"]))}" loading="lazy" decoding="async">')
         if g.get("book"):
             b = g["book"]
@@ -453,8 +455,8 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                                               for s in g["subs"] for it in s["items"] if re.search(r"\d", it["price"])]}
                              for g in data["groups"] if g["id"] not in ("offers", "nye")]}
     extra = f"<style>{CSS}{BLOCK_CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
-    h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra)
-    page = (h + nav(lang, pv) +
+    h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra, LANGS)
+    page = (h + nav(lang, pv, LANGS) +
             f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
             f'<p class="km-hint">{esc(oui["hint"])}</p>' +
             '<script>document.documentElement.classList.add("kb-js")</script>'
@@ -474,7 +476,7 @@ HOME_ID = {"Express Hookah": "express", "Classic": "classic", "Signature Mix": "
 
 NYE_WA = "6282274075007"  # the New Year booking number (Alex, 10.12.2026); remove with the nye group after 1 January 2027
 VENUE_T = {"en": {"kuta": "Kuta", "seminyak": "Seminyak"}, "id": {"kuta": "Kuta", "seminyak": "Seminyak"}, "ru": {"kuta": "Кута", "seminyak": "Семиньяк"},
-           "fr": {"kuta": "Kuta", "seminyak": "Seminyak"}, "zh": {"kuta": "库塔", "seminyak": "水明漾"}, "ja": {"kuta": "クタ", "seminyak": "スミニャック"}, "ar": {"kuta": "كوتا", "seminyak": "سيمينياك"}}
+           "fr": {"kuta": "Kuta", "seminyak": "Seminyak"}, "zh": {"kuta": "库塔", "seminyak": "水明漾"}, "ja": {"kuta": "クタ", "seminyak": "スミニャック"}, "ar": {"kuta": "كوتا", "seminyak": "سيمينياك"}, "hi": {"kuta": "कुटा", "seminyak": "सेमिन्याक"}}
 NYE_TEAM = {
     "en": {"hi": "Hi! New Year's Eve booking, 31 December, HWS & Darkside {v}.", "o": {"set2": "Set for 2", "set4": "Set for 4", "set8": "Set for 8", "deposit": "Deposit", "own": "Own table from the menu"},
            "opt": "Booking", "g": "Guests", "t": "Arrival", "tb": "Table", "help": "please help me choose, send photos", "d": "Dishes to prepare", "ds": "Dishes total", "tot": "To pay in advance", "pay": "Payment", "pt": "bank transfer", "pc": "cash at the lounge",
@@ -505,6 +507,7 @@ FEES = {  # subtotal, kitchen, service 7%, bar and hookahs, service 5%, tax 10%
     "zh": ["小计", "厨房", "服务费 7%", "酒吧和水烟", "服务费 5%", "税 10%"],
     "ja": ["小計", "キッチン", "サービス料 7%", "バー・シーシャ", "サービス料 5%", "税 10%"],
     "ar": ["المجموع الفرعي", "المطبخ", "الخدمة 7%", "البار والشيشة", "الخدمة 5%", "الضريبة 10%"],
+    "hi": ["उप-योग", "रसोई", "सेवा शुल्क 7%", "बार और हुक्का", "सेवा शुल्क 5%", "कर 10%"],
 }
 
 ORDER_JS = r"""(function(){
@@ -656,8 +659,11 @@ def venue_plan(lang, venue):
     b = tpl.index("</svg>", tpl.index('id="svg-outdoor"')) + len("</svg>")
     svg = tpl[a:b] + "</div>"
     S = json.loads((ROOT / "content" / "booking" / f"{venue}.json").read_text(encoding="utf-8"))["strings"]
+    if lang == "hi":  # the booking pages have no Hindi yet, so its plan labels live next to the menu translation
+        for k, x in json.loads((SRC / "i18n" / "plan-hi.json").read_text(encoding="utf-8"))[venue].items():
+            S[k]["hi"] = x
     for k, v in S.items():
-        svg = svg.replace("{{" + k + "}}", esc(v[lang]))
+        svg = svg.replace("{{" + k + "}}", esc(v.get(lang, v["en"])))
     svg = re.sub(r"onclick=.selectTable\('([A-Z0-9]+)'\).", r'data-tbl="\1" role="button" tabindex="0"', svg)
     svg = re.sub(r"onclick=.goZone\('(\w+)'\).", r'data-zone="\1"', svg)
     svg = svg.replace('id="svg-indoor"', 'id="kp-indoor"').replace('id="svg-outdoor"', 'id="kp-outdoor"')
@@ -737,7 +743,7 @@ def sitemap_update():
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     blocks = re.findall(r"  <url>.*?</url>", sm, flags=re.S)
     keep = [b for b in blocks if not re.search(r"/menu/(seminyak|kuta)/", re.search(r"<loc>(.*?)</loc>", b).group(1))]
-    add = [sitemap_block(path(l, v), date.today().isoformat(), lambda x, v=v: path(x, v)) for v in VENUES for l in LANGS]
+    add = [sitemap_block(path(l, v), date.today().isoformat(), lambda x, v=v: path(x, v), LANGS) for v in VENUES for l in LANGS]
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

@@ -23,9 +23,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "content" / "journal"
 SITE = "https://hws-darkside.com"
 LANGS = ["en", "id", "ru", "fr", "zh", "ja", "ar"]
-HREFLANG = {"en": "en", "id": "id", "ru": "ru", "fr": "fr", "zh": "zh-Hans", "ja": "ja", "ar": "ar"}
+HREFLANG = {"en": "en", "id": "id", "ru": "ru", "fr": "fr", "zh": "zh-Hans", "ja": "ja", "ar": "ar", "hi": "hi"}
+MENU_LANGS = LANGS + ["hi"]  # Hindi: only the two menus so far (the kitchen partners asked, Alex, 24.12.2026); its other links go to the English pages
 LANG_NAME = {"en": "English", "id": "Indonesia", "ru": "Русский", "fr": "Français",
-             "zh": "中文", "ja": "日本語", "ar": "العربية"}
+             "zh": "中文", "ja": "日本語", "ar": "العربية", "hi": "हिन्दी"}
 WA = {"kuta": "6282314750131", "seminyak": "6282314750132"}
 MAPS = {"kuta": "https://maps.app.goo.gl/wMHHKimAWkpjFYsK8",
         "seminyak": "https://maps.app.goo.gl/yQwFXuYr5A3mQApJ8"}
@@ -46,6 +47,8 @@ UI = {
                book="Pesan meja", book_text="Kirim pesan ke lounge lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.",
                home="Halaman utama", all="Semua artikel", faqlink="FAQ", read="Baca", more="Baca juga",
                venue={"kuta": "Kuta", "seminyak": "Seminyak", "both": "Kuta & Seminyak"}),
+    "hi": dict(home="मुख्य पेज (English)", all="सभी लेख (English)", faqlink="सवाल-जवाब (English)", book="मेज़ बुक करें",  # menu pages only
+               venue={"kuta": "कुटा", "seminyak": "सेमिन्याक", "both": "कुटा और सेमिन्याक"}),
     "ru": dict(journal="Журнал", h1="Заметки с острова",
                lead="Гиды и истории от HWS & Darkside, двух кальянных лаунжей на Бали, в Куте и Семиньяке. Открыты каждый день с 15:00 до 03:00.",
                published="Опубликовано", updated="Обновлено", min="мин чтения", faq="Коротко о главном",
@@ -188,16 +191,16 @@ def alive(doc):
 
 
 def page_path(lang, slug=None):
-    base = "/" if lang == "en" else f"/{lang}/"
+    base = "/" if lang in ("en", "hi") else f"/{lang}/"
     return base + "journal/" + (f"{slug}/" if slug else "")
 
 
 def home_path(lang):
-    return "/" if lang == "en" else f"/{lang}/"
+    return "/" if lang in ("en", "hi") else f"/{lang}/"
 
 
 def faq_path(lang):
-    return "/faq/" if lang == "en" else f"/{lang}/faq/"
+    return "/faq/" if lang in ("en", "hi") else f"/{lang}/faq/"
 
 
 def fmt_date(lang, iso):
@@ -237,6 +240,8 @@ BOOK_CTA = {
     "id": dict(kt='Pilih meja di denah ruangan dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.', st='Pilih meja di denah ruangan atau teras dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.',
                plan="Pilih meja · {}", sem="Pesan meja · {}",
                text="Kuta dan Seminyak: pilih meja langsung di denah dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00."),
+    "hi": dict(kt="हॉल के नक्शे पर अपनी मेज़ चुनें और WhatsApp पर बुकिंग भेजें। हर दिन 15:00 से 03:00 तक खुला।", st="हॉल या टैरेस के नक्शे पर अपनी मेज़ चुनें और WhatsApp पर बुकिंग भेजें। हर दिन 15:00 से 03:00 तक खुला।",
+               plan="नक्शे पर मेज़ चुनें · {}", sem="बुक करें · {}", text=""),
     "ru": dict(kt='Выберите стол на схеме зала и отправьте бронь в WhatsApp. Открыты каждый день с 15:00 до 03:00.', st='Выберите стол на схеме зала или террасы и отправьте бронь в WhatsApp. Открыты каждый день с 15:00 до 03:00.',
                plan="Выбрать стол на схеме · {}", sem="Забронировать · {}",
                text="Кута и Семиньяк: выберите стол прямо на схеме и отправьте бронь в WhatsApp. Открыты каждый день с 15:00 до 03:00."),
@@ -258,7 +263,7 @@ BOOK_CTA = {
 def cta_html(lang, venue, title=None, text=None):
     u = UI[lang]
     b = BOOK_CTA[lang]
-    pre = "" if lang == "en" else f"/{lang}"
+    pre = "" if lang in ("en", "hi") else f"/{lang}"
     btns = []
     for v in venues(venue):
         name = u["venue"][v]
@@ -311,9 +316,9 @@ def render_body(lang, art, has_rating):
     return rating_tokens(s)
 
 
-def lang_links(lang, path_fn):
+def lang_links(lang, path_fn, langs=LANGS):
     parts = []
-    for l in LANGS:
+    for l in langs:
         if l == lang:
             parts.append(f"<b>{LANG_NAME[l]}</b>")
         else:
@@ -330,8 +335,8 @@ gtag('js',new Date());gtag('config',I);
 var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)})();</script>"""
 
 
-def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra=""):
-    alts = "\n".join(f'<link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{alt_fn(l)}">' for l in LANGS)
+def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra="", langs=LANGS):
+    alts = "\n".join(f'<link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{alt_fn(l)}">' for l in langs)
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}{alt_fn("en")}">'
     d = ' dir="rtl"' if lang == "ar" else ""
     return f"""<!DOCTYPE html>
@@ -360,9 +365,9 @@ def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra=""):
 """
 
 
-def nav(lang, path_fn):
+def nav(lang, path_fn, langs=LANGS):
     return (f'<nav class="top"><a class="brand" href="{home_path(lang)}" dir="ltr" aria-label="HWS x Darkside"><i class="nr" aria-hidden="true"></i><img src="/brand/hws-x-darkside.svg" width="1235" height="230" alt=""></a>'
-            f'<span class="langs">{lang_links(lang, path_fn)}</span></nav>')
+            f'<span class="langs">{lang_links(lang, path_fn, langs)}</span></nav>')
 
 
 def footer(lang):
@@ -506,8 +511,8 @@ def build_index(articles):
     return pages
 
 
-def sitemap_block(loc, lastmod, alt_fn):
-    links = "\n".join(f'    <xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{alt_fn(l)}"/>' for l in LANGS)
+def sitemap_block(loc, lastmod, alt_fn, langs=LANGS):
+    links = "\n".join(f'    <xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" href="{SITE}{alt_fn(l)}"/>' for l in langs)
     links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{alt_fn("en")}"/>'
     return f"  <url><loc>{SITE}{loc}</loc><lastmod>{lastmod}</lastmod>\n{links}\n  </url>"
 
