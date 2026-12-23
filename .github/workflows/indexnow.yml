@@ -1,0 +1,24 @@
+# Alex, 23.12.2026: after every successful GitHub Pages deploy, tell Bing, Yandex and the other
+# IndexNow engines which pages changed (tools/indexnow.py). Google reads sitemap.xml instead.
+# The job never fails: a run here means «deploy done»; a skipped run means the deploy failed.
+name: IndexNow
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment", "pages build and deployment"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 2
+      - name: Send changed pages to IndexNow
+        continue-on-error: true
+        run: python3 tools/indexnow.py ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}

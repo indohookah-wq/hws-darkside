@@ -389,12 +389,13 @@ fetch(FEED,{cache:'no-store'}).then(r=>r.ok?r.text():Promise.reject(r.status)).t
   if(ok)document.dispatchEvent(new Event('hws-rating'))}).catch(()=>{});
 })();
 </script>
-<script>/* Google Analytics 4 (Alex, 19.12.2026): runs only on hws-darkside.com; hwsTrack(name, params) sends an event */
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P05WQGTK9D"></script>
+<script>/* Google Analytics 4 (Alex, 19.12.2026): runs only on hws-darkside.com; hwsTrack(name, params) sends an event. The static gtag.js tag above lets Google Search Console verify the site through Analytics (23.12.2026). */
 (function(){var I='G-P05WQGTK9D';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
 window.hwsTrack=function(n,p){try{gtag('event',n,p||{})}catch(e){}};
 if(!/(^|\.)hws-darkside\.com$/.test(location.hostname))return;
 gtag('js',new Date());gtag('config',I);
-var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)})();</script>
+if(!document.querySelector('script[src*="gtag/js?id="]')){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)}})();</script>
 <link rel="stylesheet" href="/home/live.css?v=87d8ac6a">
 <link rel="stylesheet" href="/brand/logo.css?v=2">
 <link rel="stylesheet" href="/home/flow.css?v=87d8ac6a">
