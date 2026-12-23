@@ -29,9 +29,9 @@ LANG_NAME = {"en": "English", "id": "Indonesia", "ru": "Русский", "fr": "
 WA = {"kuta": "6282314750131", "seminyak": "6282314750132"}
 MAPS = {"kuta": "https://maps.app.goo.gl/wMHHKimAWkpjFYsK8",
         "seminyak": "https://maps.app.goo.gl/yQwFXuYr5A3mQApJ8"}
-RATING_FALLBACK = {"kr": 5.0, "kn": 677, "sr": 5.0, "sn": 103}  # checked 2026-12-02
+RATING_FALLBACK = {"kr": 5.0, "kn": 720, "sr": 5.0, "sn": 113}  # checked 2026-12-23
 FEED = ("https://docs.google.com/spreadsheets/d/14xKAC-mwm7hGK6xHhiOYPaM-dvj7wt6Q0fnoMYiSXjU"
-        "/gviz/tq?tqx=out:csv")
+        "/gviz/tq?tqx=out:csv&headers=1&range=E1:F6")
 
 UI = {
     "en": dict(journal="Journal", h1="Notes from the island",
