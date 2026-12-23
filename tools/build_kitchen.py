@@ -485,11 +485,11 @@ TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian pag
 }
 
 # Service 5% and tax 10%, both of the menu price (Alex, 23.12.2026): only in the order sheet and in the WhatsApp order, never in the menu, articles or posts.
-# The total is rounded up to a whole thousand, like the till (Alex, 23.12.2026); the difference is its own line.
+# No rounding: the total must match the Moka till to the rupiah (Alex, 23.12.2026, checked on three bills: 45K = 51.75K, 50K = 57.5K, 125K = 143.75K).
 # The New Year sets and the deposit already are final amounts: nothing is added to them.
 FEES = {
-    "en": ["Subtotal", "Service 5%", "Tax 10%", "Rounding"], "id": ["Subtotal", "Layanan 5%", "Pajak 10%", "Pembulatan"], "ru": ["Сумма по меню", "Сервис 5%", "Налог 10%", "Округление"],
-    "fr": ["Sous-total", "Service 5 %", "Taxe 10 %", "Arrondi"], "zh": ["小计", "服务费 5%", "税 10%", "取整"], "ja": ["小計", "サービス料 5%", "税 10%", "端数調整"], "ar": ["المجموع الفرعي", "الخدمة 5%", "الضريبة 10%", "التقريب"],
+    "en": ["Subtotal", "Service 5%", "Tax 10%"], "id": ["Subtotal", "Layanan 5%", "Pajak 10%"], "ru": ["Сумма по меню", "Сервис 5%", "Налог 10%"],
+    "fr": ["Sous-total", "Service 5 %", "Taxe 10 %"], "zh": ["小计", "服务费 5%", "税 10%"], "ja": ["小計", "サービス料 5%", "税 10%"], "ar": ["المجموع الفرعي", "الخدمة 5%", "الضريبة 10%"],
 }
 
 ORDER_JS = r"""(function(){
@@ -510,7 +510,7 @@ try{localStorage.setItem('hws-venue',V.id);}catch(e){}
 function reload(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x);else st.items={};}catch(e){}render();}
 const fmt=k=>{const c=Math.round(k*100),i=Math.floor(c/100),d=c%100;return (i>=1000?Math.floor(i/1000)+','+String(i%1000).padStart(3,'0'):String(i))+(d?('.'+String(d).padStart(2,'0')).replace(/0$/,''):'')+'K';};
 /* FEES: shown only here and in the WhatsApp order */
-const SV=.05,TX=.1,raw=k=>Math.round(k*(1+SV+TX)*100)/100,gross=k=>Math.ceil(raw(k)),feeRows=(k,f)=>[[f[0],k],[f[1],k*SV],[f[2],k*TX],[f[3],gross(k)-raw(k)]].filter((r,i)=>i<3||r[1]>0);
+const SV=.05,TX=.1,gross=k=>Math.round(k*(1+SV+TX)*1000)/1000,feeRows=(k,f)=>[[f[0],k],[f[1],k*SV],[f[2],k*TX]];
 function drawFees(id,k){const e=$(id);e.innerHTML='';if(k)feeRows(k,U.fees).forEach(([a,n])=>{const d=document.createElement('div'),x=document.createElement('span'),y=document.createElement('span');x.textContent=a;y.dir='ltr';y.textContent=fmt(n);d.append(x,y);e.appendChild(d);});}
 /* strengths of a line: "3" for one hookah, "3-5" for a two-hookah promo, 0 = not chosen */
 function strs(v,n){const p=String(v||0).split('-').map(Number);return Array.from({length:n},(_,i)=>(p.length===1?p[0]:p[i])||0);}
