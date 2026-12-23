@@ -85,3 +85,8 @@ section.band>.wrap>.kicker:first-child::before,.visit>div:first-child>.kicker::b
 .copy.hero p{margin-top:clamp(12px,2.6vh,26px)}
 @media (max-height:820px){.copy.hero .cue{margin-top:16px}.copy.hero .cue span{height:26px}}
 @media (max-height:560px){.copy.hero .cue{display:none}.mark .lockup{width:min(74%,100vh)}}
+/* one colour instead of many: white neon on outlined buttons, section labels and the three evenings (Alex, 23.12.2026); orange stays only on the main buttons and headings */
+[data-ic]{--k:#fff}
+main .btn:not(.hot){border-color:rgba(255,255,255,.62);box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
+#nye,#lounge,#seminyak,#everyone,#offers,#mixes,#reviews,#journal,#visit,.trio article:nth-child(n){--c:#fff}
+.trio article{border-color:rgba(255,255,255,.45)}
