@@ -198,6 +198,7 @@ BLOCK_CSS = """
 .kb-b.open>.kb-h img,.kb-b.open>.kb-h i{width:64px;height:40px}
 .kb-b.open>.kb-h span::after{margin-top:5px}
 .kb-b.hot .kb-h img{transform:scale(1.07)}
+.kb-h i.kl{position:relative;display:block;overflow:hidden;transform:translateZ(0)}.kb-h i.kl img,.kb-h i.kl canvas{position:absolute;inset:0;width:100%!important;height:100%!important;border:0;border-radius:0;object-fit:cover}.kb-h i.kl canvas{opacity:0;transition:opacity .8s}.kb-h i.kl canvas.on{opacity:1}#b-hookah .kl img,#b-hookah .kl canvas{object-position:50% 14%}
 .kb-body .km-i img{cursor:pointer}
 .kb-body .km-d,.kb-body .km-note,.kb-body .km-s>h3{color:#cbc2da}
 @media (max-width:520px){.kb-h{grid-template-columns:92px minmax(0,1fr) auto;gap:12px;padding:10px 12px 10px 10px}.kb-h img,.kb-h i{width:92px;height:66px}.kb-h b{font-size:18px}
@@ -226,8 +227,8 @@ BLOCK_CSS = """
 @media (prefers-reduced-motion:reduce){.kb-h em::after,.kb-b,.kb-b::before,.kb-h img{transition:none}}
 """
 
-# Live section effects: menu/fx.js, one shared file for all menu pages; the number changes with its content, so phones never keep an old copy.
-FX_V = hashlib.md5((ROOT / "menu" / "fx.js").read_bytes()).hexdigest()[:8]
+# Living section pictures (alive/dishes.js, alive/smoke.js), shared by all menu pages; the number changes with their content, so phones never keep an old copy.
+ALIVE_V = hashlib.md5(b"".join((ROOT / "alive" / f).read_bytes() for f in ("smoke.js", "dishes.js"))).hexdigest()[:8]
 COVERS_V = hashlib.md5((ROOT / "mixbook" / "covers.js").read_bytes()).hexdigest()[:8]  # the breathing lion on «2 x Signature Mix»
 BG = {"seminyak": "sem-bar-logo", "kuta": "hall"}  # our own photo of the lounge behind the glass
 
@@ -457,7 +458,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
             f'<input type="search" id="kb-q" placeholder="{esc(ui["find"])}" aria-label="{esc(ui["find"])}" autocomplete="off" enterkeyhint="search"><button type="button" id="kb-qx" aria-label="{esc(ui["clearfind"])}" hidden>×</button></div>'
             f'<p class="kb-none" id="kb-none" hidden>{esc(ui["nofind"])}</p>'
             f'<div class="kb" role="navigation" aria-label="{esc(ui["sections"])}">{"".join(blocks)}</div>'
-            f'<script>{BLOCK_JS}</script><script src="/menu/fx.js?v={FX_V}" defer></script><script src="/mixbook/covers.js?v={COVERS_V}" defer></script>' +
+            f'<script>{BLOCK_JS}</script><script src="/alive/smoke.js?v={ALIVE_V}" defer></script><script src="/alive/dishes.js?v={ALIVE_V}" defer></script><script src="/mixbook/covers.js?v={COVERS_V}" defer></script>' +
             f'<div class="kb-bg" aria-hidden="true"><img src="/photos/{BG[venue]}.webp" alt="" decoding="async" fetchpriority="low"></div>' +
             f'<p class="km-foot">{esc(ui["photos_note"])}</p>'
             + cta_html(lang, venue) + order_ui(lang, venue, order, oui, nyb, nyopts) + footer(lang))

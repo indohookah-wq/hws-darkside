@@ -29,7 +29,7 @@ function upgrade(){need();
  mixes.forEach((m,i)=>{const k=HK[i],t=T.hk[k];paint(m,k);m.dataset.fx=LOOK[k][2];m.dataset.k=k;
   if(!$('.hk-pic',m)){m.insertAdjacentHTML('afterbegin',`<div class="hk-pic"><img src="${pic(k)}" srcset="${pic(k,1)} 375w, ${pic(k)} 750w" sizes="(max-width:1000px) 50vw, 280px" alt="" loading="lazy" width="750" height="840"><span class="hk-time">${svg('<circle cx="10" cy="10" r="9" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M10 10V4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>',20)}<span></span></span></div>`);
    const h=$('h4',m);h.innerHTML=`<button type="button" aria-haspopup="dialog">${h.innerHTML}</button>`;const p=$('.meta',m);p.innerHTML=`<span dir="ltr">${p.innerHTML}</span><span class="hk-read"><span></span><i>→</i></span>`;p.removeAttribute('dir')}
-  if(k==='signature'&&!$('.cvs',m)&&window.hwsLion)hwsLion($('.hk-pic img',m),'card',-2.5);$('.hk-time>span',m).textContent=t.time;$('.hk-read>span',m).textContent=T.ui.read});
+  $('.hk-time>span',m).textContent=t.time;$('.hk-read>span',m).textContent=T.ui.read});
  offs.forEach((o,i)=>{const k=OF[i],t=T.of[k];paint(o,k);o.dataset.k=k;const h=$('h4',o),p=$('p',o);
   if(!$('.hk-ic',o)){o.insertAdjacentHTML('afterbegin',`<span class="hk-ic">${svg(I[k],48)}</span>`);o.insertAdjacentHTML('beforeend','<span class="hk-read"><span></span><i>→</i></span>');h.removeAttribute('data-t');p.removeAttribute('data-t')}
   h.innerHTML=`<button type="button" aria-haspopup="dialog">${t.t}</button>`;p.textContent=t.s;$('.hk-read>span',o).textContent=T.ui.more});

@@ -100,3 +100,5 @@
 .hk-ic svg,.amen svg{stroke:#fff;filter:drop-shadow(0 0 5px rgba(255,255,255,.55))}.hk-ic{box-shadow:inset 0 0 22px -8px #fff}
 .hk-box{border-color:rgba(255,255,255,.7);box-shadow:0 0 60px -14px rgba(255,255,255,.75)}
 .hk-txt .hk-cost{color:#fff;text-shadow:0 0 12px rgba(255,255,255,.5)}.hk-more a,.hk-nav button:hover{color:#fff}
+/* living pictures of the hookah cards (alive/cards.js): the canvas lies exactly over the picture, the picture stays under it */
+.hk-pic .lv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:transform .8s cubic-bezier(.2,.8,.2,1)}.mix:hover .lv,.mix.hot .lv{transform:scale(1.07)}.hk-pic::after{z-index:1}.hk-time{z-index:2}
