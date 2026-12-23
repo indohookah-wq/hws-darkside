@@ -493,7 +493,9 @@ TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian pag
 # No rounding: the total must match the Moka till to the rupiah (Alex, 23.12.2026, checked on three bills: 45K = 51.75K, 50K = 57.5K, 125K = 143.75K).
 # The New Year sets and the deposit already are final amounts: nothing is added to them.
 # The kitchen is a separate till (Alex, 24.12.2026, its receipt: 105K + 7% = 112.35K, + 10% = 123.585K): service 7%, then tax 10% of the price WITH service.
-# It applies in both lounges to every section in KITCHEN_FROM and below it; bar, bar snacks and hookahs keep 5% + 10%.
+# It applies to KITCHEN_FROM and every section after it, only in the lounges listed in KITCHEN_TILL; bar, bar snacks and hookahs keep 5% + 10%.
+# Kuta still bills food in its own Moka, 5% + 10% (Alex, 24.12.2026). When the brothers start there, he will say so: add "kuta" to KITCHEN_TILL and rebuild.
+KITCHEN_TILL = {"seminyak"}
 KITCHEN_FROM = "pizza"  # the first kitchen section in seminyak.json; all sections after it are the kitchen's too, desserts included
 FEES = {  # subtotal, kitchen, service 7%, bar and hookahs, service 5%, tax 10%
     "en": ["Subtotal", "Kitchen", "Service 7%", "Bar & hookahs", "Service 5%", "Tax 10%"],
@@ -525,9 +527,10 @@ const fmt=k=>{const c=Math.round(k*1000),i=Math.floor(c/1000),d=c%1000;return (i
 /* FEES: shown only here and in the WhatsApp order */
 const sum=(ls,c)=>ls.reduce((a,l)=>a+(c===undefined||l.c===c?l.q*l.price:0),0);
 /* two tills: the kitchen adds 7% and then 10% on top of that, our bar 5% + 10% of the menu price */
-const fees=ls=>[[1,1,2,.07,.107],[0,3,4,.05,.1]].map(x=>[sum(ls,x[0]),...x.slice(1)]).filter(x=>x[0]);
+/* V.kt: this lounge has the kitchen's till; without it everything is one bill */
+const fees=ls=>(V.kt?[[1,1,2,.07,.107],[0,3,4,.05,.1]]:[[undefined,0,4,.05,.1]]).map(x=>[sum(ls,x[0]),...x.slice(1)]).filter(x=>x[0]);
 const gross=ls=>Math.round(fees(ls).reduce((a,x)=>a+x[0]*(1+x[3]+x[4]),0)*1000)/1000;
-const feeRows=(ls,f)=>fees(ls).flatMap(([k,h,s,a,b])=>[[f[h],k,1],[f[s],k*a],[f[5],k*b]]);
+const feeRows=(ls,f)=>fees(ls).flatMap(([k,h,s,a,b])=>[[f[h],k,h],[f[s],k*a],[f[5],k*b]]);
 function drawFees(id,ls){const e=$(id);e.innerHTML='';feeRows(ls,U.fees).forEach(([a,n,h])=>{const d=document.createElement('div'),x=document.createElement('span'),y=document.createElement('span');if(h)d.className='h';x.textContent=a;y.dir='ltr';y.textContent=fmt(n);d.append(x,y);e.appendChild(d);});}
 /* strengths of a line: "3" for one hookah, "3-5" for a two-hookah promo, 0 = not chosen */
 function strs(v,n){const p=String(v||0).split('-').map(Number);return Array.from({length:n},(_,i)=>(p.length===1?p[0]:p[i])||0);}
@@ -623,7 +626,7 @@ $('kn-go').onclick=()=>{
 function sm(a){const m=V.team,f=n=>n+'/10, '+m.lv[lvl(n)];if(!a.some(Boolean))return '';
   return a.length===1?' ('+m.str+' '+f(a[0])+')':' ('+m.str+': '+a.map((n,i)=>n?m.nth.replace('{n}',i+1)+' – '+f(n):'').filter(Boolean).join('; ')+')';}
 /* the order for the team, split by till, each with its own FEES */
-function bill(ls,f){const out=[];fees(ls).forEach(([k,h,s,a,b])=>{out.push('*'+f[h].toUpperCase()+'*');ls.filter(l=>l.c===(h===1?1:0)).forEach(l=>out.push(l.q+' × '+l.name+sm(l.s)+' — '+fmt(l.q*l.price)));out.push(f[0]+': '+fmt(k),f[s]+': '+fmt(k*a),f[5]+': '+fmt(k*b),'= '+fmt(Math.round(k*(1+a+b)*1000)/1000),'');});return out;}
+function bill(ls,f){const out=[];fees(ls).forEach(([k,h,s,a,b])=>{if(h)out.push('*'+f[h].toUpperCase()+'*');ls.filter(l=>!h||l.c===(h===1?1:0)).forEach(l=>out.push(l.q+' × '+l.name+sm(l.s)+' — '+fmt(l.q*l.price)));if(!h)out.push('');out.push(f[0]+': '+fmt(k),f[s]+': '+fmt(k*a),f[5]+': '+fmt(k*b));if(h)out.push('= '+fmt(Math.round(k*(1+a+b)*1000)/1000),'');});return out;}
 function msg(){const m=V.team,ls=lines(),tb=st.table==='?'?st.other:st.table;
   const out=[m.hi,m.table+': '+tb,'',...bill(ls,m.fees),'*'+m.total+': '+fmt(gross(ls))+'*'];if(st.name)out.push(m.name+': '+st.name);if(st.note)out.push(m.note+': '+st.note);return out.join('\n');}
 document.addEventListener('click',e=>{const b=e.target.closest('.km-q button');if(!b||b.closest('#km-lines'))return;const k=b.parentElement.dataset.q;if(b.classList.contains('p')){setQ(k,1);return;}const hit=B().items[k]?k:Object.keys(B().items).find(x=>x.startsWith(k+':'));if(hit)setQ(hit,-1);});
@@ -686,7 +689,7 @@ def order_ui(lang, venue, order, oui, nyb, nyopts):
     team["fees"] = FEES["id" if lang == "id" else "en"]
     team["ny"] = dict(NYE_TEAM["id" if lang == "id" else "en"])
     team["ny"]["hi"] = team["ny"]["hi"].format(v=venue.capitalize())
-    v = {"id": venue, "wa": WA[venue], "tables": tables, "team": team, "nyo": nyopts}
+    v = {"id": venue, "kt": int(venue in KITCHEN_TILL), "wa": WA[venue], "tables": tables, "team": team, "nyo": nyopts}
     ex, U = esc, nyb
     nye = (f'<div class="km-sheet ny" id="kn" hidden role="dialog" aria-modal="true" aria-labelledby="kn-h"><div class="km-box">'
            f'<h2 id="kn-h">{ex(U["title"])}<button type="button" id="kn-x" aria-label="{ex(U["close"])}">×</button></h2>'
