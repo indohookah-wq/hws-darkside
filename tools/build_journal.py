@@ -37,43 +37,43 @@ UI = {
                lead="Guides and stories from HWS & Darkside, two shisha lounges in Kuta and Seminyak, Bali. Open every day from 15:00 to 03:00.",
                published="Published", updated="Updated", min="min read", faq="Quick answers",
                book="Book a table", book_text="Message the lounge on WhatsApp. Open every day from 15:00 to 03:00.",
-               home="Main page", all="All articles", faqlink="FAQ", read="Read",
+               home="Main page", all="All articles", faqlink="FAQ", read="Read", more="Read also",
                venue={"kuta": "Kuta", "seminyak": "Seminyak", "both": "Kuta & Seminyak"}),
     "id": dict(journal="Jurnal", h1="Catatan dari pulau",
                lead="Panduan dan cerita dari HWS & Darkside, dua shisha lounge di Kuta dan Seminyak, Bali. Buka setiap hari pukul 15.00–03.00.",
                published="Terbit", updated="Diperbarui", min="menit baca", faq="Jawaban singkat",
                book="Pesan meja", book_text="Kirim pesan ke lounge lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.",
-               home="Halaman utama", all="Semua artikel", faqlink="FAQ", read="Baca",
+               home="Halaman utama", all="Semua artikel", faqlink="FAQ", read="Baca", more="Baca juga",
                venue={"kuta": "Kuta", "seminyak": "Seminyak", "both": "Kuta & Seminyak"}),
     "ru": dict(journal="Журнал", h1="Заметки с острова",
                lead="Гиды и истории от HWS & Darkside, двух кальянных лаунжей на Бали, в Куте и Семиньяке. Открыты каждый день с 15:00 до 03:00.",
                published="Опубликовано", updated="Обновлено", min="мин чтения", faq="Коротко о главном",
                book="Забронировать стол", book_text="Напишите лаунжу в WhatsApp. Открыты каждый день с 15:00 до 03:00.",
-               home="На главную", all="Все статьи", faqlink="Вопросы", read="Читать",
+               home="На главную", all="Все статьи", faqlink="Вопросы", read="Читать", more="Читайте также",
                venue={"kuta": "Кута", "seminyak": "Семиньяк", "both": "Кута и Семиньяк"}),
     "fr": dict(journal="Journal", h1="Notes de l'île",
                lead="Guides et récits de HWS & Darkside, deux lounges à chicha à Kuta et Seminyak, Bali. Ouverts tous les jours de 15 h à 3 h.",
                published="Publié le", updated="Mis à jour le", min="min de lecture", faq="Réponses rapides",
                book="Réserver une table", book_text="Écrivez au lounge sur WhatsApp. Ouvert tous les jours de 15 h à 3 h.",
-               home="Accueil", all="Tous les articles", faqlink="FAQ", read="Lire",
+               home="Accueil", all="Tous les articles", faqlink="FAQ", read="Lire", more="À lire aussi",
                venue={"kuta": "Kuta", "seminyak": "Seminyak", "both": "Kuta et Seminyak"}),
     "zh": dict(journal="手记", h1="来自岛上的手记",
                lead="HWS & Darkside 的指南与故事：巴厘岛库塔和水明漾的两家水烟酒廊，每天 15:00 至凌晨 03:00 营业。",
                published="发布于", updated="更新于", min="分钟阅读", faq="快速问答",
                book="预订座位", book_text="通过 WhatsApp 联系酒廊。每天 15:00 至凌晨 03:00 营业。",
-               home="返回首页", all="全部文章", faqlink="常见问题", read="阅读",
+               home="返回首页", all="全部文章", faqlink="常见问题", read="阅读", more="延伸阅读",
                venue={"kuta": "库塔", "seminyak": "水明漾", "both": "库塔与水明漾"}),
     "ja": dict(journal="ジャーナル", h1="島からのノート",
                lead="バリ島クタとスミニャックにある2軒のシーシャラウンジ、HWS & Darkside のガイドとストーリー。毎日15:00〜翌3:00営業。",
                published="公開日", updated="更新日", min="分で読めます", faq="よくある質問",
                book="席を予約", book_text="WhatsAppでラウンジにご連絡ください。毎日15:00〜翌3:00営業。",
-               home="トップページ", all="記事一覧", faqlink="Q&A", read="読む",
+               home="トップページ", all="記事一覧", faqlink="Q&A", read="読む", more="あわせて読みたい",
                venue={"kuta": "クタ", "seminyak": "スミニャック", "both": "クタ・スミニャック"}),
     "ar": dict(journal="المدونة", h1="ملاحظات من الجزيرة",
                lead="أدلة وقصص من HWS & Darkside، صالتا شيشة في كوتا وسيمينياك في بالي. مفتوحتان يوميًا من 15:00 حتى 03:00.",
                published="نُشر في", updated="حُدّث في", min="دقائق قراءة", faq="إجابات سريعة",
                book="احجز طاولة", book_text="راسل الصالة عبر واتساب. مفتوحة يوميًا من 15:00 حتى 03:00.",
-               home="الصفحة الرئيسية", all="كل المقالات", faqlink="أسئلة", read="اقرأ",
+               home="الصفحة الرئيسية", all="كل المقالات", faqlink="أسئلة", read="اقرأ", more="اقرأ أيضًا",
                venue={"kuta": "كوتا", "seminyak": "سيمينياك", "both": "كوتا وسيمينياك"}),
 }
 
@@ -151,6 +151,13 @@ details p{color:#ddd5e8}
 .card h2{font-size:19px;margin:2px 0 6px}
 .card p{color:var(--muted);font-size:15px;margin:0 0 6px}
 .card small{color:var(--muted)}
+.card h3{font-size:19px;line-height:1.3;margin:2px 0 6px}
+.more{margin-top:40px}
+.about{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;color:var(--muted);font-size:15px}
+.about h2{font-size:18px;margin:0 0 8px;color:var(--text)}
+.about p{margin:0 0 10px}
+.about a{margin-inline-end:14px}
+.more .cards{margin-top:12px}
 @media (max-width:520px){.card{grid-template-columns:1fr}.card img{width:100%;height:160px}}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 18px}
 footer a{color:var(--muted)}
@@ -328,7 +335,7 @@ def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra=""):
 <link rel="canonical" href="{SITE}{canon_path}">
 {alts}
 <meta property="og:type" content="{og_type}">
-<meta property="og:site_name" content="HWS &amp; Darkside Lounge Bar">
+<meta property="og:site_name" content="HWS &amp; Darkside">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{SITE}{canon_path}">
@@ -361,7 +368,60 @@ def reading_minutes(art_en):
     return max(3, round(words / 180))
 
 
-def build_article(a):
+ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "HWS & Darkside Lounge Bar",
+       "alternateName": ["HWS", "HWS Bali", "HWS Darkside"], "url": SITE + "/",
+       "logo": {"@type": "ImageObject", "url": SITE + "/brand/logo-512.png", "width": 512, "height": 512}}
+
+
+# Brand box under every article (Alex, 23.12.2026: we must be found by «HWS»): the name, both addresses, hours.
+ABOUT = {
+    "en": ("About HWS & Darkside", "<b>HWS & Darkside</b> is two shisha and hookah lounges in Bali: HWS & Darkside Kuta on Jl. Pantai Kuta, a short walk from Kuta Beach, and HWS & Darkside Seminyak on Jl. Camplung Tanduk. Darkside tobacco, cocktails and food; open every day from 15:00 to 03:00.", "Menu"),
+    "id": ("Tentang HWS & Darkside", "<b>HWS & Darkside</b> adalah dua lounge shisha di Bali: HWS & Darkside Kuta di Jl. Pantai Kuta, cukup jalan kaki dari Pantai Kuta, dan HWS & Darkside Seminyak di Jl. Camplung Tanduk. Tembakau Darkside, cocktail, dan makanan; buka setiap hari pukul 15.00–03.00.", "Menu"),
+    "ru": ("О HWS & Darkside", "<b>HWS & Darkside</b> — две кальянные на Бали: HWS & Darkside Kuta на Jl. Pantai Kuta, в нескольких минутах пешком от пляжа Кута, и HWS & Darkside Seminyak на Jl. Camplung Tanduk. Табак Darkside, коктейли и кухня; открыты каждый день с 15:00 до 03:00.", "Меню"),
+    "fr": ("À propos de HWS & Darkside", "<b>HWS & Darkside</b>, ce sont deux lounges à chicha à Bali : HWS & Darkside Kuta, Jl. Pantai Kuta, à quelques minutes à pied de la plage de Kuta, et HWS & Darkside Seminyak, Jl. Camplung Tanduk. Tabac Darkside, cocktails et cuisine ; ouverts tous les jours de 15 h à 3 h.", "Menu"),
+    "zh": ("关于 HWS & Darkside", "<b>HWS & Darkside</b> 是巴厘岛的两家水烟酒廊：位于 Jl. Pantai Kuta、步行即可到库塔海滩的 HWS & Darkside Kuta，以及位于 Jl. Camplung Tanduk 的 HWS & Darkside Seminyak。Darkside 烟草、鸡尾酒和餐食；每天 15:00 至凌晨 03:00 营业。", "菜单"),
+    "ja": ("HWS & Darkside について", "<b>HWS & Darkside</b> は、バリ島にある2軒のシーシャラウンジです。クタビーチから歩いてすぐの Jl. Pantai Kuta にある HWS & Darkside Kuta と、Jl. Camplung Tanduk にある HWS & Darkside Seminyak。Darkside のタバコ、カクテル、フード。毎日15:00〜翌3:00営業。", "メニュー"),
+    "ar": ("عن HWS & Darkside", "<b>HWS & Darkside</b> صالتا شيشة في بالي: HWS & Darkside Kuta في Jl. Pantai Kuta على بُعد دقائق سيرًا من شاطئ كوتا، و HWS & Darkside Seminyak في Jl. Camplung Tanduk. تبغ Darkside وكوكتيلات وطعام؛ مفتوحتان يوميًا من ⁦15:00⁩ حتى ⁦03:00⁩.", "القائمة"),
+}
+
+
+def about_html(lang):
+    u = UI[lang]
+    title, text, menu = ABOUT[lang]
+    pre = "" if lang == "en" else f"/{lang}"
+    links = (f'<a href="{home_path(lang)}">{esc(u["home"])}</a>'
+             f'<a href="{pre}/menu/kuta/">{esc(menu)} · {esc(u["venue"]["kuta"])}</a>'
+             f'<a href="{pre}/menu/seminyak/">{esc(menu)} · {esc(u["venue"]["seminyak"])}</a>')
+    text = text.replace("&", "&amp;").replace("<b>HWS &amp; Darkside</b>", "<b>HWS &amp; Darkside</b>")
+    return f'<section class="about"><h2>{esc(title)}</h2><p>{text}</p><p>{links}</p></section>'
+
+
+def related(a, articles, n=3):
+    """Up to n other articles for «Read also»: same lounge (or both) first, newest first."""
+    others = [x for x in articles if x["slug"] != a["slug"]]
+    others.sort(key=lambda x: (x["date"], x["slug"]), reverse=True)
+    def fits(x):
+        return a["venue"] == "both" or x["venue"] in (a["venue"], "both")
+    picked = [x for x in others if fits(x)][:n]
+    picked += [x for x in others if x not in picked][: n - len(picked)]
+    return picked
+
+
+def related_html(lang, a, articles):
+    u = UI[lang]
+    cards = []
+    for x in related(a, articles):
+        art = x["i18n"][lang]
+        pic = x.get("card") or x.get("image")
+        img = f'<img src="/photos/{pic}.webp" alt="" loading="lazy" decoding="async">' if pic else ""
+        cards.append(f'<a class="card" href="{page_path(lang, x["slug"])}">{img}<div><h3>{esc(art["title"])}</h3>'
+                     f'<p>{esc(art["description"])}</p><small>{fmt_date(lang, x["date"])} · {u["venue"][x["venue"]]}</small></div></a>')
+    if not cards:
+        return ""
+    return f'<section class="more"><h2>{esc(u["more"])}</h2><div class="cards">{"".join(cards)}</div></section>'
+
+
+def build_article(a, articles=()):
     slug = a["slug"]
     mins = a.get("minutes") or reading_minutes(a["i18n"]["en"])
     pages = {}
@@ -377,10 +437,18 @@ def build_article(a):
             "datePublished": a["date"], "dateModified": a.get("updated", a["date"]),
             "image": SITE + image, "url": SITE + page_path(lang, slug),
             "mainEntityOfPage": SITE + page_path(lang, slug),
-            "author": {"@type": "Organization", "name": "HWS & Darkside Lounge Bar", "url": SITE + "/"},
-            "publisher": {"@type": "Organization", "name": "HWS & Darkside Lounge Bar", "url": SITE + "/"},
+            "author": ORG, "publisher": ORG,
+            "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "name": "HWS & Darkside", "url": SITE + "/"},
+            "about": [{"@type": "BarOrPub", "@id": f"{SITE}/#{v}",
+                       "name": f"HWS & Darkside Lounge Bar {v.capitalize()}"} for v in venues(a["venue"])],
         }
-        extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
+        crumbs_ld = {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "HWS & Darkside", "item": SITE + home_path(lang)},
+            {"@type": "ListItem", "position": 2, "name": u["journal"], "item": SITE + page_path(lang)},
+            {"@type": "ListItem", "position": 3, "name": art["title"], "item": SITE + page_path(lang, slug)}]}
+        del ld["@context"]
+        graph = {"@context": "https://schema.org", "@graph": [ld, crumbs_ld]}
+        extra = '<script type="application/ld+json">' + json.dumps(graph, ensure_ascii=False) + "</script>"
         if has_rating:
             extra += RATING_JS % (json.dumps(RATING_FALLBACK), FEED)
         h = head(lang, f'{art["title"]} — HWS & Darkside', art["description"], page_path(lang, slug),
@@ -395,8 +463,9 @@ def build_article(a):
         body = render_body(lang, art, has_rating)
         lead = f'<p class="lead">{art["lead"]}</p>' if art.get("lead") else ""
         doc = (h + nav(lang, lambda l: page_path(l, slug)) +
-               f'<p class="crumbs"><a href="{page_path(lang)}">{esc(u["journal"])}</a></p>'
+               f'<p class="crumbs"><a href="{home_path(lang)}">HWS &amp; Darkside</a> › <a href="{page_path(lang)}">{esc(u["journal"])}</a></p>'
                f'<article><h1>{esc(art["title"])}</h1><p class="meta">{meta}</p>{hero}{lead}\n{body}\n</article>\n' +
+               about_html(lang) + "\n" + related_html(lang, a, articles) + "\n" +
                footer(lang))
         pages[lang] = doc
     return pages
@@ -516,7 +585,7 @@ def main():
         return
     written = 0
     for a in articles:
-        for lang, doc in build_article(a).items():
+        for lang, doc in build_article(a, articles).items():
             p = ROOT / page_path(lang, a["slug"]).strip("/") / "index.html"
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(doc, encoding="utf-8")

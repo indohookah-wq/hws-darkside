@@ -14,6 +14,12 @@ Update this file when new monthly data arrives.
 - Seminyak: bar 628, bars 145, shisha 113, кальянная 82, hookah 69, bar seminyak 63, bar near me 46, seminyak bar 44, кальян 40, hookah place 38, бар 37, hookah bar 34, shisha cafe 34, shisha bar 33, shisha seminyak 27, bar di seminyak 25, hiburan malam 23, shisha lounge 18, bar in seminyak 17, bars in seminyak 17.
 - Trends: Russian queries are growing fast (кальянная Seminyak 50 → 82). Chinese 酒吧 and Arabic شيشه appeared for the first time. Generic "shisha" fell, long phrases (hookah bar, shisha cafe, hookah place, shisha lounge) grew.
 
+## Name searches (brand), November 2026
+Alex, 23.12.2026: people must find us by «HWS». Real Google Maps queries:
+- Kuta: «hws & darkside lounge bar kuta» 49, the same name with the address ~133, «hws darkside» 16; under 15 each: hws, hws darkside bali kuta, darkside, darkside bali, darkside shisha, dark side shisha.
+- Seminyak: «hws & darkside lounge bar seminyak» 64, the same name with the address ~134; under 15 each: hws, hws darkside, darkside, darkside bali.
+- In every article and every language: write the name «HWS & Darkside» (plain text, as on the Google cards) once in the lead or the first section and once in an FAQ answer; with the lounge where it fits («HWS & Darkside Kuta», «HWS & Darkside Seminyak»). The short «HWS» alone at most once, in a natural sentence. This does not count towards the 2–4 search phrases.
+
 ## Monthly totals (sum of keyword searches, ~15+ users per keyword)
 | Month | Kuta | Seminyak |
 |---|---|---|

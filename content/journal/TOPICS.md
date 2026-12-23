@@ -20,14 +20,16 @@ New Year 2027 lines (NY): the goal is early table bookings at both lounges. Seat
 12. groups-big-table | Coming with friends: booking a big table for 4+ on Friday and Saturday, group offers from the site. → groups-big-table (2026-12-19)
 13. indian-kitchen-seminyak | Indian food with shisha in Seminyak: the kitchen, pairing spice and mixes. Only dishes listed on the site. (on hold: Alex will confirm the kitchen setup)
 14. loyalty-sixth-hookah | Regulars: stamps and the free sixth hookah, how it works. → loyalty-sixth-hookah (2026-12-22)
-15. laptop-early-evening | Early evening is quiet: working from the lounge after 15:00 before the music gets louder. For digital nomads.
-16. kuta-after-beachwalk | After the beach and Beachwalk mall on Jl. Pantai Kuta: where to sit down in the evening.
-17. shisha-culture-arab-bali | Shisha traditions from the Arab world and how a Bali lounge serves it. For Arabic-speaking guests.
-18. shisha-japan-vs-bali | シーシャ in Tokyo vs Bali: what is different. For Japanese guests.
-19. canggu-to-seminyak-night | From Canggu to Seminyak for the night: getting there and back late. For Russian-speaking guests.
-20. soiree-seminyak | Une soirée à Seminyak: chicha, musique, fin de soirée tranquille. For French guests.
-21. late-night-kuta-3am | Open until 3 AM: what to do in Kuta when most places close.
+15. hws-darkside-bali | Brand (Alex, 23.12.2026: people must find us by «HWS»): who we are. HWS & Darkside, two shisha lounges in Bali, Kuta on Jl. Pantai Kuta and Seminyak on Jl. Camplung Tanduk: what each one is like, Darkside tobacco, the Mixbook made with Darkside Indonesia, hours, how to find us on Google Maps and book. For guests who search «HWS», «HWS Bali», «HWS Darkside». Venue: both. Only site facts; say what the letters HWS stand for only if CLAUDE.md gives it.
+16. darkside-shisha-bali | Darkside tobacco in Bali: what guests get in our bowls, the Mixbook and the Darkside Mix Book 2027 made with Darkside Indonesia, ordering a mix by its number, strength 1–10 chosen by the guest. For guests who search «darkside bali» and «darkside shisha». Venue: both. Never present shisha as healthy or safe.
+17. kuta-vs-seminyak-lounge | Kuta or Seminyak: which of our two lounges fits your evening.
+18. late-night-kuta-3am | Open until 3 AM: what to do in Kuta when most places close.
+19. birthday-at-the-lounge | Celebrating a birthday at the lounge: booking, a big table, what to tell us on WhatsApp.
+20. canggu-to-seminyak-night | From Canggu to Seminyak for the night: getting there and back late. For Russian-speaking guests.
+21. kuta-after-beachwalk | After the beach and Beachwalk mall on Jl. Pantai Kuta: where to sit down in the evening.
 22. shisha-and-tea | Not drinking alcohol? Tea and soft drinks with shisha (only items from the site).
-23. birthday-at-the-lounge | Celebrating a birthday at the lounge: booking, a big table, what to tell us on WhatsApp.
-24. kuta-vs-seminyak-lounge | Kuta or Seminyak: which of our two lounges fits your evening.
-25. shisha-myths | Honest answers: nicotine, smoke, how to keep the session lighter. No health claims beyond facts.
+23. laptop-early-evening | Early evening is quiet: working from the lounge after 15:00 before the music gets louder. For digital nomads.
+24. shisha-culture-arab-bali | Shisha traditions from the Arab world and how a Bali lounge serves it. For Arabic-speaking guests.
+25. shisha-japan-vs-bali | シーシャ in Tokyo vs Bali: what is different. For Japanese guests.
+26. soiree-seminyak | Une soirée à Seminyak: chicha, musique, fin de soirée tranquille. For French guests.
+27. shisha-myths | Honest answers: nicotine, smoke, how to keep the session lighter. No health claims beyond facts.
