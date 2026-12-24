@@ -102,7 +102,9 @@
 .hk-txt .hk-cost{color:#fff;text-shadow:0 0 12px rgba(255,255,255,.5)}.hk-more a,.hk-nav button:hover{color:#fff}
 /* living pictures of the hookah cards (alive/cards.js): the canvas lies exactly over the picture, the picture stays under it */
 .hk-pic .lv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:transform .8s cubic-bezier(.2,.8,.2,1)}.mix:hover .lv,.mix.hot .lv{transform:scale(1.07)}.hk-pic::after{z-index:1}.hk-time{z-index:2}
-/* The hookah cards slide out one after another with a light behind them (Alex, 24.12.2026); home/live.js moves the class «wave» */
-.live .mix{transition:transform .3s,translate .75s cubic-bezier(.3,.7,.25,1),box-shadow .75s ease,border-color .75s ease}
-.live .mix.wave{translate:0 -8px;border-color:rgba(255,255,255,.85);box-shadow:0 0 34px -4px rgba(255,255,255,.62)}
+/* Cards slide out one after another, slowly, with a light behind them (Alex, 24.12.2026): hookahs, offers, evenings, journal; home/live.js moves the class «wave» */
+.wv,.live .mix.wv,.live .offers article.wv{transition:transform .3s,translate 1.3s cubic-bezier(.45,.05,.3,1),box-shadow 1.3s ease,border-color 1.3s ease}
+.wv.wave,.live .mix.wv.wave,.live .offers article.wv.wave{translate:0 -8px}
+.live .mix.wv.wave,.live .offers article.wv.wave,.trio article.wv.wave{border-color:rgba(255,255,255,.85);box-shadow:0 0 34px -4px rgba(255,255,255,.58)}
+.post.wv .pic{transition:transform .6s,box-shadow 1.3s ease}.post.wv.wave .pic{box-shadow:0 0 34px -4px rgba(255,255,255,.58)}
 @media (hover:none),(pointer:coarse){.live .mix:active{transform:none}}
