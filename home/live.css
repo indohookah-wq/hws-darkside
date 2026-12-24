@@ -105,6 +105,6 @@
 /* Cards slide out one after another, slowly, with a light behind them (Alex, 24.12.2026): hookahs, offers, evenings, journal; home/live.js moves the class «wave» */
 .wv,.live .mix.wv,.live .offers article.wv{transition:transform .3s,translate 1.3s cubic-bezier(.45,.05,.3,1),box-shadow 1.3s ease,border-color 1.3s ease}
 .wv.wave,.live .mix.wv.wave,.live .offers article.wv.wave{translate:0 -8px}
-.live .mix.wv.wave,.live .offers article.wv.wave,.trio article.wv.wave{border-color:rgba(255,255,255,.85);box-shadow:0 0 34px -4px rgba(255,255,255,.58)}
+.live .mix.wv.wave,.live .offers article.wv.wave,.trio article.wv.wave,.quotes figure.wv.wave{border-color:rgba(255,255,255,.85);box-shadow:0 0 34px -4px rgba(255,255,255,.58)}
 .post.wv .pic{transition:transform .6s,box-shadow 1.3s ease}.post.wv.wave .pic{box-shadow:0 0 34px -4px rgba(255,255,255,.58)}
 @media (hover:none),(pointer:coarse){.live .mix:active{transform:none}}

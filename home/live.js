@@ -71,7 +71,7 @@ addEventListener('popstate',hash);
 upgrade();hash();
 new MutationObserver(()=>{upgrade();if(cur&&T)show(cur)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 /* a slow wave over the cards on screen, left to right and row by row, a rest, and again; it waits while a card is touched or open */
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches)[['#mixes','.mix'],['#offers','.offers article'],['#everyone','.trio article'],['#journal','.post']].forEach(([q,c])=>{const sec=$(q);if(!sec)return;let hold=0,run=[];const all=()=>$$(c,sec);all().forEach(m=>m.classList.add('wv'));
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)[['#mixes','.mix'],['#offers','.offers article'],['#everyone','.trio article'],['#journal','.post'],['#reviews','.quotes figure']].forEach(([q,c])=>{const sec=$(q);if(!sec)return;let hold=0,run=[];const all=()=>$$(c,sec);all().forEach(m=>m.classList.add('wv'));
  ['pointerdown','pointermove'].forEach(e=>sec.addEventListener(e,x=>{if(e==='pointerdown'||x.pointerType==='mouse'){hold=Date.now()+2500;all().forEach(m=>m.classList.remove('wave'))}},{passive:true}));
  const seen=()=>all().filter(m=>{const r=m.getBoundingClientRect();return r.width&&r.top+r.height*.35<innerHeight&&r.bottom-r.height*.35>70&&!m.classList.contains('rv')});
  (function step(){let next=650;if(document.hidden||cur||Date.now()<hold){run=[]}else{if(!run.length)run=seen();
