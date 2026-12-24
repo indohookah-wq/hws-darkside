@@ -1297,3 +1297,6 @@ window.I18N.hi={
   "लाउंज के अंदर"
 ]
 };
+
+/* Guess 3 flavors as the sixth offer block (Alex, 24.12.2026) */
+(()=>{const X={"en": {"g3.t": "Guess 3 flavors", "g3.s": "Name all three and this hookah is on us"}, "ru": {"g3.t": "Угадай 3 вкуса", "g3.s": "Назовёте все три, и этот кальян за наш счёт"}, "id": {"g3.t": "Tebak 3 rasa", "g3.s": "Tebak ketiganya, shisha ini kami yang traktir"}, "fr": {"g3.t": "Devinez 3 saveurs", "g3.s": "Trouvez les trois, cette chicha est offerte"}, "zh": {"g3.t": "猜中3种口味", "g3.s": "三种全部猜中，这壶水烟我们请"}, "ja": {"g3.t": "3つのフレーバー当て", "g3.s": "3つとも当てれば、そのシーシャは無料"}, "ar": {"g3.t": "خمّن 3 نكهات", "g3.s": "خمّن الثلاث وتكون هذه الشيشة علينا"}, "hi": {"g3.t": "3 फ़्लेवर पहचानें", "g3.s": "तीनों पहचान लें तो यह हुक्का हमारी तरफ़ से"}};for(const l in X)Object.assign(window.I18N[l],X[l])})();
