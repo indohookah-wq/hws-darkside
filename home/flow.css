@@ -118,3 +118,7 @@ main .btn:not(.hot){border-color:rgba(255,255,255,.62);box-shadow:0 0 14px -5px 
 @media (max-width:385px){.top .brand{padding:8px 10px}.top .brand img{width:126px}.top .burger{padding:0 9px;font-size:10.5px}.nav{gap:6px}}
 .nav>a.btn{opacity:1}
 @media (prefers-reduced-motion:reduce){.top .burger::after{animation:none;opacity:.7}}
+/* Buttons that call to act breathe like the menu button (Alex, 24.12.2026): booking, tables, WhatsApp, menus, directions, wishes. Links to read on (articles, reviews, Mixbooks) stay still */
+.btn.hot,.btn[data-kplan],.btn[data-splan],.btn[data-bk],.btn[data-route],.btn[data-kmk],.btn[data-kmenu],.btn[data-nyemenu],.btn[href^="tel:"]{overflow:visible}
+.btn.hot::after,.btn[data-kplan]::after,.btn[data-splan]::after,.btn[data-bk]::after,.btn[data-route]::after,.btn[data-kmk]::after,.btn[data-kmenu]::after,.btn[data-nyemenu]::after,.btn[href^="tel:"]::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 20px 1px rgba(255,255,255,.7),inset 0 0 10px rgba(255,255,255,.24);opacity:.12;animation:mb 2.4s ease-in-out infinite;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.btn::after{animation:none!important;opacity:.6!important}}
