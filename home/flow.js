@@ -9,7 +9,7 @@ const FX={menu:'euro',hookah:'hookah',gift:'deals',table:'cocktails',book:'hooka
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ic]');if(!b)return;b.classList.add('tap');setTimeout(()=>b.classList.remove('tap'),450);
  if(window.hwsFx&&!calm)hwsFx(FX[b.dataset.ic]||'deals',b,.45);});
 /* our own photos behind the ten evenings */
-['arch-m','kuta-company-m','kuta-work-m','ev-coffee-m','kuta-hall-window-m','ev-ps5-m','kuta-tea-m','ev-cocktails-m','sem-hall-screen','sem-bachata-night'].forEach((p,i)=>{const a=$$('.trio article')[i];if(a)a.insertAdjacentHTML('afterbegin',`<img class="bg" src="/photos/${p}.webp" alt="" loading="lazy">`)});
+['arch-m','kuta-company-m','kuta-work-m','ev-coffee-m','kuta-hall-window-m','ev-ps5-m','kuta-tea-m','kuta-cocktail-girls-m','sem-hall-screen','sem-bachata-night'].forEach((p,i)=>{const a=$$('.trio article')[i];if(a)a.insertAdjacentHTML('afterbegin',`<img class="bg" src="/photos/${p}.webp" alt="" loading="lazy">`)});
 /* the header link of the section on screen */
 const links=$$('.nav>a[href^="#"]');
 if('IntersectionObserver'in window){
