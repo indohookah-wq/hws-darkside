@@ -404,7 +404,7 @@ if(!/(^|\.)hws-darkside\.com$/.test(location.hostname))return;
 gtag('js',new Date());gtag('config',I);
 if(!document.querySelector('script[src*="gtag/js?id="]')){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)}})();</script>
 <link rel="stylesheet" href="/home/live.css?v=241a9969">
-<link rel="stylesheet" href="/brand/logo.css?v=5">
+<link rel="stylesheet" href="/brand/logo.css?v=6">
 <link rel="stylesheet" href="/home/flow.css?v=241a9969">
 </head>
 <body>
@@ -853,7 +853,11 @@ addEventListener('scroll',artScroll,{passive:true});
 /* mobile: menu sheet + bottom dock */
 const burger=document.getElementById('burger'),sheet=document.getElementById('sheet'),dock=document.getElementById('dock');
 function closeSheet(){sheet.hidden=true;burger.setAttribute('aria-expanded','false')}
-let openedAt=0;burger.addEventListener('click',()=>{const open=sheet.hidden;sheet.hidden=!open;burger.setAttribute('aria-expanded',String(open));openedAt=scrollY});
+/* the list never reaches below the screen, scrolls inside itself, and a finger on it does not move the page (which would close it) */
+function fitSheet(){if(!sheet.hidden)sheet.style.maxHeight=Math.max(160,innerHeight-sheet.getBoundingClientRect().top-12)+'px'}
+let openedAt=0;burger.addEventListener('click',()=>{const open=sheet.hidden;sheet.hidden=!open;burger.setAttribute('aria-expanded',String(open));openedAt=scrollY;sheet.scrollTop=0;fitSheet();setTimeout(fitSheet,350)});addEventListener('resize',fitSheet);
+let sy=0;sheet.addEventListener('touchstart',e=>{sy=e.touches[0].clientY},{passive:true});
+sheet.addEventListener('touchmove',e=>{const y=e.touches[0].clientY,d=sy-y,max=sheet.scrollHeight-sheet.clientHeight;sy=y;openedAt=scrollY;if(e.cancelable&&(max<=1||(d>0&&sheet.scrollTop>=max-1)||(d<0&&sheet.scrollTop<=0)))e.preventDefault()},{passive:false});
 sheet.addEventListener('click',e=>{if(e.target.closest('a'))closeSheet()});
 addEventListener('scroll',()=>{if(!sheet.hidden&&Math.abs(scrollY-openedAt)>60)closeSheet()},{passive:true});
 function updateDock(){const r=story.getBoundingClientRect();const v=document.getElementById('visit').getBoundingClientRect();

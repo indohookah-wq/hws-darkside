@@ -21,3 +21,5 @@
 a.mb-switch{margin-bottom:14px}
 /* one after another, like on the main page */
 .btns .btn:nth-child(2)::after,.km-book a:nth-child(2)::after,.mb-switch~.mb-switch::after,.mx-v~.mx-v::after{animation-delay:.6s}.btns .btn:nth-child(3)::after,.km-book a:nth-child(3)::after{animation-delay:1.2s}.btns .btn:nth-child(4)::after{animation-delay:1.8s}
+/* the booking button is white neon like the map button, no pink (Alex, 24.12.2026) */
+.btns .btn.wa,.btns .btn.map{background:rgba(8,7,14,.6);border:1px solid rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
