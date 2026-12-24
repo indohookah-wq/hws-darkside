@@ -431,6 +431,7 @@ if(!document.querySelector('script[src*="gtag/js?id="]')){var s=document.createE
     <a href="#offers" data-t="nav.offers">Offers</a>
     <a href="#mixes" data-t="nav.mixes">Mixes</a><a href="/mixbook/" data-mbk data-t="nav.mixbook">Mixbook</a>
     <a href="#reviews" data-t="nav.reviews">Reviews</a>
+    <a href="https://tally.so/r/aOxkA9?src=menu" data-wish data-src="menu" target="_blank" rel="noopener" data-t="nav.wish">Wishes</a>
     <a href="#journal" data-t="nav.journal">Journal</a>
     <a href="#visit" data-t="nav.visit">Visit</a>
     <a href="/faq/" data-faq data-t="nav.faq">FAQ</a>
@@ -728,7 +729,7 @@ if(!document.querySelector('script[src*="gtag/js?id="]')){var s=document.createE
   </div>
 </footer>
 
-<script src="/i18n.js?v=20261224c"></script>
+<script src="/i18n.js?v=20261224d"></script>
 <script src="/articles.js?v=20261224a"></script>
 <script>
 (()=>{
@@ -864,7 +865,7 @@ addEventListener('scroll',updateDock,{passive:true});addEventListener('resize',u
 const WISH={en:'aOxkA9',id:'QorjOA',ru:'LDGVaG',fr:'9N1xo1',zh:'e5AyYE',ja:'WJoQjP',ar:'aOxkaE'};
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-wish]');if(!a)return;
   if(window.hwsTrack)hwsTrack('wish_open',{lang:LANG});
-  const id=a.dataset.wish||WISH.en,go=()=>{try{Tally.openPopup(id,{layout:'modal',width:640,overlay:true,hiddenFields:{src:'site'}});return true}catch(x){return false}};
+  const id=a.dataset.wish||WISH.en,go=()=>{try{Tally.openPopup(id,{layout:'modal',width:640,overlay:true,hiddenFields:{src:a.dataset.src||'site'}});return true}catch(x){return false}};
   if(window.Tally){if(go())e.preventDefault();return}
   e.preventDefault();const s=document.createElement('script');s.src='https://tally.so/widgets/embed.js';s.async=true;
   s.onload=()=>{if(!go())location.href=a.href};s.onerror=()=>{location.href=a.href};document.head.appendChild(s)});
@@ -888,7 +889,7 @@ function setLang(l){if(!I18N[l])l='en';LANG=l;const d=I18N[l];
   document.querySelectorAll('[data-nyewa]').forEach(a=>a.href='https://wa.me/6282274075007?text='+encodeURIComponent((l==='id'?I18N.id:I18N.en)['nye.msg']));
   document.querySelectorAll('[data-nyemenu]').forEach(a=>a.href=(l==='en'?'':'/'+l)+'/menu/seminyak/#nye');
   document.querySelectorAll('[data-bach]').forEach(a=>a.href=(l==='en'||l==='hi'?'':'/'+l)+'/journal/bachata-tuesday-seminyak/');
-  document.querySelectorAll('[data-wish]').forEach(a=>{a.href='https://tally.so/r/'+(WISH[l]||WISH.en)+'?src=site';a.dataset.wish=WISH[l]||WISH.en});
+  document.querySelectorAll('[data-wish]').forEach(a=>{a.href='https://tally.so/r/'+(WISH[l]||WISH.en)+'?src='+(a.dataset.src||'site');a.dataset.wish=WISH[l]||WISH.en});
   document.querySelectorAll('[data-t]').forEach(el=>{const v=T(el.dataset.t);if(typeof v==='string')el.innerHTML=gfill(v)});
   document.querySelectorAll('[data-t-ph]').forEach(el=>el.placeholder=T(el.dataset.tPh));
   document.querySelectorAll('[data-t-alt]').forEach(el=>el.alt=T(el.dataset.tAlt));
