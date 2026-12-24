@@ -193,3 +193,8 @@ footer a[href="#top"]{display:inline-flex;align-items:center;min-height:42px;mar
 /* Cocktails: our own guests above the text (they agreed, Alex 24.12.2026) */
 .trio article:nth-child(8) .bg{height:50%;object-position:60% 0;opacity:1}
 @media (max-width:520px){.trio article:nth-child(8) .bg{height:41%}}
+/* Dancing: the costume party on our Seminyak dance floor */
+.trio article:nth-child(10) .bg{height:78%;object-position:50% 0;opacity:1;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
+@media (min-width:901px){.trio article:nth-child(n+9){min-height:310px}}
+@media (max-width:900px){.trio article:nth-child(10) .bg{height:56%;object-position:27% 0}}
+@media (max-width:520px){.trio article:nth-child(10){min-height:270px}}
