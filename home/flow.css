@@ -170,3 +170,10 @@ footer a[href="#top"]{display:inline-flex;align-items:center;min-height:42px;mar
 .g-two b{font-family:var(--f-serif);font-style:italic;font-weight:400;font-size:clamp(38px,5vw,54px);line-height:1}
 /* The line about Google Maps: white neon like the label above it */
 #visit p[data-t="rt.p"]{color:#fff;text-shadow:0 0 14px rgba(255,255,255,.6)}
+
+/* Ten evenings: four in a row, the two Seminyak ones are wide; two in a row on a phone */
+.trio{grid-template-columns:repeat(4,minmax(0,1fr))}.trio .who{font-size:clamp(22px,2.2vw,30px);overflow-wrap:break-word}.trio p{font-size:15px;line-height:1.45}
+.trio article:nth-child(n+9){grid-column:span 2}
+.trio article:nth-child(4) .bg,.trio article:nth-child(7) .bg,.trio article:nth-child(8) .bg{height:74%;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
+@media (max-width:900px){.trio{grid-template-columns:1fr 1fr}.trio article:nth-child(n+9){grid-column:auto}}
+@media (max-width:520px){.trio{gap:10px}.trio article{padding:14px;min-height:240px}.trio .when{font-size:10px;letter-spacing:.06em}.trio .who{font-size:20px}.trio p{font-size:13.5px;line-height:1.4}}
