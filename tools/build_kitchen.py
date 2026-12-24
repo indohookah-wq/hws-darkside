@@ -12,7 +12,7 @@ Run from the repository root:  python3 tools/build_kitchen.py         (fails on 
 """
 import hashlib, json
 import urllib.parse, re, sys
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -456,7 +456,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                              for g in data["groups"] if g["id"] not in ("offers", "nye")]}
     extra = f"<style>{CSS}{BLOCK_CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra, LANGS)
-    page = (h + nav(lang, pv, LANGS) +
+    page = (h + nav(lang, pv, LANGS) + promo_html(lang, venue, bool(nyopts)) +
             f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
             f'<p class="km-hint">{esc(oui["hint"])}</p>' +
             '<script>document.documentElement.classList.add("kb-js")</script>'
@@ -650,6 +650,62 @@ const ad=location.hash.match(/[#&]add=(\w+)(?::(10|[1-9]))?/);
 if(ad){const id=Object.keys(O).find(k=>O[k].h===ad[1]);history.replaceState(null,'',location.pathname+location.search+'#order');if(id)setQ(id+':0'+(ad[2]?':'+ad[2]:''),1);}
 if(/order/.test(location.hash)&&count())open_();
 })();"""
+
+
+PROMO_CSS = """.kp{position:relative;isolation:isolate;margin:16px 0 8px;border-radius:20px;overflow:hidden;border:1px solid rgba(243,198,107,.6);box-shadow:0 0 30px -10px rgba(243,198,107,.7);background:#0c0912}
+.kp-bg{position:absolute;left:0;right:0;top:0;width:100%;height:250px;object-fit:cover;z-index:-2}
+.kp::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,9,18,.05) 0,rgba(12,9,18,.35) 120px,rgba(12,9,18,.9) 230px,#0c0912 260px)}
+.kp-in{padding:150px 18px 18px}
+.kp-k{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f3c66b}
+.kp-cd{padding:3px 11px;border-radius:999px;border:1px solid rgba(243,198,107,.7);background:rgba(243,198,107,.14);color:#fff;letter-spacing:.03em}
+.kp-t{display:block;margin:8px 0 6px;font-size:24px;line-height:1.2;color:#fff;text-shadow:0 0 18px rgba(255,79,163,.55)}
+.kp-p{margin:0 0 14px;font-size:15px;line-height:1.5;color:#e6def0}
+.kp .kp-b{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;font-size:17px;text-decoration:none}
+@media (min-width:640px){.kp-bg{height:300px}.kp::before{background:linear-gradient(180deg,rgba(12,9,18,.05) 0,rgba(12,9,18,.35) 150px,rgba(12,9,18,.9) 280px,#0c0912 310px)}.kp-in{padding:190px 26px 22px}.kp-t{font-size:28px}}
+"""
+PROMO_JS = r"""(function(){var P=document.getElementById('kp');if(!P)return;var now=Date.now();if(now>=Date.parse(P.dataset.until)){P.remove();return}
+var s=P.querySelector('.kp-sets');if(s&&now>=Date.parse(s.dataset.until))s.remove();
+var C=JSON.parse(P.dataset.cd),r=P.dataset.pl,b=new Date(now+288e5),c=P.dataset.to.split('-'),
+n=Math.max(0,Math.round((Date.UTC(+c[0],c[1]-1,+c[2])-Date.UTC(b.getUTCFullYear(),b.getUTCMonth(),b.getUTCDate()))/864e5)),
+k=n===0?'zero':r==='ru'?(n%10==1&&n%100!=11?'one':n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?'few':'many'):r==='ar'?(n==1?'one':n==2?'two':n<=10?'few':'other'):(r==='en'||r==='fr')&&n==1?'one':'other';
+P.querySelector('.kp-cd').textContent=(C[k]||C.other).replace('{n}',n);
+P.querySelector('.kp-b').addEventListener('click',function(){if(window.hwsTrack)hwsTrack('select_promotion',{promotion_id:P.dataset.id,creative_slot:'menu_top',location_id:P.dataset.venue})});})();"""
+PLURAL = {"ru": "ru", "ar": "ar", "en": "en", "fr": "fr"}
+
+
+def promo_html(lang, venue, has_nye):
+    """The ad slot at the top of the menu (content/kitchen/promo.json, Alex 24.12.2026)."""
+    f = SRC / "promo.json"
+    if not f.exists():
+        return ""
+    now = datetime.now(timezone(timedelta(hours=8)))
+    for p in json.loads(f.read_text(encoding="utf-8"))["promos"]:
+        if venue not in p["venues"] or now >= datetime.fromisoformat(p["until"]):
+            continue
+        if "nye" in p["action"] and not has_nye:
+            continue  # the New Year booking sheet is gone
+        t = p["t"].get(lang) or p["t"]["en"]
+        n = max(0, (date.fromisoformat(p["count_to"]) - now.date()).days) if p.get("count_to") else None
+        cd = ""
+        if n is not None:
+            k = "zero" if n == 0 else ("one" if n == 1 and "one" in t["cd"] else "other")
+            cd = f'<b class="kp-cd">{esc(t["cd"].get(k, t["cd"]["other"]).replace("{n}", str(n)))}</b>'
+        sets = ""
+        if t.get("sets") and (not p.get("sets_until") or now < datetime.fromisoformat(p["sets_until"])):
+            sets = f' <span class="kp-sets" data-until="{esc(p["sets_until"])}">{esc(t["sets"])}</span>'
+        if "nye" in p["action"]:
+            btn = f'<button type="button" class="km-nb kp-b" data-nye="{esc(p["action"]["nye"])}">{esc(t["btn"])}</button>'
+        else:
+            btn = f'<a class="km-nb kp-b" href="{esc(p["action"]["href"])}">{esc(t["btn"])}</a>'
+        photo = p["photo"][venue] if isinstance(p.get("photo"), dict) else p.get("photo")
+        pos = (p.get("photo_pos") or {}).get(venue, "center")
+        bg = f'<img class="kp-bg" src="/photos/{photo}.webp" alt="" decoding="async" fetchpriority="high" style="object-position:{esc(pos)}">' if photo else ""
+        return (f'<aside class="kp" id="kp" data-id="{esc(p["id"])}" data-venue="{venue}" data-until="{esc(p["until"])}" data-to="{esc(p.get("count_to", ""))}"'
+                f' data-pl="{PLURAL.get(lang, "other")}" data-cd="{esc(json.dumps(t.get("cd", {"other": ""}), ensure_ascii=False))}">{bg}'
+                f'<div class="kp-in"><span class="kp-k">{cd}<span>{esc(t["kicker"][venue])}</span></span>'
+                f'<strong class="kp-t">{esc(t["title"][venue])}</strong><p class="kp-p">{esc(t["text"])}{sets}</p>{btn}</div></aside>'
+                f'<style>{PROMO_CSS}</style><script>{PROMO_JS}</script>')
+    return ""
 
 
 def venue_plan(lang, venue):
