@@ -58,3 +58,12 @@ html .km-go:active,html .wa-btn:active{background:rgba(37,211,102,.16)}html .km-
 .waw{display:inline-block;margin-inline:.14em;color:#3df58a;font-weight:800;text-shadow:0 0 8px rgba(37,211,102,.95),0 0 22px rgba(37,211,102,.75);animation:waw 2.4s ease-in-out infinite}
 @keyframes waw{0%,100%{opacity:.62;transform:none}45%{opacity:1;transform:scale(1.045)}}
 @media (prefers-reduced-motion:reduce){.waw{animation:none}}
+/* Back to top on every page (Alex, 25.12.2026), brand/top.js. In the menus on phones it stands on the side of the pictures, so it never covers the + of a dish */
+.totop{position:fixed;z-index:19;bottom:calc(var(--up,16px) + env(safe-area-inset-bottom,0px));inset-inline-start:14px;width:50px;height:50px;padding:0;display:grid;place-items:center;border:1px solid rgba(255,255,255,.62);border-radius:50%;background:rgba(10,8,17,.86);color:#fff;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .35s,transform .35s,visibility .35s,bottom .35s;box-shadow:0 6px 20px rgba(0,0,0,.55),0 0 16px -5px rgba(255,255,255,.7)}
+.totop.on{opacity:1;visibility:visible;transform:none}.totop:active{background:#fff;color:#0b0910}
+.totop svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(255,255,255,.75))}
+.totop::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 20px 1px rgba(255,255,255,.75),inset 0 0 10px rgba(255,255,255,.25);opacity:.12;animation:nb 4.7s ease-in-out infinite;pointer-events:none}
+body:not(:has(.kb)) .totop{inset-inline:auto 14px}
+@media (min-width:900px){html body .totop{inset-inline:auto 22px;width:56px;height:56px}}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}.totop::after{animation:none;opacity:.6}}
+@media print{.totop{display:none}}

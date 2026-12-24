@@ -357,7 +357,7 @@ def head(lang, title, desc, canon_path, alt_fn, og_type, image, extra="", langs=
 <meta name="theme-color" content="#0c0912">
 {GA_HEAD}
 <style>{CSS}</style>
-<link rel="stylesheet" href="/brand/logo.css?v=9">
+<link rel="stylesheet" href="/brand/logo.css?v=10"><script src="/brand/top.js?v=1" defer></script>
 {extra}
 </head>
 <body>
