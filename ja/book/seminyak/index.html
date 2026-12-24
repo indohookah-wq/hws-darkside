@@ -408,7 +408,6 @@
     }
   
     .topnav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
-    .topnav .back{color:var(--text-muted);text-decoration:none;font-size:14px;font-weight:600;padding:8px 0}
     .langs{display:flex;flex-wrap:wrap;gap:4px}
     .langs a{color:var(--text-muted);text-decoration:none;font-size:12px;font-weight:700;padding:6px 8px;border:1px solid var(--border-subtle);border-radius:8px}
     .langs a.on{color:#fff;border-color:var(--neon-cyan)}
@@ -433,7 +432,13 @@
     .floor-svg.sem .table-group.selected .bar-stroke { stroke: #fbcfe8; stroke-width: 4.2; }
     .floor-svg.sem .table-group:focus-visible .zone-rect, .floor-svg.sem .table-group:focus-visible .bar-stroke { stroke: #ffffff; }
     .brand-badge img{width:28px;height:auto;display:block}
-  </style>
+      /* white neon links, one after another (Alex, 24.12.2026); the keyframes «nb» are in brand/logo.css */
+    .topnav .back,.topnav .venue-link,.foot a{position:relative;display:inline-flex;align-items:center;min-height:42px;padding:8px 16px;border:1px solid rgba(255,255,255,.62);border-radius:999px;background:rgba(8,7,14,.6);color:#fff;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
+    .topnav .back::after,.foot a::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 20px 1px rgba(255,255,255,.75),inset 0 0 10px rgba(255,255,255,.25);opacity:.12;animation:nb 4.7s ease-in-out infinite;pointer-events:none}
+    .topnav .venue-link::after,.foot a:nth-child(2)::after{animation-delay:.6s}
+    @media (max-width:400px){.topnav .back,.topnav .venue-link,.foot a{padding:8px 12px;font-size:13px}}
+    @media (prefers-reduced-motion:reduce){.topnav .back::after,.foot a::after{animation:none;opacity:.6}}
+</style>
 <link rel="stylesheet" href="/brand/logo.css?v=5">
 <script>/* Google Analytics 4 (Alex, 19.12.2026): runs only on hws-darkside.com; hwsTrack(name, params) sends an event */
 (function(){var I='G-P05WQGTK9D';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
