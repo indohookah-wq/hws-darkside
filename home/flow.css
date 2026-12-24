@@ -182,10 +182,10 @@ footer a[href="#top"]{display:inline-flex;align-items:center;min-height:42px;mar
 /* Friends: a full table in Kuta, small on purpose (480 px) so guests' faces stay tiny; never put it on the site larger */
 .trio article:nth-child(2) .bg{height:56%;object-position:50% 0;opacity:1;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
 @media (max-width:520px){.trio article:nth-child(2){min-height:296px}.trio article:nth-child(2) .bg{height:41%}}
-/* Work: hands and the laptop above the text, no face */
-.trio article:nth-child(3) .bg{height:50%;object-position:62% 0;opacity:1;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
-@media (min-width:901px){.trio article:nth-child(3){min-height:330px}}
-@media (max-width:520px){.trio article:nth-child(3){min-height:320px}.trio article:nth-child(3) .bg{height:44%}}
+/* Work: our own guest at the laptop, above the text (he agreed, Alex 24.12.2026) */
+.trio article:nth-child(3) .bg{height:52%;object-position:45% 0;opacity:1;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
+@media (min-width:901px){.trio article:nth-child(3){min-height:385px}}
+@media (max-width:520px){.trio article:nth-child(3){min-height:340px}.trio article:nth-child(3) .bg{height:42%}}
 /* Tea: our own tea board above the text */
 .trio article:nth-child(7) .bg{height:56%;object-position:30% 0;opacity:1}
 @media (max-width:520px){.trio article:nth-child(7){min-height:300px}.trio article:nth-child(7) .bg{height:46%}}
