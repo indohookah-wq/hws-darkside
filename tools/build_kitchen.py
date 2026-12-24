@@ -287,6 +287,11 @@ r.addEventListener('click',e=>{const b=e.target.closest('[data-pr]');if(!b)retur
 })();"""
 
 
+def waw(t):
+    """An escaped button text with the word WhatsApp in its own span: it is green and beats (brand/logo.css, .waw)."""
+    return "<span>" + re.sub(r"(WhatsApp|واتساب)", r'<b class="waw">\1</b>', t) + "</span>"
+
+
 def promo_html(lang, venue, groups):
     d = json.loads((SRC / "promo.json").read_text(encoding="utf-8"))
     by, out = {x["id"]: x for x in d["slides"]}, []
@@ -737,7 +742,7 @@ def order_ui(lang, venue, order, oui, nyb, nyopts):
            f'<div class="km-f"><label for="kn-note">{ex(U["note"])}</label><input id="kn-note" maxlength="200" placeholder="{ex(U["notePh"])}"></div>'
            f'<h3>{ex(U["pay"])}</h3><div class="kn-c" id="kn-pay"><button type="button" data-pay="t">{ex(U["payT"])}</button><button type="button" data-pay="c">{ex(U["payC"])}</button></div>'
            f'<div class="km-fee" id="kn-fee"></div><div class="km-tot"><span>{ex(U["total"])}</span><span id="kn-total" dir="ltr"></span></div><p class="kn-hint" id="kn-ex"></p>'
-           f'<p class="km-err" id="kn-err" role="alert" hidden></p><button type="button" class="km-go" id="kn-go">{ex(U["send"])}</button><p class="kn-hint">{ex(U["after"])}</p></div></div>')
+           f'<p class="km-err" id="kn-err" role="alert" hidden></p><button type="button" class="km-go" id="kn-go">{waw(ex(U["send"]))}</button><p class="kn-hint">{ex(U["after"])}</p></div></div>')
     js = (ORDER_JS.replace("__NW__", NYE_WA).replace("__O__", json.dumps(order, ensure_ascii=False))
           .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "view", "add", "less", "hall", "terrace", "other", "pick", "strength", "levels", "nth")} | {"fees": FEES[lang]}, ensure_ascii=False))
           .replace("__V__", json.dumps(v, ensure_ascii=False))).replace("</", "<\\/")
@@ -750,7 +755,7 @@ def order_ui(lang, venue, order, oui, nyb, nyopts):
             f'<p class="km-err" id="km-err" hidden>{esc(oui["needTable"])}</p>'
             f'<div class="km-f"><label for="km-name">{esc(oui["name"])}</label><input id="km-name" maxlength="60" autocomplete="name"></div>'
             f'<div class="km-f"><label for="km-note">{esc(oui["note"])}</label><input id="km-note" maxlength="160" placeholder="{esc(oui["notePh"])}"></div>'
-            f'<button type="button" class="km-go" id="km-go">{esc(oui["send"])}</button>'
+            f'<button type="button" class="km-go" id="km-go">{waw(esc(oui["send"]))}</button>'
             f'<p class="km-ok" id="km-ok" hidden>{esc(oui["sent"])}</p>'
             f'<div class="km-sec"><button type="button" id="km-more">{esc(oui["more"])}</button><button type="button" id="km-clear">{esc(oui["clear"])}</button></div>'
             f'</div></div>{picker}<script>{js}</script>')

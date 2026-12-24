@@ -409,6 +409,11 @@ def extra_list(lang, book):
             f'<ul class="mixes">{items}</ul>')
 
 
+def waw(t):
+    """An escaped button text with the word WhatsApp in its own span: it is green and beats (brand/logo.css, .waw)."""
+    return "<span>" + re.sub(r"(WhatsApp|واتساب)", r'<b class="waw">\1</b>', t) + "</span>"
+
+
 def mix_order_ui(lang):
     """Bottom bar with the basket count, the «which lounge» chooser and the script that adds a mix to the menu basket."""
     o = MIXO[lang]
@@ -493,7 +498,7 @@ def pred_modal(lang):
     return (f'<div class="pc-ov" id="pcOv" hidden role="dialog" aria-modal="true" aria-label="{esc(u["lbl"])}">'
             f'<div class="pc-wrap"><div class="pc-in"><div class="pc-f"><img src="/mixbook/ds27/card-front.webp" width="630" height="880" alt="Happy New Year 2027 · Prediction card"></div>'
             f'<div class="pc-b"></div></div></div><p class="pc-tap">{esc(u["tap"])}</p>'
-            f'<div class="pc-act"><a class="wa" href="#" target="_blank" rel="noopener">{esc(u["send"])}</a>'
+            f'<div class="pc-act"><a class="wa" href="#" target="_blank" rel="noopener">{waw(esc(u["send"]))}</a>'
             f'<button type="button" class="pc-x">{esc(u["close"])}</button></div><p class="pc-hint">{esc(u["hint"])}</p></div>'
             f'{tpl}<script type="application/json" id="pcData">{json.dumps(data, ensure_ascii=False)}</script>'
             f'<script>{PC.MODAL_JS}</script>')

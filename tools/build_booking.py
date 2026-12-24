@@ -6,6 +6,7 @@ made multilingual) and content/booking/<venue>.json (texts in 7 languages, table
 The page speaks the guest's language; the WhatsApp message to the team is English
 (Indonesian on the Indonesian page). Run: python3 tools/build_booking.py
 """
+import re
 import html, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -122,6 +123,11 @@ def main():
     sitemap(paths)
 
 
+def waw(t):
+    """An escaped button text with the word WhatsApp in its own span: it is green and beats (brand/logo.css, .waw)."""
+    return "<span>" + re.sub(r"(WhatsApp|واتساب)", r'<b class="waw">\1</b>', t) + "</span>"
+
+
 def build(venue):
     data = json.load(open(os.path.join(ROOT, f"content/booking/{venue}.json"), encoding="utf-8"))
     tpl = open(os.path.join(ROOT, f"tools/booking/{venue}.tpl.html"), encoding="utf-8").read()
@@ -146,6 +152,7 @@ def build(venue):
         fill.update({"lang": lang, "dir": "rtl" if lang == "ar" else "ltr", "canonical": SITE + url(lang, path), "hreflang": hreflang,
                      "langs": langs, "home": url(lang, "/"), "menuUrl": url(lang, f"/menu/{venue}/"), "kutaUrl": url(lang, "/book/kuta/"), "semUrl": url(lang, "/book/seminyak/"),
                      "times": times, "script": script})
+        fill["btn"] = waw(fill["btn"])
         out = tpl
         for k, v in fill.items():
             out = out.replace("{{" + k + "}}", v)

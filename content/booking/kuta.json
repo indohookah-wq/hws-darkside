@@ -435,14 +435,14 @@
    "hi": "जैसे 2 हुक्के, जन्मदिन"
   },
   "btn": {
-   "en": "📲 Book this table on WhatsApp",
-   "id": "📲 Pesan meja ini lewat WhatsApp",
-   "ru": "📲 Забронировать стол в WhatsApp",
-   "fr": "📲 Réserver cette table sur WhatsApp",
-   "zh": "📲 通过 WhatsApp 预订此桌",
-   "ja": "📲 WhatsAppでこの席を予約",
-   "ar": "📲 احجز هذه الطاولة عبر واتساب",
-   "hi": "📲 यह मेज़ WhatsApp पर बुक करें"
+   "en": "Book this table on WhatsApp",
+   "id": "Pesan meja ini lewat WhatsApp",
+   "ru": "Забронировать стол в WhatsApp",
+   "fr": "Réserver cette table sur WhatsApp",
+   "zh": "通过 WhatsApp 预订此桌",
+   "ja": "WhatsAppでこの席を予約",
+   "ar": "احجز هذه الطاولة عبر واتساب",
+   "hi": "यह मेज़ WhatsApp पर बुक करें"
   },
   "prevT": {
    "en": "Your message to the team",
