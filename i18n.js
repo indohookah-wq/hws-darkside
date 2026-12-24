@@ -1315,3 +1315,6 @@ window.I18N.hi={
 
 /* «Come as you are» in the menu list (Alex, 24.12.2026) */
 (()=>{const X={"en": "Come as you are", "id": "Datang apa adanya", "ru": "Приходите как есть", "fr": "Venez comme vous êtes", "zh": "随心而来", "ja": "ありのままで", "ar": "تعال كما أنت", "hi": "जैसे हैं, वैसे आइए"};for(const l in X)window.I18N[l]['nav.every']=X[l]})();
+
+/* The menu list calls the section by its own title (Alex could not find it under «Mixes», 24.12.2026) */
+(()=>{const X={"en": "Hookah menu", "id": "Menu shisha", "ru": "Кальянное меню", "fr": "Carte des chichas", "zh": "水烟菜单", "ja": "シーシャメニュー", "ar": "قائمة الشيشة", "hi": "हुक्का मेन्यू"};for(const l in X)window.I18N[l]['nav.mixes']=X[l]})();
