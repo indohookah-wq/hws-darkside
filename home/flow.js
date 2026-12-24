@@ -20,8 +20,8 @@ if('IntersectionObserver'in window){
   $$('section.band .kicker,section.band h3.title,section.band .intro,.tue,.place-hero,.place-pair figure,.trio article,.offers article,.hk-bars,.mix,.quotes figure,.post,.facts div,.bkc').forEach(b=>{if(b.getBoundingClientRect().top<innerHeight)return;const i=[...b.parentNode.children].indexOf(b);if(b.matches('.place-pair figure,.trio article,.offers article,.mix,.quotes figure,.post'))b.style.setProperty('--dl',i%4*.08+'s');b.classList.add('rv');up.observe(b)});
  }}
 })();
-/* Kuta slideshow: swipe, arrows, turns every 5 s while on screen; stops for 12 s after a touch. Endless both ways (Alex, 25.12.2026): the photos stand three times in a row and the guest is brought back to the middle set, unseen, when the ribbon rests */
-(()=>{const S=document.getElementById('kshow');if(!S)return;const T=S.querySelector('.ks-track'),F=[...T.children],D=[...S.querySelectorAll('.ks-d i')],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* The photo ribbons of both lounges (#kshow, #sshow): swipe, arrows, turns every 5 s while on screen; stops for 12 s after a touch. Endless both ways (Alex, 25.12.2026): the photos stand three times in a row and the guest is brought back to the middle set, unseen, when the ribbon rests */
+document.querySelectorAll('.kshow').forEach(S=>{const T=S.querySelector('.ks-track'),F=[...T.children],D=[...S.querySelectorAll('.ks-d i')],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const N=F.length,copy=()=>F.map(f=>{const c=f.cloneNode(true);c.setAttribute('aria-hidden','true');return c});T.prepend(...copy());T.append(...copy());
 const A=[...T.children],wd=()=>F[0].getBoundingClientRect().width||1,pos=()=>Math.round(T.scrollLeft/wd()),put=p=>T.scrollTo({left:p*wd(),behavior:'instant'});
 let n=-1,seen=false,hold=0,touch=false,rest=0;
@@ -34,4 +34,4 @@ T.addEventListener('scroll',mark,{passive:true});['pointerdown','touchstart','ke
 S.querySelector('.ks-p').addEventListener('click',()=>{wait();go(-1)});S.querySelector('.ks-n').addEventListener('click',()=>{wait();go(1)});
 let W=innerWidth;addEventListener('resize',()=>{if(innerWidth!==W){W=innerWidth;put(Math.max(0,n)+N)}});
 new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen){const k=n;n=-1;mark();if(k<0)hold=Date.now()}},{threshold:.4}).observe(S);
-mark();if(!calm)setInterval(()=>{if(seen&&!document.hidden&&Date.now()>hold)go(1)},5000)})();
+mark();if(!calm)setInterval(()=>{if(seen&&!document.hidden&&Date.now()>hold)go(1)},5000)});

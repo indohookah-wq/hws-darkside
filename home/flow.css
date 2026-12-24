@@ -213,3 +213,7 @@ footer a[href="#top"]{display:inline-flex;align-items:center;min-height:42px;mar
 @media (max-width:760px){.g-two span{box-shadow:0 0 14px -9px rgba(255,255,255,.8)}
 .quotes figure{box-shadow:0 0 16px -12px rgba(255,255,255,.8)}
 html .wv.wave{box-shadow:0 0 16px -5px rgba(255,255,255,.42)!important}}
+/* one photo ribbon per lounge, no photos below it (Alex, 25.12.2026); phones get a squarer window, so tall photos stay whole enough */
+@media (max-width:760px){.place-hero.kshow{aspect-ratio:1/1.12}}
+.kshow figure.tall img{object-position:50% 58%}
+.kshow img[src*="sem-sign"]{object-position:50% 14%!important}.kshow img[src*="sem-fountain"]{object-position:50% 34%!important}.kshow img[src*="kuta-hall-neon"]{object-position:50% 40%!important}
