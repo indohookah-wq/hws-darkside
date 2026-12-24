@@ -720,7 +720,7 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://hws-darkside.com/hi/menu/kuta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/menu/kuta/"/>
   </url>
-  <url><loc>https://hws-darkside.com/journal/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hws-darkside.com/journal/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/"/>
@@ -730,7 +730,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/"/>
   </url>
-  <url><loc>https://hws-darkside.com/id/journal/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hws-darkside.com/id/journal/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/"/>
@@ -740,7 +740,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/"/>
   </url>
-  <url><loc>https://hws-darkside.com/ru/journal/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hws-darkside.com/ru/journal/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/"/>
@@ -750,7 +750,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/"/>
   </url>
-  <url><loc>https://hws-darkside.com/fr/journal/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hws-darkside.com/fr/journal/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/"/>
@@ -760,7 +760,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/"/>
   </url>
-  <url><loc>https://hws-darkside.com/zh/journal/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hws-darkside.com/zh/journal/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/"/>
@@ -770,7 +770,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/"/>
   </url>
-  <url><loc>https://hws-darkside.com/ja/journal/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hws-darkside.com/ja/journal/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/"/>
@@ -780,7 +780,7 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/"/>
   </url>
-  <url><loc>https://hws-darkside.com/ar/journal/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hws-darkside.com/ar/journal/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/"/>
@@ -789,6 +789,76 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/journal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/"/>
+  </url>
+  <url><loc>https://hws-darkside.com/journal/hws-darkside-bali/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+  </url>
+  <url><loc>https://hws-darkside.com/id/journal/hws-darkside-bali/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+  </url>
+  <url><loc>https://hws-darkside.com/ru/journal/hws-darkside-bali/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+  </url>
+  <url><loc>https://hws-darkside.com/fr/journal/hws-darkside-bali/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+  </url>
+  <url><loc>https://hws-darkside.com/zh/journal/hws-darkside-bali/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+  </url>
+  <url><loc>https://hws-darkside.com/ja/journal/hws-darkside-bali/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+  </url>
+  <url><loc>https://hws-darkside.com/ar/journal/hws-darkside-bali/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hws-darkside.com/id/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hws-darkside.com/ru/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hws-darkside.com/fr/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hws-darkside.com/zh/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hws-darkside.com/ja/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hws-darkside.com/ar/journal/hws-darkside-bali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hws-darkside.com/journal/hws-darkside-bali/"/>
   </url>
   <url><loc>https://hws-darkside.com/journal/new-year-last-tables/</loc><lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hws-darkside.com/journal/new-year-last-tables/"/>
