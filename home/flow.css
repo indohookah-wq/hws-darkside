@@ -19,14 +19,11 @@
 .btn{position:relative;overflow:hidden;transition:background .25s,color .25s,border-color .25s,box-shadow .25s,transform .2s}
 .btn:active,.btn.tap{transform:scale(.96)}
 .btn[data-ic]:hover::before,.btn.tap::before{transform:scale(1.2) rotate(-8deg)}
-.btn.hot{background:linear-gradient(100deg,#ff7a2b,#ffab5c);border-color:transparent;box-shadow:0 0 24px -6px rgba(255,138,61,.75)}
-.btn.hot:hover{background:linear-gradient(100deg,#ff8f45,#ffc182);border-color:transparent;box-shadow:0 0 34px -4px rgba(255,138,61,.95)}
-.btn.hot::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.55) 50%,transparent 60%);transform:translateX(-110%);animation:sweep 5s ease-in-out infinite;pointer-events:none}
 @keyframes sweep{0%,62%{transform:translateX(-110%)}88%,100%{transform:translateX(110%)}}
 main .btn:not(.hot){background:rgba(8,7,14,.6);border-color:var(--k,var(--sand));color:#fff}
 main .btn:not(.hot)::before{background:var(--k,currentColor)}
 main .btn:not(.hot):hover,main .btn:not(.hot).tap{background:rgba(255,255,255,.1);box-shadow:0 0 26px -6px var(--k,#fff)}
-.dock .btn::before,.dock .btn.hot::after{display:none}
+.dock .btn::before{display:none}
 #mixes p .btn{margin:0 4px 10px 0}
 /* burger menu: the big list on clear glass, like the lounge menu (no coloured lines: Alex) */
 .top.solid{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
@@ -36,7 +33,7 @@ main .btn:not(.hot):hover,main .btn:not(.hot).tap{background:rgba(255,255,255,.1
 .sheet a:hover,.sheet a:active{background:rgba(255,255,255,.1)}
 .sheet a[href*="instagram.com"]{grid-column:auto;font:600 13px/1.4 var(--f-body)!important;white-space:nowrap;padding-block:15px 13px!important;padding-inline:22px 0!important;border-bottom:0!important}.sheet a[href*="instagram.com"]:last-child{padding-inline-start:8px!important}
 @media (max-height:700px){.sheet a{padding-block:9px!important;font-size:18px!important}}
-.burger{border-color:rgba(255,138,61,.7)!important;box-shadow:0 0 18px -6px rgba(255,138,61,.9)}
+
 /* links of the wide header */
 .nav>a:not(.btn){position:relative;padding:8px 0}.nav>a:not(.btn)::after{content:"";position:absolute;inset:auto 0 2px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--ember),#d77bff);transform:scaleX(0);transition:transform .3s}
 .nav>a:not(.btn):hover::after,.nav>a.here::after{transform:none}.nav>a.here{opacity:1}
@@ -85,7 +82,7 @@ section.band>.wrap>.kicker:first-child::before,.visit>div:first-child>.kicker::b
 .copy.hero p{margin-top:clamp(12px,2.6vh,26px)}
 @media (max-height:820px){.copy.hero .cue{margin-top:16px}.copy.hero .cue span{height:26px}}
 @media (max-height:560px){.copy.hero .cue{display:none}.mark .lockup{width:min(74%,100vh)}}
-/* one colour instead of many: white neon on outlined buttons, section labels and the three evenings (Alex, 23.12.2026); orange stays only on the main buttons and headings */
+/* one colour instead of many: white neon on outlined buttons, section labels and the three evenings (Alex, 23.12.2026); since 24.12.2026 the buttons are white too, orange stays on headings */
 [data-ic]{--k:#fff}
 main .btn:not(.hot){border-color:rgba(255,255,255,.62);box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
 #nye,#lounge,#seminyak,#everyone,#offers,#mixes,#reviews,#journal,#visit,.trio article:nth-child(n){--c:#fff}
@@ -107,3 +104,17 @@ main .btn:not(.hot){border-color:rgba(255,255,255,.62);box-shadow:0 0 14px -5px 
 .ks-d i{width:18px;height:3px;border-radius:3px;background:rgba(255,255,255,.38)}.ks-d i.on{background:#fff;box-shadow:0 0 10px #fff}
 @media (max-width:560px){.ks-b{width:44px;height:44px;margin-top:-22px;background:rgba(8,7,18,.38)}.ks-p{left:8px}.ks-n{right:8px}}
 @media (prefers-reduced-motion:reduce){.kshow figure.on img{animation:none}}
+/* All buttons in one style: dark with a thin white neon frame, no orange (Alex, 24.12.2026) */
+.btn.hot,.btn.hot:hover{background:rgba(8,7,14,.6);border-color:rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
+.btn.hot:hover,.btn.hot.tap{background:rgba(255,255,255,.1);box-shadow:0 0 26px -6px #fff}
+.dock .btn.hot{background:var(--ink-2)}
+/* The menu button: a pill with the word, white neon that breathes */
+.top .burger{position:relative;flex-direction:row;align-items:center;gap:10px;width:auto;height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.75);background:rgba(8,7,14,.6);color:#fff;font:600 13px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.top .burger::after{content:"";position:absolute;inset:-1px;border-radius:999px;box-shadow:0 0 20px 1px rgba(255,255,255,.75),inset 0 0 10px rgba(255,255,255,.28);opacity:.2;animation:mb 2.4s ease-in-out infinite;pointer-events:none}
+.top .burger[aria-expanded=true]::after{animation:none;opacity:.8}
+.mb-l{display:flex;flex-direction:column;gap:6px;width:18px}.top .burger i{width:100%;background:#fff}
+@keyframes mb{50%{opacity:1}}
+@media (max-width:480px){.top .burger{height:42px;padding:0 11px;gap:7px;font-size:11px;letter-spacing:.04em}.mb-l{width:14px}}
+@media (max-width:385px){.top .brand{padding:8px 10px}.top .brand img{width:126px}.top .burger{padding:0 9px;font-size:10.5px}.nav{gap:6px}}
+.nav>a.btn{opacity:1}
+@media (prefers-reduced-motion:reduce){.top .burger::after{animation:none;opacity:.7}}
