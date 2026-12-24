@@ -23,3 +23,26 @@ a.mb-switch{margin-bottom:14px}
 .btns .btn:nth-child(2)::after,.km-book a:nth-child(2)::after,.mb-switch~.mb-switch::after,.mx-v~.mx-v::after{animation-delay:.6s}.btns .btn:nth-child(3)::after,.km-book a:nth-child(3)::after{animation-delay:1.2s}.btns .btn:nth-child(4)::after{animation-delay:1.8s}
 /* the booking button is white neon like the map button, no pink (Alex, 24.12.2026) */
 .btns .btn.wa,.btns .btn.map{background:rgba(8,7,14,.6);border:1px solid rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
+/* Small details in one colour, white with a soft glow: plus signs, arrows, links, frames, numbers (Alex, 24.12.2026). The titles keep their gradient; WhatsApp stays green */
+html:root{--pink:#fff;--cyan:#fff;--violet:rgba(255,255,255,.55)}
+html h1{background-image:linear-gradient(90deg,#ff4fa3,#9b6bff)}
+html summary::after{color:#fff;text-shadow:0 0 10px rgba(255,255,255,.9),0 0 3px rgba(255,255,255,.7)}
+html details[open]{border-color:rgba(255,255,255,.6);box-shadow:0 0 18px -8px rgba(255,255,255,.7)}
+html .cta{box-shadow:0 0 26px -14px rgba(255,255,255,.8)}
+html dl.facts dd{overflow-wrap:anywhere}
+html .km-q button{border-color:rgba(255,255,255,.62)}html .km-q button.p{background:rgba(8,7,14,.6);border-color:rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}html .km-q button.p:active{background:#fff;color:#0b0910}
+html .km-str button.on{background:#fff;color:#0b0910;box-shadow:0 0 16px -3px #fff}
+html .km-tsel,html .km-tabs button.on{background:rgba(8,7,14,.6);border-color:rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
+html .km-mixlink,html .mx-chef{color:#fff;text-shadow:0 0 10px rgba(255,255,255,.55)}
+html .kb-chips button.on{border-color:#fff;background:rgba(255,255,255,.14)}
+html .kb .kb-b,html .kb-b{--c:#fff!important;--d:rgba(255,255,255,.35)!important}
+html .kb::before,html .kb::after{border-color:#fff}
+html .kb-find input:focus{border-color:#fff;box-shadow:0 0 18px -4px #fff}
+html .mr-tabs [aria-pressed=true]{background:#fff;color:#0b0910}html .mr-i .ad{background:rgba(8,7,14,.6);border-color:rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.62)}
+html .n{color:#fff!important;text-shadow:0 0 10px rgba(255,255,255,.55)}
+html .pred-btn{background:rgba(8,7,14,.6)!important;border-color:rgba(255,255,255,.62)!important;color:#fff!important;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
+html #kn .km-box{border-color:rgba(255,255,255,.6)}html #kn .kn-v{color:#fff}html #kn .kn-v .hx{color:#fff}html #kn button:not(.km-go):not(.p){border-color:rgba(255,255,255,.62)}
+html .langs a.on{border-color:#fff!important;box-shadow:0 0 12px -3px #fff}
+html .brand-badge{border-color:rgba(255,255,255,.55)!important;box-shadow:0 0 14px -4px #fff!important}
+html .hours-pill{color:#fff!important;border-color:rgba(255,255,255,.55)!important;background:rgba(8,7,14,.6)!important}
+html dl.facts div:has(a[href*="instagram.com"]){grid-column:span 2}
