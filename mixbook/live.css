@@ -35,3 +35,4 @@
 .mr header{grid-area:h;min-height:58px}.mr .mr-x{top:7px}.mr-tabs{grid-area:t}.mr-w{grid-area:w;margin:8px}.mr-l{grid-area:l}.mr-tabs button{padding:9px 13px;font-size:14px}
 .mbr:not([hidden])~.mx-bar{left:51.500%;right:20px;max-width:none}.mbr:not([hidden])~.mx-toast{left:75%}[dir=rtl] .mbr:not([hidden])~.mx-bar{right:51.500%;left:20px}[dir=rtl] .mbr:not([hidden])~.mx-toast{left:25%}}
 .mr h2:focus-visible{outline:0}
+@media (min-width:640px) and (max-width:760px) and (max-height:760px){.mbr:not([hidden])~.mx-bar .mx-go,.mbr:not([hidden])~.mx-bar .mx-chg{font-size:13.500px;gap:6px;padding-inline:8px}}

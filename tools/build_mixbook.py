@@ -417,7 +417,7 @@ def mix_order_ui(lang):
             "menu": {v: f"{pre}/menu/{v}/" for v in ("kuta", "seminyak")}, "vn": {v: o[v] for v in ("kuta", "seminyak")}}
     js = MIX_JS.replace("__MX__", json.dumps(data, ensure_ascii=False)).replace("</", "<\\/")
     return (f'<div class="mx-bar" id="mx-bar" hidden><a class="mx-go" id="mx-go" href="#"><span class="c" dir="ltr"></span>'
-            f'<span>{esc(o["open"])} {"←" if lang == "ar" else "→"}</span></a><button type="button" class="mx-chg" id="mx-chg">{esc(o["change"])}</button></div>'
+            f'<span>{esc(o["open"])} {"←" if lang == "ar" else "→"}</span></a><button type="button" class="mx-chg" id="mx-chg" aria-label="{esc(o["change"])}" title="{esc(o["change"])}"></button></div>'
             f'<div class="mx-toast" id="mx-toast" hidden role="status">✓ {esc(o["added"])}</div>'
             f'<div class="mx-where" id="mx-where" hidden role="dialog" aria-modal="true" aria-labelledby="mx-wh"><div class="mx-box">'
             f'<button type="button" class="mx-x" id="mx-wx" aria-label="×">×</button><h3 id="mx-wh">{esc(o["where"])}</h3>'
@@ -433,12 +433,15 @@ MIX_CSS = """
 .mx-row .pred-btn{margin:0}
 .mx-add{border-radius:999px;padding:9px 18px;background:rgba(8,7,14,.6);border:1px solid rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6);font-weight:700;font-size:15px;cursor:pointer}
 .mx-add:active{transform:scale(.97)}
-.mx-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;gap:8px;max-width:560px;margin:0 auto}
-.mx-go{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 16px;border-radius:16px;background:#22c55e;color:#04120a;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.5)}
-.mx-go span{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}.mx-go .c{font-size:14px;font-weight:700}
-.mx-chg{flex:none;width:92px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);padding:0 8px;font-size:12px;line-height:1.25;cursor:pointer}
+/* one slim neon pill: how many, open the order, which lounge (tap changes it); no green here (Alex, 24.12.2026) */
+.mx-bar{position:fixed;left:12px;right:12px;bottom:14px;z-index:40;display:flex;align-items:stretch;width:fit-content;max-width:calc(100vw - 24px);min-height:52px;margin:0 auto;border-radius:999px;background:rgba(10,8,17,.96);border:1px solid rgba(255,255,255,.62);color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.6),0 0 18px -5px rgba(255,255,255,.6)}
+.mx-bar .mx-go{position:static;display:flex;align-items:center;gap:10px;min-width:0;padding:0 18px 0 12px;color:#fff;font-weight:700;font-size:16px;white-space:nowrap;text-decoration:none}.mx-bar .mx-go::after{--nb:255,255,255;border-radius:999px}
+.mx-go .c{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 7px;border-radius:999px;background:#fff;color:#0b0910;font-weight:800;font-size:15px;line-height:1}
+.mx-chg{position:relative;z-index:1;flex:none;margin:9px 0;padding:0 18px 0 16px;border:0;border-inline-start:1px solid rgba(255,255,255,.3);background:none;color:#fff;font:inherit;font-weight:600;font-size:15px;white-space:nowrap;cursor:pointer}.mx-chg::after{content:" ▾";opacity:.75}
+[dir=rtl] .mx-bar .mx-go{padding:0 12px 0 18px}[dir=rtl] .mx-chg{padding:0 16px 0 18px}
+@media (max-width:360px){.mx-bar .mx-go{font-size:15px;gap:8px;padding-inline-end:12px}.mx-chg{padding-inline:12px 14px;font-size:14px}}
 body.mx-has-bar{padding-bottom:84px}
-.mx-toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);z-index:41;background:#111;border:1px solid #22c55e;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;white-space:nowrap}
+.mx-toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);z-index:41;background:rgba(10,8,17,.96);border:1px solid rgba(255,255,255,.62);box-shadow:0 0 18px -5px rgba(255,255,255,.6);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;white-space:nowrap}
 .mx-where{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;padding:20px}
 .mx-where[hidden],.mx-bar[hidden],.mx-toast[hidden]{display:none}
 .mx-box{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;width:min(100%,360px);display:grid;gap:10px}
@@ -455,7 +458,7 @@ function read(v){let st={items:{},table:'',other:'',name:'',note:'',t:Date.now()
   try{const x=JSON.parse(localStorage.getItem('hws-order-'+v)||'null');if(x&&x.items&&Date.now()-x.t<6*3600e3)st=Object.assign(st,x)}catch(e){}return st}
 function bar(){const v=gv(),b=$('mx-bar');let n=0;if(v){const s=read(v);n=Object.values(s.items).reduce((a,q)=>a+(+q||0),0)}
   b.hidden=!n;document.body.classList.toggle('mx-has-bar',!!n);if(!n)return;
-  b.querySelector('.c').textContent='🛒 '+n+' · '+MX.vn[v];$('mx-go').href=MX.menu[v]+'#order'}
+  b.querySelector('.c').textContent=n;$('mx-chg').textContent=MX.vn[v];$('mx-go').href=MX.menu[v]+'#order'}
 function toast(){const t=$('mx-toast');t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>{t.hidden=true},1700)}
 function add(k,v){const s=read(v),key=k+':0',it=MX.items[k];if(!it)return;s.items[key]=(s.items[key]||0)+1;s.t=Date.now();
   try{localStorage.setItem('hws-order-'+v,JSON.stringify(s));localStorage.setItem(VK,v)}catch(e){}
