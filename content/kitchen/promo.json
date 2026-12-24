@@ -1,0 +1,172 @@
+{
+ "_about": "Banner at the very top of both menu pages (Alex, 24.12.2026: every guest scans the table QR and opens the menu, so the top of the menu is our strongest ad slot). The first promo whose venue list has the page's venue and whose 'until' has not passed is shown; the page script hides it once 'until' passes, and 'sets_until' hides the sets line. action.nye opens the New Year booking sheet with that option; action.href is a plain link. Texts in all 8 menu languages. Show Alex a preview with the exact picture before a new promo goes live.",
+ "promos": [
+  {
+   "id": "nye-2026",
+   "venues": [
+    "kuta",
+    "seminyak"
+   ],
+   "until": "2027-01-01T03:00:00+08:00",
+   "sets_until": "2026-12-30T00:00:00+08:00",
+   "count_to": "2026-12-31",
+   "action": {
+    "nye": "deposit"
+   },
+   "photo": {
+    "kuta": "kuta-facade-night",
+    "seminyak": "sem-bachata-night"
+   },
+   "t": {
+    "en": {
+     "kicker": {
+      "kuta": "New Year's Eve · 31.12 · Kuta",
+      "seminyak": "New Year party · 31.12 · Seminyak"
+     },
+     "title": {
+      "kuta": "Only a few tables in Kuta",
+      "seminyak": "Music and dancing on New Year's Eve"
+     },
+     "text": "Book your table now: deposit from 300K, spent on your order that night.",
+     "sets": "New Year sets for 2, 4 and 8: order by 29.12.",
+     "btn": "Book a table for 31.12",
+     "cd": {
+      "zero": "Tonight",
+      "one": "1 day left",
+      "other": "{n} days left"
+     }
+    },
+    "id": {
+     "kicker": {
+      "kuta": "Malam Tahun Baru · 31.12 · Kuta",
+      "seminyak": "Pesta Tahun Baru · 31.12 · Seminyak"
+     },
+     "title": {
+      "kuta": "Meja di Kuta terbatas",
+      "seminyak": "Musik dan dansa di malam Tahun Baru"
+     },
+     "text": "Pesan meja sekarang: deposit mulai 300K, dipakai untuk pesananmu malam itu.",
+     "sets": "Paket Tahun Baru untuk 2, 4 dan 8 orang: pesan sampai 29.12.",
+     "btn": "Pesan meja untuk 31.12",
+     "cd": {
+      "zero": "Malam ini",
+      "other": "{n} hari lagi"
+     }
+    },
+    "ru": {
+     "kicker": {
+      "kuta": "Новогодняя ночь · 31.12 · Кута",
+      "seminyak": "Новогодняя вечеринка · 31.12 · Семиньяк"
+     },
+     "title": {
+      "kuta": "В Куте столов мало",
+      "seminyak": "Музыка и танцы в новогоднюю ночь"
+     },
+     "text": "Бронируйте стол сейчас: депозит от 300K, он идёт в счёт заказа в эту ночь.",
+     "sets": "Новогодние сеты на 2, 4 и 8 гостей: заказ до 29.12.",
+     "btn": "Забронировать стол на 31.12",
+     "cd": {
+      "zero": "Сегодня",
+      "one": "Остался {n} день",
+      "few": "Осталось {n} дня",
+      "many": "Осталось {n} дней",
+      "other": "Осталось {n} дней"
+     }
+    },
+    "fr": {
+     "kicker": {
+      "kuta": "Réveillon · 31.12 · Kuta",
+      "seminyak": "Fête du Nouvel An · 31.12 · Seminyak"
+     },
+     "title": {
+      "kuta": "Peu de tables à Kuta",
+      "seminyak": "Musique et danse pour le réveillon"
+     },
+     "text": "Réservez votre table maintenant : acompte dès 300K, déduit de votre commande le soir même.",
+     "sets": "Formules du réveillon pour 2, 4 et 8 : à commander jusqu'au 29.12.",
+     "btn": "Réserver une table pour le 31.12",
+     "cd": {
+      "zero": "Ce soir",
+      "one": "Plus qu'un jour",
+      "other": "Plus que {n} jours"
+     }
+    },
+    "zh": {
+     "kicker": {
+      "kuta": "跨年夜 · 12.31 · 库塔",
+      "seminyak": "跨年派对 · 12.31 · 水明漾"
+     },
+     "title": {
+      "kuta": "库塔店桌位不多",
+      "seminyak": "跨年夜，音乐与舞蹈"
+     },
+     "text": "现在就订座：订金 300K 起，当晚全额抵扣消费。",
+     "sets": "2人、4人、8人跨年套餐：预订截止 12.29。",
+     "btn": "预订 12.31 的座位",
+     "cd": {
+      "zero": "就在今晚",
+      "other": "还有 {n} 天"
+     }
+    },
+    "ja": {
+     "kicker": {
+      "kuta": "大晦日 · 12.31 · クタ",
+      "seminyak": "ニューイヤーパーティー · 12.31 · スミニャック"
+     },
+     "title": {
+      "kuta": "クタ店は席数が少なめです",
+      "seminyak": "大晦日は音楽とダンスで"
+     },
+     "text": "今すぐ席を予約：デポジットは300Kから、当夜のご注文に充当されます。",
+     "sets": "2名・4名・8名のニューイヤーセットは12.29までご予約受付。",
+     "btn": "12.31の席を予約",
+     "cd": {
+      "zero": "今夜",
+      "other": "あと{n}日"
+     }
+    },
+    "ar": {
+     "kicker": {
+      "kuta": "ليلة رأس السنة · 31.12 · كوتا",
+      "seminyak": "حفلة رأس السنة · 31.12 · سيمينياك"
+     },
+     "title": {
+      "kuta": "الطاولات في كوتا قليلة",
+      "seminyak": "موسيقى ورقص ليلة رأس السنة"
+     },
+     "text": "احجز طاولتك الآن: عربون من 300K يُحتسب من طلبك في تلك الليلة.",
+     "sets": "باقات رأس السنة لـ 2 و4 و8 أشخاص: اطلبها حتى 29.12.",
+     "btn": "احجز طاولة ليلة 31.12",
+     "cd": {
+      "zero": "الليلة",
+      "one": "باقٍ يوم واحد",
+      "two": "باقٍ يومان",
+      "few": "باقٍ {n} أيام",
+      "other": "باقٍ {n} يومًا"
+     }
+    },
+    "hi": {
+     "kicker": {
+      "kuta": "न्यू ईयर ईव · 31.12 · कुटा",
+      "seminyak": "न्यू ईयर पार्टी · 31.12 · सेमिन्याक"
+     },
+     "title": {
+      "kuta": "कुटा में मेज़ें कम हैं",
+      "seminyak": "नए साल की रात संगीत और डांस"
+     },
+     "text": "अभी अपनी मेज़ बुक करें: डिपॉज़िट 300K से, जो उसी रात आपके ऑर्डर में जुड़ जाता है।",
+     "sets": "2, 4 और 8 लोगों के न्यू ईयर सेट: 29.12 तक ऑर्डर करें।",
+     "btn": "31.12 के लिए मेज़ बुक करें",
+     "cd": {
+      "zero": "आज रात",
+      "other": "{n} दिन बाकी"
+     }
+    }
+   },
+   "photo_pos": {
+    "kuta": "center 30%",
+    "seminyak": "center 64%"
+   }
+  }
+ ]
+}

@@ -12,7 +12,7 @@ Run from the repository root:  python3 tools/build_kitchen.py         (fails on 
 """
 import hashlib, json
 import urllib.parse, re, sys
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -75,17 +75,20 @@ CSS = """
 .km-nb{min-height:46px;padding:11px 22px;border-radius:999px;background:rgba(8,7,14,.6);border:1px solid rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6);font-family:inherit;font-weight:700;font-size:16px;cursor:pointer}.km-nb:hover,.km-nb:active{background:rgba(255,255,255,.12)}
 .km-nb:active{transform:scale(.97)}
 .km-cart .v{white-space:nowrap}
-.km-sheet.ny{z-index:29}#kn .km-box{border-color:rgba(243,198,107,.6)}#kn h3{margin:22px 0 10px;font-size:16px;letter-spacing:0;text-transform:none;color:var(--text);border:0;padding:0}
-.kn-v{margin:-4px 0 0;color:#f3c66b;font-weight:600;font-size:15px}
+.km-sheet.ny{z-index:29}#kn .km-box{border-color:rgba(255,255,255,.55);box-shadow:0 0 28px -8px rgba(255,255,255,.45)}#kn h3{margin:22px 0 10px;font-size:16px;letter-spacing:0;text-transform:none;color:var(--text);border:0;padding:0}
+.kn-v{margin:-4px 0 0;color:#ece6f5;font-weight:600;font-size:15px}
 .kn-o{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
 .kn-o button,.kn-c button{min-height:54px;padding:9px 8px;border:1px solid var(--line);border-radius:14px;background:transparent;color:var(--text);font-family:inherit;font-weight:700;font-size:15px;line-height:1.25;cursor:pointer}
 .kn-o button{grid-column:span 2}.kn-o button:nth-child(n+4){grid-column:span 3}
-.kn-o small{display:block;margin-top:3px;font-size:13px;font-weight:600;color:#f3c66b}
-.kn-o .on,.kn-c .on{border-color:#f3c66b;background:rgba(243,198,107,.16);box-shadow:0 0 0 1px #f3c66b}
+.kn-o small{display:block;margin-top:3px;font-size:13px;font-weight:600;color:rgba(255,255,255,.72)}
+.kn-o button,.kn-c button{border-color:rgba(255,255,255,.3)}.kn-o .on,.kn-c .on{border-color:#fff;background:rgba(255,255,255,.1);box-shadow:0 0 0 1px #fff,0 0 18px -3px rgba(255,255,255,.75)}
 .kn-c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#kn-pay{grid-template-columns:1fr 1fr}
-.kn-g{display:inline-flex;align-items:center;gap:18px}.kn-g button{width:50px;height:50px;border-radius:50%;border:1px solid #f3c66b;background:transparent;color:var(--text);font-size:24px;line-height:1;cursor:pointer}.kn-g button:disabled{opacity:.3}.kn-g b{min-width:34px;text-align:center;font-size:26px}
-.kn-hint{margin:8px 0 0;font-size:14px;line-height:1.5;color:#cbc2da}.kn-hint:empty{display:none}#kn-dt{margin:-4px 0 10px}#kn-ds{margin:8px 0 12px;color:#f3c66b}
-#kn-str .km-str{padding:5px 0}#kn select{min-height:50px}#kn .km-go{min-height:54px}#kn [hidden]{display:none}
+.kn-g{display:inline-flex;align-items:center;gap:18px}.kn-g button{width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.75);box-shadow:0 0 12px -4px rgba(255,255,255,.7);background:transparent;color:var(--text);font-size:24px;line-height:1;cursor:pointer}.kn-g button:disabled{opacity:.3}.kn-g b{min-width:34px;text-align:center;font-size:26px}
+.kn-hint{margin:8px 0 0;font-size:14px;line-height:1.5;color:#cbc2da}.kn-hint:empty{display:none}#kn-dt{margin:-4px 0 10px}#kn-ds{margin:8px 0 12px;color:#fff}
+#kn-str .km-str{padding:5px 0}#kn select{min-height:50px}#kn .km-go{--nb:255,255,255;min-height:54px;border-radius:999px;background:rgba(8,7,14,.6);border:1px solid rgba(255,255,255,.75);color:#fff;box-shadow:0 0 16px -5px rgba(255,255,255,.7)}
+#kn .km-tsel{border-color:rgba(255,255,255,.75);background:rgba(8,7,14,.6);color:#fff;box-shadow:0 0 14px -4px rgba(255,255,255,.65)}
+@keyframes knw{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}30%{box-shadow:0 0 0 1px rgba(255,255,255,.95),0 0 24px 3px rgba(255,255,255,.6)}}
+#kn.wave .kw{animation:knw .95s ease-out;animation-delay:calc(var(--i)*120ms)}@media (prefers-reduced-motion:reduce){#kn.wave .kw{animation:none}}#kn [hidden]{display:none}
 .km-str{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;font-size:14px;color:var(--muted)}
 .km-str .n{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;flex:1 1 100%}@media (max-width:559px){.km-str .n{grid-template-columns:repeat(5,minmax(0,1fr))}}.km-str button{width:100%;height:44px;border:1px solid var(--line);border-radius:11px;background:transparent;color:var(--text);font:700 16px/1 inherit;font-family:inherit;cursor:pointer}
 .km-str button.on{background:linear-gradient(135deg,#22d3ee,#c04dff);border-color:transparent;color:#0b0910}
@@ -456,7 +459,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                              for g in data["groups"] if g["id"] not in ("offers", "nye")]}
     extra = f"<style>{CSS}{BLOCK_CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra, LANGS)
-    page = (h + nav(lang, pv, LANGS) +
+    page = (h + nav(lang, pv, LANGS) + promo_html(lang, venue, bool(nyopts)) +
             f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
             f'<p class="km-hint">{esc(oui["hint"])}</p>' +
             '<script>document.documentElement.classList.add("kb-js")</script>'
@@ -591,8 +594,11 @@ const SET={set2:[2,2,1,1250],set4:[4,4,2,2400],set8:[8,30,4,4590]},LIM=300;  // 
 const isSet=()=>!!SET[ny.opt],nyTot=()=>isSet()?SET[ny.opt][3]+(ny.opt==='set8'?Math.max(0,ny.g-8)*575:0):ny.opt==='deposit'?ny.dep:gross(lines());
 const foodK=()=>lines().reduce((a,l)=>a+(l.f?l.q*l.price:0),0);
 function openNye(o){nm=true;if(o&&o!==ny.opt)setOpt(o);$('kn').hidden=false;document.body.style.overflow='hidden';$('kn-err').hidden=true;
-  $('kn-time').value=ny.time;$('kn-name').value=ny.name;$('kn-note').value=ny.note;$('kn-da').value=[500,1000,2000,3000].includes(ny.dep)?'':ny.dep;render();if(o)$('kn').querySelector('.km-box').scrollTop=0;}
-function closeNye(stay){$('kn').hidden=true;document.body.style.overflow='';if(!stay)nm=false;render();}
+  $('kn-time').value=ny.time;$('kn-name').value=ny.name;$('kn-note').value=ny.note;$('kn-da').value=[500,1000,2000,3000].includes(ny.dep)?'':ny.dep;render();if(o)$('kn').querySelector('.km-box').scrollTop=0;knWave();}
+/* white neon wave (Alex, 24.12.2026): the buttons light up one by one, top to bottom, until the guest touches the sheet */
+let knT=0;function knWave(){clearTimeout(knT);const k=$('kn');if(k.hidden||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const els=[...k.querySelectorAll('.km-box button:not(#kn-x),.km-box select,.km-box input')].filter(e=>e.offsetParent);els.forEach((e,i)=>{e.classList.add('kw');e.style.setProperty('--i',i);});k.classList.remove('wave');void k.offsetWidth;k.classList.add('wave');knT=setTimeout(knWave,els.length*120+2600);}
+function knStop(){clearTimeout(knT);}
+function closeNye(stay){knStop();$('kn').classList.remove('wave');$('kn').hidden=true;document.body.style.overflow='';if(!stay)nm=false;render();}
 function setOpt(o){ny.opt=o;if(SET[o]){ny.g=SET[o][0];ny.str=ny.str.slice(0,SET[o][2]);}save();}
 function renderNye(){
   const o=$('kn-o');o.innerHTML='';V.nyo.forEach(([k,n,p])=>{const b=document.createElement('button');b.type='button';b.className=k===ny.opt?'on':'';b.setAttribute('aria-pressed',String(k===ny.opt));b.textContent=n;if(p){const s=document.createElement('small');s.dir='ltr';s.textContent=p;b.appendChild(s);}b.onclick=()=>{setOpt(k);$('kn-err').hidden=true;render();};o.appendChild(b);});
@@ -611,7 +617,7 @@ function nyeMsg(){const m=V.team.ny,t=V.team,ls=lines(),out=[m.hi,'',m.opt+': '+
   out.push('',m.tot+': '+fmt(nyTot()),m.pay+': '+(ny.pay==='c'?m.pc:m.pt),t.name+': '+ny.name);if(ny.note)out.push(t.note+': '+ny.note);out.push('',m.bye);return out.join('\n');}
 function nyeErr(x,id){const e=$('kn-err');e.textContent=x;e.hidden=false;const f=$(id);f.scrollIntoView({block:'center'});if(f.focus)f.focus({preventScroll:true});}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-nye]');if(b)openNye(b.dataset.nye);});
-$('kn-x').onclick=()=>closeNye();$('kn').addEventListener('click',e=>{if(e.target.id==='kn')closeNye();});
+$('kn-x').onclick=()=>closeNye();['pointerdown','keydown'].forEach(t=>$('kn').addEventListener(t,knStop));$('kn').addEventListener('click',e=>{if(e.target.id==='kn')closeNye();});
 $('kn-m').onclick=()=>{ny.g=Math.max(1,ny.g-1);save();renderNye();};$('kn-p').onclick=()=>{ny.g++;save();renderNye();};
 $('kn-da').addEventListener('input',e=>{const n=parseInt(e.target.value.replace(/\D/g,''),10);ny.dep=n?(n>=100000?Math.round(n/1000):n):0;save();renderNye();});
 $('kn-time').onchange=e=>{ny.time=e.target.value;save();};['name','note'].forEach(f=>$('kn-'+f).addEventListener('input',e=>{ny[f]=e.target.value.trim();save();}));
@@ -650,6 +656,62 @@ const ad=location.hash.match(/[#&]add=(\w+)(?::(10|[1-9]))?/);
 if(ad){const id=Object.keys(O).find(k=>O[k].h===ad[1]);history.replaceState(null,'',location.pathname+location.search+'#order');if(id)setQ(id+':0'+(ad[2]?':'+ad[2]:''),1);}
 if(/order/.test(location.hash)&&count())open_();
 })();"""
+
+
+PROMO_CSS = """.kp{position:relative;isolation:isolate;margin:16px 0 8px;border-radius:20px;overflow:hidden;border:1px solid rgba(243,198,107,.6);box-shadow:0 0 30px -10px rgba(243,198,107,.7);background:#0c0912}
+.kp-bg{position:absolute;left:0;right:0;top:0;width:100%;height:250px;object-fit:cover;z-index:-2}
+.kp::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,9,18,.05) 0,rgba(12,9,18,.35) 120px,rgba(12,9,18,.9) 230px,#0c0912 260px)}
+.kp-in{padding:150px 18px 18px}
+.kp-k{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f3c66b}
+.kp-cd{padding:3px 11px;border-radius:999px;border:1px solid rgba(243,198,107,.7);background:rgba(243,198,107,.14);color:#fff;letter-spacing:.03em}
+.kp-t{display:block;margin:8px 0 6px;font-size:24px;line-height:1.2;color:#fff;text-shadow:0 0 18px rgba(255,79,163,.55)}
+.kp-p{margin:0 0 14px;font-size:15px;line-height:1.5;color:#e6def0}
+.kp .kp-b{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;font-size:17px;text-decoration:none}
+@media (min-width:640px){.kp-bg{height:300px}.kp::before{background:linear-gradient(180deg,rgba(12,9,18,.05) 0,rgba(12,9,18,.35) 150px,rgba(12,9,18,.9) 280px,#0c0912 310px)}.kp-in{padding:190px 26px 22px}.kp-t{font-size:28px}}
+"""
+PROMO_JS = r"""(function(){var P=document.getElementById('kp');if(!P)return;var now=Date.now();if(now>=Date.parse(P.dataset.until)){P.remove();return}
+var s=P.querySelector('.kp-sets');if(s&&now>=Date.parse(s.dataset.until))s.remove();
+var C=JSON.parse(P.dataset.cd),r=P.dataset.pl,b=new Date(now+288e5),c=P.dataset.to.split('-'),
+n=Math.max(0,Math.round((Date.UTC(+c[0],c[1]-1,+c[2])-Date.UTC(b.getUTCFullYear(),b.getUTCMonth(),b.getUTCDate()))/864e5)),
+k=n===0?'zero':r==='ru'?(n%10==1&&n%100!=11?'one':n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?'few':'many'):r==='ar'?(n==1?'one':n==2?'two':n<=10?'few':'other'):(r==='en'||r==='fr')&&n==1?'one':'other';
+P.querySelector('.kp-cd').textContent=(C[k]||C.other).replace('{n}',n);
+P.querySelector('.kp-b').addEventListener('click',function(){if(window.hwsTrack)hwsTrack('select_promotion',{promotion_id:P.dataset.id,creative_slot:'menu_top',location_id:P.dataset.venue})});})();"""
+PLURAL = {"ru": "ru", "ar": "ar", "en": "en", "fr": "fr"}
+
+
+def promo_html(lang, venue, has_nye):
+    """The ad slot at the top of the menu (content/kitchen/promo.json, Alex 24.12.2026)."""
+    f = SRC / "promo.json"
+    if not f.exists():
+        return ""
+    now = datetime.now(timezone(timedelta(hours=8)))
+    for p in json.loads(f.read_text(encoding="utf-8"))["promos"]:
+        if venue not in p["venues"] or now >= datetime.fromisoformat(p["until"]):
+            continue
+        if "nye" in p["action"] and not has_nye:
+            continue  # the New Year booking sheet is gone
+        t = p["t"].get(lang) or p["t"]["en"]
+        n = max(0, (date.fromisoformat(p["count_to"]) - now.date()).days) if p.get("count_to") else None
+        cd = ""
+        if n is not None:
+            k = "zero" if n == 0 else ("one" if n == 1 and "one" in t["cd"] else "other")
+            cd = f'<b class="kp-cd">{esc(t["cd"].get(k, t["cd"]["other"]).replace("{n}", str(n)))}</b>'
+        sets = ""
+        if t.get("sets") and (not p.get("sets_until") or now < datetime.fromisoformat(p["sets_until"])):
+            sets = f' <span class="kp-sets" data-until="{esc(p["sets_until"])}">{esc(t["sets"])}</span>'
+        if "nye" in p["action"]:
+            btn = f'<button type="button" class="km-nb kp-b" data-nye="{esc(p["action"]["nye"])}">{esc(t["btn"])}</button>'
+        else:
+            btn = f'<a class="km-nb kp-b" href="{esc(p["action"]["href"])}">{esc(t["btn"])}</a>'
+        photo = p["photo"][venue] if isinstance(p.get("photo"), dict) else p.get("photo")
+        pos = (p.get("photo_pos") or {}).get(venue, "center")
+        bg = f'<img class="kp-bg" src="/photos/{photo}.webp" alt="" decoding="async" fetchpriority="high" style="object-position:{esc(pos)}">' if photo else ""
+        return (f'<aside class="kp" id="kp" data-id="{esc(p["id"])}" data-venue="{venue}" data-until="{esc(p["until"])}" data-to="{esc(p.get("count_to", ""))}"'
+                f' data-pl="{PLURAL.get(lang, "other")}" data-cd="{esc(json.dumps(t.get("cd", {"other": ""}), ensure_ascii=False))}">{bg}'
+                f'<div class="kp-in"><span class="kp-k">{cd}<span>{esc(t["kicker"][venue])}</span></span>'
+                f'<strong class="kp-t">{esc(t["title"][venue])}</strong><p class="kp-p">{esc(t["text"])}{sets}</p>{btn}</div></aside>'
+                f'<style>{PROMO_CSS}</style><script>{PROMO_JS}</script>')
+    return ""
 
 
 def venue_plan(lang, venue):
