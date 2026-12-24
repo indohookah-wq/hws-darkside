@@ -172,6 +172,7 @@ BLOCK_CSS = """
 .kb-body .km-g{margin:26px 0 0;scroll-margin-top:118px}
 .kb-body .km-g:first-of-type{margin-top:14px}
 .kb-body .km-g>h2{font-size:17px}
+.pr-hint{margin:16px 0 0}
 .kb-b.single .km-g>h2{display:none}
 .kb-b.single .kb-body .km-g:first-of-type{margin-top:4px}
 .kb-close{display:block;width:100%;margin:18px 0 0;padding:11px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-family:inherit;font-size:15px;cursor:pointer}
@@ -206,26 +207,36 @@ BLOCK_CSS = """
 .wrap>.lead,.km-hint,.km-foot,.top,footer{text-shadow:0 1px 5px rgba(0,0,0,.95),0 0 16px rgba(0,0,0,.7)}
 .wrap>.lead{color:#fff}.km-hint,.km-foot,.top a,footer,footer a{color:#e2dbee}
 .km-switch,.cta{background:rgba(8,7,18,.72)}
-.kb-find{position:relative;margin:14px 0 0}
-.kb-find input{width:100%;height:52px;padding:0 52px 0 48px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(8,7,18,.72);color:#fff;font-family:inherit;font-size:17px;outline:0;-webkit-appearance:none;appearance:none}
-.kb-find input::-webkit-search-cancel-button{display:none}
-.kb-find input::placeholder{color:#cbc2da;opacity:1}
-.kb-find input:focus{border-color:#22d3ee;box-shadow:0 0 18px -4px #22d3ee}
-.kb-find svg{position:absolute;left:18px;top:16px;width:20px;height:20px;pointer-events:none}
-.kb-find button{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:26px;line-height:1;cursor:pointer}
 /* Devanagari letters are joined by a line on top: no spacing between them */
 :lang(hi) *{letter-spacing:0!important}
-[dir=rtl] .kb-find input{padding:0 48px 0 52px}[dir=rtl] .kb-find svg{left:auto;right:18px}[dir=rtl] .kb-find button{right:auto;left:4px}
-.kb-none{margin:14px 0 0;padding:16px;border-radius:16px;background:rgba(8,7,18,.72);text-align:center}
-.kb-find [hidden],.kb-none[hidden],.no{display:none!important}
-.kb.find .kb-b:not(.no)>.kb-body{display:block}
-.kb.find .kb-chips,.kb.find .kb-close,.kb.find .km-poster,.kb.find .km-strip,.kb.find .km-note,.kb.find .km-book{display:none}
-.kb.find .kb-b{background:rgba(8,7,18,.8)}
-.kb.find .kb-h{pointer-events:none}.kb.find .kb-h em::after{display:none}
 .kb-fx{position:fixed;inset:0;width:100%;height:100%;z-index:10;pointer-events:none}
 .kb-bg{position:fixed;inset:0;z-index:-1;pointer-events:none}
 .kb-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(8,6,16,.5),rgba(8,6,16,.3) 45%,rgba(8,6,16,.5))}
 .kb-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+/* Advert block at the top of both menus (Alex, 24.12.2026), slides in content/kitchen/promo.json */
+.pr-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px}
+html .pr-top h1{font-size:clamp(23px,3.6vw,30px);margin:6px 0}.pr-top p{margin:0}
+.wrap>.pr-lead{font-size:15.5px;line-height:1.45;margin:8px 0 0;color:#fff;text-shadow:0 1px 5px rgba(0,0,0,.95)}
+.pr{position:relative;margin:16px 0 0;border:1px solid rgba(255,255,255,.62);border-radius:24px;overflow:hidden;background:#0a0812;box-shadow:0 0 36px 1px rgba(255,255,255,.26);isolation:isolate}
+.pr-t{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}.pr-t::-webkit-scrollbar{display:none}
+.pr-s{position:relative;flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;min-height:clamp(400px,54vw,470px);display:flex;align-items:flex-end;overflow:hidden}
+.pr-s>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.pr-s.on>img{animation:prz 14s ease-out both}@keyframes prz{to{transform:scale(1.12)}}
+.pr-s::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,4,10,.94) 8%,rgba(5,4,10,.72) 38%,rgba(5,4,10,.12) 74%,rgba(5,4,10,.22))}
+.pr-c{position:relative;z-index:1;padding:22px 22px 50px;max-width:620px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.pr-c .w{display:inline-block;padding:5px 13px;border:1px solid rgba(255,255,255,.7);border-radius:999px;background:rgba(5,4,10,.55);font-size:14px;font-weight:700}
+html .pr-c h2{margin:12px 0 8px;padding:0;border:0;font-size:clamp(28px,6vw,42px);line-height:1.08;color:#fff;-webkit-text-fill-color:#fff;background:none;text-shadow:0 0 6px rgba(255,255,255,.55),0 0 26px rgba(255,255,255,.55),0 2px 10px rgba(0,0,0,.8)}
+.pr-c h2::after{display:none}
+.pr-c p{margin:0;font-size:16.5px;line-height:1.45}
+.pr-b{display:flex;flex-wrap:wrap;gap:10px;margin-top:15px}
+.pr-b>*{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border:1px solid rgba(255,255,255,.75);border-radius:999px;background:rgba(8,7,18,.72);color:#fff;font-family:inherit;font-size:16px;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 0 18px -3px rgba(255,255,255,.75)}
+.pr-b .hot{background:#fff;color:#0a0812;text-shadow:none}
+.pr-d{position:absolute;z-index:2;inset:auto 0 8px;display:flex;justify-content:center}
+.pr-d button{padding:14px 5px;border:0;background:none;cursor:pointer}.pr-d i{display:block;width:26px;height:4px;border-radius:9px;background:rgba(255,255,255,.34);overflow:hidden}
+.pr-d i::after{content:"";display:block;height:100%;width:0;background:#fff;box-shadow:0 0 10px #fff}
+.pr-d .on i{width:46px}.pr-d .on i::after{width:100%}.pr.play .pr-d .on i::after{animation:prb 7s linear both}@keyframes prb{from{width:0}to{width:100%}}
+@media (max-width:600px){.wrap>.pr-lead{font-size:14.5px}.pr-s{min-height:450px}.pr-s>img{height:66%}.pr-s::after{background:linear-gradient(to top,#07060d 34%,rgba(7,6,13,.86) 52%,rgba(7,6,13,.3) 72%,rgba(7,6,13,.12))}.pr-c{padding:18px 18px 48px}.pr-b>*{padding:0 17px;font-size:15px}}
+@media (prefers-reduced-motion:reduce){.pr-s.on>img,.pr.play .pr-d .on i::after{animation:none}}
 @media (prefers-reduced-motion:reduce){.kb-h em::after,.kb-b,.kb-b::before,.kb-h img{transition:none}}
 """
 
@@ -251,29 +262,48 @@ function fromHash(){const id=(location.hash.match(/^#([\w-]+)$/)||[])[1];if(!id|
   const el=document.getElementById(id);const b=el&&(el.classList.contains('kb-b')?el:el.closest('.kb-b'));
   if(b)open(b,el===b||b.classList.contains('single')?null:el);}
 fromHash();addEventListener('hashchange',fromHash);
-// search: names, descriptions and section titles, in the page language and in English dish names
-const kb=document.querySelector('.kb'),q=document.getElementById('kb-q'),x=document.getElementById('kb-qx'),none=document.getElementById('kb-none');if(!q)return;
-const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ё/g,'е');
-const latin=/^[\p{Script=Latin}\p{Script=Cyrillic}\d]/u;
-let idx=null;
-function has(t,w){let i=-1;while((i=t.indexOf(w,i+1))>=0){if(!latin.test(w)||!i||!/[\p{L}\d]/u.test(t[i-1]))return true;}return false;}  // from the start of a word; anywhere for Chinese, Japanese, Arabic
-const RU={мохито:'mojito',латте:'latte',капучино:'cappuccino',эспрессо:'espresso',американо:'americano',матча:'matcha',кола:'coca-cola',спрайт:'sprite',фанта:'fanta',швепс:'schweppes',бинтанг:'bintang',хайнекен:'heineken',маргарита:'marg',дайкири:'daiquiri',лагуна:'lagoon',колада:'colada',мартини:'martini',негрони:'negroni',космополитен:'cosmopolitan',маргерита:'margherita',карбонара:'carbonara',болоньезе:'bolognese',альфредо:'alfredo',пеперони:'pepperoni',салями:'salami',цезарь:'caesar',тирамису:'tiramisu',самоса:'samosa',тикка:'tikka',масала:'masala',наан:'naan',клаб:'club',бургер:'burger',манго:'mango',улун:'oolong',пуэр:'puer',редбул:'red bull',курица:'chicken',креветки:'prawn',баранина:'mutton'};
-function ru(w){if(w.length<3)return '';const k=Object.keys(RU).find(k=>k.startsWith(w)||(w.length>4&&w.startsWith(k.slice(0,-1))));return k?RU[k]:'';}  // Russian words for names that stay English on the menu
-function build(){idx=bs.map(b=>({b,em:b.querySelector('.kb-h em'),n:b.querySelector('.kb-h em').textContent,t:norm(b.querySelector('.kb-h b').textContent),
-  g:[...b.querySelectorAll('.km-g')].map(g=>({g,t:norm(g.querySelector('h2').textContent),
-    s:[...g.querySelectorAll('.km-s')].map(s=>({s,t:norm(s.querySelector('h3').firstChild.textContent),i:[...s.querySelectorAll('.km-i')].map(e=>({e,n:norm(e.querySelector('.km-n').textContent+(document.documentElement.lang==='hi'?' '+((e.querySelector('.km-d')||{}).textContent||'').split(':')[0]:'')),d:norm((e.querySelector('.km-d')||{}).textContent||'')}))}))}))}));}
-function find(){const v=norm(q.value.trim()),ws=v.split(/\s+/).filter(Boolean),on=v.length>1||(v.length===1&&!latin.test(v));x.hidden=!q.value;
-  if(!on){if(!kb.classList.contains('find'))return;kb.classList.remove('find');none.hidden=true;kb.querySelectorAll('.no').forEach(e=>e.classList.remove('no'));idx.forEach(o=>{o.em.textContent=o.n;});return;}
-  if(!idx)build();if(!kb.classList.contains('find'))bs.forEach(close);kb.classList.add('find');
-  const m=(t,w)=>has(t,w)||(ru(w)&&has(t,ru(w)));
-  // first names and group titles; if nothing fits, section titles; then descriptions, so «mango» does not bring every drink
-  const T=[(o,g,s,i)=>ws.every(w=>ru(w)&&has(i.n,ru(w))),(o,g,s,i)=>ws.every(w=>m(i.n,w)||has(g.t,w)||has(s.t,w)),(o,g,s,i)=>ws.every(w=>m(i.n,w)||has(o.t,w)),(o,g,s,i)=>ws.every(w=>m(i.n+' '+i.d,w))];
-  const fit=T.find(f=>idx.some(o=>o.g.some(g=>g.s.some(s=>s.i.some(i=>f(o,g,s,i))))))||(()=>false);let sum=0;
-  idx.forEach(o=>{let c=0;o.g.forEach(g=>{let gc=0;g.s.forEach(s=>{let sc=0;s.i.forEach(i=>{const ok=fit(o,g,s,i);i.e.classList.toggle('no',!ok);if(ok)sc++;});s.s.classList.toggle('no',!sc);gc+=sc;});g.g.classList.toggle('no',!gc);c+=gc;});
-    o.b.classList.toggle('no',!c);o.em.textContent=c;sum+=c;});none.hidden=!!sum;}
-q.addEventListener('input',find);q.addEventListener('keydown',e=>{if(e.key==='Enter')q.blur();if(e.key==='Escape'){q.value='';find();}});
-x.addEventListener('click',()=>{q.value='';find();q.focus();});find();
 })();"""
+
+
+# The advert block: swipe or wait 7 s; an advert past its date is removed on the phone, so nothing old is shown even without a rebuild.
+PROMO_JS = r"""(function(){const r=document.getElementById('promo');if(!r)return;const t=r.querySelector('.pr-t');
+t.querySelectorAll('[data-until]').forEach(s=>{if(Date.now()>Date.parse(s.dataset.until))s.remove();});
+const S=[...t.children],D=r.querySelector('.pr-d');if(!S.length){r.remove();return;}
+let c=0,seen=true,hold=0,left=7000,last=Date.now();const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=i=>t.scrollTo({left:S[i].offsetLeft-S[0].offsetLeft,behavior:calm?'auto':'smooth'});
+S.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(i+1)+' / '+S.length+': '+s.querySelector('h2').textContent);b.innerHTML='<i></i>';b.onclick=()=>{hold=Date.now()+15000;go(i);};D.appendChild(b);});
+if(S.length<2)D.hidden=true;
+function mark(i){c=i;left=7000;S.forEach((s,k)=>s.classList.toggle('on',k===i));[...D.children].forEach((b,k)=>{b.classList.remove('on');void b.offsetWidth;b.classList.toggle('on',k===i);});}
+mark(0);
+t.addEventListener('scroll',()=>{const i=Math.round(Math.abs(t.scrollLeft)/t.clientWidth);if(i!==c&&S[i])mark(i);},{passive:true});
+['touchstart','wheel'].forEach(e=>t.addEventListener(e,()=>{hold=Date.now()+15000;},{passive:true}));
+new IntersectionObserver(e=>{seen=e[0].isIntersecting;},{threshold:.4}).observe(r);
+if(S.length>1&&!calm)setInterval(()=>{const n=Date.now(),d=n-last;last=n;const ok=seen&&!document.hidden&&n>hold&&!document.querySelector('.km-sheet:not([hidden])');
+  if(ok!==r.classList.contains('play')){r.classList.toggle('play',ok);left=7000;}if(ok&&(left-=d)<=0){left=7000;go((c+1)%S.length);}},250);
+r.addEventListener('click',e=>{const b=e.target.closest('[data-pr]');if(!b)return;try{if(window.hwsTrack)hwsTrack('select_promotion',{promotion_id:b.dataset.pr});}catch(x){}
+  const h=b.getAttribute('href');if(h&&h===location.hash)dispatchEvent(new Event('hashchange'));});
+})();"""
+
+
+def promo_html(lang, venue, groups):
+    d = json.loads((SRC / "promo.json").read_text(encoding="utf-8"))
+    by, out = {x["id"]: x for x in d["slides"]}, []
+    for x in d["slides"]:
+        s = {**by[x["same"]], **x} if x.get("same") else x
+        if venue not in s["venues"] or (s.get("needs") and s["needs"] not in groups):
+            continue
+        L, B = (lambda k: s[k][lang]), (lambda k: d["btn"][k][lang])
+        href = s["href"].replace("{j}", "/journal/" if lang in ("en", "hi") else f"/{lang}/journal/")
+        until = f' data-until="{s["until"]}"' if s.get("until") else ""
+        book = f'<button type="button" class="hot" data-nye="" data-pr="{s["id"]}">{esc(B("book"))}</button>' if s.get("book") else ""
+        lazy = ' loading="lazy"' if out else ' fetchpriority="high"'
+        out.append(f'<article class="pr-s"{until}><img src="{s["img"]}" alt="" decoding="async"{lazy} style="object-position:{s["pos"]}">'
+                   f'<div class="pr-c"><span class="w">{esc(L("when"))}</span><h2>{esc(L("title"))}</h2><p>{esc(L("text"))}</p>'
+                   f'<div class="pr-b">{book}<a href="{href}" data-pr="{s["id"]}">{esc(B(s["btn"]))}</a></div></div></article>')
+    if not out:
+        return ""
+    return (f'<section class="pr" id="promo" aria-label="{esc(d["btn"]["label"][lang])}"><div class="pr-t">{"".join(out)}</div><div class="pr-d"></div></section>'
+            f'<script>{PROMO_JS}</script>')
 
 
 VENUES = ("seminyak", "kuta")  # same menu and prices in both lounges (Alex, 09.12.2026)
@@ -457,12 +487,9 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
     extra = f"<style>{CSS}{BLOCK_CSS}</style>" + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     h = head(lang, ui["title"], ui["desc"], pv(lang), pv, "website", "/photos/" + ("sem-bar-logo" if venue == "seminyak" else "kuta-hookah-bar") + ".webp", extra, LANGS)
     page = (h + nav(lang, pv, LANGS) +
-            f'<h1>{esc(ui["h1"])}</h1><p class="lead">{esc(ui["lead"])}</p>' + switch +
-            f'<p class="km-hint">{esc(oui["hint"])}</p>' +
+            f'<div class="pr-top"><h1>{esc(ui["h1"])}</h1>{switch}</div><p class="lead pr-lead">{esc(ui["lead"])}</p>' +
+            promo_html(lang, venue, {g["id"] for g in data["groups"]}) + f'<p class="km-hint pr-hint">{esc(oui["hint"])}</p>' +
             '<script>document.documentElement.classList.add("kb-js")</script>'
-            f'<div class="kb-find"><svg viewBox="0 0 20 20" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg>'
-            f'<input type="search" id="kb-q" placeholder="{esc(ui["find"])}" aria-label="{esc(ui["find"])}" autocomplete="off" enterkeyhint="search"><button type="button" id="kb-qx" aria-label="{esc(ui["clearfind"])}" hidden>×</button></div>'
-            f'<p class="kb-none" id="kb-none" hidden>{esc(ui["nofind"])}</p>'
             f'<div class="kb" role="navigation" aria-label="{esc(ui["sections"])}">{"".join(blocks)}</div>'
             f'<script>{BLOCK_JS}</script><script src="/alive/smoke.js?v={ALIVE_V}" defer></script><script src="/alive/dishes.js?v={ALIVE_V}" defer></script><script src="/mixbook/covers.js?v={COVERS_V}" defer></script>' +
             f'<div class="kb-bg" aria-hidden="true"><img src="/photos/{BG[venue]}.webp" alt="" decoding="async" fetchpriority="low"></div>' +
@@ -617,7 +644,7 @@ $('kn-da').addEventListener('input',e=>{const n=parseInt(e.target.value.replace(
 $('kn-time').onchange=e=>{ny.time=e.target.value;save();};['name','note'].forEach(f=>$('kn-'+f).addEventListener('input',e=>{ny[f]=e.target.value.trim();save();}));
 $('kn-pay').addEventListener('click',e=>{const b=e.target.closest('[data-pay]');if(b){ny.pay=b.dataset.pay;save();renderNye();}});
 $('kn-table').onclick=()=>openPick('ny');
-$('kn-menu').onclick=()=>{closeNye(true);const h=document.querySelector('.kb-b.open>.kb-h');if(h)h.click();const k=document.querySelector('.kb-find')||document.querySelector('.kb');if(k)k.scrollIntoView({block:'start'});};
+$('kn-menu').onclick=()=>{closeNye(true);const h=document.querySelector('.kb-b.open>.kb-h');if(h)h.click();const k=document.querySelector('.kb');if(k)k.scrollIntoView({block:'start'});};
 $('kn-go').onclick=()=>{
   if(ny.opt==='deposit'&&ny.dep<LIM)return nyeErr(N.depMin,'kn-da');
   if(ny.opt==='own'&&!count())return nyeErr(N.eDish,'kn-menu');
