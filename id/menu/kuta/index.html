@@ -29,7 +29,7 @@ if(!/(^|\.)hws-darkside\.com$/.test(location.hostname))return;
 gtag('js',new Date());gtag('config',I);
 var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+I;document.head.appendChild(s)})();</script>
 <style>
-:root{--bg:#0c0912;--panel:#16111f;--line:#2b2238;--text:#f1ecf7;--muted:#b3a8c4;--pink:#ff4fa3;--violet:#9b6bff;--cyan:#4fe0ff}
+:root{--bg:#0c0912;--panel:#16111f;--line:#2b2238;--text:#f1ecf7;--muted:#b3a8c4;--pink:#fff;--violet:rgba(255,255,255,.55);--cyan:#fff}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans SC","Noto Sans JP","Noto Sans Arabic",Arial,sans-serif}
@@ -59,7 +59,7 @@ figcaption{color:var(--muted);font-size:14px;margin-top:8px}
 blockquote{margin:24px 0;padding:16px 20px;border-inline-start:3px solid var(--pink);background:var(--panel);border-radius:12px}
 blockquote p{margin:0 0 6px;font-style:italic}
 blockquote cite{color:var(--muted);font-size:14px;font-style:normal}
-.tip{background:linear-gradient(135deg,rgba(255,79,163,.12),rgba(155,107,255,.12));border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:24px 0}
+.tip{background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:24px 0}
 dl.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 28px}
 dl.facts div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 dl.facts dt{color:var(--muted);font-size:13px}
@@ -103,10 +103,10 @@ footer a{color:var(--muted)}
 .km-strip::-webkit-scrollbar{display:none}
 .km-strip img{height:128px;width:auto;border-radius:12px;flex:0 0 auto;background:var(--panel)}
 .km-s>h3{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:24px 0 2px}
-.km-veg{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.1em;color:#8fdcb2;border:1px solid #2c5a43;border-radius:999px;padding:1px 9px}
+.km-veg{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.1em;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:1px 9px}
 .km-veg::before{content:"";width:6px;height:6px;border-radius:50%;background:#3ecf8e}
 .km-note{color:var(--muted);font-size:14px;margin:4px 0 4px}
-.km-mixlink{color:#d8b36a;font-weight:700;text-decoration:none}
+.km-mixlink{color:#fff;font-weight:700;text-decoration:none}
 .km-i{display:grid;grid-template-columns:1fr auto;column-gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
 .km-i.ph{grid-template-columns:88px 1fr auto;grid-template-rows:auto 1fr}
 .km-i img{grid-row:1/3;width:88px;height:88px;object-fit:cover;border-radius:12px;background:var(--panel)}
@@ -119,7 +119,7 @@ footer a{color:var(--muted)}
 .km-poster{display:block;width:100%;max-width:420px;height:auto;border-radius:16px;margin:18px 0 6px}
 .km-book{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 4px}
 .km-book a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:700;font-size:15px}
-.km-book a.hot{background:#25d366;border-color:#25d366;color:#08210f}
+.km-book a.hot{background:rgba(8,7,14,.6);border-color:rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
 .km-hint{color:var(--muted);font-size:15px;margin:6px 0 2px}
 .km-p{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
 .km-q{display:inline-flex;align-items:center;gap:6px}
@@ -148,58 +148,59 @@ footer a{color:var(--muted)}
 .km-nb{min-height:46px;padding:11px 22px;border-radius:999px;background:rgba(8,7,14,.6);border:1px solid rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6);font-family:inherit;font-weight:700;font-size:16px;cursor:pointer}.km-nb:hover,.km-nb:active{background:rgba(255,255,255,.12)}
 .km-nb:active{transform:scale(.97)}
 .km-cart .v{white-space:nowrap}
-.km-sheet.ny{z-index:29}#kn .km-box{border-color:rgba(243,198,107,.6)}#kn h3{margin:22px 0 10px;font-size:16px;letter-spacing:0;text-transform:none;color:var(--text);border:0;padding:0}
-.kn-v{margin:-4px 0 0;color:#f3c66b;font-weight:600;font-size:15px}
+.km-sheet.ny{z-index:29}#kn .km-box{border-color:rgba(255,255,255,.45)}#kn h3{margin:22px 0 10px;font-size:16px;letter-spacing:0;text-transform:none;color:var(--text);border:0;padding:0}
+.kn-v{margin:-4px 0 0;color:#fff;font-weight:600;font-size:15px}
 .kn-o{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
 .kn-o button,.kn-c button{min-height:54px;padding:9px 8px;border:1px solid var(--line);border-radius:14px;background:transparent;color:var(--text);font-family:inherit;font-weight:700;font-size:15px;line-height:1.25;cursor:pointer}
 .kn-o button{grid-column:span 2}.kn-o button:nth-child(n+4){grid-column:span 3}
-.kn-o small{display:block;margin-top:3px;font-size:13px;font-weight:600;color:#f3c66b}
-.kn-o .on,.kn-c .on{border-color:#f3c66b;background:rgba(243,198,107,.16);box-shadow:0 0 0 1px #f3c66b}
+.kn-o small{display:block;margin-top:3px;font-size:13px;font-weight:600;color:#fff}
+.kn-o .on,.kn-c .on{border-color:#fff;background:rgba(255,255,255,.16);box-shadow:0 0 0 1px #fff}
 .kn-c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#kn-pay{grid-template-columns:1fr 1fr}
-.kn-g{display:inline-flex;align-items:center;gap:18px}.kn-g button{width:50px;height:50px;border-radius:50%;border:1px solid #f3c66b;background:transparent;color:var(--text);font-size:24px;line-height:1;cursor:pointer}.kn-g button:disabled{opacity:.3}.kn-g b{min-width:34px;text-align:center;font-size:26px}
-.kn-hint{margin:8px 0 0;font-size:14px;line-height:1.5;color:#cbc2da}.kn-hint:empty{display:none}#kn-dt{margin:-4px 0 10px}#kn-ds{margin:8px 0 12px;color:#f3c66b}
+.kn-g{display:inline-flex;align-items:center;gap:18px}.kn-g button{width:50px;height:50px;border-radius:50%;border:1px solid #fff;background:transparent;color:var(--text);font-size:24px;line-height:1;cursor:pointer}.kn-g button:disabled{opacity:.3}.kn-g b{min-width:34px;text-align:center;font-size:26px}
+.kn-hint{margin:8px 0 0;font-size:14px;line-height:1.5;color:#cbc2da}.kn-hint:empty{display:none}#kn-dt{margin:-4px 0 10px}#kn-ds{margin:8px 0 12px;color:#fff}
 #kn-str .km-str{padding:5px 0}#kn select{min-height:50px}#kn .km-go{min-height:54px}#kn [hidden]{display:none}
 .km-str{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;font-size:14px;color:var(--muted)}
 .km-str .n{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;flex:1 1 100%}@media (max-width:559px){.km-str .n{grid-template-columns:repeat(5,minmax(0,1fr))}}.km-str button{width:100%;height:44px;border:1px solid var(--line);border-radius:11px;background:transparent;color:var(--text);font:700 16px/1 inherit;font-family:inherit;cursor:pointer}
-.km-str button.on{background:linear-gradient(135deg,#22d3ee,#c04dff);border-color:transparent;color:#0b0910}
+.km-str button.on{background:#fff;border-color:transparent;color:#0b0910}
 .km-fee div{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:15px;color:var(--muted)}.km-fee:not(:empty){padding-top:10px}.km-fee .h{color:var(--text,#fff);font-weight:700}.km-fee .h:not(:first-child){margin-top:8px}
 .km-tot{display:flex;justify-content:space-between;font-size:18px;font-weight:800;margin:14px 0 4px}
 .km-f{display:grid;gap:6px;margin:12px 0 0}
 .km-f label{font-size:13px;color:var(--muted)}
 .km-f input,.km-f select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0c0912;color:var(--text);font-family:inherit;font-size:16px}
-.km-err{color:#ff7a9c;font-size:14px;margin:6px 0 0}
+.km-err{color:#fff;font-weight:700;text-shadow:0 0 10px rgba(255,255,255,.75);font-size:14px;margin:6px 0 0}
 .km-go{width:100%;margin-top:16px;padding:15px;border:0;border-radius:14px;background:linear-gradient(135deg,#25d366,#16a34a);color:#041309;font-family:inherit;font-weight:800;font-size:16px;cursor:pointer}
 .km-sec{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 .km-sec button{flex:1;padding:12px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--text);font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
-.km-ok{color:#8fdcb2;font-size:14px;line-height:1.5;margin:12px 0 0}
+.km-ok{color:#fff;font-size:14px;line-height:1.5;margin:12px 0 0}
 body.km-has-cart{padding-bottom:84px}
-.km-tsel{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #22d3ee;background:#0b1622;color:#e6fbff;font-family:inherit;font-weight:700;font-size:16px;text-align:start;cursor:pointer;box-shadow:0 0 12px rgba(34,211,238,.25)}
+.km-tsel{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.62);background:#0b1622;color:#e6fbff;font-family:inherit;font-weight:700;font-size:16px;text-align:start;cursor:pointer;box-shadow:0 0 12px rgba(255,255,255,.25)}
 .km-tabs{display:flex;gap:8px;margin:0 0 10px}
 .km-tabs button{flex:1;padding:10px 8px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--muted);font-family:inherit;font-weight:700;font-size:14px;cursor:pointer}
-.km-tabs button.on{border-color:#22d3ee;color:#fff;background:#0b1622;box-shadow:0 0 12px rgba(34,211,238,.3)}
+.km-tabs button.on{background:rgba(8,7,14,.6);border-color:rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6)}
 #km-pick .km-box{max-width:760px}
 .km-plan .svg-wrap{width:100%;border-radius:12px;overflow:hidden;background:#080b12;border:1px solid #1b2232;direction:ltr}
 .km-plan svg.floor-svg{display:block;width:100%;height:auto;user-select:none;direction:ltr}
 .km-plan .hidden{display:none!important}
 .km-plan .table-group,.km-plan .zone-link{cursor:pointer}
+.km-plan .table-group.selected text{fill:#fff}
 .km-plan .zone-link .zl-glow{animation:zlPulse 2.2s ease-in-out infinite}
 .km-plan .table-group .tbl-frame{transition:fill .18s ease,stroke .18s ease,stroke-width .18s ease}
-.km-plan .table-group:hover .tbl-frame{stroke:#67e8f9;stroke-width:2.6}
-.km-plan .table-group.selected .tbl-frame{fill:#12364a;stroke:#22d3ee;stroke-width:3.4;filter:drop-shadow(0 0 8px rgba(34,211,238,.55))}
-.km-plan .table-group.selected .sofa-pad{fill:#2563eb;stroke:#93c5fd}
-.km-plan .table-group.selected .pouf-pad{fill:#0e7490;stroke:#22d3ee}
+.km-plan .table-group:hover .tbl-frame{stroke:#fff;stroke-width:2.6}
+.km-plan .table-group.selected .tbl-frame{fill:#2b2f42;stroke:#fff;stroke-width:3.4;filter:drop-shadow(0 0 8px rgba(255,255,255,.75))}
+.km-plan .table-group.selected .sofa-pad{fill:#e9e6f5;stroke:#fff}
+.km-plan .table-group.selected .pouf-pad{fill:#e9e6f5;stroke:#fff}
 @keyframes zlPulse{0%,100%{opacity:.35}50%{opacity:.9}}
 @media (prefers-reduced-motion:reduce){.km-plan .zone-link .zl-glow{animation:none}}
-.km-plan .floor-svg.sem .table-group:hover .zone-rect{stroke:#67e8f9;fill:rgba(34,211,238,.18)}
-.km-plan .floor-svg.sem .table-group.selected .zone-rect{stroke:#a5f3fc;stroke-width:2.8;fill:rgba(34,211,238,.28)}
-.km-plan .floor-svg.sem .table-group.selected .sofa-line{stroke:#a5f3fc;stroke-width:3.2}
-.km-plan .floor-svg.sem .table-group.selected .chair-dot{fill:rgba(34,211,238,.38);stroke:#a5f3fc}
+.km-plan .floor-svg.sem .table-group:hover .zone-rect{stroke:#fff;fill:rgba(255,255,255,.12)}
+.km-plan .floor-svg.sem .table-group.selected .zone-rect{stroke:#fff;stroke-width:2.8;fill:rgba(255,255,255,.26)}
+.km-plan .floor-svg.sem .table-group.selected .sofa-line{stroke:#fff;stroke-width:3.2}
+.km-plan .floor-svg.sem .table-group.selected .chair-dot{fill:rgba(255,255,255,.5);stroke:#fff}
 .km-plan .floor-svg.sem .table-group.selected .bar-stroke{stroke:#fbcfe8;stroke-width:4.2}
 .km-switch{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-size:15px}
 
 .kb{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:14px 0 0}
 .kb-b{min-width:0;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.025);overflow:clip}
-.kb-b.open{border-color:var(--violet);box-shadow:0 0 0 1px rgba(155,92,255,.25),0 10px 30px rgba(0,0,0,.35)}
+.kb-b.open{border-color:var(--violet);box-shadow:0 0 0 1px rgba(255,255,255,.25),0 10px 30px rgba(0,0,0,.35)}
 .kb-h{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:14px;width:100%;min-height:84px;padding:10px 14px 10px 10px;border:0;background:transparent;color:var(--text);font-family:inherit;text-align:start;cursor:pointer}
 .kb-h img,.kb-h i{width:64px;height:64px;object-fit:cover;border-radius:12px;background:var(--panel)}
 .kb-h b{display:block;font-size:18px;line-height:1.25}
@@ -216,7 +217,7 @@ body.km-has-cart{padding-bottom:84px}
 .kb-chips{position:sticky;top:57px;z-index:5;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:10px 14px;background:rgba(12,9,18,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .kb-chips::-webkit-scrollbar{display:none}
 .kb-chips button{flex:0 0 auto;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);font-family:inherit;font-size:14px;line-height:1.3;white-space:nowrap;cursor:pointer}
-.kb-chips button.on{border-color:var(--violet);background:rgba(155,92,255,.18)}
+.kb-chips button.on{border-color:var(--violet);background:rgba(255,255,255,.14)}
 .kb-body .km-g{margin:26px 0 0;scroll-margin-top:118px}
 .kb-body .km-g:first-of-type{margin-top:14px}
 .kb-body .km-g>h2{font-size:17px}
@@ -228,11 +229,10 @@ body.km-has-cart{padding-bottom:84px}
 /* Glass look (from Gemini's design, 22.12.2026): our lounge photo behind clear dark glass, neon line under every section name. No backdrop blur: it is slow on phones. */
 .kb{position:relative;gap:12px;margin-top:18px}
 .kb::before,.kb::after{content:"";position:absolute;width:30px;height:30px;pointer-events:none}
-.kb::before{top:-9px;left:-9px;border-top:2px solid #22d3ee;border-left:2px solid #22d3ee;border-top-left-radius:24px}
-.kb::after{bottom:-9px;right:-9px;border-bottom:2px solid #c04dff;border-right:2px solid #c04dff;border-bottom-right-radius:24px}
-.kb-b{--c:#9b5cff;--d:#22d3ee;position:relative;border-color:rgba(255,255,255,.24);background:rgba(8,7,18,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.22);transition:box-shadow .35s,background-color .35s}
+.kb::before{top:-9px;left:-9px;border-top:2px solid #fff;border-left:2px solid #fff;border-top-left-radius:24px}
+.kb::after{bottom:-9px;right:-9px;border-bottom:2px solid #fff;border-right:2px solid #fff;border-bottom-right-radius:24px}
+.kb-b{--c:#fff;--d:rgba(255,255,255,.35);position:relative;border-color:rgba(255,255,255,.24);background:rgba(8,7,18,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.22);transition:box-shadow .35s,background-color .35s}
 .kb-b::before{content:"";position:absolute;inset:-1px;border-radius:18px;padding:2px;background:linear-gradient(100deg,var(--c),var(--d));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box exclude,linear-gradient(#fff 0 0);opacity:0;transition:opacity .35s;pointer-events:none;z-index:7}
-#b-deals{--c:#ffd15c;--d:#ff5fb8}#b-hookah{--c:#22d3ee;--d:#c04dff}#b-cocktails{--c:#ff5fb8;--d:#38d6ff}#b-drinks{--c:#ffb02e;--d:#ff5fb8}#b-coffee{--c:#e9c9a4;--d:#8aa2ff}#b-euro{--c:#ff7a33;--d:#ff3d81}#b-indian{--c:#ffb81f;--d:#f0452b}#b-desserts{--c:#ff9ccf;--d:#b58cff}
 .kb-b.open{border-color:rgba(255,255,255,.24);background:rgba(8,7,18,.8);box-shadow:0 10px 34px rgba(0,0,0,.4)}
 .kb-b.open::before,.kb-b.hot::before{opacity:1}
 .kb-b.hot{box-shadow:0 0 30px -4px var(--c)}
@@ -333,7 +333,7 @@ function fromHash(){const id=(location.hash.match(/^#([\w-]+)$/)||[])[1];if(!id|
   const el=document.getElementById(id);const b=el&&(el.classList.contains('kb-b')?el:el.closest('.kb-b'));
   if(b)open(b,el===b||b.classList.contains('single')?null:el);}
 fromHash();addEventListener('hashchange',fromHash);
-})();</script><script src="/alive/smoke.js?v=5641009b" defer></script><script src="/alive/dishes.js?v=5641009b" defer></script><script src="/mixbook/covers.js?v=01b2facb" defer></script><div class="kb-bg" aria-hidden="true"><img src="/photos/hall.webp" alt="" decoding="async" fetchpriority="low"></div><p class="km-foot">Foto hanya ilustrasi; kami sedang memotret hidangan kami sendiri.</p><aside class="cta"><h2>Pesan meja</h2><p>Pilih meja di denah ruangan dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.</p><div class="btns"><a class="btn wa" href="/id/book/kuta/">Pilih meja · Kuta</a><a class="btn map" href="https://maps.app.goo.gl/wMHHKimAWkpjFYsK8" rel="noopener">Google Maps · Kuta</a></div></aside><div class="km-sheet ny" id="kn" hidden role="dialog" aria-modal="true" aria-labelledby="kn-h"><div class="km-box"><h2 id="kn-h">Malam Tahun Baru · 31.12<button type="button" id="kn-x" aria-label="Tutup">×</button></h2><p class="kn-v"><span class="hx">HWS &amp; Darkside</span> · Kuta</p><h3>Mau booking yang mana?</h3><div class="kn-o" id="kn-o"></div><div id="kn-dep"><h3>Jumlah deposit</h3><div class="kn-c" id="kn-dc"></div><div class="km-f"><label for="kn-da">Jumlah lain, K</label><input id="kn-da" inputmode="numeric" maxlength="6" autocomplete="off"></div></div><h3>Untuk berapa tamu?</h3><div class="kn-g" dir="ltr"><button type="button" id="kn-m" aria-label="Kurangi">−</button><b id="kn-n" aria-live="polite"></b><button type="button" id="kn-p" aria-label="Tambah">+</button></div><p class="kn-hint" id="kn-gh"></p><div id="kn-str"></div><div id="kn-dish"><h3>Hidangan Anda</h3><p class="kn-hint" id="kn-dt"></p><div id="kn-lines"></div><p class="kn-hint" id="kn-ds"></p><button type="button" class="km-tsel" id="kn-menu"></button></div><h3>Datang jam berapa?</h3><div class="km-f"><select id="kn-time" aria-label="Datang jam berapa?"><option value="">Pilih jam</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option><option>22:00</option><option>23:00</option><option>00:00</option><option>01:00</option></select></div><h3>Meja Anda</h3><button type="button" class="km-tsel" id="kn-table"></button><div class="km-f"><label for="kn-name">Nama Anda</label><input id="kn-name" maxlength="60" autocomplete="name"></div><div class="km-f"><label for="kn-note">Permintaan (opsional)</label><input id="kn-note" maxlength="200" placeholder="mis. tanpa alkohol, satu tamu vegetarian, ulang tahun"></div><h3>Bayar dengan apa?</h3><div class="kn-c" id="kn-pay"><button type="button" data-pay="t">Transfer</button><button type="button" data-pay="c">Tunai di lounge</button></div><div class="km-fee" id="kn-fee"></div><div class="km-tot"><span>Dibayar di muka</span><span id="kn-total" dir="ltr"></span></div><p class="kn-hint" id="kn-ex"></p><p class="km-err" id="kn-err" role="alert" hidden></p><button type="button" class="km-go" id="kn-go"><span>Kirim booking lewat <b class="waw">WhatsApp</b></span></button><p class="kn-hint">WhatsApp terbuka dengan booking Anda. Tim mengonfirmasi meja dan mengirim detail pembayaran. Meja menjadi milik Anda setelah dibayar.</p></div></div><button type="button" class="km-cart" id="km-cart" hidden><span class="c" dir="ltr"></span><span class="v">Pesananmu →</span></button><div class="km-sheet" id="km-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="km-h"><div class="km-box"><h2 id="km-h">Pesananmu<button type="button" id="km-x" aria-label="Tutup">×</button></h2><div id="km-lines"></div><div class="km-fee" id="km-fee"></div><div class="km-tot"><span>Total</span><span id="km-total" dir="ltr"></span></div><div class="km-f"><label for="km-table">Nomor meja</label><input type="hidden" id="km-table"><button type="button" class="km-tsel" id="km-tbtn">Pilih mejamu di denah →</button><input id="km-other" maxlength="40" placeholder="Kamu duduk di mana?" hidden></div><p class="km-err" id="km-err" hidden>Pilih nomor mejamu dulu.</p><div class="km-f"><label for="km-name">Nama (opsional)</label><input id="km-name" maxlength="60" autocomplete="name"></div><div class="km-f"><label for="km-note">Catatan (opsional)</label><input id="km-note" maxlength="160" placeholder="mis. tanpa es, pedas sedang"></div><button type="button" class="km-go" id="km-go"><span>Kirim pesanan lewat <b class="waw">WhatsApp</b></span></button><p class="km-ok" id="km-ok" hidden>WhatsApp terbuka dengan pesananmu, tinggal tekan Kirim. Tim akan mengonfirmasi di chat. Bayar di meja seperti biasa.</p><div class="km-sec"><button type="button" id="km-more">Tambah lagi</button><button type="button" id="km-clear">Hapus pesanan</button></div></div></div><div class="km-sheet" id="km-pick" hidden role="dialog" aria-modal="true" aria-labelledby="km-ph"><div class="km-box"><h2 id="km-ph">Kamu duduk di mana? Ketuk mejamu<button type="button" id="km-px" aria-label="Tutup">×</button></h2><div class="km-tabs"><button type="button" data-zone="indoor" class="on">🛋️ Ruangan (dalam) · 8 meja</button><button type="button" data-zone="outdoor">🌴 Teras (luar) · 6 meja</button></div><div class="km-plan"><div class="svg-wrap">
+})();</script><script src="/alive/smoke.js?v=5641009b" defer></script><script src="/alive/dishes.js?v=5641009b" defer></script><script src="/mixbook/covers.js?v=01b2facb" defer></script><div class="kb-bg" aria-hidden="true"><img src="/photos/hall.webp" alt="" decoding="async" fetchpriority="low"></div><p class="km-foot">Foto hanya ilustrasi; kami sedang memotret hidangan kami sendiri.</p><aside class="cta"><h2>Pesan meja</h2><p>Pilih meja di denah ruangan dan kirim reservasi lewat WhatsApp. Buka setiap hari pukul 15.00–03.00.</p><div class="btns"><a class="btn wa" href="/id/book/kuta/">Pilih meja · Kuta</a><a class="btn map" href="https://maps.app.goo.gl/wMHHKimAWkpjFYsK8" rel="noopener">Google Maps · Kuta</a></div></aside><div class="km-sheet ny" id="kn" hidden role="dialog" aria-modal="true" aria-labelledby="kn-h"><div class="km-box"><h2 id="kn-h">Malam Tahun Baru · 31.12<button type="button" id="kn-x" aria-label="Tutup">×</button></h2><p class="kn-v"><span class="hx">HWS &amp; Darkside</span> · Kuta</p><h3>Mau booking yang mana?</h3><div class="kn-o" id="kn-o"></div><div id="kn-dep"><h3>Jumlah deposit</h3><div class="kn-c" id="kn-dc"></div><div class="km-f"><label for="kn-da">Jumlah lain, K</label><input id="kn-da" inputmode="numeric" maxlength="6" autocomplete="off"></div></div><h3>Untuk berapa tamu?</h3><div class="kn-g" dir="ltr"><button type="button" id="kn-m" aria-label="Kurangi">−</button><b id="kn-n" aria-live="polite"></b><button type="button" id="kn-p" aria-label="Tambah">+</button></div><p class="kn-hint" id="kn-gh"></p><div id="kn-str"></div><div id="kn-dish"><h3>Hidangan Anda</h3><p class="kn-hint" id="kn-dt"></p><div id="kn-lines"></div><p class="kn-hint" id="kn-ds"></p><button type="button" class="km-tsel" id="kn-menu"></button></div><h3>Datang jam berapa?</h3><div class="km-f"><select id="kn-time" aria-label="Datang jam berapa?"><option value="">Pilih jam</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option><option>22:00</option><option>23:00</option><option>00:00</option><option>01:00</option></select></div><h3>Meja Anda</h3><button type="button" class="km-tsel" id="kn-table"></button><div class="km-f"><label for="kn-name">Nama Anda</label><input id="kn-name" maxlength="60" autocomplete="name"></div><div class="km-f"><label for="kn-note">Permintaan (opsional)</label><input id="kn-note" maxlength="200" placeholder="mis. tanpa alkohol, satu tamu vegetarian, ulang tahun"></div><h3>Bayar dengan apa?</h3><div class="kn-c" id="kn-pay"><button type="button" data-pay="t">Transfer</button><button type="button" data-pay="c">Tunai di lounge</button></div><div class="km-fee" id="kn-fee"></div><div class="km-tot"><span>Dibayar di muka</span><span id="kn-total" dir="ltr"></span></div><p class="kn-hint" id="kn-ex"></p><p class="km-err" id="kn-err" role="alert" hidden></p><button type="button" class="km-go" id="kn-go"><span>Kirim booking lewat <b class="waw">WhatsApp</b></span></button><p class="kn-hint">WhatsApp terbuka dengan booking Anda. Tim mengonfirmasi meja dan mengirim detail pembayaran. Meja menjadi milik Anda setelah dibayar.</p></div></div><button type="button" class="km-cart" id="km-cart" hidden><span class="c" dir="ltr"></span><span class="v">Pesananmu →</span></button><div class="km-sheet" id="km-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="km-h"><div class="km-box"><h2 id="km-h">Pesananmu<button type="button" id="km-x" aria-label="Tutup">×</button></h2><div id="km-lines"></div><div class="km-fee" id="km-fee"></div><div class="km-tot"><span>Total</span><span id="km-total" dir="ltr"></span></div><div class="km-f"><label for="km-table">Nomor meja</label><input type="hidden" id="km-table"><button type="button" class="km-tsel" id="km-tbtn">Pilih mejamu di denah →</button><input id="km-other" maxlength="40" placeholder="Kamu duduk di mana?" hidden></div><p class="km-err" id="km-err" hidden>Pilih nomor mejamu dulu.</p><div class="km-f"><label for="km-name">Nama (opsional)</label><input id="km-name" maxlength="60" autocomplete="name"></div><div class="km-f"><label for="km-note">Catatan (opsional)</label><input id="km-note" maxlength="160" placeholder="mis. tanpa es, pedas sedang"></div><button type="button" class="km-go" id="km-go"><span>Kirim pesanan lewat <b class="waw">WhatsApp</b></span></button><p class="km-ok" id="km-ok" hidden>WhatsApp terbuka dengan pesananmu, tinggal tekan Kirim. Tim akan mengonfirmasi di chat. Bayar di meja seperti biasa.</p><div class="km-sec"><button type="button" id="km-more">Tambah lagi</button><button type="button" id="km-clear">Hapus pesanan</button></div></div></div><div class="km-sheet" id="km-pick" hidden role="dialog" aria-modal="true" aria-labelledby="km-ph"><div class="km-box"><h2 id="km-ph">Kamu duduk di mana? Ketuk mejamu<button type="button" id="km-px" aria-label="Tutup">×</button></h2><div class="km-tabs"><button type="button" data-zone="indoor" class="on">Ruangan (dalam) · 8 meja</button><button type="button" data-zone="outdoor">Teras (luar) · 6 meja</button></div><div class="km-plan"><div class="svg-wrap">
         <svg id="kp-indoor" class="floor-svg" viewBox="0 0 700 662" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
@@ -457,9 +457,9 @@ fromHash();addEventListener('hashchange',fromHash);
           <text x="350" y="559" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="900" letter-spacing="2" filter="url(#glowWhite)">HWS</text>
           <text x="350" y="575" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700" letter-spacing="1">3PM–3AM</text>
           <g class="zone-link" id="go-terrace" data-zone="outdoor" role="button" tabindex="0">
-            <line x1="350" y1="583" x2="350" y2="606" stroke="#f472b6" stroke-width="3" filter="url(#glowPink)" />
-            <rect class="zl-glow" x="186" y="606" width="328" height="44" rx="22" fill="none" stroke="#f472b6" stroke-width="6" filter="url(#glowSoft)" />
-            <rect class="zl-pill" x="186" y="606" width="328" height="44" rx="22" fill="#3a1434" stroke="#f9a8d4" stroke-width="2.2" />
+            <line x1="350" y1="583" x2="350" y2="606" stroke="#ffffff" stroke-width="3" />
+            <rect class="zl-glow" x="186" y="606" width="328" height="44" rx="22" fill="none" stroke="#ffffff" stroke-width="6" filter="url(#glowSoft)" />
+            <rect class="zl-pill" x="186" y="606" width="328" height="44" rx="22" fill="#0b0910" stroke="#ffffff" stroke-width="2.2" />
             <text x="350" y="633" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800" letter-spacing="0.8">⬇ KELUAR KE TERAS ⬇</text>
           </g>
         </svg>
@@ -519,8 +519,8 @@ fromHash();addEventListener('hashchange',fromHash);
           </g>
           <text x="350" y="340" text-anchor="middle" fill="#f9a8d4" font-size="11.5" font-weight="800" letter-spacing="1.5" transform="rotate(-90 350 340)">JALUR NEON</text>
           <g class="zone-link" id="go-hall" data-zone="indoor" role="button" tabindex="0">
-            <rect class="zl-glow" x="300" y="84" width="100" height="32" rx="16" fill="none" stroke="#f472b6" stroke-width="5" filter="url(#neonPinkGlow)" />
-            <rect class="zl-pill" x="300" y="84" width="100" height="32" rx="16" fill="#3a1434" stroke="#f9a8d4" stroke-width="2" />
+            <rect class="zl-glow" x="300" y="84" width="100" height="32" rx="16" fill="none" stroke="#ffffff" stroke-width="5" filter="url(#glowSoft)" />
+            <rect class="zl-pill" x="300" y="84" width="100" height="32" rx="16" fill="#0b0910" stroke="#ffffff" stroke-width="2" />
             <text x="350" y="105" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" letter-spacing="0.6">⬆ RUANGAN</text>
           </g>
           <polyline points="24,166 24,554 294,554" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlueGlow)" />

@@ -275,24 +275,24 @@
    "hi": "कुटा का मेन्यू →"
   },
   "tabIn": {
-   "en": "🛋️ Hall (inside) · 8 tables",
-   "id": "🛋️ Ruangan (dalam) · 8 meja",
-   "ru": "🛋️ Зал (внутри) · 8 столов",
-   "fr": "🛋️ Salle (intérieur) · 8 tables",
-   "zh": "🛋️ 室内大厅 · 8张桌",
-   "ja": "🛋️ 店内 · 8卓",
-   "ar": "🛋️ القاعة (داخل) · 8 طاولات",
-   "hi": "🛋️ हॉल (अंदर) · 8 मेज़"
+   "en": "Hall (inside) · 8 tables",
+   "id": "Ruangan (dalam) · 8 meja",
+   "ru": "Зал (внутри) · 8 столов",
+   "fr": "Salle (intérieur) · 8 tables",
+   "zh": "室内大厅 · 8张桌",
+   "ja": "店内 · 8卓",
+   "ar": "القاعة (داخل) · 8 طاولات",
+   "hi": "हॉल (अंदर) · 8 मेज़"
   },
   "tabOut": {
-   "en": "🌴 Terrace (outside) · 6 tables",
-   "id": "🌴 Teras (luar) · 6 meja",
-   "ru": "🌴 Терраса (улица) · 6 столов",
-   "fr": "🌴 Terrasse (extérieur) · 6 tables",
-   "zh": "🌴 户外露台 · 6张桌",
-   "ja": "🌴 テラス · 6卓",
-   "ar": "🌴 التراس (خارج) · 6 طاولات",
-   "hi": "🌴 टैरेस (बाहर) · 6 मेज़"
+   "en": "Terrace (outside) · 6 tables",
+   "id": "Teras (luar) · 6 meja",
+   "ru": "Терраса (улица) · 6 столов",
+   "fr": "Terrasse (extérieur) · 6 tables",
+   "zh": "户外露台 · 6张桌",
+   "ja": "テラス · 6卓",
+   "ar": "التراس (خارج) · 6 طاولات",
+   "hi": "टैरेस (बाहर) · 6 मेज़"
   },
   "hint": {
    "en": "Tap a table on the plan to choose it",

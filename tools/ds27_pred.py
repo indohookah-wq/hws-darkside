@@ -236,24 +236,24 @@ def back_html(lang, n):
 
 MODAL_CSS = """
 .pred-intro{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0 14px}
-.pred-btn{display:inline-block;margin-top:8px;border:1px solid #d8b36a;background:rgba(216,179,106,.12);
-  color:#f3e3b8;border-radius:999px;padding:7px 11px;font-weight:600;font-size:13px;line-height:1.2;font-family:inherit;cursor:pointer;white-space:nowrap}
+.pred-btn{display:inline-block;margin-top:8px;border:1px solid rgba(255,255,255,.62);background:rgba(8,7,14,.6);
+  color:#fff;border-radius:999px;padding:7px 11px;font-weight:600;font-size:13px;line-height:1.2;font-family:inherit;cursor:pointer;white-space:nowrap}
 .pc-ov{position:fixed;inset:0;z-index:60;background:rgba(3,3,6,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px}
 .pc-ov[hidden]{display:none}
 .pc-wrap{width:min(78vw,330px,calc((100vh - 230px)*63/88));width:min(78vw,330px,calc((100svh - 230px)*63/88));container-type:inline-size;perspective:1400px}
 .pc-in{position:relative;width:100%;aspect-ratio:63/88;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.1,.2,1);cursor:pointer}
 .pc-in.flip{transform:rotateY(180deg)}
 .pc-f,.pc-b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4.1cqw;overflow:hidden;
-  box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 0 1px rgba(216,179,106,.25)}
+  box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.25)}
 .pc-f img{display:block;width:100%;height:100%}
 .pc-b{transform:rotateY(180deg)}
 .pc-b .pcb{font-size:calc(100cqw / 63);border-radius:0}
-.pc-tap{color:#bfb7a8;font-size:13px;margin:0}
+.pc-tap{color:#c3bcd2;font-size:13px;margin:0}
 .pc-act{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .pc-act a,.pc-act button{border-radius:999px;padding:11px 18px;font-weight:700;font-size:15px;line-height:1.2;font-family:inherit;text-decoration:none;cursor:pointer;border:1px solid var(--line);
   background:var(--panel);color:var(--text)}
-.pc-act .wa{background:#25d366;border-color:#25d366;color:#04130a}
-.pc-hint{color:#bfb7a8;font-size:12.5px;margin:0;text-align:center;max-width:330px}
+.pc-act .wa{background:rgba(8,7,14,.75);border-color:rgba(255,255,255,.62);color:#fff}
+.pc-hint{color:#c3bcd2;font-size:12.5px;margin:0;text-align:center;max-width:330px}
 @media (prefers-reduced-motion:reduce){.pc-in{transition:none}}
 """
 

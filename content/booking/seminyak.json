@@ -235,24 +235,24 @@
    "hi": "Jl. Camplung Tanduk · अपनी मेज़ चुनें"
   },
   "tabIn": {
-   "en": "🛋️ Hall (inside) · 5 tables + bar",
-   "id": "🛋️ Ruangan (dalam) · 5 meja + bar",
-   "ru": "🛋️ Зал (внутри) · 5 столов + бар",
-   "fr": "🛋️ Salle (intérieur) · 5 tables + bar",
-   "zh": "🛋️ 室内大厅 · 5张桌 + 吧台",
-   "ja": "🛋️ 店内 · 5卓＋バー",
-   "ar": "🛋️ القاعة (داخل) · 5 طاولات + بار",
-   "hi": "🛋️ हॉल (अंदर) · 5 मेज़ + बार"
+   "en": "Hall (inside) · 5 tables + bar",
+   "id": "Ruangan (dalam) · 5 meja + bar",
+   "ru": "Зал (внутри) · 5 столов + бар",
+   "fr": "Salle (intérieur) · 5 tables + bar",
+   "zh": "室内大厅 · 5张桌 + 吧台",
+   "ja": "店内 · 5卓＋バー",
+   "ar": "القاعة (داخل) · 5 طاولات + بار",
+   "hi": "हॉल (अंदर) · 5 मेज़ + बार"
   },
   "tabOut": {
-   "en": "🌴 Terrace (outside) · 6 tables + bar",
-   "id": "🌴 Teras (luar) · 6 meja + bar",
-   "ru": "🌴 Терраса (улица) · 6 столов + бар",
-   "fr": "🌴 Terrasse (extérieur) · 6 tables + bar",
-   "zh": "🌴 户外露台 · 6张桌 + 吧台",
-   "ja": "🌴 テラス · 6卓＋バー",
-   "ar": "🌴 التراس (خارج) · 6 طاولات + بار",
-   "hi": "🌴 टैरेस (बाहर) · 6 मेज़ + बार"
+   "en": "Terrace (outside) · 6 tables + bar",
+   "id": "Teras (luar) · 6 meja + bar",
+   "ru": "Терраса (улица) · 6 столов + бар",
+   "fr": "Terrasse (extérieur) · 6 tables + bar",
+   "zh": "户外露台 · 6张桌 + 吧台",
+   "ja": "テラス · 6卓＋バー",
+   "ar": "التراس (خارج) · 6 طاولات + بار",
+   "hi": "टैरेस (बाहर) · 6 मेज़ + बार"
   },
   "noteHint": {
    "en": "Big group? The team moves sofas and tables together so everyone sits as one group. Write which tables and how many of you, e.g. “join T6 and T7, we are 8”.",

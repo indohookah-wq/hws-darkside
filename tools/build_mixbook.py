@@ -288,7 +288,7 @@ CSS = """
 .mixes{list-style:none;padding:0;margin:8px 0 24px;display:grid;gap:8px}
 .mixes li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .mixes a{color:var(--text);text-decoration:none;font-weight:700}
-.mixes .n{display:inline-block;min-width:2.2em;color:#c9a66b;font-weight:800}
+.mixes .n{display:inline-block;min-width:2.2em;color:#fff;font-weight:800}
 .mixes small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
 """
 
@@ -433,7 +433,7 @@ def mix_order_ui(lang):
 
 MIX_CSS = """
 .mx-how{color:var(--muted);font-size:15px}
-.mx-chef{color:#d8b36a;font-weight:700;margin:-4px 0 8px}
+.mx-chef{color:#fff;font-weight:700;margin:-4px 0 8px}
 .mx-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .mx-row .pred-btn{margin:0}
 .mx-add{border-radius:999px;padding:9px 18px;background:rgba(8,7,14,.6);border:1px solid rgba(255,255,255,.62);color:#fff;box-shadow:0 0 14px -5px rgba(255,255,255,.6);font-weight:700;font-size:15px;cursor:pointer}

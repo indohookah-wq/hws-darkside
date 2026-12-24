@@ -21,9 +21,9 @@
       --border-subtle: #1f2738;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
-      --neon-cyan: #22d3ee;
-      --neon-purple: #c084fc;
-      --neon-pink: #f472b6;
+      --neon-cyan: #ffffff;
+      --neon-purple: #ffffff;
+      --neon-pink: #ffffff;
       --neon-blue: #3b82f6;
       --neon-green: #22c55e;
       --whatsapp: #25d366;
@@ -69,11 +69,11 @@
       height: 40px;
       border-radius: 11px;
       background: #07090e;
-      border: 1px solid rgba(34, 211, 238, 0.45);
+      border: 1px solid rgba(255,255,255, 0.45);
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 0 14px rgba(34, 211, 238, 0.22);
+      box-shadow: 0 0 14px rgba(255,255,255, 0.22);
       flex-shrink: 0;
       font-weight: 900;
       font-size: 13px;
@@ -100,8 +100,8 @@
       font-size: 11px;
       font-weight: 700;
       color: var(--neon-cyan);
-      background: rgba(34, 211, 238, 0.1);
-      border: 1px solid rgba(34, 211, 238, 0.35);
+      background: rgba(255,255,255, 0.1);
+      border: 1px solid rgba(255,255,255, 0.35);
       padding: 5px 9px;
       border-radius: 999px;
       white-space: nowrap;
@@ -117,7 +117,7 @@
       margin-bottom: 12px;
     }
     .tab-btn {
-      --acc: 34, 211, 238;
+      --acc: 255, 255, 255;
       appearance: none;
       border: 1.5px solid rgba(var(--acc), 0.55);
       background: rgba(var(--acc), 0.07);
@@ -133,20 +133,20 @@
       justify-content: center;
       gap: 6px;
     }
-    #tab-outdoor { --acc: 244, 114, 182; }
     .tab-btn:not(.active) {
       animation: tabCall 2.2s ease-in-out infinite;
     }
     .tab-btn.active {
-      background: linear-gradient(135deg, rgba(var(--acc), 0.34), rgba(var(--acc), 0.12));
-      border-color: rgb(var(--acc));
-      color: #ffffff;
+      background: #ffffff;
+      border-color: #ffffff;
+      color: #0b0910;
       box-shadow: 0 0 18px rgba(var(--acc), 0.45), inset 0 0 12px rgba(var(--acc), 0.18);
     }
     @keyframes tabCall {
       0%, 100% { box-shadow: 0 0 0 rgba(var(--acc), 0); }
       50% { box-shadow: 0 0 16px rgba(var(--acc), 0.55); border-color: rgb(var(--acc)); }
     }
+    .floor-svg .table-group.selected text { fill: #ffffff; }
     .zone-link { cursor: pointer; }
     .zone-link .zl-glow { animation: zlPulse 2.2s ease-in-out infinite; }
     @keyframes zlPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
@@ -178,7 +178,7 @@
       margin: 6px 2px 0;
       font-size: 12px;
       line-height: 1.4;
-      color: #f9a8d4;
+      color: #ffffff;
     }
     .map-card {
       background: var(--bg-card);
@@ -235,22 +235,22 @@
       transition: fill 0.18s ease, stroke 0.18s ease, stroke-width 0.18s ease;
     }
     .table-group:hover .tbl-frame {
-      stroke: #67e8f9;
+      stroke: #ffffff;
       stroke-width: 2.6;
     }
     .table-group.selected .tbl-frame {
-      fill: #12364a;
-      stroke: #22d3ee;
+      fill: #2b2f42;
+      stroke: #ffffff;
       stroke-width: 3.4;
-      filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.55));
+      filter: drop-shadow(0 0 8px rgba(255,255,255, 0.55));
     }
     .table-group.selected .sofa-pad {
-      fill: #2563eb;
-      stroke: #93c5fd;
+      fill: #e9e6f5;
+      stroke: #ffffff;
     }
     .table-group.selected .pouf-pad {
-      fill: #0e7490;
-      stroke: #22d3ee;
+      fill: #e9e6f5;
+      stroke: #ffffff;
     }
     .chips-bar {
       display: flex;
@@ -271,7 +271,7 @@
       transition: all 0.15s ease;
     }
     .chip.active {
-      background: rgba(34, 211, 238, 0.16);
+      background: rgba(255,255,255, 0.16);
       border-color: var(--neon-cyan);
       color: #ffffff;
     }
@@ -298,8 +298,8 @@
       text-transform: uppercase;
       letter-spacing: 0.6px;
       color: var(--neon-cyan);
-      background: rgba(34, 211, 238, 0.12);
-      border: 1px solid rgba(34, 211, 238, 0.35);
+      background: rgba(255,255,255, 0.12);
+      border: 1px solid rgba(255,255,255, 0.35);
       padding: 3px 8px;
       border-radius: 6px;
       margin-bottom: 5px;
@@ -372,8 +372,8 @@
       appearance: none;
       border: none;
       border-radius: 12px;
-      background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
-      color: #041309;
+      background: rgba(8,7,14,.75);
+      color: #ffffff;
       font-size: 15px;
       font-weight: 800;
       padding: 14px 16px;
@@ -454,7 +454,7 @@ var s=document.createElement('script');s.async=true;s.src='https://www.googletag
         <span>{{hint}}</span>
         <div class="legend">
           <span><i class="legend-dot" style="background:#1b2742;border:1px solid #6b82ab;"></i>{{legTable}}</span>
-          <span><i class="legend-dot" style="background:#12364a;border:1px solid #22d3ee;"></i>{{legSel}}</span>
+          <span><i class="legend-dot" style="background:#e9e6f5;border:1px solid #fff;"></i>{{legSel}}</span>
         </div>
       </div>
 <div class="svg-wrap">
@@ -581,9 +581,9 @@ var s=document.createElement('script');s.async=true;s.src='https://www.googletag
           <text x="350" y="559" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="900" letter-spacing="2" filter="url(#glowWhite)">HWS</text>
           <text x="350" y="575" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700" letter-spacing="1">3PM–3AM</text>
           <g class="zone-link" id="go-terrace" onclick="goZone('outdoor')" role="button" tabindex="0">
-            <line x1="350" y1="583" x2="350" y2="606" stroke="#f472b6" stroke-width="3" filter="url(#glowPink)" />
-            <rect class="zl-glow" x="186" y="606" width="328" height="44" rx="22" fill="none" stroke="#f472b6" stroke-width="6" filter="url(#glowSoft)" />
-            <rect class="zl-pill" x="186" y="606" width="328" height="44" rx="22" fill="#3a1434" stroke="#f9a8d4" stroke-width="2.2" />
+            <line x1="350" y1="583" x2="350" y2="606" stroke="#ffffff" stroke-width="3" />
+            <rect class="zl-glow" x="186" y="606" width="328" height="44" rx="22" fill="none" stroke="#ffffff" stroke-width="6" filter="url(#glowSoft)" />
+            <rect class="zl-pill" x="186" y="606" width="328" height="44" rx="22" fill="#0b0910" stroke="#ffffff" stroke-width="2.2" />
             <text x="350" y="633" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800" letter-spacing="0.8">{{s.toterrace}}</text>
           </g>
         </svg>
@@ -643,8 +643,8 @@ var s=document.createElement('script');s.async=true;s.src='https://www.googletag
           </g>
           <text x="350" y="340" text-anchor="middle" fill="#f9a8d4" font-size="11.5" font-weight="800" letter-spacing="1.5" transform="rotate(-90 350 340)">{{s.path}}</text>
           <g class="zone-link" id="go-hall" onclick="goZone('indoor')" role="button" tabindex="0">
-            <rect class="zl-glow" x="300" y="84" width="100" height="32" rx="16" fill="none" stroke="#f472b6" stroke-width="5" filter="url(#neonPinkGlow)" />
-            <rect class="zl-pill" x="300" y="84" width="100" height="32" rx="16" fill="#3a1434" stroke="#f9a8d4" stroke-width="2" />
+            <rect class="zl-glow" x="300" y="84" width="100" height="32" rx="16" fill="none" stroke="#ffffff" stroke-width="5" filter="url(#glowSoft)" />
+            <rect class="zl-pill" x="300" y="84" width="100" height="32" rx="16" fill="#0b0910" stroke="#ffffff" stroke-width="2" />
             <text x="350" y="105" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" letter-spacing="0.6">{{s.tohall}}</text>
           </g>
           <polyline points="24,166 24,554 294,554" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlueGlow)" />
