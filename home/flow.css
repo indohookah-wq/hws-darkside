@@ -120,8 +120,8 @@ main .btn:not(.hot){border-color:rgba(255,255,255,.62);box-shadow:0 0 14px -5px 
 /* Every button breathes like the menu button (Alex, 24.12.2026) */
 .btn{overflow:visible}
 .btn::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 20px 1px rgba(255,255,255,.7),inset 0 0 10px rgba(255,255,255,.24);opacity:.12;animation:mb 4.7s ease-in-out infinite;pointer-events:none}
-/* The wish button: a neon pink heart that beats, two beats and a rest */
-.btn[data-ic=heart]::before{width:24px;height:24px;-webkit-mask:none;mask:none;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22%23ff3fa4%22 fill-opacity=%22.38%22 stroke=%22%23ff6fc0%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 20C5 15 3 12 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 12 19 15 12 20z%22/%3E%3C/svg%3E") center/contain no-repeat!important;filter:drop-shadow(0 0 3px #ff4fb0) drop-shadow(0 0 9px #ff2f9c);animation:beat 1.5s ease-in-out infinite}
+/* The wish button: a neon pink outline of a heart, nothing inside, that beats, two beats and a rest */
+.btn[data-ic=heart]::before{width:24px;height:24px;-webkit-mask:none;mask:none;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23ff6fc0%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 20C5 15 3 12 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 12 19 15 12 20z%22/%3E%3C/svg%3E") center/contain no-repeat!important;filter:drop-shadow(0 0 3px #ff4fb0) drop-shadow(0 0 9px #ff2f9c);animation:beat 1.5s ease-in-out infinite}
 @keyframes beat{0%,46%,100%{transform:scale(1)}10%{transform:scale(1.32)}20%{transform:scale(1.02)}30%{transform:scale(1.22)}}
 @media (prefers-reduced-motion:reduce){.btn::after{animation:none!important;opacity:.6!important}.btn[data-ic=heart]::before{animation:none!important}}
 /* The light runs along a row of buttons from left to right, one after another, rests and starts again (Alex, 24.12.2026) */
@@ -146,11 +146,11 @@ h3.title em{color:inherit}
 footer a[href="#top"]{display:inline-flex;align-items:center;min-height:42px;margin:-12px 0;padding:0 18px;border:1px solid rgba(255,255,255,.62);border-radius:999px;color:#fff;box-shadow:0 0 18px -4px rgba(255,255,255,.75);text-shadow:0 0 10px rgba(255,255,255,.6)}
 @media (max-width:760px){footer a[href="#top"]{margin:0}}
 @media (prefers-reduced-motion:reduce){h3.title:not(:has(.hx)){animation:none;background-position:50% 0}}
-/* Living stars of the Google rating: white neon, one after another they slide out and back (Alex, 24.12.2026) */
-.g-stars i{text-shadow:0 0 8px rgba(255,255,255,.55);animation:star 5s cubic-bezier(.45,.05,.3,1) infinite}
+/* Living stars of the Google rating: white neon, one star after another, and one row after another: flow.js starts the next row only when the last one has finished (Alex, 25.12.2026) */
+.g-stars i{text-shadow:0 0 8px rgba(255,255,255,.55)}.g-stars.run i{animation:star .95s cubic-bezier(.4,0,.35,1) both}
 .g-stars i.part{background:linear-gradient(90deg,#fff var(--p),rgba(255,255,255,.25) var(--p));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
-.g-stars i:nth-child(2){animation-delay:0.42s}.g-stars i:nth-child(3){animation-delay:0.84s}.g-stars i:nth-child(4){animation-delay:1.26s}.g-stars i:nth-child(5){animation-delay:1.68s}
-@keyframes star{0%,30%,100%{transform:none;text-shadow:0 0 8px rgba(255,255,255,.55)}14%{transform:translateY(-.2em) scale(1.24);text-shadow:0 0 6px #fff,0 0 20px #fff}}
+.g-stars.run i:nth-child(2){animation-delay:.62s}.g-stars.run i:nth-child(3){animation-delay:1.24s}.g-stars.run i:nth-child(4){animation-delay:1.86s}.g-stars.run i:nth-child(5){animation-delay:2.48s}
+@keyframes star{0%,100%{transform:none;text-shadow:0 0 8px rgba(255,255,255,.55)}48%{transform:translateY(-.2em) scale(1.24);text-shadow:0 0 6px #fff,0 0 20px #fff}}
 .rate{color:#fff;text-shadow:0 0 12px rgba(255,255,255,.5)}.place-facts .rate{display:inline-flex;align-items:center;gap:10px}
 .g-badge{color:#fff;border-color:rgba(255,255,255,.5);box-shadow:0 0 34px 3px rgba(255,255,255,.3),0 10px 50px -6px rgba(255,255,255,.42)}
 .big-stars{margin:0 0 22px;padding-top:.3em}.big-stars .g-stars{font-size:clamp(44px,6.4vw,84px);gap:.16em}
@@ -209,10 +209,13 @@ footer a[href="#top"]{display:inline-flex;align-items:center;min-height:42px;mar
 @media (max-width:520px){.trio article:nth-child(1) .bg{height:48%}}
 /* room for the back-to-top button under the footer lines */
 @media (min-width:761px){body footer{padding-bottom:84px}}
-/* phones (Alex, 25.12.2026): the light round the review boxes and cards is small and even, no bright patch between them */
-@media (max-width:760px){.g-two span{box-shadow:0 0 14px -9px rgba(255,255,255,.8)}
-.quotes figure{box-shadow:0 0 16px -12px rgba(255,255,255,.8)}
-html .wv.wave{box-shadow:0 0 16px -5px rgba(255,255,255,.42)!important}}
+/* phones (Alex, 25.12.2026): the light round the review boxes and cards is even, seen but not a bright patch between them */
+@media (max-width:760px){.g-two span{border-color:rgba(255,255,255,.72);box-shadow:0 0 22px -7px rgba(255,255,255,.75)}
+.quotes figure{box-shadow:0 0 18px -11px rgba(255,255,255,.85)}
+html .wv.wave{box-shadow:0 0 22px -4px rgba(255,255,255,.52)!important}}
+/* the raised card of «Come as you are» shines like the raised hookah card (Alex, 25.12.2026): a white frame over the photo and light round it */
+.trio article{border-color:rgba(255,255,255,.3);overflow:hidden}.trio article::after{content:"";position:absolute;inset:-1px;z-index:2;border-radius:inherit;pointer-events:none;border:1.5px solid #fff;box-shadow:inset 0 0 20px -5px rgba(255,255,255,.6);opacity:0;transition:opacity 1.3s ease}
+.trio article.wv.wave{border-color:#fff!important}.trio article.wv.wave::after{opacity:1}
 /* one photo ribbon per lounge, no photos below it (Alex, 25.12.2026); phones get a squarer window, so tall photos stay whole enough */
 @media (max-width:760px){.place-hero.kshow{aspect-ratio:1/1.12}}
 .kshow figure.tall img{object-position:50% 58%}
