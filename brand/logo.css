@@ -15,8 +15,8 @@
 /* Buttons breathe with neon on the menu, booking, journal, FAQ and Mixbook pages (Alex, 24.12.2026); the main page has its own rule in home/flow.css. The 53 «+ Order» and the + / − of the dishes stay still */
 :where(.btns .btn,.km-nb,.km-switch,.km-tsel,.km-book a,.venue-link,.mb-switch,.mx-v,.km-go,.km-cart,.wa-btn,.mx-go){position:relative;--nb:255,255,255}
 .km-go,.km-cart,.wa-btn,.mx-go,.km-book a.hot{--nb:37,211,102}
-.btns .btn::after,.km-nb::after,.km-switch::after,.km-tsel::after,.km-book a::after,.venue-link::after,.mb-switch::after,.mx-v::after,.km-go::after,.km-cart::after,.wa-btn::after,.mx-go::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 20px 1px rgba(var(--nb),.75),inset 0 0 10px rgba(var(--nb),.25);opacity:.12;animation:nb 6s ease-in-out infinite;pointer-events:none}
-@keyframes nb{0%,38%,100%{opacity:.12}8%{opacity:.5}15%{opacity:.88}24%{opacity:.5}}
+.btns .btn::after,.km-nb::after,.km-switch::after,.km-tsel::after,.km-book a::after,.venue-link::after,.mb-switch::after,.mx-v::after,.km-go::after,.km-cart::after,.wa-btn::after,.mx-go::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 20px 1px rgba(var(--nb),.75),inset 0 0 10px rgba(var(--nb),.25);opacity:.12;animation:nb 4.7s ease-in-out infinite;pointer-events:none}
+@keyframes nb{0%,48.5%,100%{opacity:.12}10.2%{opacity:.5}19.1%{opacity:.88}30.6%{opacity:.5}}
 @media (prefers-reduced-motion:reduce){.btns .btn::after,.km-nb::after,.km-switch::after,.km-tsel::after,.km-book a::after,.venue-link::after,.mb-switch::after,.mx-v::after,.km-go::after,.km-cart::after,.wa-btn::after,.mx-go::after{animation:none;opacity:.6}}
 a.mb-switch{margin-bottom:14px}
 /* one after another, like on the main page */

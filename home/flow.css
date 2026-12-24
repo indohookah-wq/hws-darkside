@@ -110,17 +110,17 @@ main .btn:not(.hot){border-color:rgba(255,255,255,.62);box-shadow:0 0 14px -5px 
 .dock .btn.hot{background:var(--ink-2)}
 /* The menu button: a pill with the word, white neon that breathes */
 .top .burger{position:relative;flex-direction:row;align-items:center;gap:10px;width:auto;height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.75);background:rgba(8,7,14,.6);color:#fff;font:600 13px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
-.top .burger::after{content:"";position:absolute;inset:-1px;border-radius:999px;box-shadow:0 0 20px 1px rgba(255,255,255,.75),inset 0 0 10px rgba(255,255,255,.28);opacity:.12;animation:mb 6s ease-in-out infinite;pointer-events:none}
+.top .burger::after{content:"";position:absolute;inset:-1px;border-radius:999px;box-shadow:0 0 20px 1px rgba(255,255,255,.75),inset 0 0 10px rgba(255,255,255,.28);opacity:.12;animation:mb 4.7s ease-in-out infinite;pointer-events:none}
 .top .burger[aria-expanded=true]::after{animation:none;opacity:.8}
 .mb-l{display:flex;flex-direction:column;gap:6px;width:18px}.top .burger i{width:100%;background:#fff}
-@keyframes mb{0%,38%,100%{opacity:.12}8%{opacity:.5}15%{opacity:.88}24%{opacity:.5}}
+@keyframes mb{0%,48.5%,100%{opacity:.12}10.2%{opacity:.5}19.1%{opacity:.88}30.6%{opacity:.5}}
 @media (max-width:480px){.top .burger{height:42px;padding:0 11px;gap:7px;font-size:11px;letter-spacing:.04em}.mb-l{width:14px}}
 @media (max-width:385px){.top .brand{padding:8px 10px}.top .brand img{width:126px}.top .burger{padding:0 9px;font-size:10.5px}.nav{gap:6px}}
 .nav>a.btn{opacity:1}
 @media (prefers-reduced-motion:reduce){.top .burger::after{animation:none;opacity:.7}}
 /* Every button breathes like the menu button (Alex, 24.12.2026) */
 .btn{overflow:visible}
-.btn::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 20px 1px rgba(255,255,255,.7),inset 0 0 10px rgba(255,255,255,.24);opacity:.12;animation:mb 6s ease-in-out infinite;pointer-events:none}
+.btn::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 0 20px 1px rgba(255,255,255,.7),inset 0 0 10px rgba(255,255,255,.24);opacity:.12;animation:mb 4.7s ease-in-out infinite;pointer-events:none}
 /* The wish button: a neon pink heart that beats, two beats and a rest */
 .btn[data-ic=heart]::before{width:24px;height:24px;-webkit-mask:none;mask:none;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22%23ff3fa4%22 fill-opacity=%22.38%22 stroke=%22%23ff6fc0%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 20C5 15 3 12 3 8.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 9 1.500C21 12 19 15 12 20z%22/%3E%3C/svg%3E") center/contain no-repeat!important;filter:drop-shadow(0 0 3px #ff4fb0) drop-shadow(0 0 9px #ff2f9c);animation:beat 1.5s ease-in-out infinite}
 @keyframes beat{0%,46%,100%{transform:scale(1)}10%{transform:scale(1.32)}20%{transform:scale(1.02)}30%{transform:scale(1.22)}}
