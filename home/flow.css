@@ -179,3 +179,6 @@ footer a[href="#top"]{display:inline-flex;align-items:center;min-height:42px;mar
 @media (max-width:520px){.trio{gap:10px}.trio article{padding:14px;min-height:240px}.trio .when{font-size:10px;letter-spacing:.06em}.trio .who{font-size:20px}.trio p{font-size:13.5px;line-height:1.4}}
 /* PlayStation: the controllers stay above the text */
 .trio article:nth-child(6) .bg{height:52%;object-position:48% 0;opacity:1}
+/* Friends: a full table in Kuta, small on purpose (480 px) so guests' faces stay tiny; never put it on the site larger */
+.trio article:nth-child(2) .bg{height:56%;object-position:50% 0;opacity:1;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
+@media (max-width:520px){.trio article:nth-child(2){min-height:296px}.trio article:nth-child(2) .bg{height:41%}}
