@@ -209,3 +209,7 @@ footer a[href="#top"]{display:inline-flex;align-items:center;min-height:42px;mar
 @media (max-width:520px){.trio article:nth-child(1) .bg{height:48%}}
 /* room for the back-to-top button under the footer lines */
 @media (min-width:761px){body footer{padding-bottom:84px}}
+/* phones (Alex, 25.12.2026): the light round the review boxes and cards is small and even, no bright patch between them */
+@media (max-width:760px){.g-two span{box-shadow:0 0 14px -9px rgba(255,255,255,.8)}
+.quotes figure{box-shadow:0 0 16px -12px rgba(255,255,255,.8)}
+html .wv.wave{box-shadow:0 0 16px -5px rgba(255,255,255,.42)!important}}
