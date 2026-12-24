@@ -270,18 +270,28 @@ fromHash();addEventListener('hashchange',fromHash);
 # The advert block: swipe or wait 7 s; an advert past its date is removed on the phone, so nothing old is shown even without a rebuild.
 PROMO_JS = r"""(function(){const r=document.getElementById('promo');if(!r)return;const t=r.querySelector('.pr-t');
 t.querySelectorAll('[data-until]').forEach(s=>{if(Date.now()>Date.parse(s.dataset.until))s.remove();});
-const S=[...t.children],D=r.querySelector('.pr-d');if(!S.length){r.remove();return;}
+const S=[...t.children],N=S.length,D=r.querySelector('.pr-d');if(!N){r.remove();return;}
+/* an endless ribbon both ways (Alex, 25.12.2026): the slides stand three times in a row, the guest is always brought back to the middle set, unseen, when the ribbon rests */
+const copy=()=>S.map(s=>{const c=s.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('a,button').forEach(b=>b.tabIndex=-1);return c;});
+if(N>1){t.prepend(...copy());t.append(...copy());}
+const A=[...t.children],sg=getComputedStyle(t).direction==='rtl'?-1:1,wd=()=>S[0].getBoundingClientRect().width||1,pos=()=>Math.round(Math.abs(t.scrollLeft)/wd());
+const put=p=>t.scrollTo({left:sg*p*wd(),behavior:'instant'});let touch=false,rest=0;
+const home=()=>{clearTimeout(rest);if(N<2||touch)return;const p=pos();if(p<N||p>=2*N)put(p%N+N);};
+const idle=()=>{clearTimeout(rest);rest=setTimeout(home,120);};
 let c=0,seen=true,hold=0,left=7000,last=Date.now();const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const go=i=>t.scrollTo({left:S[i].offsetLeft-S[0].offsetLeft,behavior:calm?'auto':'smooth'});
-S.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(i+1)+' / '+S.length+': '+s.querySelector('h2').textContent);b.innerHTML='<i></i>';b.onclick=()=>{hold=Date.now()+15000;go(i);};D.appendChild(b);});
-if(S.length<2)D.hidden=true;
-function mark(i){c=i;left=7000;S.forEach((s,k)=>s.classList.toggle('on',k===i));[...D.children].forEach((b,k)=>{b.classList.remove('on');void b.offsetWidth;b.classList.toggle('on',k===i);});}
-mark(0);
-t.addEventListener('scroll',()=>{const i=Math.round(Math.abs(t.scrollLeft)/t.clientWidth);if(i!==c&&S[i])mark(i);},{passive:true});
+const go=p=>t.scrollTo({left:sg*p*wd(),behavior:calm?'instant':'smooth'});
+S.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(i+1)+' / '+S.length+': '+s.querySelector('h2').textContent);b.innerHTML='<i></i>';b.onclick=()=>{hold=Date.now()+15000;home();go(i+N);};D.appendChild(b);});
+if(N<2)D.hidden=true;
+function mark(i){c=i;left=7000;A.forEach((s,k)=>s.classList.toggle('on',k%N===i));[...D.children].forEach((b,k)=>{b.classList.remove('on');void b.offsetWidth;b.classList.toggle('on',k===i);});}
+mark(0);if(N>1)put(N);
+t.addEventListener('scroll',()=>{const i=pos()%N;if(i!==c)mark(i);idle();},{passive:true});
+t.addEventListener('touchstart',()=>{touch=true;},{passive:true});['touchend','touchcancel'].forEach(e=>t.addEventListener(e,()=>{touch=false;idle();},{passive:true}));
+let W=innerWidth;addEventListener('resize',()=>{if(innerWidth!==W){W=innerWidth;if(N>1)put(c+N);}});
+addEventListener('load',()=>setTimeout(()=>A.forEach(s=>s.querySelector('img').loading='eager'),1200));
 ['touchstart','wheel'].forEach(e=>t.addEventListener(e,()=>{hold=Date.now()+15000;},{passive:true}));
 new IntersectionObserver(e=>{seen=e[0].isIntersecting;},{threshold:.4}).observe(r);
-if(S.length>1&&!calm)setInterval(()=>{const n=Date.now(),d=n-last;last=n;const ok=seen&&!document.hidden&&n>hold&&!document.querySelector('.km-sheet:not([hidden])');
-  if(ok!==r.classList.contains('play')){r.classList.toggle('play',ok);left=7000;}if(ok&&(left-=d)<=0){left=7000;go((c+1)%S.length);}},250);
+if(N>1&&!calm)setInterval(()=>{const n=Date.now(),d=n-last;last=n;const ok=seen&&!document.hidden&&n>hold&&!document.querySelector('.km-sheet:not([hidden])');
+  if(ok!==r.classList.contains('play')){r.classList.toggle('play',ok);left=7000;}if(ok&&(left-=d)<=0){left=7000;home();go(pos()+1);}},250);
 r.addEventListener('click',e=>{const b=e.target.closest('[data-pr]');if(!b)return;try{if(window.hwsTrack)hwsTrack('select_promotion',{promotion_id:b.dataset.pr});}catch(x){}
   const h=b.getAttribute('href');if(h&&h===location.hash)dispatchEvent(new Event('hashchange'));});
 })();"""

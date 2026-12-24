@@ -20,14 +20,18 @@ if('IntersectionObserver'in window){
   $$('section.band .kicker,section.band h3.title,section.band .intro,.tue,.place-hero,.place-pair figure,.trio article,.offers article,.hk-bars,.mix,.quotes figure,.post,.facts div,.bkc').forEach(b=>{if(b.getBoundingClientRect().top<innerHeight)return;const i=[...b.parentNode.children].indexOf(b);if(b.matches('.place-pair figure,.trio article,.offers article,.mix,.quotes figure,.post'))b.style.setProperty('--dl',i%4*.08+'s');b.classList.add('rv');up.observe(b)});
  }}
 })();
-/* Kuta slideshow: swipe, arrows, turns every 5 s while on screen; stops for 12 s after a touch */
+/* Kuta slideshow: swipe, arrows, turns every 5 s while on screen; stops for 12 s after a touch. Endless both ways (Alex, 25.12.2026): the photos stand three times in a row and the guest is brought back to the middle set, unseen, when the ribbon rests */
 (()=>{const S=document.getElementById('kshow');if(!S)return;const T=S.querySelector('.ks-track'),F=[...T.children],D=[...S.querySelectorAll('.ks-d i')],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let n=-1,seen=false,hold=0;
-const mark=()=>{const i=Math.max(0,Math.min(F.length-1,Math.round(T.scrollLeft/(T.clientWidth||1))));if(i===n)return;n=i;F.forEach((f,j)=>f.classList.toggle('on',j===i));D.forEach((d,j)=>d.classList.toggle('on',j===i));[i,i+1].forEach(j=>{const m=F[j%F.length].querySelector('img');if(seen)m.loading='eager'})};
-const go=i=>{i=(i+F.length)%F.length;T.scrollTo({left:i*T.clientWidth,behavior:calm?'auto':'smooth'})};
+const N=F.length,copy=()=>F.map(f=>{const c=f.cloneNode(true);c.setAttribute('aria-hidden','true');return c});T.prepend(...copy());T.append(...copy());
+const A=[...T.children],wd=()=>F[0].getBoundingClientRect().width||1,pos=()=>Math.round(T.scrollLeft/wd()),put=p=>T.scrollTo({left:p*wd(),behavior:'instant'});
+let n=-1,seen=false,hold=0,touch=false,rest=0;
+const home=()=>{clearTimeout(rest);if(touch)return;const p=pos();if(p<N||p>=2*N)put(p%N+N)},idle=()=>{clearTimeout(rest);rest=setTimeout(home,120)};
+put(N);T.addEventListener('scroll',idle,{passive:true});T.addEventListener('touchstart',()=>{touch=true},{passive:true});['touchend','touchcancel'].forEach(e=>T.addEventListener(e,()=>{touch=false;idle()},{passive:true}));
+const mark=()=>{const i=pos()%N;if(i===n)return;n=i;A.forEach((f,j)=>f.classList.toggle('on',j%N===i));D.forEach((d,j)=>d.classList.toggle('on',j===i));if(seen)A.forEach((f,j)=>{const k=(j-i+N)%N;if(k<2||k===N-1)f.querySelector('img').loading='eager'})};
+const go=d=>{home();T.scrollTo({left:(pos()+d)*wd(),behavior:calm?'instant':'smooth'})};
 const wait=()=>{hold=Date.now()+12000};
 T.addEventListener('scroll',mark,{passive:true});['pointerdown','touchstart','keydown','wheel'].forEach(e=>S.addEventListener(e,wait,{passive:true}));
-S.querySelector('.ks-p').addEventListener('click',()=>{wait();go(n-1)});S.querySelector('.ks-n').addEventListener('click',()=>{wait();go(n+1)});
-addEventListener('resize',()=>T.scrollTo({left:Math.max(0,n)*T.clientWidth,behavior:'instant'}));
+S.querySelector('.ks-p').addEventListener('click',()=>{wait();go(-1)});S.querySelector('.ks-n').addEventListener('click',()=>{wait();go(1)});
+let W=innerWidth;addEventListener('resize',()=>{if(innerWidth!==W){W=innerWidth;put(Math.max(0,n)+N)}});
 new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen){const k=n;n=-1;mark();if(k<0)hold=Date.now()}},{threshold:.4}).observe(S);
-mark();if(!calm)setInterval(()=>{if(seen&&!document.hidden&&Date.now()>hold)go(n+1)},5000)})();
+mark();if(!calm)setInterval(()=>{if(seen&&!document.hidden&&Date.now()>hold)go(1)},5000)})();
