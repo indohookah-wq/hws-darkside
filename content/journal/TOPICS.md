@@ -24,7 +24,7 @@ New Year 2027 lines (NY): the goal is early table bookings at both lounges. Seat
 16. darkside-shisha-bali | Darkside tobacco in Bali: what guests get in our bowls, the Mixbook and the Darkside Mix Book 2027 made with Darkside Indonesia, ordering a mix by its number, strength 1–10 chosen by the guest. For guests who search «darkside bali» and «darkside shisha». Venue: both. Never present shisha as healthy or safe. → darkside-shisha-bali (2026-12-25)
 17. kuta-vs-seminyak-lounge | Kuta or Seminyak: which of our two lounges fits your evening. → kuta-vs-seminyak-lounge (2026-12-26)
 18. late-night-kuta-3am | Open until 3 AM: what to do in Kuta when most places close. → late-night-kuta-3am (2026-12-27)
-19. birthday-at-the-lounge | Celebrating a birthday at the lounge: booking, a big table, what to tell us on WhatsApp.
+19. birthday-at-the-lounge | Celebrating a birthday at the lounge: booking, a big table, what to tell us on WhatsApp. → birthday-at-the-lounge (2026-12-28)
 20. canggu-to-seminyak-night | From Canggu to Seminyak for the night: getting there and back late. For Russian-speaking guests.
 21. kuta-after-beachwalk | After the beach and Beachwalk mall on Jl. Pantai Kuta: where to sit down in the evening.
 22. shisha-and-tea | Not drinking alcohol? Tea and soft drinks with shisha (only items from the site).
