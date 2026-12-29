@@ -718,7 +718,7 @@ $('km-table').addEventListener('change',e=>{st.table=e.target.value.trim();$('km
 $('km-table').addEventListener('input',e=>{st.table=e.target.value.trim().slice(0,40);save();});
 ['other','name','note'].forEach(f=>$('km-'+f).addEventListener('input',e=>{st[f]=e.target.value.trim().slice(0,f==='note'?160:60);save();}));
 /* order log (Alex, 29.12.2026): the order also goes to the lounge's Google Sheet, with the same number as in the WhatsApp text; no guest name and no comment are sent */
-const LG={"e": "", "g": false},lon=()=>{try{if(/[?&]log=1/.test(location.search))localStorage.setItem('hws-log','1');return !!LG.e&&(LG.g||localStorage.getItem('hws-log')==='1');}catch(e){return !!LG.e&&LG.g;}};lon();
+const LG={"e": "https://script.google.com/macros/s/AKfycbzcWMBOMVvwdJVnSkeidx1MhjnfJ0BocJHVN8Ep2v4Fm9ylrk-j561hdyP675TFLAoO/exec", "g": false},lon=()=>{try{if(/[?&]log=1/.test(location.search))localStorage.setItem('hws-log','1');return !!LG.e&&(LG.g||localStorage.getItem('hws-log')==='1');}catch(e){return !!LG.e&&LG.g;}};lon();
 const post=b=>fetch(LG.e,{method:'POST',mode:'no-cors',keepalive:true,body:b});
 function resend(){let a=[];try{a=JSON.parse(localStorage.getItem('hws-logq')||'[]');localStorage.removeItem('hws-logq');}catch(e){}a.filter(x=>Date.now()-x.t<3*3600e3).forEach(x=>post(x.b).catch(()=>keep(x)));}
 function keep(x){try{const a=JSON.parse(localStorage.getItem('hws-logq')||'[]');a.push(x);localStorage.setItem('hws-logq',JSON.stringify(a.slice(-10)));}catch(e){}}

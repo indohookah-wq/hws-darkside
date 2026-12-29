@@ -1,5 +1,5 @@
 {
   "_": "Order log (Alex, 29.12.2026). endpoint: the Google Apps Script web app that writes orders into the 2027 sheets; empty = off. guests: true = every guest order is logged; false = only on a device that opened the menu once with ?log=1 (test).",
-  "endpoint": "",
+  "endpoint": "https://script.google.com/macros/s/AKfycbzcWMBOMVvwdJVnSkeidx1MhjnfJ0BocJHVN8Ep2v4Fm9ylrk-j561hdyP675TFLAoO/exec",
   "guests": false
 }
