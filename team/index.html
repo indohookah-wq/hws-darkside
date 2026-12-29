@@ -19,6 +19,10 @@ h2{font-size:15px;margin:16px 0 8px;color:var(--mu);font-weight:600}.g{display:g
 .pay button{min-height:56px;font-weight:600}.pay .c{border-color:var(--ok)}.pay .b{border-color:var(--ac)}
 #msg{position:sticky;bottom:0;padding:12px;border-radius:12px;margin:10px 0;background:#20202a;border:1px solid var(--ln);font-weight:600}
 .free{min-height:44px;font-size:13px;padding:4px 10px}
+.in{border-color:var(--ok)!important;background:#12281c}.nq{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:14px;background:var(--ok);color:#06210f;margin-left:10px}
+#bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:736px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;min-height:58px;background:#123440;border:2px solid var(--ac);z-index:5}#app{padding-bottom:90px}
+.ov{position:fixed;inset:0;z-index:9;background:rgba(6,6,10,.94);overflow:auto;padding:20px}.ob{max-width:520px;margin:6vh auto 0;display:grid;gap:10px}.ob h1{font-size:30px;line-height:1.15;margin:0 0 8px}.ob p{margin:0;font-size:18px}.ob .row{font-size:17px}.ob .big{width:100%}.ob .yes{background:#0f6b3a;border-color:var(--ok);margin-top:10px}
+.ov.gd{background:#0c3d22}.ov.bd{background:#4d1512}.ov.wa2{background:#4a3608}.ov.wt{display:grid;place-items:center;text-align:center}.ov.wt .ob{margin:0}
 </style></head><body><div class="wrap">
 <header><b id="ttl">HWS Team</b><span><button id="lang">RU</button> <button id="exit" hidden></button></span></header>
 <main id="login"><h2 id="l1"></h2><div class="g g2"><button class="big" data-v="kuta">Kuta</button><button class="big" data-v="seminyak">Seminyak</button></div>
@@ -33,5 +37,6 @@ h2{font-size:15px;margin:16px 0 8px;color:var(--mu);font-weight:600}.g{display:g
 <section id="open" hidden><p></p><button id="rf" style="width:100%"></button><p></p><div id="ol"></div></section>
 <section id="exp" hidden><h2><label for="ec" id="e1"></label></h2><select id="ec"></select><h2><label for="ew" id="e2"></label></h2><input id="ew" maxlength="80"><h2><label for="es" id="e3"></label></h2><input id="es" inputmode="numeric" maxlength="12"><h2><label for="eo" id="e4"></label></h2><input id="eo" maxlength="30"><h2 id="e5"></h2><div class="g g2 pay"><button class="c" data-e="cash"></button><button class="b" data-e="bank"></button></div></section>
 <section id="day" hidden><p></p><div class="card" id="sum"></div></section></div>
+<button id="bar" hidden></button><div id="ov" class="ov" role="dialog" aria-modal="true" aria-live="assertive" hidden></div>
 <div id="msg" role="status" hidden></div></div>
-<script src="/team/data.js"></script><script src="/team/team.js"></script></body></html>
+<script src="/team/data.js?v=2"></script><script src="/team/team.js?v=2"></script></body></html>
