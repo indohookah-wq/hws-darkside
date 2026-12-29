@@ -540,8 +540,8 @@ TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian pag
 # The New Year sets and the deposit already are final amounts: nothing is added to them.
 # The kitchen is a separate till (Alex, 24.12.2026, its receipt: 105K + 7% = 112.35K, + 10% = 123.585K): service 7%, then tax 10% of the price WITH service.
 # It applies to KITCHEN_FROM and every section after it, only in the lounges listed in KITCHEN_TILL; bar, bar snacks and hookahs keep 5% + 10%.
-# Kuta still bills food in its own Moka, 5% + 10% (Alex, 24.12.2026). When the brothers start there, he will say so: add "kuta" to KITCHEN_TILL and rebuild.
-KITCHEN_TILL = {"seminyak"}
+# Kuta too since 29.12.2026 (Alex): the kitchen started there with its own till, the same 7% + 10%.
+KITCHEN_TILL = {"seminyak", "kuta"}
 KITCHEN_FROM = "pizza"  # the first kitchen section in seminyak.json; all sections after it are the kitchen's too, desserts included
 FEES = {  # subtotal, kitchen, service 7%, bar and hookahs, service 5%, tax 10%
     "en": ["Subtotal", "Kitchen", "Service 7%", "Bar & hookahs", "Service 5%", "Tax 10%"],
