@@ -27,6 +27,7 @@ async function pump(){if(busy)return;busy=true;try{while(Q.length){const b=Q[0];
 const push=b=>{Q.push(Object.assign({v:S.v},b));save();if(busy&&now)setTimeout(()=>{if(now&&now.b===b)answer(b,'net');},12000);pump();};
 setInterval(()=>{if(Q.length&&S.pin)pump();},15000);addEventListener('online',pump);
 const till=n=>(D.items.find(i=>i[0]===n)||[])[2];
+function less(n){for(let i=cart.length;i--;)if(cart[i].n===n&&!cart[i].tk){if(--cart[i].q<1)cart.splice(i,1);break;}if(navigator.vibrate)navigator.vibrate(30);draw();}
 function add(n,p,k,o){const f=cart.find(c=>c.n===n&&!c.free===!(o&&o.free)&&(c.c||'')===((o&&o.c)||''));if(f)f.q++;else cart.push(Object.assign({n,p,k,q:1},o));if(navigator.vibrate)navigator.vibrate(30);draw();}
 const isBeer=n=>/^(Bintang|San M|Heineken|Singaraja|König)/.test(n);
 const drinks=k=>D.items.filter(([n,p,c])=>c==='b'&&(k==='150'?p===125||isBeer(n)&&/330/.test(n):p<=60&&!isBeer(n)&&!/Peanuts|Cashews|Chips|milk|syrup|Red Bull/i.test(n)));
@@ -49,7 +50,8 @@ function draw(){const L=t();document.documentElement.lang=S.lang;$('lang').textC
   $('rf').textContent=L.rf;drawOpen();$('e1').textContent=L.ec;$('e2').textContent=L.ew;$('e3').textContent=L.es;$('e4').textContent=L.eo;$('e5').textContent=L.ep;
   if(!$('ec').options.length)CATS.forEach(c=>$('ec').append(el('option',{textContent:c})));drawSum();}
 function items(){const q=$('q').value.trim().toLowerCase(),a=D.items.filter(i=>q?i[0].toLowerCase().includes(q):i[2]===cat&&!/·/.test(i[0])).sort((x,y)=>/^PROMO/.test(x[0])-/^PROMO/.test(y[0])).slice(0,q?40:300);
-  $('items').replaceChildren(...a.map(([n,p,k])=>{const c=cart.filter(x=>x.n===n&&!x.tk).reduce((z,x)=>z+x.q,0);return el('button',{className:c?'in':'',onclick:()=>add(n,p,k)},el('span',{textContent:n}),el('span',{},p+'K',c?el('b',{className:'nq',textContent:c}):''));}));}
+  $('items').replaceChildren(...a.map(([n,p,k])=>{const c=cart.filter(x=>x.n===n&&!x.tk).reduce((z,x)=>z+x.q,0);if(!c)return el('button',{onclick:()=>add(n,p,k)},el('span',{textContent:n}),el('span',{textContent:p+'K'}));
+    return el('div',{className:'sel in'},el('div',{className:'nm'},n,el('div',{className:'mu',textContent:p+'K'})),el('span',{className:'qb'},el('button',{textContent:'−',ariaLabel:'− '+n,onclick:()=>less(n)}),el('b',{textContent:c}),el('button',{textContent:'+',ariaLabel:'+ '+n,onclick:()=>add(n,p,k)})));}));}
 function drawOpen(){const L=t(),a=orders.filter(o=>o.lines.some(l=>l.s==='new'));$('ol').replaceChildren(...(a.length?a.map(o=>{const c=el('div',{className:'card'},el('div',{className:'row'},el('b',{textContent:o.id+' · '+o.table}),el('span',{className:'mu',textContent:o.time+' · '+(o.qr?L.qr:L.tm)})));
     o.lines.forEach(l=>c.append(el('div',{className:'row'},el('span',{className:l.s==='no'?'x':''},l.q+' × '+l.n,l.c?el('div',{className:'mu',textContent:l.c}):''),l.s==='new'&&o.lines.length>1?el('button',{textContent:'×',ariaLabel:L.no+' '+l.n,onclick:()=>ask([[l.q+' × '+l.n,K(l.t)]],L.no,()=>mark(o,'no','',l.key))}):el('span',{className:'mu',textContent:K(l.t)}))));
     c.append(el('div',{className:'row'},el('b',{textContent:L.s[2]}),el('b',{textContent:K(o.lines.filter(l=>l.s!=='no').reduce((x,l)=>x+l.t,0))})),el('div',{className:'g g2 pay'},el('button',{className:'c',textContent:L.okc,onclick:()=>close(o,'cash')}),el('button',{className:'b',textContent:L.okb,onclick:()=>close(o,'bank')})),el('p'),el('button',{style:'width:100%',textContent:L.no,onclick:()=>ask([[o.id+' · '+o.table]],L.no,()=>mark(o,'no',''))}));return c;}):[el('p',{className:'mu',textContent:L.none})]));}
