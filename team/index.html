@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>HWS Team</title>
+<style>
+:root{--bg:#0b0b0f;--card:#17171e;--ln:#2c2c38;--tx:#f4f4f7;--mu:#a2a2b2;--ac:#7fe3ff;--ok:#7be0a0;--no:#ff9a92;--wa:#ffd479}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 system-ui,-apple-system,Roboto,Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:var(--card);border:1px solid var(--ln);border-radius:12px;min-height:46px;padding:8px 12px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+input,select{width:100%;background:var(--card);border:1px solid var(--ln);border-radius:12px;min-height:48px;padding:8px 12px}
+[hidden]{display:none!important}.wrap{max-width:760px;margin:0 auto;padding:12px}
+header{display:flex;align-items:center;gap:8px;justify-content:space-between;margin-bottom:10px}header b{font-size:17px}header button{min-height:40px;padding:4px 12px;font-size:14px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:3}nav button{font-size:13px;padding:6px 2px}
+[aria-pressed=true],[aria-selected=true]{background:#123440;border-color:var(--ac);color:#dff7ff;font-weight:600}
+h2{font-size:15px;margin:16px 0 8px;color:var(--mu);font-weight:600}.g{display:grid;gap:8px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g5{grid-template-columns:repeat(auto-fill,minmax(62px,1fr))}
+.big{min-height:62px;font-size:18px;font-weight:600}.items button{width:100%;display:flex;justify-content:space-between;gap:10px;text-align:left;align-items:center}.items span:last-child{color:var(--mu);white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:12px;margin-bottom:10px}.row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--ln)}.row:last-child{border:0}.row>span:first-child{min-width:0;overflow-wrap:anywhere}
+.qb{display:flex;align-items:center;gap:6px;flex:none}.qb button{width:44px;min-height:44px;padding:0;font-size:20px}.qb b{min-width:22px;text-align:center}
+.mu{color:var(--mu);font-size:14px}.ok{color:var(--ok)}.no{color:var(--no)}.wa{color:var(--wa)}.x{text-decoration:line-through;color:var(--mu)}
+.pay button{min-height:56px;font-weight:600}.pay .c{border-color:var(--ok)}.pay .b{border-color:var(--ac)}
+#msg{position:sticky;bottom:0;padding:12px;border-radius:12px;margin:10px 0;background:#20202a;border:1px solid var(--ln);font-weight:600}
+.free{min-height:44px;font-size:13px;padding:4px 10px}
+</style></head><body><div class="wrap">
+<header><b id="ttl">HWS Team</b><span><button id="lang">RU</button> <button id="exit" hidden></button></span></header>
+<main id="login"><h2 id="l1"></h2><div class="g g2"><button class="big" data-v="kuta">Kuta</button><button class="big" data-v="seminyak">Seminyak</button></div>
+<h2><label for="pin" id="l2"></label></h2><input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="12"><p></p><button class="big" id="in" style="width:100%"></button></main>
+<div id="app" hidden><nav role="tablist"><button data-t="new"></button><button data-t="open"></button><button data-t="exp"></button><button data-t="day"></button></nav>
+<section id="new">
+<div id="tk"><h2 id="h1"></h2><div class="g g2"><button class="big" data-tk="100">100K</button><button class="big" data-tk="150">150K</button></div><div id="dr" hidden><h2 id="h2"></h2><div class="g g2" id="drl"></div></div></div>
+<h2 id="h3"></h2><div class="g g3" id="cats"></div><p></p><input id="q" type="search" autocomplete="off"><div class="g items" id="items" style="margin-top:8px"></div>
+<h2 id="h4"></h2><div class="card" id="cart"></div>
+<div id="tbw"><h2 id="h5"></h2><div class="g g5" id="tb"></div></div>
+<h2 id="h6"></h2><div class="g g2 pay"><button class="c" data-p="cash"></button><button class="b" data-p="bank"></button></div><p></p><button id="later" style="width:100%"></button></section>
+<section id="open" hidden><p></p><button id="rf" style="width:100%"></button><p></p><div id="ol"></div></section>
+<section id="exp" hidden><h2><label for="ec" id="e1"></label></h2><select id="ec"></select><h2><label for="ew" id="e2"></label></h2><input id="ew" maxlength="80"><h2><label for="es" id="e3"></label></h2><input id="es" inputmode="numeric" maxlength="12"><h2><label for="eo" id="e4"></label></h2><input id="eo" maxlength="30"><h2 id="e5"></h2><div class="g g2 pay"><button class="c" data-e="cash"></button><button class="b" data-e="bank"></button></div></section>
+<section id="day" hidden><p></p><div class="card" id="sum"></div></section></div>
+<div id="msg" role="status" hidden></div></div>
+<script src="/team/data.js"></script><script src="/team/team.js"></script></body></html>

@@ -531,8 +531,8 @@ NYE_TEAM = {
 }
 
 TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian page
-    "en": {"hi": "Hi! New order from the menu, HWS & Darkside {v}.", "table": "Table", "total": "Total", "name": "Name", "note": "Comment", "str": "strength", "nth": "hookah {n}", "lv": ["very light", "light", "medium", "strong", "very strong"]},
-    "id": {"hi": "Halo! Pesanan baru dari menu, HWS & Darkside {v}.", "table": "Meja", "total": "Total", "name": "Nama", "note": "Catatan", "str": "kekuatan", "nth": "shisha {n}", "lv": ["sangat ringan", "ringan", "sedang", "kuat", "sangat kuat"]},
+    "en": {"hi": "Hi! New order from the menu, HWS & Darkside {v}.", "no": "Order", "table": "Table", "total": "Total", "name": "Name", "note": "Comment", "str": "strength", "nth": "hookah {n}", "lv": ["very light", "light", "medium", "strong", "very strong"]},
+    "id": {"hi": "Halo! Pesanan baru dari menu, HWS & Darkside {v}.", "no": "No. pesanan", "table": "Meja", "total": "Total", "name": "Nama", "note": "Catatan", "str": "kekuatan", "nth": "shisha {n}", "lv": ["sangat ringan", "ringan", "sedang", "kuat", "sangat kuat"]},
 }
 
 # Bar and hookahs: service 5% and tax 10%, both of the menu price (Alex, 23.12.2026): only in the order sheet and in the WhatsApp order, never in the menu, articles or posts.
@@ -541,6 +541,7 @@ TEAM = {  # the message to the lounge: English, Indonesian on the Indonesian pag
 # The kitchen is a separate till (Alex, 24.12.2026, its receipt: 105K + 7% = 112.35K, + 10% = 123.585K): service 7%, then tax 10% of the price WITH service.
 # It applies to KITCHEN_FROM and every section after it, only in the lounges listed in KITCHEN_TILL; bar, bar snacks and hookahs keep 5% + 10%.
 # Kuta too since 29.12.2026 (Alex): the kitchen started there with its own till, the same 7% + 10%.
+LOG_CFG = json.loads((ROOT / "content" / "orders.json").read_text(encoding="utf-8"))  # order log, see CLAUDE.md «Order log»
 KITCHEN_TILL = {"seminyak", "kuta"}
 KITCHEN_FROM = "pizza"  # the first kitchen section in seminyak.json; all sections after it are the kitchen's too, desserts included
 FEES = {  # subtotal, kitchen, service 7%, bar and hookahs, service 5%, tax 10%
@@ -674,8 +675,8 @@ function sm(a){const m=V.team,f=n=>n+'/10, '+m.lv[lvl(n)];if(!a.some(Boolean))re
   return a.length===1?' ('+m.str+' '+f(a[0])+')':' ('+m.str+': '+a.map((n,i)=>n?m.nth.replace('{n}',i+1)+' – '+f(n):'').filter(Boolean).join('; ')+')';}
 /* the order for the team, split by till, each with its own FEES */
 function bill(ls,f){const out=[];fees(ls).forEach(([k,h,s,a,b])=>{if(h)out.push('*'+f[h].toUpperCase()+'*');ls.filter(l=>!h||l.c===(h===1?1:0)).forEach(l=>out.push(l.q+' × '+l.name+sm(l.s)+' — '+fmt(l.q*l.price)));if(!h)out.push('');out.push(f[0]+': '+fmt(k),f[s]+': '+fmt(k*a),f[5]+': '+fmt(k*b));if(h)out.push('= '+fmt(Math.round(k*(1+a+b)*1000)/1000),'');});return out;}
-function msg(){const m=V.team,ls=lines(),tb=st.table==='?'?st.other:st.table;
-  const out=[m.hi,m.table+': '+tb,'',...bill(ls,m.fees),'*'+m.total+': '+fmt(gross(ls))+'*'];if(st.name)out.push(m.name+': '+st.name);if(st.note)out.push(m.note+': '+st.note);return out.join('\n');}
+function msg(oid){const m=V.team,ls=lines(),tb=st.table==='?'?st.other:st.table;
+  const out=[m.hi,...(oid?[m.no+': '+oid]:[]),m.table+': '+tb,'',...bill(ls,m.fees),'*'+m.total+': '+fmt(gross(ls))+'*'];if(st.name)out.push(m.name+': '+st.name);if(st.note)out.push(m.note+': '+st.note);return out.join('\n');}
 document.addEventListener('click',e=>{const b=e.target.closest('.km-q button');if(!b||b.closest('#km-lines'))return;const k=b.parentElement.dataset.q;if(b.classList.contains('p')){setQ(k,1);return;}const hit=B().items[k]?k:Object.keys(B().items).find(x=>x.startsWith(k+':'));if(hit)setQ(hit,-1);});
 $('km-cart').onclick=()=>nm?openNye():open_();$('km-x').onclick=close_;$('km-more').onclick=close_;
 $('km-sheet').addEventListener('click',e=>{if(e.target.id==='km-sheet')close_();});
@@ -683,8 +684,17 @@ $('km-clear').onclick=()=>{st.items={};save();render();renderSheet();};
 $('km-table').addEventListener('change',e=>{st.table=e.target.value.trim();$('km-other').hidden=!(V.tables&&st.table==='?');save();});
 $('km-table').addEventListener('input',e=>{st.table=e.target.value.trim().slice(0,40);save();});
 ['other','name','note'].forEach(f=>$('km-'+f).addEventListener('input',e=>{st[f]=e.target.value.trim().slice(0,f==='note'?160:60);save();}));
+/* order log (Alex, 29.12.2026): the order also goes to the lounge's Google Sheet, with the same number as in the WhatsApp text; no guest name and no comment are sent */
+const LG=__LOG__,lon=()=>{try{if(/[?&]log=1/.test(location.search))localStorage.setItem('hws-log','1');return !!LG.e&&(LG.g||localStorage.getItem('hws-log')==='1');}catch(e){return !!LG.e&&LG.g;}};lon();
+const post=b=>fetch(LG.e,{method:'POST',mode:'no-cors',keepalive:true,body:b});
+function resend(){let a=[];try{a=JSON.parse(localStorage.getItem('hws-logq')||'[]');localStorage.removeItem('hws-logq');}catch(e){}a.filter(x=>Date.now()-x.t<3*3600e3).forEach(x=>post(x.b).catch(()=>keep(x)));}
+function keep(x){try{const a=JSON.parse(localStorage.getItem('hws-logq')||'[]');a.push(x);localStorage.setItem('hws-logq',JSON.stringify(a.slice(-10)));}catch(e){}}
+function logOrder(tb){if(!lon())return '';const ls=lines().map(l=>({n:l.name,q:l.q,c:sm(l.s).trim()})),sig=JSON.stringify([tb,ls]);
+  let id=st.oid;if(!id||st.osig!==sig||Date.now()-(st.ot||0)>600e3){const A='ABCDEFGHJKMNPQRSTUVWXYZ23456789',r=new Uint32Array(4);crypto.getRandomValues(r);id=(V.id==='kuta'?'K-':'S-')+[...r].map(n=>A[n%31]).join('');st.oid=id;st.osig=sig;st.ot=Date.now();save();}
+  const x={t:Date.now(),b:JSON.stringify({a:'guest',v:V.id,id,table:tb,lines:ls})};post(x.b).catch(()=>keep(x));return id;}
+if(LG.e)resend();
 $('km-go').onclick=()=>{const tb=st.table==='?'?st.other:st.table;if(!tb){$('km-err').hidden=false;if($('km-pick')&&st.table!=='?')openPick();else $(st.table==='?'?'km-other':'km-table').focus();return;}
-  $('km-err').hidden=true;const url='https://wa.me/'+V.wa+'?text='+encodeURIComponent(msg());
+  $('km-err').hidden=true;const oid=logOrder(tb),url='https://wa.me/'+V.wa+'?text='+encodeURIComponent(msg(oid));
   trk('begin_checkout',{currency:'IDR',value:total()*1000,venue:V.id,table:V.tables?(st.table==='?'?'other':st.table):'text',items:lines().map(l=>itm(l.k,l.q)).filter(Boolean)});
   const w=window.open(url,'_blank');if(w){try{w.opener=null;}catch(_){}}else location.href=url;$('km-ok').hidden=false;};
 render();
@@ -755,7 +765,7 @@ def order_ui(lang, venue, order, oui, nyb, nyopts):
            f'<p class="km-err" id="kn-err" role="alert" hidden></p><button type="button" class="km-go" id="kn-go">{waw(ex(U["send"]))}</button><p class="kn-hint">{ex(U["after"])}</p></div></div>')
     js = (ORDER_JS.replace("__NW__", NYE_WA).replace("__O__", json.dumps(order, ensure_ascii=False))
           .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "view", "add", "less", "hall", "terrace", "other", "pick", "strength", "levels", "nth")} | {"fees": FEES[lang]}, ensure_ascii=False))
-          .replace("__V__", json.dumps(v, ensure_ascii=False))).replace("</", "<\\/")
+          .replace("__V__", json.dumps(v, ensure_ascii=False)).replace("__LOG__", json.dumps({"e": LOG_CFG["endpoint"], "g": LOG_CFG["guests"]}))).replace("</", "<\\/")
     js = js.replace("__N__", json.dumps({k: x for k, x in nyb.items() if k not in ("title", "venue", "book", "bookDep", "bookOwn", "after", "send")}, ensure_ascii=False).replace("</", "<\\/"))
     return (nye + f'<button type="button" class="km-cart" id="km-cart" hidden><span class="c" dir="ltr"></span><span class="v">{esc(oui["view"])}</span></button>'
             f'<div class="km-sheet" id="km-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="km-h"><div class="km-box">'
