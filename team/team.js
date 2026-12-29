@@ -48,7 +48,8 @@ function draw(){const L=t();document.documentElement.lang=S.lang;$('lang').textC
   $('tb').replaceChildren(...[...D.tables[S.v],L.bar,L.oth].map(x=>{const b=el('button',{textContent:x,onclick:()=>{tb=x;draw();}});b.setAttribute('aria-pressed',x===tb);return b;}));
   {const n=cart.reduce((a,c)=>a+c.q,0),b=$('bar');b.hidden=!(n&&tab==='new');b.replaceChildren(el('span',{},L.cart+': ',el('b',{textContent:n})),el('b',{textContent:K(cart.reduce((a,c)=>a+(c.free?0:c.p*1000*c.q*rate(c)),0))+'  '+L.se+' ↓'}));}
   $('rf').textContent=L.rf;drawOpen();$('e1').textContent=L.ec;$('e2').textContent=L.ew;$('e3').textContent=L.es;$('e4').textContent=L.eo;$('e5').textContent=L.ep;
-  if(!$('ec').options.length)CATS.forEach(c=>$('ec').append(el('option',{textContent:c})));drawSum();}
+  if($('ec').dataset.v!==S.v){$('ec').dataset.v=S.v;$('ec').replaceChildren(...CATS.filter((c,i)=>i||S.v!=='seminyak').map(c=>el('option',{textContent:c})));} // Seminyak: staff food is part of the salary from 01.01.2027
+  drawSum();}
 function items(){const q=$('q').value.trim().toLowerCase(),a=D.items.filter(i=>q?i[0].toLowerCase().includes(q):i[2]===cat&&!/·/.test(i[0])).sort((x,y)=>/^PROMO/.test(x[0])-/^PROMO/.test(y[0])).slice(0,q?40:300);
   $('items').replaceChildren(...a.map(([n,p,k])=>{const c=cart.filter(x=>x.n===n&&!x.tk).reduce((z,x)=>z+x.q,0);if(!c)return el('button',{onclick:()=>add(n,p,k)},el('span',{textContent:n}),el('span',{textContent:p+'K'}));
     return el('div',{className:'sel in'},el('div',{className:'nm'},n,el('div',{className:'mu',textContent:p+'K'})),el('span',{className:'qb'},el('button',{textContent:'−',ariaLabel:'− '+n,onclick:()=>less(n)}),el('b',{textContent:c}),el('button',{textContent:'+',ariaLabel:'+ '+n,onclick:()=>add(n,p,k)})));}));}
@@ -71,7 +72,7 @@ document.querySelectorAll('[data-tk]').forEach(b=>b.onclick=()=>{const k=b.datas
 $('bar').onclick=()=>$('h4').scrollIntoView({behavior:'smooth'});
 $('q').oninput=()=>{items();[...$('cats').children].forEach((b,i)=>b.setAttribute('aria-pressed',['h','b','k'][i]===cat&&!$('q').value));};
 document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>send(b.dataset.p));$('later').onclick=()=>send('');$('rf').onclick=()=>load();
-document.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{const s=+$('es').value.replace(/\D/g,'');if(!s||!$('ew').value.trim()&&$('ec').selectedIndex<8)return say(t().ef,'no');ask([[$('ec').value],[$('ew').value.trim()||'—',s.toLocaleString('ru-RU')+' Rp'],[t().ep,b.dataset.e==='cash'?t().cash:t().bank]],'',()=>wait({a:'expense',id:'E-'+rid(6),cat:$('ec').value,what:$('ew').value.trim(),sum:s,pay:b.dataset.e,who:$('eo').value.trim()},()=>{$('ew').value='';$('es').value='';}));});
+document.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{const s=+$('es').value.replace(/\D/g,'');if(!s||!$('ew').value.trim()&&CATS.indexOf($('ec').value)<8)return say(t().ef,'no');ask([[$('ec').value],[$('ew').value.trim()||'—',s.toLocaleString('ru-RU')+' Rp'],[t().ep,b.dataset.e==='cash'?t().cash:t().bank]],'',()=>wait({a:'expense',id:'E-'+rid(6),cat:$('ec').value,what:$('ew').value.trim(),sum:s,pay:b.dataset.e,who:$('eo').value.trim()},()=>{$('ew').value='';$('es').value='';}));});
 setInterval(()=>{if(!document.hidden)load(1);},30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load(1);});
 draw();load(1);if(Q.length)pump();
 })();
