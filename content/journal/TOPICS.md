@@ -27,7 +27,7 @@ New Year 2027 lines (NY): the goal is early table bookings at both lounges. Seat
 19. birthday-at-the-lounge | Celebrating a birthday at the lounge: booking, a big table, what to tell us on WhatsApp. → birthday-at-the-lounge (2026-12-28)
 20. canggu-to-seminyak-night | From Canggu to Seminyak for the night: getting there and back late. For Russian-speaking guests. → canggu-to-seminyak-night (2026-12-29)
 21. kuta-after-beachwalk | After the beach and Beachwalk mall on Jl. Pantai Kuta: where to sit down in the evening. → kuta-after-beachwalk (2026-12-30)
-22. shisha-and-tea | Not drinking alcohol? Tea and soft drinks with shisha (only items from the site).
+22. shisha-and-tea | Not drinking alcohol? Tea and soft drinks with shisha (only items from the site). → shisha-and-tea (2026-12-31)
 23. laptop-early-evening | Early evening is quiet: working from the lounge after 15:00 before the music gets louder. For digital nomads.
 24. shisha-culture-arab-bali | Shisha traditions from the Arab world and how a Bali lounge serves it. For Arabic-speaking guests.
 25. shisha-japan-vs-bali | シーシャ in Tokyo vs Bali: what is different. For Japanese guests.
