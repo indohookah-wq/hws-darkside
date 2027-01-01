@@ -518,7 +518,8 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
 HOME_ID = {"Express Hookah": "express", "Classic": "classic", "Signature Mix": "signature", "Premium Hookah": "premium", "Fruit Hookah": "fruit",
            "Electronic Hookah": "electronic", "Tea & Cloud Harmony Set": "tea", "Tropical Pineapple Combo": "pineapple"}
 
-NYE_WA = "6282274075007"  # the New Year booking number (Alex, 10.12.2026); remove with the nye group after 1 January 2027
+# The New Year booking sheet (#kn) opens only from nye: items and New Year promo slides. The nye group was removed on 01.01.2027,
+# so the sheet stays hidden; should it ever open, it sends to the lounge's own WhatsApp (WA). The old New Year number is not used again.
 VENUE_T = {"en": {"kuta": "Kuta", "seminyak": "Seminyak"}, "id": {"kuta": "Kuta", "seminyak": "Seminyak"}, "ru": {"kuta": "Кута", "seminyak": "Семиньяк"},
            "fr": {"kuta": "Kuta", "seminyak": "Seminyak"}, "zh": {"kuta": "库塔", "seminyak": "水明漾"}, "ja": {"kuta": "クタ", "seminyak": "スミニャック"}, "ar": {"kuta": "كوتا", "seminyak": "سيمينياك"}, "hi": {"kuta": "कुटा", "seminyak": "सेमिन्याक"}}
 NYE_TEAM = {
@@ -763,7 +764,7 @@ def order_ui(lang, venue, order, oui, nyb, nyopts):
            f'<h3>{ex(U["pay"])}</h3><div class="kn-c" id="kn-pay"><button type="button" data-pay="t">{ex(U["payT"])}</button><button type="button" data-pay="c">{ex(U["payC"])}</button></div>'
            f'<div class="km-fee" id="kn-fee"></div><div class="km-tot"><span>{ex(U["total"])}</span><span id="kn-total" dir="ltr"></span></div><p class="kn-hint" id="kn-ex"></p>'
            f'<p class="km-err" id="kn-err" role="alert" hidden></p><button type="button" class="km-go" id="kn-go">{waw(ex(U["send"]))}</button><p class="kn-hint">{ex(U["after"])}</p></div></div>')
-    js = (ORDER_JS.replace("__NW__", NYE_WA).replace("__O__", json.dumps(order, ensure_ascii=False))
+    js = (ORDER_JS.replace("__NW__", WA[venue]).replace("__O__", json.dumps(order, ensure_ascii=False))
           .replace("__U__", json.dumps({k: oui[k] for k in ("empty", "view", "add", "less", "hall", "terrace", "other", "pick", "strength", "levels", "nth")} | {"fees": FEES[lang]}, ensure_ascii=False))
           .replace("__V__", json.dumps(v, ensure_ascii=False)).replace("__LOG__", json.dumps({"e": LOG_CFG["endpoint"], "g": LOG_CFG["guests"]}))).replace("</", "<\\/")
     js = js.replace("__N__", json.dumps({k: x for k, x in nyb.items() if k not in ("title", "venue", "book", "bookDep", "bookOwn", "after", "send")}, ensure_ascii=False).replace("</", "<\\/"))

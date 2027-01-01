@@ -42,7 +42,6 @@
   "drinks": "Air & minuman ringan",
   "bar-snacks": "Camilan bar",
   "offers": "Promo",
-  "nye": "Malam Tahun Baru · 31.12",
   "two": "Dua shisha, hemat 100K"
  },
  "subs": {
@@ -93,8 +92,6 @@
   "Water & soft drinks": "Air & minuman ringan",
   "Bar snacks": "Camilan bar",
   "In Kuta and Seminyak": "Di Kuta dan Seminyak",
-  "Table sets": "Paket meja",
-  "Prefer the menu?": "Lebih suka pilih menu?",
   "Smoothies": "Smoothie",
   "Choose your pair": "Pilih pasangan Anda"
  },
@@ -114,11 +111,6 @@
   "A full Indian meal on one platter.": "Satu set makanan India lengkap dalam satu nampan.",
   "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Bowl Darkside diracik dengan tangan. Bilang ke shisha master seberapa kuat yang kamu suka, racikannya akan disesuaikan.",
   "Served as a gongfu tea set at your table.": "Disajikan sebagai set teh gongfu di meja Anda.",
-  "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.": "Shisha, cocktail dan hidangan dari dapur kami untuk dinikmati bersama, plus dessert untuk setiap tamu. Bayar di muka; pesan paket paling lambat 29 Desember. Bisa non-alkohol dan vegetarian.",
-  "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "Booking Tahun Baru: WhatsApp atau telepon +62 822-7407-5007 (English, Bahasa Indonesia).",
-  "Call": "Telepon",
-  "Hi! I'd like to book a table for New Year's Eve, 31 December.": "Halo! Saya mau booking meja untuk malam Tahun Baru, 31 Desember.",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "Paket meja Malam Tahun Baru: shisha, pizza udang, mojito, kentang keju dan panna cotta",
   "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "Dua shisha yang sama untuk meja Anda, setiap hari di Kuta dan Seminyak. Express hookah tidak termasuk promo.",
   "Guess 3 flavors and smoke for free: rules of the game": "Tebak 3 rasa dan shisha gratis: aturan main"
  },
@@ -418,11 +410,6 @@
   "bar:Lemon Juice": "Minuman lemon alami: lemon asli dan sirup lemon, dicampur air. Segar dan sedikit asam.",
   "bar:Virgin Blue Lagoon": "Blue Lagoon tanpa alkohol: sirup Blue Curaçao dan perasan lemon segar, ditambah soda. Warna biru terang yang sama, asam manis dan menyegarkan.",
   "beer:San Mig Light 330 ml": "Lager ringan dari San Miguel: segar dan ringan, disajikan dingin.",
-  "nye:set2": "1 shisha, 4 cocktail, 3–4 hidangan untuk bersama dan 2 dessert.",
-  "nye:set4": "2 shisha, 8 cocktail, 5–6 hidangan untuk bersama dan 4 dessert.",
-  "nye:set8": "4 shisha, 16 cocktail, 9–11 hidangan untuk bersama dan 8 dessert. +575K untuk setiap tamu di atas delapan.",
-  "nye:deposit": "Bayar deposit lalu pesan dari menu ini di malam itu; selebihnya dibayar terpisah.",
-  "nye:own": "Pilih hidangan dari menu ini, kirim pesanan lewat WhatsApp dan bayar di muka; meja sudah siap saat kamu datang.",
   "bar:Strawberry Smoothie": "Stroberi segar yang diblender halus dengan rasa beri manis dan menyegarkan, tanpa susu atau krim berat.",
   "bar:Strawberry Banana Smoothie": "Pisang matang dan stroberi segar yang diblender jadi smoothie kental, manis, dan kaya rasa buah tanpa susu.",
   "two:classic": "Dua shisha Classic dengan campuran Al Fakher dan Adalya, masing-masing 60–80 menit.",
@@ -443,11 +430,6 @@
   "offer:6th": "Setiap shisha ke-6 gratis",
   "offer:ehh1": "Electric Happy Hour 1",
   "offer:ehh2": "Electric Happy Hour 2",
-  "nye:set2": "Paket 2 orang",
-  "nye:set4": "Paket 4 orang",
-  "nye:set8": "Paket 8 orang",
-  "nye:deposit": "Deposit",
-  "nye:own": "Meja pilihanmu",
   "offer:guess3": "Tebak 3 rasa"
  },
  "order": {

@@ -92,7 +92,6 @@ function updatePreview() {
 }
 function sendWhatsApp() {
   let num = D.wa;
-  if ($('book-date').value === '2026-12-31') num = D.nye; /* New Year's Eve bookings go to the New Year booking number; remove this line after 1 January 2027 */
   const url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(buildMessage());
   if (window.hwsTrack) hwsTrack('booking_whatsapp', {venue: D.venue, method: 'table_plan', table: selected, guests: $('guest-count').value});
   const w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (_) {} } else location.href = url;
@@ -142,7 +141,7 @@ def build(venue):
                            "cap": S[t["cap"]][lang], "sub": S[t["sub"]][lang], "team": t["title"][team]}
         m = dict(MSG[team], hi=MSG[team]["hi"].format(v=data["venue"]))
         js_data = {"tables": tables, "s": {k: s[k] for k in ("zoneIn", "zoneOut", "tableWord", "more")}, "m": m, "venue": venue,
-                   "wa": data["whatsapp"], "nye": data["nye_whatsapp"], "def": data["default_table"], "maxg": MAX_GUESTS}
+                   "wa": data["whatsapp"], "def": data["default_table"], "maxg": MAX_GUESTS}
         script = SCRIPT.replace("__DATA__", json.dumps(js_data, ensure_ascii=False).replace("</", "<\\/"))
         langs = "".join(f'<a href="{url(l, path)}"{" class=\"on\"" if l == lang else ""} hreflang="{HREFLANG.get(l, l)}" lang="{l}">{LANG_LABEL[l]}</a>' for l in LANGS)
         hreflang = "\n".join(f'  <link rel="alternate" hreflang="{HREFLANG.get(l, l)}" href="{SITE}{url(l, path)}">' for l in LANGS)

@@ -317,11 +317,6 @@
   "bar:Lemon Juice": "नींबू पानी: असली नींबू, लेमन सिरप और पानी। ताज़ा और खट्टा।",
   "bar:Virgin Blue Lagoon": "वर्जिन ब्लू लगून: ब्लू कुरासाओ सिरप, ताज़ा नींबू का रस और सोडा, बिना अल्कोहल का।",
   "beer:San Mig Light 330 ml": "सैन मिग लाइट: सैन मिगुएल की हल्की लेगर, ठंडी परोसी जाती है।",
-  "nye:set2": "1 हुक्का, 4 कॉकटेल, मिलकर खाने की 3–4 डिश और 2 मिठाइयाँ।",
-  "nye:set4": "2 हुक्के, 8 कॉकटेल, मिलकर खाने की 5–6 डिश और 4 मिठाइयाँ।",
-  "nye:set8": "4 हुक्के, 16 कॉकटेल, मिलकर खाने की 9–11 डिश और 8 मिठाइयाँ। आठ से ऊपर हर मेहमान के लिए +575K।",
-  "nye:deposit": "डिपॉज़िट दें और उस रात इसी मेन्यू से ऑर्डर करें। उससे ऊपर की रकम अलग से देनी होगी।",
-  "nye:own": "इस मेन्यू से डिश चुनें, WhatsApp पर ऑर्डर भेजें और पहले भुगतान करें। आपके आने पर मेज़ तैयार होगी।",
   "bar:Strawberry Smoothie": "स्ट्रॉबेरी स्मूदी: ताज़ी स्ट्रॉबेरी, बिना दूध और क्रीम के।",
   "bar:Strawberry Banana Smoothie": "स्ट्रॉबेरी बनाना स्मूदी: पका केला और ताज़ी स्ट्रॉबेरी, गाढ़ी और मीठी, बिना दूध के।",
   "two:classic": "Al Fakher और Adalya के मिश्रण पर दो क्लासिक हुक्के, हर एक 60–80 मिनट।",
@@ -419,11 +414,6 @@
   "offer:6th": "हर छठा हुक्का मुफ़्त",
   "offer:ehh1": "Electric Happy Hour 1",
   "offer:ehh2": "Electric Happy Hour 2",
-  "nye:set2": "2 मेहमानों का सेट",
-  "nye:set4": "4 मेहमानों का सेट",
-  "nye:set8": "8 मेहमानों का सेट",
-  "nye:deposit": "डिपॉज़िट",
-  "nye:own": "आपकी अपनी मेज़",
   "offer:guess3": "3 फ़्लेवर पहचानें"
  },
  "blocks": {
@@ -442,7 +432,6 @@
   "desserts.s": "केक, तिरामिसू, आइसक्रीम और भारतीय मिठाइयाँ"
  },
  "groups": {
-  "nye": "नए साल की रात · 31.12",
   "two": "दो हुक्के, 100K की बचत",
   "offers": "ऑफ़र",
   "hookah": "हुक्का",
@@ -519,8 +508,6 @@
   "Water & soft drinks": "पानी और सॉफ़्ट ड्रिंक",
   "Bar snacks": "बार स्नैक्स",
   "In Kuta and Seminyak": "कुटा और सेमिन्याक में",
-  "Table sets": "मेज़ के सेट",
-  "Prefer the menu?": "मेन्यू से चुनना चाहते हैं?",
   "Smoothies": "स्मूदी",
   "Choose your pair": "अपनी जोड़ी चुनें"
  },
@@ -540,11 +527,6 @@
   "A full Indian meal on one platter.": "एक थाली में पूरा भारतीय खाना।",
   "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "Darkside की चिलम हाथ से भरी जाती है। हुक्का मास्टर को बताएँ कि कितना स्ट्रॉन्ग चाहिए, वे उसी हिसाब से तैयार करेंगे।",
   "Served as a gongfu tea set at your table.": "आपकी मेज़ पर गोंगफ़ू चाय सेट में परोसी जाती है।",
-  "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.": "हुक्का, कॉकटेल और हमारी रसोई की डिश मिलकर खाने के लिए, और हर मेहमान के लिए मिठाई। भुगतान पहले; सेट 29 दिसंबर तक ऑर्डर करें। बिना अल्कोहल और शाकाहारी विकल्प माँगने पर।",
-  "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "नए साल की बुकिंग: WhatsApp या कॉल +62 822-7407-5007 (अंग्रेज़ी, इंडोनेशियाई)।",
-  "Call": "कॉल करें",
-  "Hi! I'd like to book a table for New Year's Eve, 31 December.": "Hi! I'd like to book a table for New Year's Eve, 31 December.",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "नए साल की रात के सेट: हुक्का, झींगा पिज़्ज़ा, मोहितो, चीज़ फ्राइज़ और पन्ना कोटा",
   "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "आपकी मेज़ के लिए एक ही तरह के दो हुक्के, हर दिन कुटा और सेमिन्याक में। एक्सप्रेस हुक्का इस ऑफ़र में शामिल नहीं है।",
   "Guess 3 flavors and smoke for free: rules of the game": "3 फ़्लेवर पहचानें और मुफ़्त हुक्का पाएँ: खेल के नियम"
  }

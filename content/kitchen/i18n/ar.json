@@ -42,7 +42,6 @@
   "drinks": "المياه والمشروبات الغازية",
   "bar-snacks": "وجبات خفيفة من البار",
   "offers": "العروض",
-  "nye": "ليلة رأس السنة · 31.12",
   "two": "شيشتان ووفّر 100K"
  },
  "subs": {
@@ -93,8 +92,6 @@
   "Water & soft drinks": "المياه والمشروبات الغازية",
   "Bar snacks": "وجبات خفيفة من البار",
   "In Kuta and Seminyak": "في كوتا وسيمينياك",
-  "Table sets": "باقات الطاولات",
-  "Prefer the menu?": "تفضّل الطلب من القائمة؟",
   "Smoothies": "سموذي",
   "Choose your pair": "اختر الزوج"
  },
@@ -114,11 +111,6 @@
   "A full Indian meal on one platter.": "وجبة هندية كاملة في صينية واحدة.",
   "Darkside bowls packed by hand. Tell your shisha master how strong you like it and they will adjust the pack.": "نحشو رؤوس Darkside يدويًا. أخبر معلم الشيشة بالقوة التي تفضلها وسيضبط الحشوة.",
   "Served as a gongfu tea set at your table.": "يُقدَّم كطقم شاي غونغفو على طاولتك.",
-  "Hookah, cocktails and dishes from our kitchen to share, plus a dessert for every guest. Paid in advance; set orders until 29 December. Alcohol-free and vegetarian on request.": "شيشة وكوكتيلات وأطباق من مطبخنا للمشاركة، مع حلوى لكل ضيف. الدفع مسبقاً، وآخر موعد لطلب الباقات 29 ديسمبر. خيارات بدون كحول ونباتية عند الطلب.",
-  "New Year bookings: WhatsApp or call +62 822-7407-5007 (English, Bahasa Indonesia).": "حجوزات رأس السنة: واتساب أو اتصال على ‎+62 822-7407-5007 (الإنجليزية والإندونيسية).",
-  "Call": "اتصل",
-  "Hi! I'd like to book a table for New Year's Eve, 31 December.": "مرحباً! أود حجز طاولة لليلة رأس السنة، 31 ديسمبر.",
-  "New Year's Eve table sets: hookah, prawn pizza, mojito, cheese fries and panna cotta": "باقات ليلة رأس السنة: شيشة وبيتزا روبيان وموهيتو وبطاطس بالجبن وبانا كوتا",
   "Two hookahs of the same kind for your table, every day in Kuta and Seminyak. The Express hookah is not part of the deal.": "شيشتان من النوع نفسه لطاولتك، كل يوم في كوتا وسيمينياك. شيشة Express غير مشمولة في العرض.",
   "Guess 3 flavors and smoke for free: rules of the game": "خمّن 3 نكهات والشيشة مجانًا: قواعد اللعبة"
  },
@@ -418,11 +410,6 @@
   "bar:Lemon Juice": "مشروب ليمون طبيعي: ليمون حقيقي وشراب الليمون ممزوجان بالماء. منعش بحموضة خفيفة.",
   "bar:Virgin Blue Lagoon": "بلو لاغون خالٍ من الكحول: شراب بلو كوراساو وعصير ليمون طازج مع لمسة فوّارة. اللون الأزرق اللامع نفسه، حلو حامض ومنعش.",
   "beer:San Mig Light 330 ml": "لاغر خفيفة من سان ميغيل، منعشة وتُقدَّم مثلّجة.",
-  "nye:set2": "شيشة واحدة، 4 كوكتيلات، 3–4 أطباق للمشاركة وحلويان.",
-  "nye:set4": "شيشتان، 8 كوكتيلات، 5–6 أطباق للمشاركة و4 حلويات.",
-  "nye:set8": "4 شيشات، 16 كوكتيلاً، 9–11 طبقاً للمشاركة و8 حلويات. ‎+575K لكل ضيف بعد الثمانية.",
-  "nye:deposit": "ادفع عربوناً واطلب من هذه القائمة في تلك الليلة؛ وما يزيد عليه يُدفع على حدة.",
-  "nye:own": "اختر أطباقك من هذه القائمة وأرسل طلبك عبر واتساب وادفع مسبقاً؛ تكون طاولتك جاهزة عند وصولك.",
   "bar:Strawberry Smoothie": "فراولة طازجة مخفوقة بنعومة بطعم توت مشرق وحلو ومنعش، بدون حليب أو كريمة.",
   "bar:Strawberry Banana Smoothie": "موز ناضج وفراولة طازجة مخفوقان في سموذي كثيف وحلو غني بطعم الفاكهة، بدون حليب.",
   "two:classic": "شيشتان Classic على خلطة من الفاخر وأدليا، من 60 إلى 80 دقيقة لكل منهما.",
@@ -443,11 +430,6 @@
   "offer:6th": "الشيشة السادسة مجانًا",
   "offer:ehh1": "Electric Happy Hour 1",
   "offer:ehh2": "Electric Happy Hour 2",
-  "nye:set2": "باقة لشخصين",
-  "nye:set4": "باقة لأربعة أشخاص",
-  "nye:set8": "باقة لثمانية أشخاص",
-  "nye:deposit": "عربون",
-  "nye:own": "طاولتك الخاصة",
   "offer:guess3": "خمّن 3 نكهات"
  },
  "order": {
