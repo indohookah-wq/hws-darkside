@@ -115,6 +115,11 @@
   "Guess 3 flavors and smoke for free: rules of the game": "Devine 3 saveurs, ta chicha est offerte : règles du jeu"
  },
  "items": {
+  "kuta:Capricciosa": "Un classique italien généreux. La recette traditionnelle : sauce tomate, mozzarella, champignons, artichauts, olives et jambon. Si vous ne mangez pas de porc, demandez d'abord à l'équipe.",
+  "kuta:Hawaiian": "Sucrée-salée : sauce tomate, mozzarella, ananas et viande. Si vous ne mangez pas de porc, demandez d'abord à l'équipe.",
+  "kuta:Meat Lover": "Pour les amateurs de viande : sauce tomate, mozzarella et plusieurs sortes de viande. Si vous ne mangez pas de porc ou de bœuf, demandez d'abord à l'équipe.",
+  "kuta:Pizza Vegetariana": "Pizza végétarienne : sauce tomate, mozzarella et légumes, sans viande.",
+  "kuta:Siciliana": "Le goût franc de la Sicile. La recette traditionnelle : sauce tomate, mozzarella, olives, câpres et anchois. Allergique au poisson ? Demandez d'abord à l'équipe.",
   "Classic French Fries": "Frites dorées de pommes de terre russet, cuites à l'huile végétale et salées au sel de mer. Parfaites avec l'une de nos sauces.",
   "Cheese Fries": "Frites croustillantes nappées de sauce cheddar fondue, parsemées de parmesan et de ciboulette. À partager.",
   "Potato Wedges": "Quartiers de pommes de terre avec la peau, rôtis à l'huile d'olive, paprika, ail, origan et sel de mer : bords croustillants, cœur moelleux.",

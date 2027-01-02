@@ -446,7 +446,7 @@ def build_page(lang, data, tr, missing, venue="seminyak"):
                     oid = f"i{len(order)}"
                     full, short = option_labels(it["name"], len(ps)) if len(ps) > 1 else (None, None)
                     order[oid] = {"n": full or ([it.get("oname", it["name"])] if len(ps) == 1 else [f'{it["name"]} ({p}K)' for p in ps]), "p": ps}
-                    if g["id"] in kitchen:
+                    if g["id"] in kitchen and g.get("till") != "bar":
                         order[oid]["k"] = 1  # billed by the kitchen's till: service 7%
                     if g["id"] in FOOD:
                         order[oid]["f"] = 1  # counts towards the food minimum of a New Year table
@@ -802,15 +802,25 @@ def sitemap_update():
         + "\n".join(keep + add) + "\n</urlset>\n", encoding="utf-8")
 
 
+def venue_data(data, venue):
+    """Groups from content/kitchen/<venue>.json replace the shared groups with the same id (Kuta pizza, Alex 02.01.2027)."""
+    f = ROOT / "content" / "kitchen" / f"{venue}.json"
+    if venue == "seminyak" or not f.exists():
+        return data
+    own = {g["id"]: g for g in json.loads(f.read_text(encoding="utf-8"))["groups"]}
+    return {**data, "groups": [own.get(g["id"], g) for g in data["groups"]]}
+
+
 def main():
     draft = "--draft" in sys.argv
     data, tr = load()
-    for g in data["groups"]:
+    vd = {v: venue_data(data, v) for v in VENUES}
+    for g in [g for d in vd.values() for g in d["groups"]]:
         for p in g.get("strip", []) + [it["photo"] for s in g["subs"] for it in s["items"] if it.get("photo")]:
             if not (ROOT / IMG.strip("/") / p).exists():
                 sys.exit(f"missing photo {p}")
     missing = []
-    pages = {(lang, v): build_page(lang, data, tr, missing, v) for v in VENUES for lang in LANGS}
+    pages = {(lang, v): build_page(lang, vd[v], tr, missing, v) for v in VENUES for lang in LANGS}
     if missing and not draft:
         sys.exit(f"{len(missing)} missing translations, first: {missing[:5]}")
     for (lang, v), html in pages.items():

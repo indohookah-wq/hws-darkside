@@ -26,11 +26,11 @@ const auth=b=>Object.assign({v:S.v,pin:S.pin},b);
 async function pump(){if(busy)return;busy=true;try{while(Q.length){const b=Q[0];try{await call(Object.assign({pin:S.pin},b));}catch(e){if(['net','busy','off','server','wait','pin'].includes(e)){say((Q.length?t().wait+Q.length+'. ':'')+why(e),'wa');answer(b,'net');return;}Q.shift();save();say(why(e),'no');answer(b,'bad',e);continue;}Q.shift();save();if(!Q.length)say('');answer(b,'ok');load(1);}}finally{busy=false;}}
 const push=b=>{Q.push(Object.assign({v:S.v},b));save();if(busy&&now)setTimeout(()=>{if(now&&now.b===b)answer(b,'net');},12000);pump();};
 setInterval(()=>{if(Q.length&&S.pin)pump();},15000);addEventListener('online',pump);
-const till=n=>(D.items.find(i=>i[0]===n)||[])[2];
+const till=n=>(D.items[S.v].find(i=>i[0]===n)||[])[2];
 function less(n){for(let i=cart.length;i--;)if(cart[i].n===n&&!cart[i].tk){if(--cart[i].q<1)cart.splice(i,1);break;}if(navigator.vibrate)navigator.vibrate(30);draw();}
 function add(n,p,k,o){const f=cart.find(c=>c.n===n&&!c.free===!(o&&o.free)&&(c.c||'')===((o&&o.c)||''));if(f)f.q++;else cart.push(Object.assign({n,p,k,q:1},o));if(navigator.vibrate)navigator.vibrate(30);draw();}
 const isBeer=n=>/^(Bintang|San M|Heineken|Singaraja|König)/.test(n);
-const drinks=k=>D.items.filter(([n,p,c])=>c==='b'&&(k==='150'?p===125||isBeer(n)&&/330/.test(n):p<=60&&!isBeer(n)&&!/Peanuts|Cashews|Chips|milk|syrup|Red Bull/i.test(n)));
+const drinks=k=>D.items[S.v].filter(([n,p,c])=>c==='b'&&(k==='150'?p===125||isBeer(n)&&/330/.test(n):p<=60&&!isBeer(n)&&!/Peanuts|Cashews|Chips|milk|syrup|Red Bull/i.test(n)));
 function rate(c){return c.free||c.k==='t'?1:c.k==='k'?1.177:1.15;}
 function draw(){const L=t();document.documentElement.lang=S.lang;$('lang').textContent=S.lang==='id'?'RU':'ID';
   const on=!!(S.v&&S.pin&&S.in);$('login').hidden=on;$('app').hidden=!on;$('exit').hidden=!on;$('exit').textContent=L.out;$('ttl').textContent=on?'HWS · '+(S.v==='kuta'?'Kuta':'Seminyak'):'HWS Team';
@@ -50,7 +50,7 @@ function draw(){const L=t();document.documentElement.lang=S.lang;$('lang').textC
   $('rf').textContent=L.rf;drawOpen();$('e1').textContent=L.ec;$('e2').textContent=L.ew;$('e3').textContent=L.es;$('e4').textContent=L.eo;$('e5').textContent=L.ep;
   if($('ec').dataset.v!==S.v){$('ec').dataset.v=S.v;$('ec').replaceChildren(...CATS.filter((c,i)=>i||S.v!=='seminyak').map(c=>el('option',{textContent:c})));} // Seminyak: staff food is part of the salary from 01.01.2027
   drawSum();}
-function items(){const q=$('q').value.trim().toLowerCase(),a=D.items.filter(i=>q?i[0].toLowerCase().includes(q):i[2]===cat&&!/·/.test(i[0])).sort((x,y)=>/^PROMO/.test(x[0])-/^PROMO/.test(y[0])).slice(0,q?40:300);
+function items(){const q=$('q').value.trim().toLowerCase(),a=D.items[S.v].filter(i=>q?i[0].toLowerCase().includes(q):(i[2]===cat||cat==='k'&&i[2]==='f')&&!/·/.test(i[0])).sort((x,y)=>/^PROMO/.test(x[0])-/^PROMO/.test(y[0])).slice(0,q?40:300);
   $('items').replaceChildren(...a.map(([n,p,k])=>{const c=cart.filter(x=>x.n===n&&!x.tk).reduce((z,x)=>z+x.q,0);if(!c)return el('button',{onclick:()=>add(n,p,k)},el('span',{textContent:n}),el('span',{textContent:p+'K'}));
     return el('div',{className:'sel in'},el('div',{className:'nm'},n,el('div',{className:'mu',textContent:p+'K'})),el('span',{className:'qb'},el('button',{textContent:'−',ariaLabel:'− '+n,onclick:()=>less(n)}),el('b',{textContent:c}),el('button',{textContent:'+',ariaLabel:'+ '+n,onclick:()=>add(n,p,k)})));}));}
 function drawOpen(){const L=t(),a=orders.filter(o=>o.lines.some(l=>l.s==='new'));$('ol').replaceChildren(...(a.length?a.map(o=>{const c=el('div',{className:'card'},el('div',{className:'row'},el('b',{textContent:o.id+' · '+o.table}),el('span',{className:'mu',textContent:o.time+' · '+(o.qr?L.qr:L.tm)})));

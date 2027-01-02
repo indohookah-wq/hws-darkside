@@ -1,0 +1,75 @@
+{
+ "_": "Kuta only: these groups replace the groups with the same id from seminyak.json (Alex, 02.01.2027: pizza from his Moka). till: bar = sold through our own Moka: service 5% + tax 10%.",
+ "groups": [
+  {
+   "id": "pizza",
+   "title": "Pizza",
+   "till": "bar",
+   "subs": [
+    {
+     "title": "Pizza",
+     "veg": true,
+     "note": "",
+     "items": [
+      {
+       "key": "Margherita",
+       "name": "Margherita",
+       "price": "120K",
+       "desc": "The Italian classic: pizza base with tomato sauce, fresh mozzarella, fresh basil leaves and a drizzle of extra virgin olive oil. Simple and always a safe choice.",
+       "photo": "g-margherita.webp"
+      },
+      {
+       "key": "Four Cheese",
+       "name": "Four Cheese",
+       "price": "160K",
+       "desc": "For cheese lovers: a tomato or garlic-oil base with four cheeses, mozzarella, gorgonzola, parmesan and ricotta or provolone. Creamy, rich and slightly sharp from the blue cheese.",
+       "photo": "g-four-cheese.webp"
+      },
+      {
+       "key": "kuta:Pizza Vegetariana",
+       "name": "Pizza Vegetariana",
+       "price": "150K",
+       "desc": "Vegetarian pizza: tomato sauce, mozzarella and vegetables, no meat.",
+       "photo": "g-vegan-pizza.webp"
+      }
+     ]
+    },
+    {
+     "title": "Pizza with chicken, meat & seafood",
+     "veg": false,
+     "note": "",
+     "items": [
+      {
+       "key": "kuta:Hawaiian",
+       "name": "Hawaiian",
+       "price": "150K",
+       "desc": "Sweet and savoury: tomato sauce, mozzarella, pineapple and meat. If you don't eat pork, please ask our team first.",
+       "photo": "g-hawaiian-chicken-seafood.webp"
+      },
+      {
+       "key": "kuta:Capricciosa",
+       "name": "Capricciosa",
+       "price": "140K",
+       "desc": "A rich Italian classic. The traditional recipe has tomato sauce, mozzarella, mushrooms, artichokes, olives and ham. If you don't eat pork, please ask our team first.",
+       "photo": "kuta-capricciosa.webp"
+      },
+      {
+       "key": "kuta:Meat Lover",
+       "name": "Meat Lover",
+       "price": "160K",
+       "desc": "For meat lovers: tomato sauce and mozzarella with several kinds of meat. If you don't eat pork or beef, please ask our team first.",
+       "photo": "g-mix-meat.webp"
+      },
+      {
+       "key": "kuta:Siciliana",
+       "name": "Siciliana",
+       "price": "130K",
+       "desc": "The bold taste of Sicily. The traditional recipe has tomato sauce, mozzarella, olives, capers and anchovies. Allergic to fish? Please ask our team first.",
+       "photo": "kuta-siciliana.webp"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
